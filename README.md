@@ -44,7 +44,7 @@ on a phone, a sticky pane beside the journey on a desktop. `/why-people-fail/` a
 
 Embed data: `python3 scripts/lessons/check_embeds.py`, then
 `node scripts/lessons/check_instagram_embeds.mjs`, then `python3 scripts/lessons/build_lessons.py`.
-Run the tests against the live site with `BASE_URL=https://hindsight-green-one.vercel.app pnpm test`.
+Run the tests against the live site with `BASE_URL=https://hindsight-uae.vercel.app pnpm test`.
 
 ## Lessons (step 2 of 4)
 
@@ -70,7 +70,7 @@ Python 3.9+, standard library only.
 
 ## App (step 3 of 4: web)
 
-Live: https://hindsight-green-one.vercel.app (Vercel, static export). Deploy with `vercel --prod`.
+Live: https://hindsight-uae.vercel.app (Vercel, static export). Deploy with `vercel --prod`.
 The demo script is in `DEMO.md`.
 
 Next.js 16 (App Router, static export) + Tailwind v4 at the repo root. Every

@@ -1,1 +1,1 @@
-export const SITE_URL = "https://hindsight-green-one.vercel.app";
+export const SITE_URL = "https://hindsight-uae.vercel.app";
