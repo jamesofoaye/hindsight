@@ -33,7 +33,7 @@ export function LessonHero({ lesson }: { lesson: Lesson }) {
           </p>
         )}
         {lesson.languages.map((code) => (
-          <Chip key={code} variant="plain">
+          <Chip key={code} variant="flag">
             {languageName(code)}
           </Chip>
         ))}

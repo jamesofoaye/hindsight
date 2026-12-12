@@ -1,4 +1,5 @@
 import { copy } from "@/lib/copy";
+import { guide } from "@/lib/data";
 import { fullNumber } from "@/lib/format";
 import type { RouteDef } from "@/lib/types";
 
@@ -14,7 +15,7 @@ export function RouteHeader({ route }: { route: RouteDef }) {
           route.duration,
           fullNumber(route.cost_estimate_aed.min),
           fullNumber(route.cost_estimate_aed.max),
-          "guide estimate",
+          guide().costs_label,
         )}
       </p>
       {route.note && <p className="mt-2 text-sm text-ink-faint">{route.note}</p>}

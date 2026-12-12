@@ -70,6 +70,17 @@ export function contradictions(): Lesson[] {
   return data.lessons.filter((l) => l.flags.contradicts_guide);
 }
 
+/** The strongest disagreement for teasers: most creators, then most views. */
+export function topContradiction(): Lesson | undefined {
+  return contradictions().sort(
+    (a, b) => b.creators - a.creators || b.views - a.views,
+  )[0];
+}
+
+export function postsBySet(set: "current" | "archive"): Post[] {
+  return data.posts.filter((p) => p.set === set);
+}
+
 export function guideCostsForStep(stepId: string): GuideCost[] {
   return data.guide.costs.filter((c) => c.step_ids.includes(stepId));
 }

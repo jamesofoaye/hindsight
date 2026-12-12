@@ -29,9 +29,11 @@ function watchPage(page: Page) {
     if (m.type() === "error") errors.push(m.text());
   });
   page.on("pageerror", (e) => errors.push(String(e)));
-  page.on("requestfailed", (r) =>
-    failedRequests.push(`${r.url()} :: ${r.failure()?.errorText}`),
-  );
+  page.on("requestfailed", (r) => {
+    // Aborted requests are cancelled link prefetches on navigation, not failures.
+    if (r.failure()?.errorText !== "net::ERR_ABORTED")
+      failedRequests.push(`${r.url()} :: ${r.failure()?.errorText}`);
+  });
   page.on("response", (r) => {
     if (r.status() >= 400) failedRequests.push(`${r.status()} ${r.url()}`);
   });
@@ -55,12 +57,32 @@ async function crop(page: Page, info: TestInfo, name: string) {
 test.describe("smoke", () => {
   test("home, route, lesson, fail journey", async ({ page }, info) => {
     const { errors, failedRequests } = watchPage(page);
+    const contra = data.lessons.filter(
+      (l: { flags: { contradicts_guide: boolean } }) => l.flags.contradicts_guide,
+    );
 
     // Home
     await page.goto("/");
+    await expect(page).toHaveTitle(
+      "Hindsight: Abu Dhabi driving licence, from people who did it",
+    );
     await expect(page.getByRole("heading", { level: 1 })).toHaveText(
       "Their hindsight, your foresight.",
     );
+    // og:image meta + the image itself is checked in the static-200 test
+    await expect(page.locator('meta[property="og:image"]')).toHaveCount(1);
+    // source line: current/archive counts
+    const cur = data.posts.filter((p: { set: string }) => p.set === "current").length;
+    const arc = data.posts.filter((p: { set: string }) => p.set === "archive").length;
+    await expect(
+      page.getByText(
+        `${cur} posts from 2026 are the main source. ${arc} older stories back them up`,
+      ),
+    ).toBeVisible();
+    // footer Oriane link
+    await expect(
+      page.locator(`footer a[href="https://www.oriane.xyz/"]`),
+    ).toHaveCount(1);
     const stats = page.locator("section[aria-label='Data totals']");
     await expect(stats).toContainText(String(data.totals.posts));
     await expect(stats).toContainText(String(data.totals.creators));
@@ -76,7 +98,24 @@ test.describe("smoke", () => {
     await expect(stats).toContainText(`${m(data.totals.from)} – ${m(data.totals.to)}`);
     const routeCards = page.locator("#routes a[href^='/route/']");
     await expect(routeCards).toHaveCount(3);
+
+    // Creators-vs-guide teaser: the rule-picked lesson
+    const teaser = [...contra].sort(
+      (a, b) => b.creators - a.creators || b.views - a.views,
+    )[0];
+    const teaserSection = page.locator(
+      "[aria-labelledby='versus-teaser-heading']",
+    );
+    await expect(teaserSection.getByText(teaser.text)).toBeVisible();
+    const teaserLink = teaserSection.locator("a[href*='#creators-vs-guide']");
+    await expect(teaserLink).toHaveCount(1);
     await shot(page, info, "home");
+
+    // teaser link lands on a page that has the strip
+    const teaserHref = await teaserLink.getAttribute("href");
+    await page.goto(teaserHref!);
+    await expect(page.locator("#creators-vs-guide")).toHaveCount(1);
+    await page.goto("/");
 
     // Route: Golden Chance
     await routeCards.filter({ hasText: "Golden Chance" }).first().click();
@@ -89,9 +128,7 @@ test.describe("smoke", () => {
         `Federal rule from 1 Jan 2027: ${data.guide.rule_2027.pass_mark_percent}% pass mark`,
       ),
     ).toBeVisible();
-    const contra = data.lessons.filter(
-      (l: { flags: { contradicts_guide: boolean } }) => l.flags.contradicts_guide,
-    );
+
     const cvgCards = page.locator("[aria-labelledby='cvg-heading'] .snap-start");
     await expect(cvgCards).toHaveCount(contra.length);
     await expect(page.getByText("Changes 2027").first()).toBeVisible();
@@ -167,6 +204,7 @@ test.describe("smoke", () => {
     const urls = [
       "/",
       "/why-people-fail/",
+      "/og.png",
       ...data.routes.map((r: { id: string }) => `/route/${r.id}/`),
       ...data.lessons.map((l: { id: string }) => `/lesson/${l.id}/`),
     ];
@@ -174,6 +212,29 @@ test.describe("smoke", () => {
       const resp = await request.get(u);
       expect(resp.status(), u).toBe(200);
     }
+  });
+
+  test("404 page renders the not-found screen", async ({ page }) => {
+    const resp = await page.goto("/404.html");
+    expect(resp?.status()).toBe(200);
+    await expect(
+      page.getByRole("heading", { level: 1, name: "Page not found" }),
+    ).toBeVisible();
+    await expect(page.getByRole("link", { name: "Go home" })).toBeVisible();
+  });
+
+  test("lesson shows the creators-behind count", async ({ page }) => {
+    const l = (data.lessons as {
+      id: string;
+      creators: number;
+      proof: unknown[];
+    }[]).find((x) => x.creators > x.proof.length)!;
+    await page.goto(`/lesson/${l.id}/`);
+    await expect(
+      page.getByText(
+        `Showing ${Math.min(l.proof.length, 3)} of the ${l.creators} creators behind this lesson.`,
+      ),
+    ).toBeVisible();
   });
 
   test("extra lesson screenshots", async ({ page }, info) => {

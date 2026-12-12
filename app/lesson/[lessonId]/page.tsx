@@ -21,6 +21,15 @@ export function generateStaticParams() {
   return allLessons().map((l) => ({ lessonId: l.id }));
 }
 
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ lessonId: string }>;
+}) {
+  const { lessonId } = await params;
+  return { title: getLesson(lessonId)?.text ?? "Lesson" };
+}
+
 export default async function LessonPage({
   params,
 }: {
@@ -91,6 +100,11 @@ export default async function LessonPage({
         <h2 id="proof-heading" className="text-xl font-semibold text-ink">
           {copy.lesson.proofHeading}
         </h2>
+        {lesson.creators > proofs.length && (
+          <p className="mt-2 text-sm text-ink-soft">
+            {copy.lesson.showingN(proofs.length, lesson.creators)}
+          </p>
+        )}
         {proofs.length === 0 ? (
           <p className="mt-4 text-ink-soft">{copy.lesson.noProof}</p>
         ) : (

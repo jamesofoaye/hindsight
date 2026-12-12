@@ -25,10 +25,10 @@ export function LessonCard({ lesson }: { lesson: Lesson }) {
         </p>
       )}
       <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-2">
-        <span className="text-xs tabular-nums text-ink-faint">
+        <span className="text-xs tabular-nums text-ink-soft">
           {isGuide
             ? copy.lesson.fromGuide
-            : `${creatorCount(lesson.creators)} · ${compactViews(lesson.views)} views`}
+            : copy.lesson.creatorViews(lesson.creators, compactViews(lesson.views))}
         </span>
         <FlagChips lesson={lesson} />
       </div>

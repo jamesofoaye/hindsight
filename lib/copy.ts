@@ -8,14 +8,35 @@ export const copy = {
   nav: { routes: "Routes", whyFail: "Why people fail" },
   banner2027: (passMark: number) =>
     `Federal rule from 1 Jan 2027: ${passMark}% pass mark and automatic fails. Abu Dhabi procedures to be confirmed.`,
-  footer:
-    "Built on Oriane data. Not official advice; check TAMM and your school.",
+  footer: {
+    before: "Built with ",
+    oriane: "Oriane",
+    after: " data. Not official advice; check TAMM and your school.",
+    orianeUrl: "https://www.oriane.xyz/",
+  },
+  meta: {
+    defaultTitle: "Hindsight: Abu Dhabi driving licence, from people who did it",
+    description: (creators: number, posts: number, views: string) =>
+      `Lessons from ${creators} creators who have been through the Abu Dhabi driving licence, with the posts to prove it. ${posts} posts, ${views} views.`,
+    ogAlt: "Hindsight: lessons from people who have been through the Abu Dhabi driving licence",
+    notFoundTitle: "Page not found",
+  },
   stats: {
     posts: "Posts read",
     creators: "Creators",
     views: "Views",
     published: "Published",
+    sources: (current: number, archive: number) =>
+      `${current} posts from 2026 are the main source. ${archive} older stories back them up, and lessons that rest only on those are marked stale.`,
   },
+  external: {
+    newTab: " (opens in a new tab)",
+  },
+  platforms: {
+    youtube: "YouTube",
+    instagram: "Instagram",
+    tiktok: "TikTok",
+  } as Record<string, string>,
   routes: {
     heading: "Which route are you on?",
     guideEstimate: (duration: string, min: string, max: string, label: string) =>
@@ -34,6 +55,8 @@ export const copy = {
     changes2027: "Changes 2027",
     officialPage: "Official page",
     showAll: (n: number) => `Show all ${n} lessons`,
+    guideCost: (item: string, aed: string, label: string) =>
+      `${item} · AED ${aed} · ${label}`,
   },
   lesson: {
     mistake: "Mistake",
@@ -52,6 +75,10 @@ export const copy = {
     costFor: (what: string) => `for ${what}`,
     costDisclaimer: "A creator's own figure, not an official fee.",
     proofHeading: "Proof",
+    showingN: (shown: number, creators: number) =>
+      `Showing ${shown} of the ${creators} creators behind this lesson.`,
+    creatorViews: (creators: number, views: string) =>
+      `${creators} ${creators === 1 ? "creator" : "creators"} · ${views} views`,
     noProof: "No posts yet. This lesson comes from the guide.",
     translated: "translated",
     sponsored: "Sponsored",
@@ -95,8 +122,14 @@ export const copy = {
     meta: (creators: number, views: string) =>
       `${creators} ${creators === 1 ? "creator" : "creators"} · ${views} views`,
   },
+  versusTeaser: {
+    heading: "Creators vs the guide",
+    seeAll: (n: number) => `See all ${n} differences`,
+  },
   notFound: {
+    heading: "Page not found",
     text: "That page is not in the data.",
-    home: "Back to Hindsight",
+    home: "Go home",
+    routes: "See the routes",
   },
 } as const;

@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import { copy } from "@/lib/copy";
 
 export function ExternalLink({
   href,
@@ -20,6 +21,7 @@ export function ExternalLink({
       className={`inline-flex items-center gap-1 text-accent-ink underline decoration-line underline-offset-2 hover:decoration-accent ${className}`}
     >
       {children}
+      <span className="sr-only">{copy.external.newTab}</span>
       <svg
         aria-hidden="true"
         viewBox="0 0 16 16"

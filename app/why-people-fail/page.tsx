@@ -1,7 +1,10 @@
 import { Banner2027 } from "@/components/ui/Banner2027";
 import { Container } from "@/components/ui/Container";
 import { FailList } from "@/features/fail/FailList";
+import type { Metadata } from "next";
 import { copy } from "@/lib/copy";
+
+export const metadata: Metadata = { title: "Why people fail" };
 
 export default function WhyPeopleFailPage() {
   return (

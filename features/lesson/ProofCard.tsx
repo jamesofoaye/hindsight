@@ -39,8 +39,8 @@ export function ProofCard({ proof, post }: { proof: Proof; post: Post }) {
         </ExternalLink>
         <span className="truncate text-sm text-ink-soft">{post.creator_name}</span>
       </div>
-      <p className="mt-1 text-xs tabular-nums text-ink-faint">
-        {compactViews(post.views)} views · {fullDate(post.published)}
+      <p className="mt-1 text-xs tabular-nums text-ink-soft">
+        {copy.lesson.views(compactViews(post.views))} · {fullDate(post.published)}
       </p>
       {chips.length > 0 && (
         <div className="mt-3 flex flex-wrap gap-1.5">
@@ -66,7 +66,7 @@ export function ProofCard({ proof, post }: { proof: Proof; post: Post }) {
           <p className="mt-0.5">{proof.quote_en}</p>
         </div>
       )}
-      <p className="mt-3 text-xs tabular-nums text-ink-faint">
+      <p className="mt-3 text-xs tabular-nums text-ink-soft">
         {proof.timestamp !== null
           ? `${copy.lesson.saidAt(secondsToClock(proof.timestamp))}${range && range.end > range.start ? ` ${copy.lesson.saidTo(secondsToClock(range.end))}` : ""}`
           : copy.lesson.fromSource(proof.source)}

@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { copy } from "@/lib/copy";
-import { lessonsForStep } from "@/lib/data";
+import { guide, lessonsForStep } from "@/lib/data";
 import { fullNumber } from "@/lib/format";
 import type { RouteDef } from "@/lib/types";
 
@@ -9,7 +9,7 @@ export function RouteCard({ route }: { route: RouteDef }) {
   const lessonIds = new Set(
     route.step_ids.flatMap((s) => lessonsForStep(s).map((l) => l.id)),
   );
-  const guideLabel = "guide estimate";
+  const guideLabel = guide().costs_label;
   return (
     <Link
       href={`/route/${route.id}/`}

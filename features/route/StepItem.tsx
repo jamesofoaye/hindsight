@@ -1,5 +1,5 @@
 import { copy } from "@/lib/copy";
-import { guideCostsForStep, lessonsForStep } from "@/lib/data";
+import { guide, guideCostsForStep, lessonsForStep } from "@/lib/data";
 import { hostLabel } from "@/lib/format";
 import type { Step } from "@/lib/types";
 import { Chip } from "@/components/ui/Chip";
@@ -50,7 +50,7 @@ export function StepItem({
       </p>
       {costs.map((c) => (
         <p key={c.item} className="mt-1 text-sm tabular-nums text-ink-soft">
-          {c.item} · AED {c.aed} · guide estimate
+          {copy.step.guideCost(c.item, c.aed, guide().costs_label)}
         </p>
       ))}
       {lessons.length > 0 && (

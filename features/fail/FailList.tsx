@@ -25,7 +25,7 @@ export function FailList() {
               <p className="text-[15px] font-medium leading-relaxed text-ink group-hover:text-accent-ink">
                 {lesson.text}
               </p>
-              <p className="mt-1 text-xs tabular-nums text-ink-faint">
+              <p className="mt-1 text-xs tabular-nums text-ink-soft">
                 {copy.fail.meta(lesson.creators, compactViews(lesson.views))}
               </p>
               <div

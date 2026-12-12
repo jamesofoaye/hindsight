@@ -15,6 +15,15 @@ export function generateStaticParams() {
   return routes().map((r) => ({ routeId: r.id }));
 }
 
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ routeId: string }>;
+}) {
+  const { routeId } = await params;
+  return { title: getRoute(routeId)?.title ?? "Route" };
+}
+
 export default async function RoutePage({
   params,
 }: {
