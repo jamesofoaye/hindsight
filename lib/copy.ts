@@ -58,6 +58,8 @@ export const copy = {
       `${current} posts from 2026 are the main source. ${archive} older stories back them up, and lessons that rest only on those are labelled as older.`,
     seeAllDiffs: (n: number) => `See all ${n} differences`,
     scrollLabel: "Stories from creators",
+    momentsCta: "Watch the moments",
+    momentsCtaSub: "Real clips, cued to the second people explain it.",
   },
   path: {
     change: "Not your situation? Change",
@@ -174,6 +176,7 @@ export const copy = {
     listLabel: "Countries",
     empty: "Answer three questions to get your plan",
     emptyLink: "Start",
+    momentsLink: "Watch what people like you got wrong",
     resultH1: (title: string) => `Your plan: ${title}`,
     resultQ: "What do I do, what will it cost, how long?",
     statTime: "Time",
@@ -188,6 +191,25 @@ export const copy = {
       "No creator in our data trained at Yas Driving Academy yet; every school story here is from Emirates Driving Company. Guide costs for both schools are shown.",
     exchangeNote: (n: number) =>
       `Few creators talk about swapping a licence: ${n} lessons so far.`,
+  },
+  moments: {
+    title: "Watch the moments",
+    close: "Close",
+    position: (k: number, n: number) => `${k} / ${n}`,
+    articleLabel: (k: number, n: number, handle: string) =>
+      `Moment ${k} of ${n}: @${handle}`,
+    atTime: (t: string) => `at ${t}`,
+    play: (handle: string) => `Play the clip by @${handle}`,
+    seeLesson: "See the lesson",
+    translatedFrom: (l: string) => `Translated from ${l}`,
+    filterAll: "All",
+    filterMistakes: "Mistakes only",
+    filterStep: "Step",
+    everyStep: "Every step",
+    empty: "No moments match those filters.",
+    emptyReset: "Show all moments",
+    prev: "Previous moment",
+    next: "Next moment",
   },
   failReasons: {
     roundabouts: "Roundabouts",

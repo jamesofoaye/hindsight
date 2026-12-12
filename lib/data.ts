@@ -1,9 +1,12 @@
 import lessonsJson from "@/data/lessons.json";
 import transcriptsJson from "@/data/transcripts.json";
 import type {
+  Flags,
   GuideCost,
   Lesson,
+  LessonSource,
   LessonsData,
+  LessonType,
   Post,
   RouteDef,
   Step,
@@ -231,4 +234,64 @@ export function storyPicks(
     if (out.length >= limit) break;
   }
   return out;
+}
+
+/** One playable clip moment per lesson, for the /moments feed. */
+export interface Moment {
+  lessonId: string;
+  lessonText: string;
+  type: LessonType;
+  stepId: string;
+  stepTitle: string;
+  flags: Flags;
+  creators: number;
+  source: LessonSource;
+  post: Post;
+  quote: string;
+  quote_en: string;
+  timestamp: number;
+  end: number | null;
+}
+
+/**
+ * Moments feed: lessons in why_people_fail rank order first, then the rest
+ * by creators/views. A lesson contributes its first proof that can actually
+ * play here (embed allowed and a timestamp to cue to); lessons without one
+ * drop out.
+ */
+export function moments(): Moment[] {
+  const clip = (l: Lesson): Moment | null => {
+    for (const pr of l.proof) {
+      const post = postById.get(pr.post_id);
+      if (!post || !post.embed.allowed || pr.timestamp === null) continue;
+      const range = chunkRange(pr.post_id, pr.timestamp);
+      return {
+        lessonId: l.id,
+        lessonText: l.text,
+        type: l.type,
+        stepId: l.step_id,
+        stepTitle: stepById.get(l.step_id)?.title ?? l.step_id,
+        flags: l.flags,
+        creators: l.creators,
+        source: l.source,
+        post,
+        quote: pr.quote,
+        quote_en: pr.quote_en,
+        timestamp: pr.timestamp,
+        end: range ? range.end : null,
+      };
+    }
+    return null;
+  };
+  const rankedIds = data.why_people_fail.map((w) => w.lesson_id);
+  const seen = new Set(rankedIds);
+  const parts = [
+    ...rankedIds
+      .map((id) => lessonById.get(id))
+      .filter((l): l is Lesson => !!l),
+    ...data.lessons
+      .filter((l) => !seen.has(l.id))
+      .sort((a, b) => b.creators - a.creators || b.views - a.views),
+  ];
+  return parts.map(clip).filter((m): m is Moment => m !== null);
 }

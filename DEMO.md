@@ -2,7 +2,7 @@
 
 Live site: https://hindsight-uae.vercel.app
 
-Open it on a phone. On a laptop it is a two-pane layout: the path on one side, the video on the other.
+Open it on a phone. https://hindsight-green-one.vercel.app still works and shows the same site.
 
 ## Three numbers to quote
 
@@ -16,15 +16,17 @@ All three are on the home page, under "Hear it from them", and come from `data/l
 
 | Time | Screen | Do | Say |
 |---|---|---|---|
-| 0:00 | Home | Point at "Where are you?". Tap **I have a licence from another country**. | "Everyone who gets a licence in Abu Dhabi says the same thing afterwards: I wish I had known. Hindsight starts with one question." |
-| 0:12 | Home | The second question opens. Point at the creator line under it, then tap **No, or I'm not sure**. | "It already tells me what a creator says, in a post with 319.6 thousand views: an Indian licence cannot be swapped. So this is my path." |
-| 0:25 | Golden Chance path | Point at "Step 1 of 6" and the open step. Tap **People got stuck here**. | "My path, my next step, and where people got stuck. Five creators say nothing else can start until the eye test is done." |
-| 0:38 | Reader | The video opens in the sheet. Point at the quote, the translation and "Said at 3:04". Tap **Next**, then close. | "And I hear it from them, inside the app, at the second they say it. The words are in Hindi with a translation. Next creator, same lesson." |
-| 0:55 | Golden Chance path | Tap **Mark this step done**. On step 2, tap the line "Guide: AED 200 · Creators: AED 350 to 1,300". | "Step two. The guide says the traffic file costs 200 dirhams. Creators paid 350 to 1,300. We show both and call neither official." |
-| 1:10 | Why people fail | Tap **Why people fail** in the bottom bar. | "If you fail, this is what happens next, and why people fail: roundabouts first, six creators, 286.8 thousand views." |
-| 1:22 | Any | Stop. | "44 posts, 38 creators, 1.96 million views, all from Oriane. Their hindsight, your foresight." |
+| 0:00 | Home | Point at "Where is your driving licence from?". Type **India** and pick it. | "Everyone who gets a licence in Abu Dhabi says the same thing afterwards: I wish I had known. Hindsight starts with where your licence is from." |
+| 0:10 | Home | The answer appears at once: "can't be swapped", "2-4 weeks · AED 2,500–4,500 guide estimate", and the creator line. Tap **Next**, **Yes**, **No**. | "No forms. It tells me straight away an Indian licence can't be swapped, from the guide's list of 55 countries, and a creator who found out the hard way." |
+| 0:22 | Your plan | Point at the three tiles, then "People like you got stuck here". Tap **Share my plan**. | "Three taps and I have my plan: Golden Chance, six steps, the time, the cost, and the mistakes people like me made. And I can send it to a friend as a link." |
+| 0:35 | Moments | Tap **Moments** in the bottom bar. Tap **Play** on the first clip. | "Now the part I love. These are the exact moments behind each lesson. This is the number one reason people fail, roundabouts, six creators. He says it in Urdu, the app translates it and starts the video at the second he says it." |
+| 0:55 | Moments | Swipe up twice. Tap **Mistakes only**. | "Swipe for the next one, like Reels. Mistakes only: everything people got wrong on the test, from the people who got it wrong." |
+| 1:08 | Lesson | Tap **See the lesson**. | "Every clip opens the lesson behind it, with up to three creators as proof, and we flag anything old or from a single source." |
+| 1:20 | Any | Stop. | "44 posts, 38 creators, 1.96 million views, all from Oriane. Their hindsight, your foresight." |
 
-On a laptop the same path shows the journey on one side and the video on the other; press Play in the pane.
+On a laptop the same path works; the moments feed shows the clip in the centre with Previous and Next beside it.
+
+Backup if there's time: on the plan, tap **Start my path**, then the step 2 line "Guide: AED 200 · Creators: AED 350 to 1,300". "The guide says the traffic file costs 200 dirhams. Creators paid 350 to 1,300. We show both and call neither official."
 
 ## If someone asks
 

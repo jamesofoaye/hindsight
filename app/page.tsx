@@ -61,6 +61,25 @@ export default function Home() {
               costsLabel={guide().costs_label}
               countryLessonId={hint?.id ?? null}
             />
+            <Link
+              href="/moments/"
+              className="group mt-3 flex min-h-12 items-center justify-between gap-3 rounded-full border border-line bg-surface px-5 text-sm font-semibold text-ink"
+            >
+              <span>
+                {copy.home.momentsCta}
+                <span className="block text-xs font-normal text-ink-soft">
+                  {copy.home.momentsCtaSub}
+                </span>
+              </span>
+              <span
+                className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-accent transition-transform group-hover:scale-105"
+                aria-hidden="true"
+              >
+                <svg viewBox="0 0 16 16" className="ms-0.5 h-3.5 w-3.5 fill-white">
+                  <path d="M4 2.5v11l9-5.5z" />
+                </svg>
+              </span>
+            </Link>
           </div>
         </div>
 

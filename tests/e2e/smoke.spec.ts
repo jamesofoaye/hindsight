@@ -8,6 +8,24 @@ const posts = new Map(data.posts.map((p) => [p.id, p]));
 const lesson = (id: string) => data.lessons.find((l) => l.id === id)!;
 const gcRoute = data.routes.find((r) => r.id === "golden-chance")!;
 const route = (id: string) => data.routes.find((r) => r.id === id)!;
+// Same pick rule as lib/data.ts moments(): first playable, timestamped proof.
+const clipFor = (l: (typeof data.lessons)[number]) => {
+  for (const pr of l.proof) {
+    const p = posts.get(pr.post_id)!;
+    if (p.embed.allowed && pr.timestamp !== null) return { pr, p };
+  }
+  return null;
+};
+const momentList = (() => {
+  const ranked = data.why_people_fail.map((w) => lesson(w.lesson_id));
+  const seen = new Set(ranked.map((l) => l.id));
+  const rest = data.lessons
+    .filter((l) => !seen.has(l.id))
+    .sort((a, b) => b.creators - a.creators || b.views - a.views);
+  return [...ranked, ...rest]
+    .map((l) => ({ l, c: clipFor(l) }))
+    .filter((x): x is { l: (typeof data.lessons)[number]; c: NonNullable<ReturnType<typeof clipFor>> } => x.c !== null);
+})();
 const SHOT = ".context/redesign/after";
 const SHOT2 = ".context/redesign/r2";
 
@@ -333,6 +351,97 @@ test("keyboard-only flow", async ({ page }) => {
   }
 });
 
+test("moments feed loads with the first clip", async ({ page }) => {
+  const errs = watch(page);
+  await page.goto("/moments/");
+  const first = momentList[0];
+  const art = page.locator("article").first();
+  await expect(art.getByText(first.c.pr.quote_en)).toBeVisible();
+  await expect(
+    art.getByRole("link", { name: `@${first.c.p.creator_handle}` }),
+  ).toBeVisible();
+  await expect(
+    page.getByText(`1 / ${momentList.length}`),
+  ).toBeVisible();
+  // Nav has a Moments entry that leads here.
+  await page.goto("/");
+  await page.getByRole("link", { name: "Moments", exact: true }).first().click();
+  await expect(page).toHaveURL(/\/moments\//);
+  expect(errs).toEqual([]);
+});
+
+test("moments: arrows move items and the hash resumes", async ({ page }) => {
+  await page.goto("/moments/");
+  // #m1 appears once hydration + the observer have run.
+  await expect(page).toHaveURL(/#m1$/);
+  await page.keyboard.press("ArrowDown");
+  await expect(page).toHaveURL(/#m2$/);
+  await expect(
+    page.locator('article[aria-current="true"]'),
+  ).toHaveAttribute("data-moment", "2");
+  await page.reload();
+  await expect(
+    page.locator('article[aria-current="true"]'),
+  ).toHaveAttribute("data-moment", "2");
+});
+
+test("moments: mistake filter shrinks the feed", async ({ page }) => {
+  const errs = watch(page);
+  await page.goto("/moments/?type=mistake");
+  const mistakes = momentList.filter((x) => x.l.type === "mistake");
+  await expect(
+    page.getByText(`1 / ${mistakes.length}`),
+  ).toBeVisible();
+  // The first two moments are mistakes (all cards render, so scope per item).
+  for (const i of [1, 2]) {
+    const art = page.locator(`article[data-moment="${i}"]`);
+    await expect(art.getByText("Went wrong")).toBeVisible();
+    await expect(art.getByText("Worked", { exact: true })).toHaveCount(0);
+  }
+  expect(errs).toEqual([]);
+});
+
+test("moments: Play mounts the embed; scrolling swaps it", async ({
+  page,
+}) => {
+  const errs = watch(page);
+  await page.goto("/moments/");
+  const first = momentList[0];
+  const second = momentList[1];
+  await expect(page).toHaveURL(/#m1$/);
+  await page
+    .getByRole("button", { name: `Play the clip by @${first.c.p.creator_handle}` })
+    .first()
+    .click();
+  const firstSrc = `start=${Math.floor(first.c.pr.timestamp!)}`;
+  await expect(page.locator("article iframe").first()).toBeVisible();
+  await expect(page.locator("article iframe")).toHaveCount(1);
+  expect(await page.locator("article iframe").getAttribute("src")).toContain(
+    firstSrc,
+  );
+  // Scrolling on unmounts that iframe; item 2 autoplays (user played once).
+  await page.keyboard.press("ArrowDown");
+  await expect(page).toHaveURL(/#m2$/);
+  await expect(page.locator("article iframe")).toHaveCount(1);
+  expect(await page.locator("article iframe").getAttribute("src")).not.toContain(
+    firstSrc,
+  );
+  expect(await page.locator("article iframe").getAttribute("src")).toContain(
+    `start=${Math.floor(second.c.pr.timestamp!)}`,
+  );
+  expect(errs).toEqual([]);
+});
+
+test("moments: See the lesson opens the lesson page", async ({ page }) => {
+  await page.goto("/moments/");
+  const first = momentList[0];
+  await page
+    .getByRole("link", { name: "See the lesson" })
+    .first()
+    .click();
+  await expect(page).toHaveURL(new RegExp(`/lesson/${first.l.id}/`));
+});
+
 test("every path and lesson URL returns 200", async ({ request }) => {
   const urls = [
     ...data.routes.map((r) => `/path/${r.id}/`),
@@ -340,6 +449,7 @@ test("every path and lesson URL returns 200", async ({ request }) => {
     "/",
     "/why-people-fail/",
     "/creators-vs-guide/",
+    "/moments/",
     "/og.png",
   ];
   for (const u of urls) {
@@ -366,8 +476,11 @@ test("axe: no serious or critical violations", async ({ page }, testInfo) => {
     "/path/golden-chance/",
     "/why-people-fail/",
     "/creators-vs-guide/",
+    "/moments/",
   ]) {
     await page.goto(path);
+    // Past the anim-fade transitions so axe reads final colors.
+    await page.waitForTimeout(450);
     const res = await new AxeBuilder({ page })
       .options({ iframes: false })
       .analyze();
@@ -445,11 +558,20 @@ test("design screenshots", async ({ page }, testInfo) => {
     await answerToPlan(page);
     await calm(page);
     await page.screenshot({ path: `${SHOT2}/plan-result-375.png` });
+    await page.goto("/moments/");
+    await calm(page);
+    await page.screenshot({ path: `${SHOT2}/moments-375.png` });
+    await page.goto("/moments/?type=mistake");
+    await calm(page);
+    await page.screenshot({ path: `${SHOT2}/moments-375-mistakes.png` });
   } else {
     await page.screenshot({ path: `${SHOT2}/home-1440.png`, fullPage: true });
     await page.goto("/plan/?from=India&driven=yes&failed=no");
     await calm(page);
     await page.screenshot({ path: `${SHOT2}/plan-result-1440.png` });
+    await page.goto("/moments/");
+    await calm(page);
+    await page.screenshot({ path: `${SHOT2}/moments-1440.png` });
   }
   await page.goto("/path/golden-chance/");
   await calm(page);

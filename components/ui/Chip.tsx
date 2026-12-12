@@ -1,12 +1,13 @@
 import type { ReactNode } from "react";
 
-type Variant = "worked" | "mistake" | "flag" | "accent";
+type Variant = "worked" | "mistake" | "flag" | "accent" | "night";
 
 const styles: Record<Variant, string> = {
   worked: "bg-accent-soft text-accent-ink",
   mistake: "bg-ink text-surface",
   flag: "bg-transparent border border-line text-ink-soft",
   accent: "bg-accent-soft text-accent-ink",
+  night: "border border-white/30 bg-night/40 text-white",
 };
 
 export function Chip({

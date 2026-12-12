@@ -207,6 +207,12 @@ export function PlanResult({
             {copy.plan.share}
           </button>
         </div>
+        <Link
+          href="/moments/?type=mistake"
+          className="mt-3 inline-flex h-11 items-center gap-1 text-sm font-semibold text-accent-ink"
+        >
+          {copy.plan.momentsLink} <span aria-hidden="true">→</span>
+        </Link>
         <p aria-live="polite" className="mt-2 h-5 text-xs text-accent-ink">
           {copied ? copy.plan.copied : ""}
         </p>

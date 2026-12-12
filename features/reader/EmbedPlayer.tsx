@@ -5,7 +5,7 @@ import { PlatformIcon } from "@/components/ui/PlatformIcon";
 import { ExternalLink } from "@/components/ui/ExternalLink";
 import { useState } from "react";
 
-function embedSrc(post: Post, timestamp: number | null, seek: number | null) {
+export function embedSrc(post: Post, timestamp: number | null, seek: number | null) {
   const base = post.embed.url;
   if (post.platform === "youtube") {
     const start = seek ?? timestamp;
@@ -26,7 +26,7 @@ function watchUrl(post: Post, timestamp: number | null) {
   return post.url;
 }
 
-function frameClass(post: Post) {
+export function frameClass(post: Post) {
   if (post.platform === "instagram") {
     return "h-[min(62vh,560px)] aspect-[4/5] w-auto max-w-full";
   }

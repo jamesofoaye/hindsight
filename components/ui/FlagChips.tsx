@@ -3,7 +3,13 @@ import type { Lesson } from "@/lib/types";
 import { Chip } from "./Chip";
 
 /** The honest labels: older story, one creator, paid, differs from guide. */
-export function FlagChips({ lesson }: { lesson: Lesson }) {
+export function FlagChips({
+  lesson,
+  variant = "flag",
+}: {
+  lesson: Pick<Lesson, "flags" | "creators" | "source">;
+  variant?: "flag" | "night";
+}) {
   const chips: string[] = [];
   if (lesson.flags.stale) chips.push(copy.labels.older);
   if (lesson.flags.single_source && lesson.creators >= 1)
@@ -15,7 +21,7 @@ export function FlagChips({ lesson }: { lesson: Lesson }) {
   return (
     <div className="flex flex-wrap gap-1.5">
       {chips.map((c) => (
-        <Chip key={c} variant="flag">
+        <Chip key={c} variant={variant}>
           {c}
         </Chip>
       ))}
