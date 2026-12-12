@@ -80,6 +80,15 @@ export default function Home() {
                 </svg>
               </span>
             </Link>
+            <Link
+              href="/search/"
+              className="mt-2 inline-flex h-11 items-center gap-2 px-2 text-sm font-semibold text-accent-ink"
+            >
+              <svg viewBox="0 0 24 24" className="h-4 w-4 fill-none stroke-current" strokeWidth="1.8" strokeLinecap="round" aria-hidden="true">
+                <path d="M10.5 18a7.5 7.5 0 100-15 7.5 7.5 0 000 15zm10.5 3l-5.2-5.2" />
+              </svg>
+              {copy.plan.searchLink}
+            </Link>
           </div>
         </div>
 

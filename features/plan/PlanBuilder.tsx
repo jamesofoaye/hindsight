@@ -89,6 +89,9 @@ export function PlanBuilder({
 }) {
   const router = useRouter();
   const [q, setQ] = useState(0);
+  // Most people have no licence yet, so question 1 asks that first and
+  // only then reveals the country field.
+  const [hasLicence, setHasLicence] = useState(false);
   const [from, setFrom] = useState<string | null>(null);
   const [filter, setFilter] = useState("");
   const [hi, setHi] = useState(0);
@@ -139,6 +142,9 @@ export function PlanBuilder({
     }
   };
 
+  // The list stays closed until the person types; an open list of 195
+  // countries on arrival looked broken on a phone.
+  const listOpen = filter.trim() !== "" && from !== filter;
   const isExchange = from ? countries.exchange.includes(from) : false;
   const exception = from ? countries.exceptions[from] : undefined;
   const needsTranslation = from
@@ -171,10 +177,15 @@ export function PlanBuilder({
       <p className="mt-2 text-xs text-ink-soft">
         {copy.plan.progress(q + 1, 3)}
       </p>
-      {q > 0 ? (
+      {q > 0 || hasLicence ? (
         <button
           type="button"
-          onClick={() => setQ(q - 1)}
+          onClick={() => {
+            if (q > 0) return setQ(q - 1);
+            setHasLicence(false);
+            setFrom(null);
+            setFilter("");
+          }}
           className="mt-2 inline-flex h-11 items-center gap-1 text-sm font-semibold text-accent-ink"
         >
           <Chevron flip /> {copy.plan.back}
@@ -182,15 +193,37 @@ export function PlanBuilder({
       ) : null}
 
       <div key={q} className="anim-fade mt-4">
-        {q === 0 ? (
+        {q === 0 && !hasLicence ? (
           <div>
             <h1 className="font-display text-[28px] leading-tight text-ink lg:text-[32px]">
-              <label htmlFor="country">{copy.plan.q1}</label>
+              {copy.plan.q1}
+            </h1>
+            <div className="mt-4 space-y-3">
+              <OptionButton
+                title={copy.plan.q1No}
+                onClick={() => {
+                  setFrom(NO_LICENCE);
+                  setQ(1);
+                }}
+              />
+              <OptionButton
+                title={copy.plan.q1Yes}
+                onClick={() => {
+                  setFrom(null);
+                  setHasLicence(true);
+                }}
+              />
+            </div>
+          </div>
+        ) : q === 0 ? (
+          <div>
+            <h1 className="font-display text-[28px] leading-tight text-ink lg:text-[32px]">
+              <label htmlFor="country">{copy.plan.q1Country}</label>
             </h1>
             <input
               id="country"
               role="combobox"
-              aria-expanded={!(from && from === filter)}
+              aria-expanded={listOpen}
               aria-controls="country-list"
               aria-activedescendant={
                 matches[hi] ? `country-opt-${hi}` : undefined
@@ -205,7 +238,7 @@ export function PlanBuilder({
               onKeyDown={onKey}
               className="mt-4 h-14 w-full rounded-[20px] border border-line bg-surface px-4 text-base text-ink outline-none focus:border-accent"
             />
-            {!(from && from === filter) ? (
+            {listOpen ? (
             <ul
               id="country-list"
               role="listbox"
@@ -237,18 +270,6 @@ export function PlanBuilder({
               ) : null}
             </ul>
             ) : null}
-            <button
-              type="button"
-              onClick={() => {
-                setFrom(NO_LICENCE);
-                setQ(1);
-              }}
-              hidden={!!(from && from !== NO_LICENCE)}
-              className="mt-3 flex min-h-12 w-full items-center justify-between gap-3 rounded-full border border-line bg-surface px-5 text-sm font-semibold text-ink"
-            >
-              {copy.plan.q1None}
-              <Chevron />
-            </button>
 
             {from && from !== NO_LICENCE ? (
               <div className="mt-4 rounded-[20px] border border-line bg-surface p-4">

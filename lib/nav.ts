@@ -34,6 +34,13 @@ export const NAV_ITEMS: NavItem[] = [
     match: (p) => p.startsWith("/moments"),
   },
   {
+    id: "search",
+    label: "Search",
+    icon: "search",
+    href: "/search/",
+    match: (p) => p.startsWith("/search"),
+  },
+  {
     id: "fail",
     label: "Where people fail",
     icon: "fail",

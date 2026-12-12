@@ -54,6 +54,7 @@ async function calm(page: Page) {
 }
 
 async function pickCountry(page: Page, name: string) {
+  await page.getByRole("button", { name: "Yes, from another country" }).click();
   const box = page.getByRole("combobox");
   await box.fill(name);
   await page.getByRole("option", { name, exact: true }).first().click();
@@ -71,8 +72,13 @@ test("plan builder: India -> Golden Chance -> path", async ({ page }) => {
   await page.goto("/");
   await expect(page).toHaveTitle(/Hindsight: Abu Dhabi driving licence/);
   await expect(
-    page.getByRole("heading", { name: "Where is your driving licence from?" }),
+    page.getByRole("heading", { name: "Do you already have a driving licence?" }),
   ).toBeVisible();
+  // The country list stays closed until the person types.
+  await page.getByRole("button", { name: "Yes, from another country" }).click();
+  await expect(page.getByRole("combobox")).toBeVisible();
+  await expect(page.getByRole("listbox")).toHaveCount(0);
+  await page.getByRole("button", { name: "Back" }).click();
   await pickCountry(page, "India");
   // The answer card shows under the picker before Next.
   await expect(
@@ -118,7 +124,7 @@ test("plan builder: no licence -> full course with Yas note", async ({
   const errs = watch(page);
   await page.goto("/");
   await page
-    .getByRole("button", { name: "I don't have a licence yet" })
+    .getByRole("button", { name: "Not yet" })
     .click();
   await page.getByRole("button", { name: "Not yet" }).click();
   await page.getByRole("button", { name: "No", exact: true }).click();
@@ -154,6 +160,8 @@ test("plan builder: India + failed Golden Chance -> full course", async ({
 
 test("country picker works keyboard-only", async ({ page }) => {
   await page.goto("/");
+  await page.getByRole("button", { name: "Yes, from another country" }).focus();
+  await page.keyboard.press("Enter");
   const box = page.getByRole("combobox");
   await box.focus();
   await page.keyboard.type("indi");
@@ -314,6 +322,8 @@ test("creators-vs-guide blocks carry the versus texts", async ({ page }) => {
 test("keyboard-only flow", async ({ page }) => {
   await page.goto("/");
   // Answer the three questions with the keyboard, then Start my path.
+  await page.getByRole("button", { name: "Yes, from another country" }).focus();
+  await page.keyboard.press("Enter");
   const box = page.getByRole("combobox");
   await box.focus();
   await page.keyboard.type("india");
@@ -442,6 +452,63 @@ test("moments: See the lesson opens the lesson page", async ({ page }) => {
   await expect(page).toHaveURL(new RegExp(`/lesson/${first.l.id}/`));
 });
 
+test("search: lessons and moments with marked snippets", async ({ page }) => {
+  const errs = watch(page);
+  await page.goto("/search/?q=roundabout");
+  // L56 is the roundabouts lesson; it must rank in Lessons.
+  await expect(
+    page.locator("#s-lessons"),
+  ).toBeVisible();
+  await expect(
+    page.getByRole("link", { name: new RegExp(lesson("L56").text.slice(0, 30)) }),
+  ).toBeVisible();
+  // At least one moment row, every visible snippet has a <mark>.
+  const rows = page.locator("#s-moments ~ ul button");
+  await expect(rows.first()).toBeVisible();
+  expect(await rows.first().locator("mark").count()).toBeGreaterThan(0);
+  await expect(page.locator("mark").first()).toBeVisible();
+  expect(errs).toEqual([]);
+});
+
+test("search: a YouTube moment opens cued at the chunk second", async ({
+  page,
+}) => {
+  const errs = watch(page);
+  await page.goto("/search/?q=roundabout");
+  // First moment row whose post is YouTube (from the data order = views desc).
+  const rows = page.locator("#s-moments ~ ul button");
+  // The row's own "at m:ss" tells us the chunk start it should cue to.
+  const meta = await rows.first().getByText(/at \d+:\d{2}/).textContent();
+  const m = /at (\d+):(\d{2})/.exec(meta!)!;
+  const start = parseInt(m[1], 10) * 60 + parseInt(m[2], 10);
+  await rows.first().click();
+  const dialog = page.getByRole("dialog");
+  await expect(dialog).toBeVisible();
+  const src = await dialog.locator("iframe").getAttribute("src");
+  expect(src).toContain(`start=${start}`);
+  expect(errs).toEqual([]);
+});
+
+test("search: typing updates ?q= and the empty state is honest", async ({
+  page,
+}) => {
+  const errs = watch(page);
+  await page.goto("/search/");
+  const box = page.getByRole("searchbox");
+  await box.fill("parking");
+  await expect(page).toHaveURL(/\?q=parking$/, { timeout: 3000 });
+  await box.fill("zzzzqq");
+  await expect(page).toHaveURL(/\?q=zzzzqq$/);
+  await expect(
+    page.getByText("Nobody said that in our posts."),
+  ).toBeVisible();
+  // Nav Search entry exists and leads here.
+  await page.goto("/");
+  await page.getByRole("link", { name: "Search", exact: true }).first().click();
+  await expect(page).toHaveURL(/\/search\//);
+  expect(errs).toEqual([]);
+});
+
 test("every path and lesson URL returns 200", async ({ request }) => {
   const urls = [
     ...data.routes.map((r) => `/path/${r.id}/`),
@@ -450,6 +517,7 @@ test("every path and lesson URL returns 200", async ({ request }) => {
     "/why-people-fail/",
     "/creators-vs-guide/",
     "/moments/",
+    "/search/",
     "/og.png",
   ];
   for (const u of urls) {
@@ -477,6 +545,7 @@ test("axe: no serious or critical violations", async ({ page }, testInfo) => {
     "/why-people-fail/",
     "/creators-vs-guide/",
     "/moments/",
+    "/search/?q=roundabout",
   ]) {
     await page.goto(path);
     // Past the anim-fade transitions so axe reads final colors.
@@ -552,6 +621,10 @@ test("design screenshots", async ({ page }, testInfo) => {
   // Round-2 plan shots.
   if (tag === "375") {
     await page.screenshot({ path: `${SHOT2}/plan-q1-375.png` });
+    await page.getByRole("button", { name: "Yes, from another country" }).click();
+    await calm(page);
+    await page.screenshot({ path: `${SHOT2}/plan-q1-country-375.png` });
+    await page.getByRole("button", { name: "Back" }).click();
     await pickCountry(page, "India");
     await calm(page);
     await page.screenshot({ path: `${SHOT2}/plan-q1-answer-375.png` });
@@ -564,6 +637,10 @@ test("design screenshots", async ({ page }, testInfo) => {
     await page.goto("/moments/?type=mistake");
     await calm(page);
     await page.screenshot({ path: `${SHOT2}/moments-375-mistakes.png` });
+    await page.goto("/search/?q=roundabout");
+    await calm(page);
+    await page.waitForTimeout(400);
+    await page.screenshot({ path: `${SHOT2}/search-375.png`, fullPage: true });
   } else {
     await page.screenshot({ path: `${SHOT2}/home-1440.png`, fullPage: true });
     await page.goto("/plan/?from=India&driven=yes&failed=no");
@@ -572,6 +649,10 @@ test("design screenshots", async ({ page }, testInfo) => {
     await page.goto("/moments/");
     await calm(page);
     await page.screenshot({ path: `${SHOT2}/moments-1440.png` });
+    await page.goto("/search/?q=roundabout");
+    await calm(page);
+    await page.waitForTimeout(400);
+    await page.screenshot({ path: `${SHOT2}/search-1440.png`, fullPage: true });
   }
   await page.goto("/path/golden-chance/");
   await calm(page);

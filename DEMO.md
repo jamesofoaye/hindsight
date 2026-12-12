@@ -16,7 +16,7 @@ All three are on the home page, under "Hear it from them", and come from `data/l
 
 | Time | Screen | Do | Say |
 |---|---|---|---|
-| 0:00 | Home | Point at "Where is your driving licence from?". Type **India** and pick it. | "Everyone who gets a licence in Abu Dhabi says the same thing afterwards: I wish I had known. Hindsight starts with where your licence is from." |
+| 0:00 | Home | Point at "Do you already have a driving licence?". Tap **Yes, from another country**, type **India** and pick it. | "Everyone who gets a licence in Abu Dhabi says the same thing afterwards: I wish I had known. Hindsight starts with one question: do you already have a licence?" |
 | 0:10 | Home | The answer appears at once: "can't be swapped", "2-4 weeks · AED 2,500–4,500 guide estimate", and the creator line. Tap **Next**, **Yes**, **No**. | "No forms. It tells me straight away an Indian licence can't be swapped, from the guide's list of 55 countries, and a creator who found out the hard way." |
 | 0:22 | Your plan | Point at the three tiles, then "People like you got stuck here". Tap **Share my plan**. | "Three taps and I have my plan: Golden Chance, six steps, the time, the cost, and the mistakes people like me made. And I can send it to a friend as a link." |
 | 0:35 | Moments | Tap **Moments** in the bottom bar. Tap **Play** on the first clip. | "Now the part I love. These are the exact moments behind each lesson. This is the number one reason people fail, roundabouts, six creators. He says it in Urdu, the app translates it and starts the video at the second he says it." |

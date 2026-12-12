@@ -295,3 +295,67 @@ export function moments(): Moment[] {
   ];
   return parts.map(clip).filter((m): m is Moment => m !== null);
 }
+
+/** Search index: lessons + transcript chunks (with quote_en where a proof
+ *  lands on the chunk), plus the posts those chunks belong to. */
+export interface SearchLesson {
+  id: string;
+  text: string;
+  do_instead: string | null;
+  stepTitle: string;
+  type: LessonType;
+  creators: number;
+}
+export interface SearchChunk {
+  postId: string;
+  start: number;
+  end: number;
+  text: string;
+  /** English wording from the proof at this chunk's start, when one exists. */
+  en: string | null;
+}
+export interface SearchIndex {
+  lessons: SearchLesson[];
+  chunks: SearchChunk[];
+  posts: Record<string, Post>;
+}
+
+export function searchIndex(): SearchIndex {
+  // Map (postId, chunk start) -> the proof's English quote.
+  const enByProof = new Map<string, string>();
+  for (const l of data.lessons) {
+    for (const pr of l.proof) {
+      if (pr.timestamp !== null && !enByProof.has(`${pr.post_id}:${pr.timestamp}`)) {
+        enByProof.set(`${pr.post_id}:${pr.timestamp}`, pr.quote_en);
+      }
+    }
+  }
+  const chunks: SearchChunk[] = [];
+  const posts: Record<string, Post> = {};
+  for (const [postId, t] of Object.entries(transcripts)) {
+    const post = postById.get(postId);
+    if (!post || !t.chunks) continue;
+    posts[postId] = post;
+    for (const c of t.chunks) {
+      chunks.push({
+        postId,
+        start: c.start,
+        end: c.end,
+        text: c.text,
+        en: enByProof.get(`${postId}:${c.start}`) ?? null,
+      });
+    }
+  }
+  return {
+    lessons: data.lessons.map((l) => ({
+      id: l.id,
+      text: l.text,
+      do_instead: l.do_instead,
+      stepTitle: stepById.get(l.step_id)?.title ?? l.step_id,
+      type: l.type,
+      creators: l.creators,
+    })),
+    chunks,
+    posts,
+  };
+}
