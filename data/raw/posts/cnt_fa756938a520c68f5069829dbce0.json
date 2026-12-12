@@ -1,0 +1,1558 @@
+{
+ "source": "search",
+ "projection": "full",
+ "post": {
+  "id": "cnt_fa756938a520c68f5069829dbce0",
+  "matchedQueries": [],
+  "platform": "instagram",
+  "profileId": "prf_886251e8b01810ddf775ab480db3",
+  "profileHandle": "dubaisecret_",
+  "profileDisplayName": "Dubai Secret",
+  "format": "carousel",
+  "platformType": "carousel_album",
+  "title": null,
+  "caption": "From 1 January 2027, one serious mistake can fail your UAE driving test, even if you score 75%, according to reports 🚗\n\nUnder the new executive regulations of the UAE traffic law, as reported by Khaleej Times and Gulf News, learners still need at least 75% in both the theory and the practical test. But Article 68 reportedly lists serious errors that mean an automatic fail, whatever your score: losing control of the car, hitting a kerb or barrier, ignoring traffic signs or signals, dangerous gear-change errors, and stopping or parking incorrectly. On a motorbike, your foot touching the ground counts too. If the examiner has to speak up or step in to prevent danger, that's also a fail.\n\nAccording to the reports, there's no exemption if you started lessons earlier: anyone testing from 1 January is marked under the new rules. Fail, and the licensing authority gives you a new test date. Waiting times and fees are up to each emirate's authority.\n\nWhich one would catch you out? Comment below 👇\n\nSend this to someone who has their driving test coming up.\n\nFollow @dubaisecret_ for every UAE road rule before it costs you your licence.\n\n📸 Images: illustrative\nSource: Khaleej Times and Gulf News reports on the executive regulations of Federal Decree-Law No. 14 of 2024 (Official Gazette, 21 Oct 2026). The official text is not yet published online.\n\n#uae #dubai #drivinglicence #uaedriving #mydubai",
+  "thumbnailMediaId": "med_7ab5555d94ca54e69572b2016284",
+  "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DfFqAEejGD9/thumbnail.webp",
+  "publishedAt": "2026-10-29T18:31:15.000Z",
+  "viewsCount": null,
+  "likesCount": 249,
+  "sharesCount": 0,
+  "commentsCount": 4,
+  "interactionsCount": 253,
+  "profileFollowersCount": 379713,
+  "mediaCount": 9,
+  "hashtags": [
+   "#uae",
+   "#dubai",
+   "#drivinglicence",
+   "#uaedriving",
+   "#mydubai"
+  ],
+  "mentions": [
+   {
+    "id": "prf_886251e8b01810ddf775ab480db3",
+    "platformId": "72684117962",
+    "profileHandle": "dubaisecret_"
+   }
+  ],
+  "platformId": "DfFqAEejGD9",
+  "profilePlatformId": "72684117962",
+  "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/dubaisecret_/pfp.webp",
+  "media": [
+   {
+    "type": "image",
+    "duration": null,
+    "caption": null,
+    "onScreenText": [
+     "1 MISTAKE",
+     "75%",
+     "STILL A FAIL",
+     "INSTANT FAIL",
+     "dubaisecret\nONE MISTAKE\nAND YOU FAIL YOUR\nUAE DRIVING TEST\nFROM 1 JAN 2007",
+     "FROM 1 JAN 2027"
+    ],
+    "transcript": null,
+    "transcriptSentimentPolarity": null,
+    "transcriptSentimentPolarityConfidence": null,
+    "tags": [],
+    "transcriptLanguage": null,
+    "transcriptChunks": null,
+    "frames": [
+     {
+      "id": "med_02b28dcc6c56d1e31503a72b4a88",
+      "position": 1,
+      "timestampSeconds": 0,
+      "onScreenTextRegions": [
+       {
+        "text": "1 MISTAKE",
+        "polygon": [
+         {
+          "x": 0.107407406,
+          "y": 0.26074073
+         },
+         {
+          "x": 0.23425926,
+          "y": 0.26074073
+         },
+         {
+          "x": 0.23425926,
+          "y": 0.29037037
+         },
+         {
+          "x": 0.107407406,
+          "y": 0.29037037
+         }
+        ]
+       },
+       {
+        "text": "75%",
+        "polygon": [
+         {
+          "x": 0.7675926,
+          "y": 0.4311111
+         },
+         {
+          "x": 0.8925926,
+          "y": 0.44
+         },
+         {
+          "x": 0.8851852,
+          "y": 0.50592595
+         },
+         {
+          "x": 0.7601852,
+          "y": 0.49703702
+         }
+        ]
+       },
+       {
+        "text": "STILL A FAIL",
+        "polygon": [
+         {
+          "x": 0.73703706,
+          "y": 0.48962963
+         },
+         {
+          "x": 0.90185183,
+          "y": 0.50666666
+         },
+         {
+          "x": 0.8972222,
+          "y": 0.53037035
+         },
+         {
+          "x": 0.73333335,
+          "y": 0.5133333
+         }
+        ]
+       },
+       {
+        "text": "INSTANT FAIL",
+        "polygon": [
+         {
+          "x": 0.09166667,
+          "y": 0.52962965
+         },
+         {
+          "x": 0.24444444,
+          "y": 0.52962965
+         },
+         {
+          "x": 0.24444444,
+          "y": 0.55777776
+         },
+         {
+          "x": 0.09166667,
+          "y": 0.55777776
+         }
+        ]
+       },
+       {
+        "text": "dubaisecret\nONE MISTAKE\nAND YOU FAIL YOUR\nUAE DRIVING TEST\nFROM 1 JAN 2007",
+        "polygon": [
+         {
+          "x": 0.15,
+          "y": 0.59185183
+         },
+         {
+          "x": 0.8518519,
+          "y": 0.59185183
+         },
+         {
+          "x": 0.8518519,
+          "y": 0.8762963
+         },
+         {
+          "x": 0.15,
+          "y": 0.8762963
+         }
+        ]
+       },
+       {
+        "text": "FROM 1 JAN 2027",
+        "polygon": [
+         {
+          "x": 0.34166667,
+          "y": 0.89185184
+         },
+         {
+          "x": 0.65,
+          "y": 0.89185184
+         },
+         {
+          "x": 0.65,
+          "y": 0.9311111
+         },
+         {
+          "x": 0.34166667,
+          "y": 0.9311111
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DfFqAEejGD9/0/1_0.00.000ea3a36962eb8172a85a79634415ad.224910_325947.webp"
+     }
+    ]
+   },
+   {
+    "type": "image",
+    "duration": null,
+    "caption": null,
+    "onScreenText": [
+     "THE NEW RULE",
+     "YOU STILL NEED 75% IN THEORY",
+     "AND PRACTICAL. FROM 1 JANUARY",
+     "2027, ONE SERIOUS MISTAKE = FAIL.",
+     "SWIPE RIGHT",
+     "»"
+    ],
+    "transcript": null,
+    "transcriptSentimentPolarity": null,
+    "transcriptSentimentPolarityConfidence": null,
+    "tags": [],
+    "transcriptLanguage": null,
+    "transcriptChunks": null,
+    "frames": [
+     {
+      "id": "med_d61f106f49d4579b5007155e7788",
+      "position": 2,
+      "timestampSeconds": 0,
+      "onScreenTextRegions": [
+       {
+        "text": "THE NEW RULE",
+        "polygon": [
+         {
+          "x": 0.31296295,
+          "y": 0.6362963
+         },
+         {
+          "x": 0.68703705,
+          "y": 0.6362963
+         },
+         {
+          "x": 0.68703705,
+          "y": 0.69703704
+         },
+         {
+          "x": 0.31296295,
+          "y": 0.69703704
+         }
+        ]
+       },
+       {
+        "text": "YOU STILL NEED 75% IN THEORY",
+        "polygon": [
+         {
+          "x": 0.15,
+          "y": 0.7266667
+         },
+         {
+          "x": 0.8472222,
+          "y": 0.7266667
+         },
+         {
+          "x": 0.8472222,
+          "y": 0.77481484
+         },
+         {
+          "x": 0.15,
+          "y": 0.77481484
+         }
+        ]
+       },
+       {
+        "text": "AND PRACTICAL. FROM 1 JANUARY",
+        "polygon": [
+         {
+          "x": 0.1287037,
+          "y": 0.7859259
+         },
+         {
+          "x": 0.8712963,
+          "y": 0.7859259
+         },
+         {
+          "x": 0.8712963,
+          "y": 0.8340741
+         },
+         {
+          "x": 0.1287037,
+          "y": 0.8340741
+         }
+        ]
+       },
+       {
+        "text": "2027, ONE SERIOUS MISTAKE = FAIL.",
+        "polygon": [
+         {
+          "x": 0.10555556,
+          "y": 0.84518516
+         },
+         {
+          "x": 0.8851852,
+          "y": 0.84518516
+         },
+         {
+          "x": 0.8851852,
+          "y": 0.89555556
+         },
+         {
+          "x": 0.10555556,
+          "y": 0.89555556
+         }
+        ]
+       },
+       {
+        "text": "SWIPE RIGHT",
+        "polygon": [
+         {
+          "x": 0.7907407,
+          "y": 0.9362963
+         },
+         {
+          "x": 0.92407405,
+          "y": 0.9362963
+         },
+         {
+          "x": 0.92407405,
+          "y": 0.9592593
+         },
+         {
+          "x": 0.7907407,
+          "y": 0.9592593
+         }
+        ]
+       },
+       {
+        "text": "»",
+        "polygon": [
+         {
+          "x": 0.9259259,
+          "y": 0.94222224
+         },
+         {
+          "x": 0.9435185,
+          "y": 0.94222224
+         },
+         {
+          "x": 0.9435185,
+          "y": 0.9548148
+         },
+         {
+          "x": 0.9259259,
+          "y": 0.9548148
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DfFqAEejGD9/1/1_0.00.000ea3a36962eb8172a85a79634415ad.325948_400957.webp"
+     }
+    ]
+   },
+   {
+    "type": "image",
+    "duration": null,
+    "caption": null,
+    "onScreenText": [
+     "AUTO-FAIL 1: LOSING CONTROL",
+     "LOSE CONTROL OF THE CAR ONCE",
+     "AND YOU FAIL, EVEN WITH 75%+.",
+     "SWIPE RIGHT",
+     "»"
+    ],
+    "transcript": null,
+    "transcriptSentimentPolarity": null,
+    "transcriptSentimentPolarityConfidence": null,
+    "tags": [],
+    "transcriptLanguage": null,
+    "transcriptChunks": null,
+    "frames": [
+     {
+      "id": "med_8661254d8d765019cef5d88d0723",
+      "position": 3,
+      "timestampSeconds": 0,
+      "onScreenTextRegions": [
+       {
+        "text": "AUTO-FAIL 1: LOSING CONTROL",
+        "polygon": [
+         {
+          "x": 0.125,
+          "y": 0.7
+         },
+         {
+          "x": 0.875,
+          "y": 0.7
+         },
+         {
+          "x": 0.875,
+          "y": 0.7496296
+         },
+         {
+          "x": 0.125,
+          "y": 0.7496296
+         }
+        ]
+       },
+       {
+        "text": "LOSE CONTROL OF THE CAR ONCE",
+        "polygon": [
+         {
+          "x": 0.14814815,
+          "y": 0.7859259
+         },
+         {
+          "x": 0.85555553,
+          "y": 0.7859259
+         },
+         {
+          "x": 0.85555553,
+          "y": 0.8340741
+         },
+         {
+          "x": 0.14814815,
+          "y": 0.8340741
+         }
+        ]
+       },
+       {
+        "text": "AND YOU FAIL, EVEN WITH 75%+.",
+        "polygon": [
+         {
+          "x": 0.14629629,
+          "y": 0.84518516
+         },
+         {
+          "x": 0.8518519,
+          "y": 0.84518516
+         },
+         {
+          "x": 0.8518519,
+          "y": 0.8940741
+         },
+         {
+          "x": 0.14629629,
+          "y": 0.8940741
+         }
+        ]
+       },
+       {
+        "text": "SWIPE RIGHT",
+        "polygon": [
+         {
+          "x": 0.7925926,
+          "y": 0.9362963
+         },
+         {
+          "x": 0.92407405,
+          "y": 0.9362963
+         },
+         {
+          "x": 0.92407405,
+          "y": 0.9592593
+         },
+         {
+          "x": 0.7925926,
+          "y": 0.9592593
+         }
+        ]
+       },
+       {
+        "text": "»",
+        "polygon": [
+         {
+          "x": 0.9259259,
+          "y": 0.94222224
+         },
+         {
+          "x": 0.9435185,
+          "y": 0.94222224
+         },
+         {
+          "x": 0.9435185,
+          "y": 0.9548148
+         },
+         {
+          "x": 0.9259259,
+          "y": 0.9548148
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DfFqAEejGD9/2/1_0.00.000ea3a36962eb8172a85a79634415ad.400958_498543.webp"
+     }
+    ]
+   },
+   {
+    "type": "image",
+    "duration": null,
+    "caption": null,
+    "onScreenText": [
+     "AUTO-FAIL 2: THE KERB",
+     "HIT A KERB OR BARRIER",
+     "= AUTOMATIC FAIL.",
+     "SWIPE RIGHT",
+     "»"
+    ],
+    "transcript": null,
+    "transcriptSentimentPolarity": null,
+    "transcriptSentimentPolarityConfidence": null,
+    "tags": [],
+    "transcriptLanguage": null,
+    "transcriptChunks": null,
+    "frames": [
+     {
+      "id": "med_2c7330639bd82cd296ef9a8f9ab4",
+      "position": 4,
+      "timestampSeconds": 0,
+      "onScreenTextRegions": [
+       {
+        "text": "AUTO-FAIL 2: THE KERB",
+        "polygon": [
+         {
+          "x": 0.21111111,
+          "y": 0.6985185
+         },
+         {
+          "x": 0.787037,
+          "y": 0.6985185
+         },
+         {
+          "x": 0.787037,
+          "y": 0.75333333
+         },
+         {
+          "x": 0.21111111,
+          "y": 0.75333333
+         }
+        ]
+       },
+       {
+        "text": "HIT A KERB OR BARRIER",
+        "polygon": [
+         {
+          "x": 0.24259259,
+          "y": 0.7859259
+         },
+         {
+          "x": 0.75555557,
+          "y": 0.7859259
+         },
+         {
+          "x": 0.75555557,
+          "y": 0.8340741
+         },
+         {
+          "x": 0.24259259,
+          "y": 0.8340741
+         }
+        ]
+       },
+       {
+        "text": "= AUTOMATIC FAIL.",
+        "polygon": [
+         {
+          "x": 0.29074073,
+          "y": 0.8437037
+         },
+         {
+          "x": 0.70092595,
+          "y": 0.84074074
+         },
+         {
+          "x": 0.70092595,
+          "y": 0.89037037
+         },
+         {
+          "x": 0.29166666,
+          "y": 0.8940741
+         }
+        ]
+       },
+       {
+        "text": "SWIPE RIGHT",
+        "polygon": [
+         {
+          "x": 0.7925926,
+          "y": 0.9362963
+         },
+         {
+          "x": 0.92407405,
+          "y": 0.9362963
+         },
+         {
+          "x": 0.92407405,
+          "y": 0.9592593
+         },
+         {
+          "x": 0.7925926,
+          "y": 0.9592593
+         }
+        ]
+       },
+       {
+        "text": "»",
+        "polygon": [
+         {
+          "x": 0.9259259,
+          "y": 0.94222224
+         },
+         {
+          "x": 0.9435185,
+          "y": 0.94222224
+         },
+         {
+          "x": 0.9435185,
+          "y": 0.9548148
+         },
+         {
+          "x": 0.9259259,
+          "y": 0.9548148
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DfFqAEejGD9/3/1_0.00.000ea3a36962eb8172a85a79634415ad.498544_588401.webp"
+     }
+    ]
+   },
+   {
+    "type": "image",
+    "duration": null,
+    "caption": null,
+    "onScreenText": [
+     "AUTO-FAIL 3: SIGNS & SIGNALS",
+     "IGNORE A TRAFFIC SIGN OR SIGNAL",
+     "= FAIL, WHATEVER YOUR SCORE.",
+     "SWIPE RIGHT"
+    ],
+    "transcript": null,
+    "transcriptSentimentPolarity": null,
+    "transcriptSentimentPolarityConfidence": null,
+    "tags": [],
+    "transcriptLanguage": null,
+    "transcriptChunks": null,
+    "frames": [
+     {
+      "id": "med_2c5f9f571377ddac51245c964498",
+      "position": 5,
+      "timestampSeconds": 0,
+      "onScreenTextRegions": [
+       {
+        "text": "AUTO-FAIL 3: SIGNS & SIGNALS",
+        "polygon": [
+         {
+          "x": 0.12314815,
+          "y": 0.6985185
+         },
+         {
+          "x": 0.87685186,
+          "y": 0.6985185
+         },
+         {
+          "x": 0.87685186,
+          "y": 0.75333333
+         },
+         {
+          "x": 0.12314815,
+          "y": 0.75333333
+         }
+        ]
+       },
+       {
+        "text": "IGNORE A TRAFFIC SIGN OR SIGNAL",
+        "polygon": [
+         {
+          "x": 0.1287037,
+          "y": 0.7859259
+         },
+         {
+          "x": 0.87314814,
+          "y": 0.7859259
+         },
+         {
+          "x": 0.87314814,
+          "y": 0.8340741
+         },
+         {
+          "x": 0.1287037,
+          "y": 0.8340741
+         }
+        ]
+       },
+       {
+        "text": "= FAIL, WHATEVER YOUR SCORE.",
+        "polygon": [
+         {
+          "x": 0.15277778,
+          "y": 0.84518516
+         },
+         {
+          "x": 0.8435185,
+          "y": 0.84518516
+         },
+         {
+          "x": 0.8435185,
+          "y": 0.89555556
+         },
+         {
+          "x": 0.15277778,
+          "y": 0.89555556
+         }
+        ]
+       },
+       {
+        "text": "SWIPE RIGHT",
+        "polygon": [
+         {
+          "x": 0.7925926,
+          "y": 0.9362963
+         },
+         {
+          "x": 0.92407405,
+          "y": 0.9362963
+         },
+         {
+          "x": 0.92407405,
+          "y": 0.9592593
+         },
+         {
+          "x": 0.7925926,
+          "y": 0.9592593
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DfFqAEejGD9/4/1_0.00.000ea3a36962eb8172a85a79634415ad.588402_727093.webp"
+     }
+    ]
+   },
+   {
+    "type": "image",
+    "duration": null,
+    "caption": null,
+    "onScreenText": [
+     "AUTO-FAIL 4: THE EXAMINER",
+     "IF THE EXAMINER HAS TO SPEAK UP OR",
+     "STEP IN TO STOP DANGER, YOU FAIL.",
+     "SWIPE RIGHT",
+     "»"
+    ],
+    "transcript": null,
+    "transcriptSentimentPolarity": null,
+    "transcriptSentimentPolarityConfidence": null,
+    "tags": [],
+    "transcriptLanguage": null,
+    "transcriptChunks": null,
+    "frames": [
+     {
+      "id": "med_afa287eed653148541d688760478",
+      "position": 6,
+      "timestampSeconds": 0,
+      "onScreenTextRegions": [
+       {
+        "text": "AUTO-FAIL 4: THE EXAMINER",
+        "polygon": [
+         {
+          "x": 0.15,
+          "y": 0.7
+         },
+         {
+          "x": 0.85,
+          "y": 0.7
+         },
+         {
+          "x": 0.85,
+          "y": 0.7496296
+         },
+         {
+          "x": 0.15,
+          "y": 0.7496296
+         }
+        ]
+       },
+       {
+        "text": "IF THE EXAMINER HAS TO SPEAK UP OR",
+        "polygon": [
+         {
+          "x": 0.08240741,
+          "y": 0.7859259
+         },
+         {
+          "x": 0.9175926,
+          "y": 0.7859259
+         },
+         {
+          "x": 0.9175926,
+          "y": 0.8340741
+         },
+         {
+          "x": 0.08240741,
+          "y": 0.8340741
+         }
+        ]
+       },
+       {
+        "text": "STEP IN TO STOP DANGER, YOU FAIL.",
+        "polygon": [
+         {
+          "x": 0.107407406,
+          "y": 0.84518516
+         },
+         {
+          "x": 0.8824074,
+          "y": 0.84518516
+         },
+         {
+          "x": 0.8824074,
+          "y": 0.89555556
+         },
+         {
+          "x": 0.107407406,
+          "y": 0.89555556
+         }
+        ]
+       },
+       {
+        "text": "SWIPE RIGHT",
+        "polygon": [
+         {
+          "x": 0.7907407,
+          "y": 0.9362963
+         },
+         {
+          "x": 0.92407405,
+          "y": 0.9362963
+         },
+         {
+          "x": 0.92407405,
+          "y": 0.9592593
+         },
+         {
+          "x": 0.7907407,
+          "y": 0.9592593
+         }
+        ]
+       },
+       {
+        "text": "»",
+        "polygon": [
+         {
+          "x": 0.9259259,
+          "y": 0.94222224
+         },
+         {
+          "x": 0.9435185,
+          "y": 0.94222224
+         },
+         {
+          "x": 0.9435185,
+          "y": 0.9548148
+         },
+         {
+          "x": 0.9259259,
+          "y": 0.9548148
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DfFqAEejGD9/5/1_0.00.000ea3a36962eb8172a85a79634415ad.727094_806377.webp"
+     }
+    ]
+   },
+   {
+    "type": "image",
+    "duration": null,
+    "caption": null,
+    "onScreenText": [
+     "3 MORE INSTANT FAILS",
+     "1",
+     "2",
+     "3",
+     "DANGEROUS GEAR-",
+     "STOPPING OR",
+     "BIKES: FOOT ON THE",
+     "CHANGE ERRORS",
+     "PARKING WRONGLY",
+     "GROUND",
+     "ARTICLE 68 OF THE NEW TRAFFIC REGULATIONS",
+     "SWIPE RIGHT"
+    ],
+    "transcript": null,
+    "transcriptSentimentPolarity": null,
+    "transcriptSentimentPolarityConfidence": null,
+    "tags": [],
+    "transcriptLanguage": null,
+    "transcriptChunks": null,
+    "frames": [
+     {
+      "id": "med_a4c42781a35cadc0d9399a267717",
+      "position": 7,
+      "timestampSeconds": 0,
+      "onScreenTextRegions": [
+       {
+        "text": "3 MORE INSTANT FAILS",
+        "polygon": [
+         {
+          "x": 0.21481481,
+          "y": 0.59037036
+         },
+         {
+          "x": 0.7814815,
+          "y": 0.59037036
+         },
+         {
+          "x": 0.7814815,
+          "y": 0.6451852
+         },
+         {
+          "x": 0.21481481,
+          "y": 0.6451852
+         }
+        ]
+       },
+       {
+        "text": "1",
+        "polygon": [
+         {
+          "x": 0.14814815,
+          "y": 0.68740743
+         },
+         {
+          "x": 0.22685185,
+          "y": 0.68740743
+         },
+         {
+          "x": 0.22685185,
+          "y": 0.76074076
+         },
+         {
+          "x": 0.14814815,
+          "y": 0.76074076
+         }
+        ]
+       },
+       {
+        "text": "2",
+        "polygon": [
+         {
+          "x": 0.47685185,
+          "y": 0.6940741
+         },
+         {
+          "x": 0.525,
+          "y": 0.6940741
+         },
+         {
+          "x": 0.525,
+          "y": 0.75185186
+         },
+         {
+          "x": 0.47685185,
+          "y": 0.75185186
+         }
+        ]
+       },
+       {
+        "text": "3",
+        "polygon": [
+         {
+          "x": 0.7953704,
+          "y": 0.6940741
+         },
+         {
+          "x": 0.84166664,
+          "y": 0.6940741
+         },
+         {
+          "x": 0.84166664,
+          "y": 0.74814814
+         },
+         {
+          "x": 0.7953704,
+          "y": 0.74814814
+         }
+        ]
+       },
+       {
+        "text": "DANGEROUS GEAR-",
+        "polygon": [
+         {
+          "x": 0.035185184,
+          "y": 0.7688889
+         },
+         {
+          "x": 0.32407406,
+          "y": 0.7688889
+         },
+         {
+          "x": 0.32407406,
+          "y": 0.8059259
+         },
+         {
+          "x": 0.035185184,
+          "y": 0.8059259
+         }
+        ]
+       },
+       {
+        "text": "STOPPING OR",
+        "polygon": [
+         {
+          "x": 0.3962963,
+          "y": 0.7674074
+         },
+         {
+          "x": 0.6018519,
+          "y": 0.7674074
+         },
+         {
+          "x": 0.6018519,
+          "y": 0.8059259
+         },
+         {
+          "x": 0.3962963,
+          "y": 0.8059259
+         }
+        ]
+       },
+       {
+        "text": "BIKES: FOOT ON THE",
+        "polygon": [
+         {
+          "x": 0.6675926,
+          "y": 0.77037036
+         },
+         {
+          "x": 0.97037035,
+          "y": 0.77037036
+         },
+         {
+          "x": 0.97037035,
+          "y": 0.80296296
+         },
+         {
+          "x": 0.6675926,
+          "y": 0.80296296
+         }
+        ]
+       },
+       {
+        "text": "CHANGE ERRORS",
+        "polygon": [
+         {
+          "x": 0.05277778,
+          "y": 0.8111111
+         },
+         {
+          "x": 0.30462962,
+          "y": 0.8111111
+         },
+         {
+          "x": 0.30462962,
+          "y": 0.8437037
+         },
+         {
+          "x": 0.05277778,
+          "y": 0.8437037
+         }
+        ]
+       },
+       {
+        "text": "PARKING WRONGLY",
+        "polygon": [
+         {
+          "x": 0.35555556,
+          "y": 0.8111111
+         },
+         {
+          "x": 0.64074075,
+          "y": 0.8111111
+         },
+         {
+          "x": 0.64074075,
+          "y": 0.8437037
+         },
+         {
+          "x": 0.35555556,
+          "y": 0.8437037
+         }
+        ]
+       },
+       {
+        "text": "GROUND",
+        "polygon": [
+         {
+          "x": 0.75185186,
+          "y": 0.8059259
+         },
+         {
+          "x": 0.88703704,
+          "y": 0.8059259
+         },
+         {
+          "x": 0.88703704,
+          "y": 0.8466667
+         },
+         {
+          "x": 0.75185186,
+          "y": 0.8466667
+         }
+        ]
+       },
+       {
+        "text": "ARTICLE 68 OF THE NEW TRAFFIC REGULATIONS",
+        "polygon": [
+         {
+          "x": 0.19722222,
+          "y": 0.8674074
+         },
+         {
+          "x": 0.8009259,
+          "y": 0.8674074
+         },
+         {
+          "x": 0.8009259,
+          "y": 0.89555556
+         },
+         {
+          "x": 0.19722222,
+          "y": 0.89555556
+         }
+        ]
+       },
+       {
+        "text": "SWIPE RIGHT",
+        "polygon": [
+         {
+          "x": 0.7907407,
+          "y": 0.9362963
+         },
+         {
+          "x": 0.92407405,
+          "y": 0.9362963
+         },
+         {
+          "x": 0.92407405,
+          "y": 0.9592593
+         },
+         {
+          "x": 0.7907407,
+          "y": 0.9592593
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DfFqAEejGD9/6/1_0.00.000ea3a36962eb8172a85a79634415ad.806378_889029.webp"
+     }
+    ]
+   },
+   {
+    "type": "image",
+    "duration": null,
+    "caption": null,
+    "onScreenText": [
+     "ALREADY IN LESSONS?",
+     "NO EXEMPTION: TEST ON OR AFTER",
+     "1 JAN 2027 AND THE NEW RULES",
+     "APPLY. FAIL = A NEW TEST DATE.",
+     "SWIPE RIGHT",
+     "»"
+    ],
+    "transcript": null,
+    "transcriptSentimentPolarity": null,
+    "transcriptSentimentPolarityConfidence": null,
+    "tags": [],
+    "transcriptLanguage": null,
+    "transcriptChunks": null,
+    "frames": [
+     {
+      "id": "med_d2cd7fffe6f74020bf92cbfdc9eb",
+      "position": 8,
+      "timestampSeconds": 0,
+      "onScreenTextRegions": [
+       {
+        "text": "ALREADY IN LESSONS?",
+        "polygon": [
+         {
+          "x": 0.22037037,
+          "y": 0.6392593
+         },
+         {
+          "x": 0.7777778,
+          "y": 0.6392593
+         },
+         {
+          "x": 0.7777778,
+          "y": 0.6940741
+         },
+         {
+          "x": 0.22037037,
+          "y": 0.6940741
+         }
+        ]
+       },
+       {
+        "text": "NO EXEMPTION: TEST ON OR AFTER",
+        "polygon": [
+         {
+          "x": 0.1287037,
+          "y": 0.7266667
+         },
+         {
+          "x": 0.87314814,
+          "y": 0.7266667
+         },
+         {
+          "x": 0.87314814,
+          "y": 0.77481484
+         },
+         {
+          "x": 0.1287037,
+          "y": 0.77481484
+         }
+        ]
+       },
+       {
+        "text": "1 JAN 2027 AND THE NEW RULES",
+        "polygon": [
+         {
+          "x": 0.14814815,
+          "y": 0.7859259
+         },
+         {
+          "x": 0.85555553,
+          "y": 0.7859259
+         },
+         {
+          "x": 0.85555553,
+          "y": 0.8340741
+         },
+         {
+          "x": 0.14814815,
+          "y": 0.8340741
+         }
+        ]
+       },
+       {
+        "text": "APPLY. FAIL = A NEW TEST DATE.",
+        "polygon": [
+         {
+          "x": 0.15462963,
+          "y": 0.84518516
+         },
+         {
+          "x": 0.8472222,
+          "y": 0.84518516
+         },
+         {
+          "x": 0.8472222,
+          "y": 0.8940741
+         },
+         {
+          "x": 0.15462963,
+          "y": 0.8940741
+         }
+        ]
+       },
+       {
+        "text": "SWIPE RIGHT",
+        "polygon": [
+         {
+          "x": 0.7888889,
+          "y": 0.9325926
+         },
+         {
+          "x": 0.92777777,
+          "y": 0.9325926
+         },
+         {
+          "x": 0.92777777,
+          "y": 0.96074075
+         },
+         {
+          "x": 0.7888889,
+          "y": 0.96074075
+         }
+        ]
+       },
+       {
+        "text": "»",
+        "polygon": [
+         {
+          "x": 0.9259259,
+          "y": 0.94074076
+         },
+         {
+          "x": 0.9435185,
+          "y": 0.94074076
+         },
+         {
+          "x": 0.9435185,
+          "y": 0.9548148
+         },
+         {
+          "x": 0.9259259,
+          "y": 0.9548148
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DfFqAEejGD9/7/1_0.00.000ea3a36962eb8172a85a79634415ad.889030_977337.webp"
+     }
+    ]
+   },
+   {
+    "type": "image",
+    "duration": null,
+    "caption": null,
+    "onScreenText": [
+     "QUICK RECAP",
+     "75% → THEORY + PRACTICAL PASS MARK",
+     "1 MISTAKE → SERIOUS ERROR = FAIL",
+     "1 JAN 2027 → EVERY TEST FROM THIS DATE",
+     "RETAKE → NEW TEST DATE",
+     "FOLLOW @DUBAISECRET_\nWE'LL POST EVERY UAE ROAD RULE\nBEFORE IT COSTS YOU YOUR LICENCE"
+    ],
+    "transcript": null,
+    "transcriptSentimentPolarity": null,
+    "transcriptSentimentPolarityConfidence": null,
+    "tags": [],
+    "transcriptLanguage": null,
+    "transcriptChunks": null,
+    "frames": [
+     {
+      "id": "med_f3d51d335f63a4629d1bf2d9c9af",
+      "position": 9,
+      "timestampSeconds": 0,
+      "onScreenTextRegions": [
+       {
+        "text": "QUICK RECAP",
+        "polygon": [
+         {
+          "x": 0.107407406,
+          "y": 0.21407408
+         },
+         {
+          "x": 0.26203704,
+          "y": 0.21407408
+         },
+         {
+          "x": 0.26203704,
+          "y": 0.24666667
+         },
+         {
+          "x": 0.107407406,
+          "y": 0.24666667
+         }
+        ]
+       },
+       {
+        "text": "75% → THEORY + PRACTICAL PASS MARK",
+        "polygon": [
+         {
+          "x": 0.11111111,
+          "y": 0.2562963
+         },
+         {
+          "x": 0.7925926,
+          "y": 0.2562963
+         },
+         {
+          "x": 0.7925926,
+          "y": 0.2940741
+         },
+         {
+          "x": 0.11111111,
+          "y": 0.2940741
+         }
+        ]
+       },
+       {
+        "text": "1 MISTAKE → SERIOUS ERROR = FAIL",
+        "polygon": [
+         {
+          "x": 0.11111111,
+          "y": 0.30444443
+         },
+         {
+          "x": 0.7111111,
+          "y": 0.30444443
+         },
+         {
+          "x": 0.7111111,
+          "y": 0.3422222
+         },
+         {
+          "x": 0.11111111,
+          "y": 0.3422222
+         }
+        ]
+       },
+       {
+        "text": "1 JAN 2027 → EVERY TEST FROM THIS DATE",
+        "polygon": [
+         {
+          "x": 0.11296296,
+          "y": 0.35333332
+         },
+         {
+          "x": 0.8277778,
+          "y": 0.35333332
+         },
+         {
+          "x": 0.8277778,
+          "y": 0.39037037
+         },
+         {
+          "x": 0.11296296,
+          "y": 0.39037037
+         }
+        ]
+       },
+       {
+        "text": "RETAKE → NEW TEST DATE",
+        "polygon": [
+         {
+          "x": 0.11111111,
+          "y": 0.39851853
+         },
+         {
+          "x": 0.5564815,
+          "y": 0.39851853
+         },
+         {
+          "x": 0.5564815,
+          "y": 0.4377778
+         },
+         {
+          "x": 0.11111111,
+          "y": 0.4377778
+         }
+        ]
+       },
+       {
+        "text": "FOLLOW @DUBAISECRET_\nWE'LL POST EVERY UAE ROAD RULE\nBEFORE IT COSTS YOU YOUR LICENCE",
+        "polygon": [
+         {
+          "x": 0.049074072,
+          "y": 0.7592593
+         },
+         {
+          "x": 0.9527778,
+          "y": 0.7592593
+         },
+         {
+          "x": 0.9527778,
+          "y": 0.9451852
+         },
+         {
+          "x": 0.049074072,
+          "y": 0.9451852
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DfFqAEejGD9/8/1_0.00.000ea3a36962eb8172a85a79634415ad.977338_1049149.webp"
+     }
+    ]
+   }
+  ],
+  "profileEmails": [
+   "hello@dubaisecret.com"
+  ],
+  "engagementRatePerViews": null,
+  "engagementRatePerFollowers": 0.06809074100489015,
+  "viewsRatePerFollowers": null,
+  "profileFollowingCount": 235,
+  "profilePostsCount": 2663,
+  "coAuthors": [],
+  "profileBio": "🇦🇪 Fastest-growing source for what’s happening in Dubai\n✨ Updates • Viral • Hot Spots\n📩 Hello@DubaiSecret.com\n🔔 Follow to stay in the loop",
+  "profileVerified": true,
+  "locationPlatformId": null,
+  "locationName": null,
+  "locationAddress": null,
+  "locationCity": null,
+  "locationCitySource": null,
+  "locationCityConfidence": null,
+  "locationProvince": null,
+  "locationProvinceSource": null,
+  "locationProvinceConfidence": null,
+  "locationCountry": null,
+  "locationCountryCode": null,
+  "locationCountrySource": null,
+  "locationCountryConfidence": null,
+  "locationCompleteAddress": null,
+  "locationCoordinates": null,
+  "locationCoordinatesSource": null,
+  "locationCoordinatesConfidence": null,
+  "profileLocationPlatformId": null,
+  "profileLocationCompleteAddress": null,
+  "profileLocationLatitude": null,
+  "profileLocationLongitude": null,
+  "audioPlatformId": null,
+  "audioTitle": null,
+  "audioAuthor": null,
+  "audioType": null,
+  "audioCopyrighted": null,
+  "commentsGlobalSentimentPolarity": -0.03817014764938819,
+  "commentsGlobalSentimentPolarityConfidence": 0.3487675430002144,
+  "captionLanguage": "en",
+  "popularComments": [
+   {
+    "platformId": "18010319874002843",
+    "profilePlatformId": "3082873671",
+    "profileHandle": "pxnv_ae",
+    "content": "It’s always been like this, they are called immediate fails",
+    "likesCount": 5,
+    "repliesCount": 0,
+    "sentimentPolarity": -0.029997803270816803,
+    "sentimentPolarityConfidence": 0.9587007164955139,
+    "publishedAt": "2026-10-29T19:35:59.000Z",
+    "createdAt": "2026-11-02T23:31:34.779Z",
+    "updatedAt": "2026-11-19T12:12:53.035Z"
+   },
+   {
+    "platformId": "18428076736145695",
+    "profilePlatformId": "49481051504",
+    "profileHandle": "terry.grigg",
+    "content": "bikes foot on the ground, please specify right or left foot as staying stationary unless kick stand is down would be a miracle",
+    "likesCount": 1,
+    "repliesCount": 0,
+    "sentimentPolarity": -0.06231533735990524,
+    "sentimentPolarityConfidence": 0.8387901782989502,
+    "publishedAt": "2026-10-30T03:10:29.000Z",
+    "createdAt": "2026-11-02T23:31:34.779Z",
+    "updatedAt": "2026-11-19T12:12:53.035Z"
+   },
+   {
+    "platformId": "17948987142354377",
+    "profilePlatformId": "78655867195",
+    "profileHandle": "uae_delivery_rider",
+    "content": "",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": null,
+    "sentimentPolarityConfidence": null,
+    "publishedAt": "2026-10-30T19:54:29.000Z",
+    "createdAt": "2026-11-02T23:31:34.779Z",
+    "updatedAt": "2026-11-02T23:31:34.779Z"
+   },
+   {
+    "platformId": "18116815070160901",
+    "profilePlatformId": "9022653660",
+    "profileHandle": "venkateshraja3",
+    "content": "😮",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": 0.5017057657241821,
+    "sentimentPolarityConfidence": 0.6006197929382324,
+    "publishedAt": "2026-10-30T00:54:58.000Z",
+    "createdAt": "2026-11-02T23:31:34.779Z",
+    "updatedAt": "2026-11-19T12:12:53.035Z"
+   }
+  ],
+  "createdAt": "2026-11-02T22:12:59.894Z",
+  "updatedAt": "2026-11-24T01:08:43.122Z"
+ }
+}

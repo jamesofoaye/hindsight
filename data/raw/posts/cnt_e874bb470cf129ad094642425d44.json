@@ -1,0 +1,860 @@
+{
+ "source": "search",
+ "projection": "full",
+ "post": {
+  "id": "cnt_e874bb470cf129ad094642425d44",
+  "matchedQueries": [],
+  "platform": "tiktok",
+  "profileId": "prf_8eedf8fb3bd9caf26ad2804df330",
+  "profileHandle": "itsyourgeneva",
+  "profileDisplayName": "GENEVA REYES ON YT 🇦🇪",
+  "format": "video",
+  "platformType": "video",
+  "title": null,
+  "caption": "Hello, September 1st! ✨ It took me more than a year! 😭 It’s been a long journey, but I finally made it to the finish line. After being on and off, so many reschedules, stress, tears, failures, and a LOT of effort… I finally got my driving license! 🥳🚗🇦🇪 Now I really understand why getting a driving license in the UAE is such a BIG achievement. It’s not easy, definitely NOT CHEAP, and you won’t know how hard it is until you actually go through it especially here in Dubai. 🥳 Initial driving — failed 3x  Parking — failed 2x  RTA parking — failed 2x  Final road test — failed 1x  Student permit renewed — 3x 😭😂 And yes, I’m gonna flex this because I WORKED HARD FOR IT! 😎 TYL!  Driving School : @drivedubai ",
+  "thumbnailMediaId": "med_d81cb3a6790a19417fe05d7ac345",
+  "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7680528210269981972/thumbnail.webp",
+  "publishedAt": "2026-09-01T11:32:15.000Z",
+  "viewsCount": 4550,
+  "likesCount": 79,
+  "sharesCount": 10,
+  "commentsCount": 28,
+  "interactionsCount": 117,
+  "profileFollowersCount": 71744,
+  "mediaCount": 1,
+  "hashtags": [],
+  "mentions": [],
+  "platformId": "7680528210269981972",
+  "profilePlatformId": "6550572309353480194",
+  "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/itsyourgeneva/pfp.webp",
+  "media": [
+   {
+    "type": "video",
+    "duration": 13,
+    "caption": null,
+    "onScreenText": [
+     "POV: You finally got your UAE",
+     "driving license",
+     "DriveDubai",
+     "درايف ديي",
+     "RTA",
+     "درايق دبي",
+     "www.drivedubai.ae\nDUBAI\n8363",
+     "New Driver",
+     "سانق جديد",
+     "e w iler",
+     "Bye Drive Dubaiiiiiiii",
+     "Bye Darive Dubaiiii"
+    ],
+    "transcript": null,
+    "transcriptSentimentPolarity": null,
+    "transcriptSentimentPolarityConfidence": null,
+    "tags": [],
+    "transcriptLanguage": null,
+    "transcriptChunks": null,
+    "frames": [
+     {
+      "id": "med_6303cd8b4e6fb816f63adc81b16a",
+      "position": 1,
+      "timestampSeconds": 0.4,
+      "onScreenTextRegions": [
+       {
+        "text": "POV: You finally got your UAE",
+        "polygon": [
+         {
+          "x": 0.15972222,
+          "y": 0.21386719
+         },
+         {
+          "x": 0.8333333,
+          "y": 0.21582031
+         },
+         {
+          "x": 0.8315972,
+          "y": 0.24804688
+         },
+         {
+          "x": 0.15972222,
+          "y": 0.24707031
+         }
+        ]
+       },
+       {
+        "text": "driving license",
+        "polygon": [
+         {
+          "x": 0.25868055,
+          "y": 0.25195312
+         },
+         {
+          "x": 0.5815972,
+          "y": 0.25195312
+         },
+         {
+          "x": 0.5815972,
+          "y": 0.27929688
+         },
+         {
+          "x": 0.25868055,
+          "y": 0.27929688
+         }
+        ]
+       },
+       {
+        "text": "DriveDubai",
+        "polygon": [
+         {
+          "x": 0.7361111,
+          "y": 0.5917969
+         },
+         {
+          "x": 0.8923611,
+          "y": 0.5917969
+         },
+         {
+          "x": 0.8923611,
+          "y": 0.609375
+         },
+         {
+          "x": 0.7361111,
+          "y": 0.609375
+         }
+        ]
+       },
+       {
+        "text": "درايف ديي",
+        "polygon": [
+         {
+          "x": 0.7378472,
+          "y": 0.5830078
+         },
+         {
+          "x": 0.8125,
+          "y": 0.5830078
+         },
+         {
+          "x": 0.8125,
+          "y": 0.59375
+         },
+         {
+          "x": 0.7378472,
+          "y": 0.59375
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7680528210269981972/1_0.40.5f996ddcafd0d79b51a3e40c5a4e6283.1739896_1783385.webp"
+     },
+     {
+      "id": "med_1eb635721b4de5ecf871cd6518e6",
+      "position": 2,
+      "timestampSeconds": 2.2,
+      "onScreenTextRegions": [
+       {
+        "text": "POV: You finally got your UAE",
+        "polygon": [
+         {
+          "x": 0.15625,
+          "y": 0.21289062
+         },
+         {
+          "x": 0.8350694,
+          "y": 0.21386719
+         },
+         {
+          "x": 0.8350694,
+          "y": 0.24804688
+         },
+         {
+          "x": 0.15625,
+          "y": 0.24707031
+         }
+        ]
+       },
+       {
+        "text": "driving license",
+        "polygon": [
+         {
+          "x": 0.25868055,
+          "y": 0.25195312
+         },
+         {
+          "x": 0.5850694,
+          "y": 0.25195312
+         },
+         {
+          "x": 0.5850694,
+          "y": 0.27929688
+         },
+         {
+          "x": 0.25868055,
+          "y": 0.27929688
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7680528210269981972/2_2.20.5f996ddcafd0d79b51a3e40c5a4e6283.1783386_1811085.webp"
+     },
+     {
+      "id": "med_5e5bbeafdd93a15b35e5acb5a590",
+      "position": 3,
+      "timestampSeconds": 3.2,
+      "onScreenTextRegions": [
+       {
+        "text": "POV: You finally got your UAE",
+        "polygon": [
+         {
+          "x": 0.14756945,
+          "y": 0.2109375
+         },
+         {
+          "x": 0.8350694,
+          "y": 0.21386719
+         },
+         {
+          "x": 0.8350694,
+          "y": 0.25195312
+         },
+         {
+          "x": 0.14756945,
+          "y": 0.24804688
+         }
+        ]
+       },
+       {
+        "text": "driving license",
+        "polygon": [
+         {
+          "x": 0.2534722,
+          "y": 0.24804688
+         },
+         {
+          "x": 0.5850694,
+          "y": 0.25195312
+         },
+         {
+          "x": 0.5850694,
+          "y": 0.2841797
+         },
+         {
+          "x": 0.2517361,
+          "y": 0.28125
+         }
+        ]
+       },
+       {
+        "text": "RTA",
+        "polygon": [
+         {
+          "x": 0.4340278,
+          "y": 0.5888672
+         },
+         {
+          "x": 0.4652778,
+          "y": 0.5888672
+         },
+         {
+          "x": 0.4652778,
+          "y": 0.6220703
+         },
+         {
+          "x": 0.4340278,
+          "y": 0.6220703
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7680528210269981972/3_3.20.5f996ddcafd0d79b51a3e40c5a4e6283.1811086_1864935.webp"
+     },
+     {
+      "id": "med_9b866da4293e1590c8b6112ca3ce",
+      "position": 4,
+      "timestampSeconds": 5.6,
+      "onScreenTextRegions": [
+       {
+        "text": "POV: You finally got your UAE",
+        "polygon": [
+         {
+          "x": 0.14583333,
+          "y": 0.20898438
+         },
+         {
+          "x": 0.8402778,
+          "y": 0.21289062
+         },
+         {
+          "x": 0.8402778,
+          "y": 0.25683594
+         },
+         {
+          "x": 0.14409722,
+          "y": 0.2529297
+         }
+        ]
+       },
+       {
+        "text": "driving license",
+        "polygon": [
+         {
+          "x": 0.2534722,
+          "y": 0.24707031
+         },
+         {
+          "x": 0.6458333,
+          "y": 0.25
+         },
+         {
+          "x": 0.6440972,
+          "y": 0.2841797
+         },
+         {
+          "x": 0.2517361,
+          "y": 0.28125
+         }
+        ]
+       },
+       {
+        "text": "درايق دبي",
+        "polygon": [
+         {
+          "x": 0.055555556,
+          "y": 0.31933594
+         },
+         {
+          "x": 0.21527778,
+          "y": 0.36328125
+         },
+         {
+          "x": 0.19965278,
+          "y": 0.38085938
+         },
+         {
+          "x": 0.039930556,
+          "y": 0.33691406
+         }
+        ]
+       },
+       {
+        "text": "DriveDubai",
+        "polygon": [
+         {
+          "x": 0.043402776,
+          "y": 0.32910156
+         },
+         {
+          "x": 0.33854166,
+          "y": 0.4189453
+         },
+         {
+          "x": 0.3159722,
+          "y": 0.4404297
+         },
+         {
+          "x": 0.022569444,
+          "y": 0.35058594
+         }
+        ]
+       },
+       {
+        "text": "www.drivedubai.ae\nDUBAI\n8363",
+        "polygon": [
+         {
+          "x": 0,
+          "y": 0.40722656
+         },
+         {
+          "x": 0.27256945,
+          "y": 0.40722656
+         },
+         {
+          "x": 0.27256945,
+          "y": 0.5703125
+         },
+         {
+          "x": 0,
+          "y": 0.5703125
+         }
+        ]
+       },
+       {
+        "text": "New Driver",
+        "polygon": [
+         {
+          "x": 0.5694444,
+          "y": 0.5527344
+         },
+         {
+          "x": 0.609375,
+          "y": 0.5546875
+         },
+         {
+          "x": 0.5954861,
+          "y": 0.6347656
+         },
+         {
+          "x": 0.5555556,
+          "y": 0.6328125
+         }
+        ]
+       },
+       {
+        "text": "سانق جديد",
+        "polygon": [
+         {
+          "x": 0.5954861,
+          "y": 0.55566406
+         },
+         {
+          "x": 0.6354167,
+          "y": 0.5576172
+         },
+         {
+          "x": 0.6215278,
+          "y": 0.6376953
+         },
+         {
+          "x": 0.5815972,
+          "y": 0.6357422
+         }
+        ]
+       },
+       {
+        "text": "RTA",
+        "polygon": [
+         {
+          "x": 0.5434028,
+          "y": 0.59472656
+         },
+         {
+          "x": 0.5659722,
+          "y": 0.5966797
+         },
+         {
+          "x": 0.5590278,
+          "y": 0.62109375
+         },
+         {
+          "x": 0.5364583,
+          "y": 0.61816406
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7680528210269981972/4_5.60.5f996ddcafd0d79b51a3e40c5a4e6283.1864936_1923277.webp"
+     },
+     {
+      "id": "med_98a2f57defa327da14c30623f9ad",
+      "position": 5,
+      "timestampSeconds": 8.83,
+      "onScreenTextRegions": [
+       {
+        "text": "POV: You finally got your UAE",
+        "polygon": [
+         {
+          "x": 0.1545139,
+          "y": 0.2109375
+         },
+         {
+          "x": 0.8350694,
+          "y": 0.21386719
+         },
+         {
+          "x": 0.8350694,
+          "y": 0.2529297
+         },
+         {
+          "x": 0.15277778,
+          "y": 0.25
+         }
+        ]
+       },
+       {
+        "text": "driving license",
+        "polygon": [
+         {
+          "x": 0.25520834,
+          "y": 0.25
+         },
+         {
+          "x": 0.5885417,
+          "y": 0.25
+         },
+         {
+          "x": 0.5885417,
+          "y": 0.28320312
+         },
+         {
+          "x": 0.25520834,
+          "y": 0.28320312
+         }
+        ]
+       },
+       {
+        "text": "e w iler",
+        "polygon": [
+         {
+          "x": 0.4704861,
+          "y": 0.47558594
+         },
+         {
+          "x": 0.5486111,
+          "y": 0.47851562
+         },
+         {
+          "x": 0.5416667,
+          "y": 0.55859375
+         },
+         {
+          "x": 0.46180555,
+          "y": 0.55566406
+         }
+        ]
+       },
+       {
+        "text": "RTA",
+        "polygon": [
+         {
+          "x": 0.4496528,
+          "y": 0.5214844
+         },
+         {
+          "x": 0.47395834,
+          "y": 0.5214844
+         },
+         {
+          "x": 0.47395834,
+          "y": 0.5439453
+         },
+         {
+          "x": 0.4496528,
+          "y": 0.5439453
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7680528210269981972/5_8.83.5f996ddcafd0d79b51a3e40c5a4e6283.1923278_1966133.webp"
+     },
+     {
+      "id": "med_aaa7142ff75d633e90c98371b959",
+      "position": 6,
+      "timestampSeconds": 9.03,
+      "onScreenTextRegions": [
+       {
+        "text": "POV: You finally got your UAE",
+        "polygon": [
+         {
+          "x": 0.15972222,
+          "y": 0.21386719
+         },
+         {
+          "x": 0.8333333,
+          "y": 0.21582031
+         },
+         {
+          "x": 0.8315972,
+          "y": 0.24804688
+         },
+         {
+          "x": 0.15972222,
+          "y": 0.24707031
+         }
+        ]
+       },
+       {
+        "text": "driving license",
+        "polygon": [
+         {
+          "x": 0.25868055,
+          "y": 0.25195312
+         },
+         {
+          "x": 0.5815972,
+          "y": 0.25195312
+         },
+         {
+          "x": 0.5815972,
+          "y": 0.27929688
+         },
+         {
+          "x": 0.25868055,
+          "y": 0.27929688
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7680528210269981972/6_9.03.5f996ddcafd0d79b51a3e40c5a4e6283.1966134_1997733.webp"
+     },
+     {
+      "id": "med_7b7397d6ca83023c4ced469267c7",
+      "position": 7,
+      "timestampSeconds": 12.2,
+      "onScreenTextRegions": [
+       {
+        "text": "Bye Drive Dubaiiiiiiii",
+        "polygon": [
+         {
+          "x": 0.21006945,
+          "y": 0.4765625
+         },
+         {
+          "x": 0.7708333,
+          "y": 0.4765625
+         },
+         {
+          "x": 0.7708333,
+          "y": 0.5185547
+         },
+         {
+          "x": 0.21006945,
+          "y": 0.5185547
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7680528210269981972/7_12.20.5f996ddcafd0d79b51a3e40c5a4e6283.1997734_2033597.webp"
+     },
+     {
+      "id": "med_b799c85e46f0ace7fe75566e9093",
+      "position": 8,
+      "timestampSeconds": 13.8,
+      "onScreenTextRegions": [
+       {
+        "text": "Bye Darive Dubaiiii",
+        "polygon": [
+         {
+          "x": 0.21006945,
+          "y": 0.4794922
+         },
+         {
+          "x": 0.765625,
+          "y": 0.4765625
+         },
+         {
+          "x": 0.7673611,
+          "y": 0.51660156
+         },
+         {
+          "x": 0.21006945,
+          "y": 0.5205078
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7680528210269981972/8_13.80.5f996ddcafd0d79b51a3e40c5a4e6283.2033598_2074145.webp"
+     }
+    ]
+   }
+  ],
+  "profileEmails": [],
+  "engagementRatePerViews": 2.571428571428571,
+  "engagementRatePerFollowers": 0.1640953716690042,
+  "viewsRatePerFollowers": 6.38148667601683,
+  "profileFollowingCount": 313,
+  "profilePostsCount": 1939,
+  "coAuthors": [],
+  "profileBio": "🇦🇪 Let's collab 🎥\nLicense content creator\nAd Permit/5725783\n\n@Justin&Geneva another account. 👨‍👩‍👧",
+  "profileVerified": false,
+  "locationPlatformId": null,
+  "locationName": null,
+  "locationAddress": null,
+  "locationCity": null,
+  "locationCitySource": null,
+  "locationCityConfidence": null,
+  "locationProvince": null,
+  "locationProvinceSource": null,
+  "locationProvinceConfidence": null,
+  "locationCountry": "United Arab Emirates",
+  "locationCountryCode": "AE",
+  "locationCountrySource": "platform",
+  "locationCountryConfidence": null,
+  "locationCompleteAddress": "United Arab Emirates",
+  "locationCoordinates": null,
+  "locationCoordinatesSource": null,
+  "locationCoordinatesConfidence": null,
+  "profileLocationPlatformId": null,
+  "profileLocationCompleteAddress": null,
+  "profileLocationLatitude": null,
+  "profileLocationLongitude": null,
+  "audioPlatformId": "6717484596050528258",
+  "audioTitle": "September",
+  "audioAuthor": "Earth, Wind & Fire",
+  "audioType": "licensed",
+  "audioCopyrighted": true,
+  "commentsGlobalSentimentPolarity": 0.9516360697462366,
+  "commentsGlobalSentimentPolarityConfidence": 0.4999348841040101,
+  "captionLanguage": "en",
+  "popularComments": [
+   {
+    "platformId": "7681386545475093265",
+    "profilePlatformId": "6580120213542912006",
+    "profileHandle": "crizalouise",
+    "content": "Yayyy congrats ♥️",
+    "likesCount": 1,
+    "repliesCount": 1,
+    "sentimentPolarity": 0.9554611444473267,
+    "sentimentPolarityConfidence": 0.9699752926826477,
+    "publishedAt": "2026-09-03T19:03:15.000Z",
+    "createdAt": "2026-09-07T21:18:17.672Z",
+    "updatedAt": "2026-11-19T16:45:13.591Z"
+   },
+   {
+    "platformId": "7680824530889130773",
+    "profilePlatformId": "86812601560522753",
+    "profileHandle": "filipinaanndubai",
+    "content": "Congratulations beb!!! Sabi na eh🥰🥰 visit me now! Hehehehe",
+    "likesCount": 1,
+    "repliesCount": 1,
+    "sentimentPolarity": 0.9604890942573547,
+    "sentimentPolarityConfidence": 0.9722011089324951,
+    "publishedAt": "2026-09-02T06:42:12.000Z",
+    "createdAt": "2026-09-07T21:18:17.672Z",
+    "updatedAt": "2026-11-19T16:45:13.591Z"
+   },
+   {
+    "platformId": "7680562963262391047",
+    "profilePlatformId": "6943591819940119557",
+    "profileHandle": "sahilrana1305",
+    "content": "So happy for you",
+    "likesCount": 1,
+    "repliesCount": 1,
+    "sentimentPolarity": 0.9388559460639954,
+    "sentimentPolarityConfidence": 0.963773787021637,
+    "publishedAt": "2026-09-01T13:47:05.000Z",
+    "createdAt": "2026-09-07T21:18:17.672Z",
+    "updatedAt": "2026-11-19T16:45:13.591Z"
+   },
+   {
+    "platformId": "7682639315666912021",
+    "profilePlatformId": "28521814",
+    "profileHandle": "msexposure32",
+    "content": "Congratulations 🎉🎊🍾",
+    "likesCount": 0,
+    "repliesCount": 1,
+    "sentimentPolarity": 0.9554309248924255,
+    "sentimentPolarityConfidence": 0.9698085188865662,
+    "publishedAt": "2026-09-07T04:04:36.000Z",
+    "createdAt": "2026-09-07T21:18:17.672Z",
+    "updatedAt": "2026-11-19T16:45:13.591Z"
+   },
+   {
+    "platformId": "7681391416249434897",
+    "profilePlatformId": "6924662544616686597",
+    "profileHandle": "stag379",
+    "content": "next naman madam yung mga fines paki share 😁😁",
+    "likesCount": 0,
+    "repliesCount": 1,
+    "sentimentPolarity": 0.552237331867218,
+    "sentimentPolarityConfidence": 0.5911519527435303,
+    "publishedAt": "2026-09-03T19:22:00.000Z",
+    "createdAt": "2026-09-07T21:18:17.672Z",
+    "updatedAt": "2026-11-19T16:45:13.591Z"
+   },
+   {
+    "platformId": "7681242556262056724",
+    "profilePlatformId": "6865843089816601602",
+    "profileHandle": "babsquirante",
+    "content": "Taray may license na congrats may kapalitan na si macky mag drive hahaha",
+    "likesCount": 0,
+    "repliesCount": 2,
+    "sentimentPolarity": 0.7672414779663086,
+    "sentimentPolarityConfidence": 0.8611119389533997,
+    "publishedAt": "2026-09-03T09:44:25.000Z",
+    "createdAt": "2026-09-07T21:18:17.672Z",
+    "updatedAt": "2026-11-19T16:45:13.591Z"
+   },
+   {
+    "platformId": "7680852546106868487",
+    "profilePlatformId": "6766638146970780678",
+    "profileHandle": "imyourfannnnn",
+    "content": "Saan branch po ng dubai drive sila?",
+    "likesCount": 0,
+    "repliesCount": 1,
+    "sentimentPolarity": -0.001465099980123341,
+    "sentimentPolarityConfidence": 0.9965773224830627,
+    "publishedAt": "2026-09-02T08:30:59.000Z",
+    "createdAt": "2026-09-07T21:18:17.672Z",
+    "updatedAt": "2026-11-19T16:45:13.591Z"
+   },
+   {
+    "platformId": "7680631697801839378",
+    "profilePlatformId": "7214981662693114886",
+    "profileHandle": "trinajeshley",
+    "content": "how much po ang expenses?",
+    "likesCount": 0,
+    "repliesCount": 2,
+    "sentimentPolarity": -0.004819943569600582,
+    "sentimentPolarityConfidence": 0.9928730726242065,
+    "publishedAt": "2026-09-01T18:13:55.000Z",
+    "createdAt": "2026-09-07T21:18:17.672Z",
+    "updatedAt": "2026-11-19T16:45:13.591Z"
+   },
+   {
+    "platformId": "7680587630875116304",
+    "profilePlatformId": "6828103512867456006",
+    "profileHandle": "zm0512",
+    "content": "When I posted it took me 3months cos I’m just happy and proud other people like “ 🥴🥴🥴” 😂",
+    "likesCount": 0,
+    "repliesCount": 1,
+    "sentimentPolarity": 0.726804792881012,
+    "sentimentPolarityConfidence": 0.8325185179710388,
+    "publishedAt": "2026-09-01T15:23:09.000Z",
+    "createdAt": "2026-09-07T21:18:17.672Z",
+    "updatedAt": "2026-11-19T16:45:13.591Z"
+   },
+   {
+    "platformId": "7680573847204872978",
+    "profilePlatformId": "58769257802498048",
+    "profileHandle": "roselynpacaponce",
+    "content": "♥️♥️♥️♥️",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": 0.9367342591285706,
+    "sentimentPolarityConfidence": 0.9568266272544861,
+    "publishedAt": "2026-09-01T14:29:22.000Z",
+    "createdAt": "2026-09-07T21:18:17.672Z",
+    "updatedAt": "2026-11-19T16:45:13.591Z"
+   },
+   {
+    "platformId": "7680551824168993556",
+    "profilePlatformId": "6772578982456460289",
+    "profileHandle": "_timmytummy",
+    "content": "CONGRATS ATEEEE!!",
+    "likesCount": 0,
+    "repliesCount": 1,
+    "sentimentPolarity": 0.871731698513031,
+    "sentimentPolarityConfidence": 0.8967769145965576,
+    "publishedAt": "2026-09-01T13:04:02.000Z",
+    "createdAt": "2026-09-07T21:18:17.672Z",
+    "updatedAt": "2026-11-19T16:45:13.591Z"
+   },
+   {
+    "platformId": "7680542911025496853",
+    "profilePlatformId": "16639535",
+    "profileHandle": "jowanniee",
+    "content": "congratulations beeeb 😍😍😍😍",
+    "likesCount": 0,
+    "repliesCount": 1,
+    "sentimentPolarity": 0.9639761447906494,
+    "sentimentPolarityConfidence": 0.9753760695457458,
+    "publishedAt": "2026-09-01T12:29:29.000Z",
+    "createdAt": "2026-09-07T21:18:17.672Z",
+    "updatedAt": "2026-11-19T16:45:13.591Z"
+   },
+   {
+    "platformId": "7680537284910777096",
+    "profilePlatformId": "262062044986859520",
+    "profileHandle": "brownk97",
+    "content": "Congratulations",
+    "likesCount": 0,
+    "repliesCount": 1,
+    "sentimentPolarity": 0.9281381368637085,
+    "sentimentPolarityConfidence": 0.9431612491607666,
+    "publishedAt": "2026-09-01T12:07:26.000Z",
+    "createdAt": "2026-09-07T21:18:17.672Z",
+    "updatedAt": "2026-11-19T16:45:13.591Z"
+   }
+  ],
+  "createdAt": "2026-09-07T12:20:52.266Z",
+  "updatedAt": "2026-11-23T20:38:49.705Z"
+ }
+}

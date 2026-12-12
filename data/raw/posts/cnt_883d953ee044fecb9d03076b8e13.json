@@ -1,0 +1,2099 @@
+{
+ "source": "search",
+ "projection": "full",
+ "post": {
+  "id": "cnt_883d953ee044fecb9d03076b8e13",
+  "matchedQueries": [],
+  "platform": "instagram",
+  "profileId": "prf_d457bba38bf876c1b47e67ba14c6",
+  "profileHandle": "jacklynne",
+  "profileDisplayName": "JACKY | Dubai’s Internet Bestie 🇦🇪👯🏻",
+  "format": "video",
+  "platformType": "reel",
+  "title": null,
+  "caption": "Dubai (worst) passenger Princess 💀😭 #dubai #driving #RTAtest",
+  "thumbnailMediaId": "med_2928efc52b119b40c2baa102a86a",
+  "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/Dc4ZYh_ISjr/thumbnail.webp",
+  "publishedAt": "2026-09-04T21:54:40.000Z",
+  "viewsCount": 62946,
+  "likesCount": 1674,
+  "sharesCount": 490,
+  "commentsCount": 137,
+  "interactionsCount": 2301,
+  "profileFollowersCount": 76608,
+  "mediaCount": 1,
+  "hashtags": [
+   "#dubai",
+   "#driving",
+   "#rtatest"
+  ],
+  "mentions": [],
+  "platformId": "Dc4ZYh_ISjr",
+  "profilePlatformId": "5150591",
+  "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/jacklynne/pfp.webp",
+  "media": [
+   {
+    "type": "video",
+    "duration": 142.615,
+    "caption": null,
+    "onScreenText": [
+     "DRIVING IN DUBAI",
+     "here in Dubai",
+     "passing your driver's",
+     "license exam is not just",
+     "like",
+     "passing your driver's license exam is not just like",
+     "getting your license it's",
+     "like a Master's (degree)",
+     "I don't know girl",
+     "I don't know",
+     "I'm just nervous",
+     "oh my god I think this is",
+     "like Guinness World",
+     "Records anyway",
+     "and then I went back to the Philippines like",
+     "GO BACK TO YOUR",
+     "COUNTRY!",
+     "12",
+     "anyway that's what",
+     "happened",
+     "because it's just like hihi-",
+     "haha",
+     "it's just me I'm turning 32"
+    ],
+    "transcript": "Here in the bypassing your driver's license exam is not just like getting your license. It's like a master's, you know? It's so hard to get it. Or maybe it's just me. I don't know. I'm not dumb. But I failed 28 times already. Like assessment, internal test, everything combined, right? 28 times. And I know people who are dumber than me who are driving freely on the road. I don't know. I'm just nervous. But, you know, I first enrolled 2019. Oh my God. I think this is like Guinness World Records. Anyway. And then I failed a bunch of times. And then pandemic happened. And then I got pregnant. Became a single mom. And then I went back to the Philippines. Like go back to your country. Anyway. That's what happened. And then I forgot how to drive. I only went back like this. Like 2025, right? The last time that I ever held like a steering wheel was 2025. November 2025. At this point, I feel like driver's license. Like, you know, not getting my driver's license has now become my personality. Because it's just like hee hee ha. But it's not funny anymore, right? Anyway. I'm on my last test. RTA road test. And I need your advice. Do I really need to get a car? Girl. I currently spend like around $1,400. We say $1,400. One? $1,400. But anyway. $1,400. Anyway. I spend $1,400 on Karim. Not sponsored. By the way. Can you sponsor me? Because I spend a lot already. Anyway. I spend $1,400 on a car. And then like $400 by Metro. Gold. That's the only gold that I can afford right now. And it's not always convenient. But it works. I like. I go to work. Pilates. Strength training. Everywhere. And then, you know. I commute. Plus taxi. And then I get my $12,000 to $15,000 steps a day. So that's fine. The only reason that I wanted to get a car was because. This was. Oh my god. My English is not English. Of societal status. Societal. Social status. Girl. It's 2 a.m. Whatever. Anyway. Nobody's pressuring me to get a car. It's just me. I'm turning 32. I'm a single mom. And I feel shitty. Girl. Whenever I go to these places without a car. I feel like a fucking loser. Like. Oh my god. You're going to an event. You don't have a car. Whatever. And then like whenever my friends and I plan something, I'm always like, can you please pick me from the nearest Metro loser behavior? I don't want to owe anyone shit. Not that they're asking me for anything, but I don't want to feel that I owe someone a favor. You get what I mean? You know, whatever. But now I'm thinking, should I just get like the, I know that I will pass if I wanted to. I feel it in my clit, right? That I will pass. But do I need to get the car?",
+    "transcriptSentimentPolarity": -0.49023860692977905,
+    "transcriptSentimentPolarityConfidence": 0.5927407145500183,
+    "tags": [],
+    "transcriptLanguage": "en",
+    "transcriptChunks": [
+     {
+      "startSeconds": 0.006,
+      "endSeconds": 3.126,
+      "text": "Here in the bypassing your driver's license exam is not just like getting your license."
+     },
+     {
+      "startSeconds": 3.206,
+      "endSeconds": 5.286,
+      "text": "It's like a master's, you know?"
+     },
+     {
+      "startSeconds": 5.426,
+      "endSeconds": 6.526,
+      "text": "It's so hard to get it."
+     },
+     {
+      "startSeconds": 6.646,
+      "endSeconds": 7.446,
+      "text": "Or maybe it's just me."
+     },
+     {
+      "startSeconds": 7.646,
+      "endSeconds": 8.066,
+      "text": "I don't know."
+     },
+     {
+      "startSeconds": 8.126,
+      "endSeconds": 8.806,
+      "text": "I'm not dumb."
+     },
+     {
+      "startSeconds": 8.966,
+      "endSeconds": 10.206,
+      "text": "But I failed 28 times already."
+     },
+     {
+      "startSeconds": 10.386,
+      "endSeconds": 13.206,
+      "text": "Like assessment, internal test, everything combined, right?"
+     },
+     {
+      "startSeconds": 13.286,
+      "endSeconds": 13.826,
+      "text": "28 times."
+     },
+     {
+      "startSeconds": 13.886,
+      "endSeconds": 16.886,
+      "text": "And I know people who are dumber than me who are driving freely on the road."
+     },
+     {
+      "startSeconds": 17.106,
+      "endSeconds": 17.466,
+      "text": "I don't know."
+     },
+     {
+      "startSeconds": 17.606,
+      "endSeconds": 18.106,
+      "text": "I'm just nervous."
+     },
+     {
+      "startSeconds": 18.486,
+      "endSeconds": 21.606,
+      "text": "But, you know, I first enrolled 2019."
+     },
+     {
+      "startSeconds": 21.906,
+      "endSeconds": 22.346,
+      "text": "Oh my God."
+     },
+     {
+      "startSeconds": 22.346,
+      "endSeconds": 24.246,
+      "text": "I think this is like Guinness World Records."
+     },
+     {
+      "startSeconds": 24.406,
+      "endSeconds": 24.586,
+      "text": "Anyway."
+     },
+     {
+      "startSeconds": 25.166,
+      "endSeconds": 27.846,
+      "text": "And then I failed a bunch of times."
+     },
+     {
+      "startSeconds": 28.046,
+      "endSeconds": 29.026,
+      "text": "And then pandemic happened."
+     },
+     {
+      "startSeconds": 29.026,
+      "endSeconds": 31.126,
+      "text": "And then I got pregnant."
+     },
+     {
+      "startSeconds": 31.306,
+      "endSeconds": 32.106,
+      "text": "Became a single mom."
+     },
+     {
+      "startSeconds": 32.226,
+      "endSeconds": 33.226,
+      "text": "And then I went back to the Philippines."
+     },
+     {
+      "startSeconds": 33.306,
+      "endSeconds": 34.086,
+      "text": "Like go back to your country."
+     },
+     {
+      "startSeconds": 34.346,
+      "endSeconds": 34.546,
+      "text": "Anyway."
+     },
+     {
+      "startSeconds": 34.706,
+      "endSeconds": 35.406,
+      "text": "That's what happened."
+     },
+     {
+      "startSeconds": 35.526,
+      "endSeconds": 36.586,
+      "text": "And then I forgot how to drive."
+     },
+     {
+      "startSeconds": 36.806,
+      "endSeconds": 38.706,
+      "text": "I only went back like this."
+     },
+     {
+      "startSeconds": 39.106,
+      "endSeconds": 40.266,
+      "text": "Like 2025, right?"
+     },
+     {
+      "startSeconds": 40.426,
+      "endSeconds": 44.726,
+      "text": "The last time that I ever held like a steering wheel was 2025."
+     },
+     {
+      "startSeconds": 44.866,
+      "endSeconds": 45.366,
+      "text": "November 2025."
+     },
+     {
+      "startSeconds": 45.966,
+      "endSeconds": 48.626,
+      "text": "At this point, I feel like driver's license."
+     },
+     {
+      "startSeconds": 48.786,
+      "endSeconds": 51.066,
+      "text": "Like, you know, not getting my driver's license has now become my personality."
+     },
+     {
+      "startSeconds": 51.206,
+      "endSeconds": 52.226,
+      "text": "Because it's just like hee hee ha."
+     },
+     {
+      "startSeconds": 52.366,
+      "endSeconds": 53.606,
+      "text": "But it's not funny anymore, right?"
+     },
+     {
+      "startSeconds": 53.886,
+      "endSeconds": 54.146,
+      "text": "Anyway."
+     },
+     {
+      "startSeconds": 54.386,
+      "endSeconds": 56.226,
+      "text": "I'm on my last test."
+     },
+     {
+      "startSeconds": 56.346,
+      "endSeconds": 57.146,
+      "text": "RTA road test."
+     },
+     {
+      "startSeconds": 57.486,
+      "endSeconds": 58.366,
+      "text": "And I need your advice."
+     },
+     {
+      "startSeconds": 58.366,
+      "endSeconds": 59.746,
+      "text": "Do I really need to get a car?"
+     },
+     {
+      "startSeconds": 60.346,
+      "endSeconds": 60.606,
+      "text": "Girl."
+     },
+     {
+      "startSeconds": 61.066,
+      "endSeconds": 63.106,
+      "text": "I currently spend like around $1,400."
+     },
+     {
+      "startSeconds": 63.466,
+      "endSeconds": 64.586,
+      "text": "We say $1,400."
+     },
+     {
+      "startSeconds": 64.806,
+      "endSeconds": 64.946,
+      "text": "One?"
+     },
+     {
+      "startSeconds": 65.086,
+      "endSeconds": 65.526,
+      "text": "$1,400."
+     },
+     {
+      "startSeconds": 65.866,
+      "endSeconds": 66.186,
+      "text": "But anyway."
+     },
+     {
+      "startSeconds": 66.266,
+      "endSeconds": 66.626,
+      "text": "$1,400."
+     },
+     {
+      "startSeconds": 67.266,
+      "endSeconds": 67.546,
+      "text": "Anyway."
+     },
+     {
+      "startSeconds": 68.206,
+      "endSeconds": 71.666,
+      "text": "I spend $1,400 on Karim."
+     },
+     {
+      "startSeconds": 71.786,
+      "endSeconds": 72.286,
+      "text": "Not sponsored."
+     },
+     {
+      "startSeconds": 72.366,
+      "endSeconds": 72.626,
+      "text": "By the way."
+     },
+     {
+      "startSeconds": 72.646,
+      "endSeconds": 73.226,
+      "text": "Can you sponsor me?"
+     },
+     {
+      "startSeconds": 73.286,
+      "endSeconds": 74.446,
+      "text": "Because I spend a lot already."
+     },
+     {
+      "startSeconds": 74.946,
+      "endSeconds": 75.126,
+      "text": "Anyway."
+     },
+     {
+      "startSeconds": 75.786,
+      "endSeconds": 77.426,
+      "text": "I spend $1,400 on a car."
+     },
+     {
+      "startSeconds": 77.726,
+      "endSeconds": 80.106,
+      "text": "And then like $400 by Metro."
+     },
+     {
+      "startSeconds": 80.346,
+      "endSeconds": 80.666,
+      "text": "Gold."
+     },
+     {
+      "startSeconds": 80.826,
+      "endSeconds": 82.486,
+      "text": "That's the only gold that I can afford right now."
+     },
+     {
+      "startSeconds": 82.486,
+      "endSeconds": 84.006,
+      "text": "And it's not always convenient."
+     },
+     {
+      "startSeconds": 84.246,
+      "endSeconds": 85.086,
+      "text": "But it works."
+     },
+     {
+      "startSeconds": 85.386,
+      "endSeconds": 85.626,
+      "text": "I like."
+     },
+     {
+      "startSeconds": 85.706,
+      "endSeconds": 86.506,
+      "text": "I go to work."
+     },
+     {
+      "startSeconds": 87.026,
+      "endSeconds": 87.386,
+      "text": "Pilates."
+     },
+     {
+      "startSeconds": 87.606,
+      "endSeconds": 88.226,
+      "text": "Strength training."
+     },
+     {
+      "startSeconds": 88.666,
+      "endSeconds": 88.946,
+      "text": "Everywhere."
+     },
+     {
+      "startSeconds": 89.346,
+      "endSeconds": 89.986,
+      "text": "And then, you know."
+     },
+     {
+      "startSeconds": 90.066,
+      "endSeconds": 90.506,
+      "text": "I commute."
+     },
+     {
+      "startSeconds": 90.926,
+      "endSeconds": 91.866,
+      "text": "Plus taxi."
+     },
+     {
+      "startSeconds": 92.266,
+      "endSeconds": 94.406,
+      "text": "And then I get my $12,000 to $15,000 steps a day."
+     },
+     {
+      "startSeconds": 94.486,
+      "endSeconds": 94.926,
+      "text": "So that's fine."
+     },
+     {
+      "startSeconds": 95.306,
+      "endSeconds": 97.626,
+      "text": "The only reason that I wanted to get a car was because."
+     },
+     {
+      "startSeconds": 98.126,
+      "endSeconds": 98.566,
+      "text": "This was."
+     },
+     {
+      "startSeconds": 98.786,
+      "endSeconds": 99.066,
+      "text": "Oh my god."
+     },
+     {
+      "startSeconds": 99.086,
+      "endSeconds": 99.766,
+      "text": "My English is not English."
+     },
+     {
+      "startSeconds": 100.146,
+      "endSeconds": 101.286,
+      "text": "Of societal status."
+     },
+     {
+      "startSeconds": 101.406,
+      "endSeconds": 101.766,
+      "text": "Societal."
+     },
+     {
+      "startSeconds": 102.146,
+      "endSeconds": 102.906,
+      "text": "Social status."
+     },
+     {
+      "startSeconds": 103.226,
+      "endSeconds": 103.466,
+      "text": "Girl."
+     },
+     {
+      "startSeconds": 103.586,
+      "endSeconds": 104.446,
+      "text": "It's 2 a.m."
+     },
+     {
+      "startSeconds": 104.446,
+      "endSeconds": 104.766,
+      "text": "Whatever."
+     },
+     {
+      "startSeconds": 105.326,
+      "endSeconds": 105.566,
+      "text": "Anyway."
+     },
+     {
+      "startSeconds": 106.446,
+      "endSeconds": 107.866,
+      "text": "Nobody's pressuring me to get a car."
+     },
+     {
+      "startSeconds": 108.006,
+      "endSeconds": 108.506,
+      "text": "It's just me."
+     },
+     {
+      "startSeconds": 108.786,
+      "endSeconds": 109.986,
+      "text": "I'm turning 32."
+     },
+     {
+      "startSeconds": 110.346,
+      "endSeconds": 111.206,
+      "text": "I'm a single mom."
+     },
+     {
+      "startSeconds": 111.306,
+      "endSeconds": 112.186,
+      "text": "And I feel shitty."
+     },
+     {
+      "startSeconds": 112.826,
+      "endSeconds": 113.106,
+      "text": "Girl."
+     },
+     {
+      "startSeconds": 113.146,
+      "endSeconds": 114.886,
+      "text": "Whenever I go to these places without a car."
+     },
+     {
+      "startSeconds": 114.966,
+      "endSeconds": 116.506,
+      "text": "I feel like a fucking loser."
+     },
+     {
+      "startSeconds": 117.186,
+      "endSeconds": 117.366,
+      "text": "Like."
+     },
+     {
+      "startSeconds": 117.446,
+      "endSeconds": 118.066,
+      "text": "Oh my god."
+     },
+     {
+      "startSeconds": 118.126,
+      "endSeconds": 118.786,
+      "text": "You're going to an event."
+     },
+     {
+      "startSeconds": 118.826,
+      "endSeconds": 119.306,
+      "text": "You don't have a car."
+     },
+     {
+      "startSeconds": 119.386,
+      "endSeconds": 119.586,
+      "text": "Whatever."
+     },
+     {
+      "startSeconds": 120.006,
+      "endSeconds": 125.246,
+      "text": "And then like whenever my friends and I plan something, I'm always like, can you please pick me from the nearest Metro loser behavior?"
+     },
+     {
+      "startSeconds": 125.526,
+      "endSeconds": 127.166,
+      "text": "I don't want to owe anyone shit."
+     },
+     {
+      "startSeconds": 127.266,
+      "endSeconds": 130.566,
+      "text": "Not that they're asking me for anything, but I don't want to feel that I owe someone a favor."
+     },
+     {
+      "startSeconds": 130.786,
+      "endSeconds": 131.526,
+      "text": "You get what I mean?"
+     },
+     {
+      "startSeconds": 132.146,
+      "endSeconds": 133.106,
+      "text": "You know, whatever."
+     },
+     {
+      "startSeconds": 133.506,
+      "endSeconds": 137.246,
+      "text": "But now I'm thinking, should I just get like the, I know that I will pass if I wanted to."
+     },
+     {
+      "startSeconds": 137.746,
+      "endSeconds": 139.346,
+      "text": "I feel it in my clit, right?"
+     },
+     {
+      "startSeconds": 139.526,
+      "endSeconds": 140.246,
+      "text": "That I will pass."
+     },
+     {
+      "startSeconds": 140.806,
+      "endSeconds": 142.386,
+      "text": "But do I need to get the car?"
+     }
+    ],
+    "frames": [
+     {
+      "id": "med_617bc092214cc11908618cf985c4",
+      "position": 1,
+      "timestampSeconds": 0.03,
+      "onScreenTextRegions": [
+       {
+        "text": "DRIVING IN DUBAI",
+        "polygon": [
+         {
+          "x": 0.19583334,
+          "y": 0.215625
+         },
+         {
+          "x": 0.7902778,
+          "y": 0.215625
+         },
+         {
+          "x": 0.7902778,
+          "y": 0.259375
+         },
+         {
+          "x": 0.19583334,
+          "y": 0.259375
+         }
+        ]
+       },
+       {
+        "text": "here in Dubai",
+        "polygon": [
+         {
+          "x": 0.3375,
+          "y": 0.7609375
+         },
+         {
+          "x": 0.60833335,
+          "y": 0.7609375
+         },
+         {
+          "x": 0.60833335,
+          "y": 0.7828125
+         },
+         {
+          "x": 0.3375,
+          "y": 0.7828125
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dc4ZYh_ISjr/1_0.03.222501e54bfadd4bbd24282bcb3c042f.205204_227213.webp"
+     },
+     {
+      "id": "med_2acf1f82a086ecda5c041db24db3",
+      "position": 2,
+      "timestampSeconds": 0.43,
+      "onScreenTextRegions": [
+       {
+        "text": "DRIVING IN DUBAI",
+        "polygon": [
+         {
+          "x": 0.2013889,
+          "y": 0.2171875
+         },
+         {
+          "x": 0.7902778,
+          "y": 0.2171875
+         },
+         {
+          "x": 0.7902778,
+          "y": 0.2609375
+         },
+         {
+          "x": 0.2013889,
+          "y": 0.2609375
+         }
+        ]
+       },
+       {
+        "text": "passing your driver's",
+        "polygon": [
+         {
+          "x": 0.2638889,
+          "y": 0.7390625
+         },
+         {
+          "x": 0.6875,
+          "y": 0.7390625
+         },
+         {
+          "x": 0.6875,
+          "y": 0.765625
+         },
+         {
+          "x": 0.2638889,
+          "y": 0.765625
+         }
+        ]
+       },
+       {
+        "text": "license exam is not just",
+        "polygon": [
+         {
+          "x": 0.24166666,
+          "y": 0.7625
+         },
+         {
+          "x": 0.7097222,
+          "y": 0.7625
+         },
+         {
+          "x": 0.7097222,
+          "y": 0.784375
+         },
+         {
+          "x": 0.24166666,
+          "y": 0.784375
+         }
+        ]
+       },
+       {
+        "text": "like",
+        "polygon": [
+         {
+          "x": 0.4375,
+          "y": 0.78125
+         },
+         {
+          "x": 0.51944447,
+          "y": 0.78125
+         },
+         {
+          "x": 0.51944447,
+          "y": 0.80625
+         },
+         {
+          "x": 0.4375,
+          "y": 0.80625
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dc4ZYh_ISjr/2_0.43.222501e54bfadd4bbd24282bcb3c042f.227214_252269.webp"
+     },
+     {
+      "id": "med_7a8e28b1124317911b1541b119dd",
+      "position": 3,
+      "timestampSeconds": 0.6,
+      "onScreenTextRegions": [
+       {
+        "text": "DRIVING IN DUBAI",
+        "polygon": [
+         {
+          "x": 0.19861111,
+          "y": 0.2171875
+         },
+         {
+          "x": 0.7902778,
+          "y": 0.2171875
+         },
+         {
+          "x": 0.7902778,
+          "y": 0.2609375
+         },
+         {
+          "x": 0.19861111,
+          "y": 0.2609375
+         }
+        ]
+       },
+       {
+        "text": "passing your driver's license exam is not just like",
+        "polygon": [
+         {
+          "x": 0.24166666,
+          "y": 0.7390625
+         },
+         {
+          "x": 0.7097222,
+          "y": 0.7390625
+         },
+         {
+          "x": 0.7097222,
+          "y": 0.8046875
+         },
+         {
+          "x": 0.24166666,
+          "y": 0.8046875
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dc4ZYh_ISjr/3_0.60.222501e54bfadd4bbd24282bcb3c042f.252270_277201.webp"
+     },
+     {
+      "id": "med_3e43d6eb5030c80f232ccea10c21",
+      "position": 4,
+      "timestampSeconds": 3.43,
+      "onScreenTextRegions": [
+       {
+        "text": "getting your license it's",
+        "polygon": [
+         {
+          "x": 0.2361111,
+          "y": 0.75
+         },
+         {
+          "x": 0.7097222,
+          "y": 0.7484375
+         },
+         {
+          "x": 0.7097222,
+          "y": 0.775
+         },
+         {
+          "x": 0.2361111,
+          "y": 0.7765625
+         }
+        ]
+       },
+       {
+        "text": "like a Master's (degree)",
+        "polygon": [
+         {
+          "x": 0.24166666,
+          "y": 0.76875
+         },
+         {
+          "x": 0.7097222,
+          "y": 0.7703125
+         },
+         {
+          "x": 0.7097222,
+          "y": 0.796875
+         },
+         {
+          "x": 0.24166666,
+          "y": 0.7953125
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dc4ZYh_ISjr/4_3.43.222501e54bfadd4bbd24282bcb3c042f.277202_300241.webp"
+     },
+     {
+      "id": "med_eb0e9b57d389cae0b517c5bbf877",
+      "position": 5,
+      "timestampSeconds": 4.3,
+      "onScreenTextRegions": [
+       {
+        "text": "getting your license it's",
+        "polygon": [
+         {
+          "x": 0.24166666,
+          "y": 0.75
+         },
+         {
+          "x": 0.7097222,
+          "y": 0.75
+         },
+         {
+          "x": 0.7097222,
+          "y": 0.7765625
+         },
+         {
+          "x": 0.24166666,
+          "y": 0.7765625
+         }
+        ]
+       },
+       {
+        "text": "like a Master's (degree)",
+        "polygon": [
+         {
+          "x": 0.24166666,
+          "y": 0.7703125
+         },
+         {
+          "x": 0.7125,
+          "y": 0.771875
+         },
+         {
+          "x": 0.7125,
+          "y": 0.7953125
+         },
+         {
+          "x": 0.24166666,
+          "y": 0.79375
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dc4ZYh_ISjr/5_4.30.222501e54bfadd4bbd24282bcb3c042f.300242_322843.webp"
+     },
+     {
+      "id": "med_747eca1dd9e34dbf7e4b3a469bc9",
+      "position": 6,
+      "timestampSeconds": 7.6,
+      "onScreenTextRegions": [
+       {
+        "text": "I don't know girl",
+        "polygon": [
+         {
+          "x": 0.31805557,
+          "y": 0.7578125
+         },
+         {
+          "x": 0.64166665,
+          "y": 0.7578125
+         },
+         {
+          "x": 0.64166665,
+          "y": 0.7859375
+         },
+         {
+          "x": 0.31805557,
+          "y": 0.7859375
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dc4ZYh_ISjr/6_7.60.222501e54bfadd4bbd24282bcb3c042f.322844_341561.webp"
+     },
+     {
+      "id": "med_9d528507c1cafda4641f62a872a0",
+      "position": 7,
+      "timestampSeconds": 7.77,
+      "onScreenTextRegions": [
+       {
+        "text": "I don't know girl",
+        "polygon": [
+         {
+          "x": 0.31805557,
+          "y": 0.759375
+         },
+         {
+          "x": 0.64444447,
+          "y": 0.759375
+         },
+         {
+          "x": 0.64444447,
+          "y": 0.7859375
+         },
+         {
+          "x": 0.31805557,
+          "y": 0.7859375
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dc4ZYh_ISjr/7_7.77.222501e54bfadd4bbd24282bcb3c042f.341562_360369.webp"
+     },
+     {
+      "id": "med_64ce0b543145a6e5c21bb4b833f5",
+      "position": 8,
+      "timestampSeconds": 17.47,
+      "onScreenTextRegions": [
+       {
+        "text": "I don't know",
+        "polygon": [
+         {
+          "x": 0.34444445,
+          "y": 0.7546875
+         },
+         {
+          "x": 0.6,
+          "y": 0.7578125
+         },
+         {
+          "x": 0.5986111,
+          "y": 0.7859375
+         },
+         {
+          "x": 0.34305555,
+          "y": 0.7828125
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dc4ZYh_ISjr/8_17.47.222501e54bfadd4bbd24282bcb3c042f.360370_377551.webp"
+     },
+     {
+      "id": "med_e20a9db2aec4cba1dc3c2c4cb5f0",
+      "position": 9,
+      "timestampSeconds": 17.5,
+      "onScreenTextRegions": [
+       {
+        "text": "I don't know",
+        "polygon": [
+         {
+          "x": 0.34444445,
+          "y": 0.75625
+         },
+         {
+          "x": 0.6,
+          "y": 0.759375
+         },
+         {
+          "x": 0.5986111,
+          "y": 0.7875
+         },
+         {
+          "x": 0.34305555,
+          "y": 0.784375
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dc4ZYh_ISjr/9_17.50.222501e54bfadd4bbd24282bcb3c042f.377552_394913.webp"
+     },
+     {
+      "id": "med_f9cb29cdf4713f843b6b1e7d7e3c",
+      "position": 10,
+      "timestampSeconds": 17.63,
+      "onScreenTextRegions": [
+       {
+        "text": "I'm just nervous",
+        "polygon": [
+         {
+          "x": 0.31666666,
+          "y": 0.7578125
+         },
+         {
+          "x": 0.64305556,
+          "y": 0.7609375
+         },
+         {
+          "x": 0.64166665,
+          "y": 0.7890625
+         },
+         {
+          "x": 0.31527779,
+          "y": 0.7859375
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dc4ZYh_ISjr/10_17.63.222501e54bfadd4bbd24282bcb3c042f.394914_410725.webp"
+     },
+     {
+      "id": "med_41050db20b076e3bf13e4148c6b6",
+      "position": 11,
+      "timestampSeconds": 17.73,
+      "onScreenTextRegions": [
+       {
+        "text": "I'm just nervous",
+        "polygon": [
+         {
+          "x": 0.31666666,
+          "y": 0.7578125
+         },
+         {
+          "x": 0.64305556,
+          "y": 0.7609375
+         },
+         {
+          "x": 0.64166665,
+          "y": 0.7890625
+         },
+         {
+          "x": 0.31527779,
+          "y": 0.7859375
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dc4ZYh_ISjr/11_17.73.222501e54bfadd4bbd24282bcb3c042f.410726_426475.webp"
+     },
+     {
+      "id": "med_f8a70fc7ed248ceb6a9ed405ecf7",
+      "position": 12,
+      "timestampSeconds": 17.8,
+      "onScreenTextRegions": [
+       {
+        "text": "I'm just nervous",
+        "polygon": [
+         {
+          "x": 0.31805557,
+          "y": 0.759375
+         },
+         {
+          "x": 0.64166665,
+          "y": 0.759375
+         },
+         {
+          "x": 0.64166665,
+          "y": 0.7875
+         },
+         {
+          "x": 0.31805557,
+          "y": 0.7875
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dc4ZYh_ISjr/12_17.80.222501e54bfadd4bbd24282bcb3c042f.426476_440511.webp"
+     },
+     {
+      "id": "med_6dc1060185e43035bb1c67029f1f",
+      "position": 13,
+      "timestampSeconds": 17.83,
+      "onScreenTextRegions": [
+       {
+        "text": "I'm just nervous",
+        "polygon": [
+         {
+          "x": 0.3125,
+          "y": 0.7578125
+         },
+         {
+          "x": 0.64305556,
+          "y": 0.7609375
+         },
+         {
+          "x": 0.64166665,
+          "y": 0.7890625
+         },
+         {
+          "x": 0.3125,
+          "y": 0.7859375
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dc4ZYh_ISjr/13_17.83.222501e54bfadd4bbd24282bcb3c042f.440512_456803.webp"
+     },
+     {
+      "id": "med_02beaa4b96f081a9630015453a17",
+      "position": 14,
+      "timestampSeconds": 17.97,
+      "onScreenTextRegions": [
+       {
+        "text": "I'm just nervous",
+        "polygon": [
+         {
+          "x": 0.3125,
+          "y": 0.7578125
+         },
+         {
+          "x": 0.64305556,
+          "y": 0.7609375
+         },
+         {
+          "x": 0.64166665,
+          "y": 0.7890625
+         },
+         {
+          "x": 0.3125,
+          "y": 0.7859375
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dc4ZYh_ISjr/14_17.97.222501e54bfadd4bbd24282bcb3c042f.456804_472981.webp"
+     },
+     {
+      "id": "med_5bd07fa518ede9c1928ac228a275",
+      "position": 15,
+      "timestampSeconds": 21.97,
+      "onScreenTextRegions": [
+       {
+        "text": "I'm just nervous",
+        "polygon": [
+         {
+          "x": 0.3125,
+          "y": 0.7578125
+         },
+         {
+          "x": 0.64305556,
+          "y": 0.7609375
+         },
+         {
+          "x": 0.64166665,
+          "y": 0.7890625
+         },
+         {
+          "x": 0.3125,
+          "y": 0.7859375
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dc4ZYh_ISjr/15_21.97.222501e54bfadd4bbd24282bcb3c042f.472982_490383.webp"
+     },
+     {
+      "id": "med_2acc0e15b2756eb0cad2d5a9422e",
+      "position": 16,
+      "timestampSeconds": 22.07,
+      "onScreenTextRegions": [
+       {
+        "text": "oh my god I think this is",
+        "polygon": [
+         {
+          "x": 0.23888889,
+          "y": 0.7375
+         },
+         {
+          "x": 0.7125,
+          "y": 0.7375
+         },
+         {
+          "x": 0.7125,
+          "y": 0.7640625
+         },
+         {
+          "x": 0.23888889,
+          "y": 0.7640625
+         }
+        ]
+       },
+       {
+        "text": "like Guinness World",
+        "polygon": [
+         {
+          "x": 0.27222222,
+          "y": 0.7609375
+         },
+         {
+          "x": 0.6736111,
+          "y": 0.7609375
+         },
+         {
+          "x": 0.6736111,
+          "y": 0.7828125
+         },
+         {
+          "x": 0.27222222,
+          "y": 0.7828125
+         }
+        ]
+       },
+       {
+        "text": "Records anyway",
+        "polygon": [
+         {
+          "x": 0.30972221,
+          "y": 0.778125
+         },
+         {
+          "x": 0.6486111,
+          "y": 0.78125
+         },
+         {
+          "x": 0.6472222,
+          "y": 0.8078125
+         },
+         {
+          "x": 0.30972221,
+          "y": 0.8046875
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dc4ZYh_ISjr/16_22.07.222501e54bfadd4bbd24282bcb3c042f.490384_512239.webp"
+     },
+     {
+      "id": "med_9796dd3668fd8fe61d1a5fb0c075",
+      "position": 17,
+      "timestampSeconds": 23.63,
+      "onScreenTextRegions": [
+       {
+        "text": "oh my god I think this is",
+        "polygon": [
+         {
+          "x": 0.23333333,
+          "y": 0.7375
+         },
+         {
+          "x": 0.7125,
+          "y": 0.7359375
+         },
+         {
+          "x": 0.7125,
+          "y": 0.7640625
+         },
+         {
+          "x": 0.23333333,
+          "y": 0.765625
+         }
+        ]
+       },
+       {
+        "text": "like Guinness World",
+        "polygon": [
+         {
+          "x": 0.27222222,
+          "y": 0.759375
+         },
+         {
+          "x": 0.67638886,
+          "y": 0.759375
+         },
+         {
+          "x": 0.67638886,
+          "y": 0.7859375
+         },
+         {
+          "x": 0.27222222,
+          "y": 0.7859375
+         }
+        ]
+       },
+       {
+        "text": "Records anyway",
+        "polygon": [
+         {
+          "x": 0.30972221,
+          "y": 0.778125
+         },
+         {
+          "x": 0.6513889,
+          "y": 0.78125
+         },
+         {
+          "x": 0.65,
+          "y": 0.8078125
+         },
+         {
+          "x": 0.30972221,
+          "y": 0.8046875
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dc4ZYh_ISjr/17_23.63.222501e54bfadd4bbd24282bcb3c042f.512240_531005.webp"
+     },
+     {
+      "id": "med_f9bf44e7e07d310751c47b1264c1",
+      "position": 18,
+      "timestampSeconds": 33.3,
+      "onScreenTextRegions": [
+       {
+        "text": "oh my god I think this is",
+        "polygon": [
+         {
+          "x": 0.24166666,
+          "y": 0.740625
+         },
+         {
+          "x": 0.7097222,
+          "y": 0.740625
+         },
+         {
+          "x": 0.7097222,
+          "y": 0.7625
+         },
+         {
+          "x": 0.24166666,
+          "y": 0.7625
+         }
+        ]
+       },
+       {
+        "text": "like Guinness World",
+        "polygon": [
+         {
+          "x": 0.27222222,
+          "y": 0.759375
+         },
+         {
+          "x": 0.67638886,
+          "y": 0.759375
+         },
+         {
+          "x": 0.67638886,
+          "y": 0.7859375
+         },
+         {
+          "x": 0.27222222,
+          "y": 0.7859375
+         }
+        ]
+       },
+       {
+        "text": "Records anyway",
+        "polygon": [
+         {
+          "x": 0.31111112,
+          "y": 0.778125
+         },
+         {
+          "x": 0.6513889,
+          "y": 0.7828125
+         },
+         {
+          "x": 0.65,
+          "y": 0.809375
+         },
+         {
+          "x": 0.30972221,
+          "y": 0.8046875
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dc4ZYh_ISjr/18_33.30.222501e54bfadd4bbd24282bcb3c042f.531006_549911.webp"
+     },
+     {
+      "id": "med_6be2c20d184a2b24aa2ea80ea037",
+      "position": 19,
+      "timestampSeconds": 33.47,
+      "onScreenTextRegions": [
+       {
+        "text": "oh my god I think this is",
+        "polygon": [
+         {
+          "x": 0.23888889,
+          "y": 0.7390625
+         },
+         {
+          "x": 0.7125,
+          "y": 0.7390625
+         },
+         {
+          "x": 0.7125,
+          "y": 0.765625
+         },
+         {
+          "x": 0.23888889,
+          "y": 0.765625
+         }
+        ]
+       },
+       {
+        "text": "like Guinness World",
+        "polygon": [
+         {
+          "x": 0.275,
+          "y": 0.7609375
+         },
+         {
+          "x": 0.6736111,
+          "y": 0.7609375
+         },
+         {
+          "x": 0.6736111,
+          "y": 0.7828125
+         },
+         {
+          "x": 0.275,
+          "y": 0.7828125
+         }
+        ]
+       },
+       {
+        "text": "Records anyway",
+        "polygon": [
+         {
+          "x": 0.31388888,
+          "y": 0.778125
+         },
+         {
+          "x": 0.6486111,
+          "y": 0.7828125
+         },
+         {
+          "x": 0.6472222,
+          "y": 0.8109375
+         },
+         {
+          "x": 0.3125,
+          "y": 0.80625
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dc4ZYh_ISjr/19_33.47.222501e54bfadd4bbd24282bcb3c042f.549912_570211.webp"
+     },
+     {
+      "id": "med_7f2865be07ec3980333067b61c78",
+      "position": 20,
+      "timestampSeconds": 33.57,
+      "onScreenTextRegions": [
+       {
+        "text": "and then I went back to the Philippines like",
+        "polygon": [
+         {
+          "x": 0.24166666,
+          "y": 0.7515625
+         },
+         {
+          "x": 0.70694447,
+          "y": 0.7515625
+         },
+         {
+          "x": 0.70694447,
+          "y": 0.796875
+         },
+         {
+          "x": 0.24166666,
+          "y": 0.796875
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dc4ZYh_ISjr/20_33.57.222501e54bfadd4bbd24282bcb3c042f.570212_589257.webp"
+     },
+     {
+      "id": "med_9e0a5bf729707ca9bbbeaf0b501e",
+      "position": 21,
+      "timestampSeconds": 33.63,
+      "onScreenTextRegions": [
+       {
+        "text": "GO BACK TO YOUR",
+        "polygon": [
+         {
+          "x": 0.27222222,
+          "y": 0.759375
+         },
+         {
+          "x": 0.67638886,
+          "y": 0.759375
+         },
+         {
+          "x": 0.67638886,
+          "y": 0.7859375
+         },
+         {
+          "x": 0.27222222,
+          "y": 0.7859375
+         }
+        ]
+       },
+       {
+        "text": "COUNTRY!",
+        "polygon": [
+         {
+          "x": 0.36666667,
+          "y": 0.78125
+         },
+         {
+          "x": 0.59444445,
+          "y": 0.78125
+         },
+         {
+          "x": 0.59444445,
+          "y": 0.8046875
+         },
+         {
+          "x": 0.36666667,
+          "y": 0.8046875
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dc4ZYh_ISjr/21_33.63.222501e54bfadd4bbd24282bcb3c042f.589258_604765.webp"
+     },
+     {
+      "id": "med_2d0d86c02ace850a2da39c357858",
+      "position": 22,
+      "timestampSeconds": 33.67,
+      "onScreenTextRegions": [
+       {
+        "text": "GO BACK TO YOUR",
+        "polygon": [
+         {
+          "x": 0.275,
+          "y": 0.759375
+         },
+         {
+          "x": 0.67638886,
+          "y": 0.759375
+         },
+         {
+          "x": 0.67638886,
+          "y": 0.7859375
+         },
+         {
+          "x": 0.275,
+          "y": 0.7859375
+         }
+        ]
+       },
+       {
+        "text": "COUNTRY!",
+        "polygon": [
+         {
+          "x": 0.36666667,
+          "y": 0.78125
+         },
+         {
+          "x": 0.59305555,
+          "y": 0.778125
+         },
+         {
+          "x": 0.59444445,
+          "y": 0.8015625
+         },
+         {
+          "x": 0.36666667,
+          "y": 0.8046875
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dc4ZYh_ISjr/22_33.67.222501e54bfadd4bbd24282bcb3c042f.604766_622143.webp"
+     },
+     {
+      "id": "med_c292f4b612f04dfd55779d3bc892",
+      "position": 23,
+      "timestampSeconds": 33.97,
+      "onScreenTextRegions": [
+       {
+        "text": "GO BACK TO YOUR",
+        "polygon": [
+         {
+          "x": 0.275,
+          "y": 0.759375
+         },
+         {
+          "x": 0.67638886,
+          "y": 0.759375
+         },
+         {
+          "x": 0.67638886,
+          "y": 0.7859375
+         },
+         {
+          "x": 0.275,
+          "y": 0.7859375
+         }
+        ]
+       },
+       {
+        "text": "COUNTRY!",
+        "polygon": [
+         {
+          "x": 0.3638889,
+          "y": 0.78125
+         },
+         {
+          "x": 0.5902778,
+          "y": 0.7796875
+         },
+         {
+          "x": 0.59166664,
+          "y": 0.803125
+         },
+         {
+          "x": 0.3638889,
+          "y": 0.8046875
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dc4ZYh_ISjr/23_33.97.222501e54bfadd4bbd24282bcb3c042f.622144_639195.webp"
+     },
+     {
+      "id": "med_b6f001c8003f439417452d7c6d77",
+      "position": 24,
+      "timestampSeconds": 34.17,
+      "onScreenTextRegions": [
+       {
+        "text": "12",
+        "polygon": [
+         {
+          "x": 0.275,
+          "y": 0.571875
+         },
+         {
+          "x": 0.41527778,
+          "y": 0.571875
+         },
+         {
+          "x": 0.41527778,
+          "y": 0.6390625
+         },
+         {
+          "x": 0.275,
+          "y": 0.6390625
+         }
+        ]
+       },
+       {
+        "text": "GO BACK TO YOUR",
+        "polygon": [
+         {
+          "x": 0.2777778,
+          "y": 0.7609375
+         },
+         {
+          "x": 0.6736111,
+          "y": 0.7609375
+         },
+         {
+          "x": 0.6736111,
+          "y": 0.7828125
+         },
+         {
+          "x": 0.2777778,
+          "y": 0.7828125
+         }
+        ]
+       },
+       {
+        "text": "COUNTRY!",
+        "polygon": [
+         {
+          "x": 0.36666667,
+          "y": 0.78125
+         },
+         {
+          "x": 0.5902778,
+          "y": 0.78125
+         },
+         {
+          "x": 0.5902778,
+          "y": 0.8046875
+         },
+         {
+          "x": 0.36666667,
+          "y": 0.8046875
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dc4ZYh_ISjr/24_34.17.222501e54bfadd4bbd24282bcb3c042f.639196_657025.webp"
+     },
+     {
+      "id": "med_1c06d9e770c095d1f8d64260c81b",
+      "position": 25,
+      "timestampSeconds": 34.3,
+      "onScreenTextRegions": [
+       {
+        "text": "GO BACK TO YOUR",
+        "polygon": [
+         {
+          "x": 0.275,
+          "y": 0.759375
+         },
+         {
+          "x": 0.67638886,
+          "y": 0.759375
+         },
+         {
+          "x": 0.67638886,
+          "y": 0.7859375
+         },
+         {
+          "x": 0.275,
+          "y": 0.7859375
+         }
+        ]
+       },
+       {
+        "text": "COUNTRY!",
+        "polygon": [
+         {
+          "x": 0.36666667,
+          "y": 0.78125
+         },
+         {
+          "x": 0.59305555,
+          "y": 0.7796875
+         },
+         {
+          "x": 0.59444445,
+          "y": 0.803125
+         },
+         {
+          "x": 0.36666667,
+          "y": 0.8046875
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dc4ZYh_ISjr/25_34.30.222501e54bfadd4bbd24282bcb3c042f.657026_676501.webp"
+     },
+     {
+      "id": "med_3a0342957958d8968cbb87cfaf28",
+      "position": 26,
+      "timestampSeconds": 34.5,
+      "onScreenTextRegions": [
+       {
+        "text": "GO BACK TO YOUR",
+        "polygon": [
+         {
+          "x": 0.27222222,
+          "y": 0.759375
+         },
+         {
+          "x": 0.6791667,
+          "y": 0.759375
+         },
+         {
+          "x": 0.6791667,
+          "y": 0.7859375
+         },
+         {
+          "x": 0.27222222,
+          "y": 0.7859375
+         }
+        ]
+       },
+       {
+        "text": "COUNTRY!",
+        "polygon": [
+         {
+          "x": 0.36666667,
+          "y": 0.78125
+         },
+         {
+          "x": 0.5902778,
+          "y": 0.7796875
+         },
+         {
+          "x": 0.59166664,
+          "y": 0.803125
+         },
+         {
+          "x": 0.36666667,
+          "y": 0.8046875
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dc4ZYh_ISjr/26_34.50.222501e54bfadd4bbd24282bcb3c042f.676502_695127.webp"
+     },
+     {
+      "id": "med_e13e3d45e80dec3e06785a24fa48",
+      "position": 27,
+      "timestampSeconds": 34.8,
+      "onScreenTextRegions": [
+       {
+        "text": "GO BACK TO YOUR",
+        "polygon": [
+         {
+          "x": 0.27222222,
+          "y": 0.759375
+         },
+         {
+          "x": 0.67638886,
+          "y": 0.759375
+         },
+         {
+          "x": 0.67638886,
+          "y": 0.7859375
+         },
+         {
+          "x": 0.27222222,
+          "y": 0.7859375
+         }
+        ]
+       },
+       {
+        "text": "COUNTRY!",
+        "polygon": [
+         {
+          "x": 0.3638889,
+          "y": 0.78125
+         },
+         {
+          "x": 0.5902778,
+          "y": 0.7796875
+         },
+         {
+          "x": 0.59166664,
+          "y": 0.803125
+         },
+         {
+          "x": 0.3638889,
+          "y": 0.8046875
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dc4ZYh_ISjr/27_34.80.222501e54bfadd4bbd24282bcb3c042f.695128_714221.webp"
+     },
+     {
+      "id": "med_a0d412c7914de6dacd00534b04aa",
+      "position": 28,
+      "timestampSeconds": 51.63,
+      "onScreenTextRegions": [
+       {
+        "text": "anyway that's what",
+        "polygon": [
+         {
+          "x": 0.2847222,
+          "y": 0.75
+         },
+         {
+          "x": 0.66805553,
+          "y": 0.75
+         },
+         {
+          "x": 0.66805553,
+          "y": 0.7765625
+         },
+         {
+          "x": 0.2847222,
+          "y": 0.7765625
+         }
+        ]
+       },
+       {
+        "text": "happened",
+        "polygon": [
+         {
+          "x": 0.375,
+          "y": 0.7703125
+         },
+         {
+          "x": 0.5875,
+          "y": 0.7703125
+         },
+         {
+          "x": 0.5875,
+          "y": 0.7984375
+         },
+         {
+          "x": 0.375,
+          "y": 0.7984375
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dc4ZYh_ISjr/28_51.63.222501e54bfadd4bbd24282bcb3c042f.714222_734537.webp"
+     },
+     {
+      "id": "med_a4eac8fc115475dac03f2b2749d2",
+      "position": 29,
+      "timestampSeconds": 110.13,
+      "onScreenTextRegions": [
+       {
+        "text": "anyway that's what",
+        "polygon": [
+         {
+          "x": 0.2847222,
+          "y": 0.75
+         },
+         {
+          "x": 0.67083335,
+          "y": 0.75
+         },
+         {
+          "x": 0.67083335,
+          "y": 0.7765625
+         },
+         {
+          "x": 0.2847222,
+          "y": 0.7765625
+         }
+        ]
+       },
+       {
+        "text": "happened",
+        "polygon": [
+         {
+          "x": 0.37222221,
+          "y": 0.7703125
+         },
+         {
+          "x": 0.5847222,
+          "y": 0.7703125
+         },
+         {
+          "x": 0.5847222,
+          "y": 0.7984375
+         },
+         {
+          "x": 0.37222221,
+          "y": 0.7984375
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dc4ZYh_ISjr/29_110.13.222501e54bfadd4bbd24282bcb3c042f.734538_756701.webp"
+     },
+     {
+      "id": "med_8b0f0684c5ad7acd01ba388e0b61",
+      "position": 30,
+      "timestampSeconds": 129.3,
+      "onScreenTextRegions": [
+       {
+        "text": "because it's just like hihi-",
+        "polygon": [
+         {
+          "x": 0.22083333,
+          "y": 0.7484375
+         },
+         {
+          "x": 0.73333335,
+          "y": 0.746875
+         },
+         {
+          "x": 0.73333335,
+          "y": 0.7734375
+         },
+         {
+          "x": 0.22222222,
+          "y": 0.775
+         }
+        ]
+       },
+       {
+        "text": "haha",
+        "polygon": [
+         {
+          "x": 0.4236111,
+          "y": 0.771875
+         },
+         {
+          "x": 0.5347222,
+          "y": 0.771875
+         },
+         {
+          "x": 0.5347222,
+          "y": 0.7953125
+         },
+         {
+          "x": 0.4236111,
+          "y": 0.7953125
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dc4ZYh_ISjr/30_129.30.222501e54bfadd4bbd24282bcb3c042f.756702_777381.webp"
+     },
+     {
+      "id": "med_cf89b7320f9305c25c4d90d762e8",
+      "position": 31,
+      "timestampSeconds": 131.63,
+      "onScreenTextRegions": [
+       {
+        "text": "it's just me I'm turning 32",
+        "polygon": [
+         {
+          "x": 0.22222222,
+          "y": 0.759375
+         },
+         {
+          "x": 0.7361111,
+          "y": 0.759375
+         },
+         {
+          "x": 0.7361111,
+          "y": 0.7859375
+         },
+         {
+          "x": 0.22222222,
+          "y": 0.7859375
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dc4ZYh_ISjr/31_131.63.222501e54bfadd4bbd24282bcb3c042f.777382_795161.webp"
+     }
+    ]
+   }
+  ],
+  "profileEmails": [
+   "contact@jacklynne.me"
+  ],
+  "engagementRatePerViews": 3.6555142503097895,
+  "engagementRatePerFollowers": 3.2334672999634635,
+  "viewsRatePerFollowers": 88.45451223967848,
+  "profileFollowingCount": 594,
+  "profilePostsCount": 609,
+  "coAuthors": [],
+  "profileBio": "˖᯽ ݁ 𝙖𝙘𝙦𝙪𝙞𝙧𝙚𝙙 𝙩𝙖𝙨𝙩𝙚 ♡ 𝙣𝙤𝙩𝙝𝙞𝙣𝙜 𝙨𝙚𝙧𝙞𝙤𝙪𝙨\n💌 collab: contact@jacklynne.me\n🇦🇪 Dubai | ad permit: 6260492\nViews do not reflect my employer’s",
+  "profileVerified": true,
+  "locationPlatformId": "111070818917271",
+  "locationName": "Dubai, United Arab Emirates",
+  "locationAddress": null,
+  "locationCity": "Dubai",
+  "locationCitySource": "inferred",
+  "locationCityConfidence": 0.99,
+  "locationProvince": "Dubai",
+  "locationProvinceSource": "inferred",
+  "locationProvinceConfidence": 0.99,
+  "locationCountry": "United Arab Emirates",
+  "locationCountryCode": "AE",
+  "locationCountrySource": "inferred",
+  "locationCountryConfidence": 0.99,
+  "locationCompleteAddress": "Dubai, United Arab Emirates",
+  "locationCoordinates": {
+   "latitude": 25.12899032873837,
+   "longitude": 55.31816661125282
+  },
+  "locationCoordinatesSource": "inferred",
+  "locationCoordinatesConfidence": 0.99,
+  "profileLocationPlatformId": null,
+  "profileLocationCompleteAddress": null,
+  "profileLocationLatitude": null,
+  "profileLocationLongitude": null,
+  "audioPlatformId": "18621486268063553",
+  "audioTitle": "Original audio",
+  "audioAuthor": "jacklynne",
+  "audioType": "original",
+  "audioCopyrighted": false,
+  "commentsGlobalSentimentPolarity": 0,
+  "commentsGlobalSentimentPolarityConfidence": 0,
+  "captionLanguage": null,
+  "popularComments": [
+   {
+    "platformId": "18104254453973325",
+    "profilePlatformId": "602805360",
+    "profileHandle": "__paolo.jamin",
+    "content": "Life changing talaga ang car pero be wise pa din sa paggamit ng car dahil hindi biro ang traffic fines guys. Just saying",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": -0.40630221366882324,
+    "sentimentPolarityConfidence": 0.47060033679008484,
+    "publishedAt": "2026-09-04T21:54:40.000Z",
+    "createdAt": "2026-09-21T14:32:00.017Z",
+    "updatedAt": "2026-11-21T02:41:00.139Z"
+   },
+   {
+    "platformId": "18047885381815035",
+    "profilePlatformId": "345263685",
+    "profileHandle": "beatricecandaza",
+    "content": "It took me a year! Finally got it on my 2nd try! ☺️",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": 0.9517813324928284,
+    "sentimentPolarityConfidence": 0.9594433307647705,
+    "publishedAt": "2026-09-04T21:54:40.000Z",
+    "createdAt": "2026-09-21T14:32:00.017Z",
+    "updatedAt": "2026-11-21T02:41:00.139Z"
+   }
+  ],
+  "createdAt": "2026-09-20T21:20:10.465Z",
+  "updatedAt": "2026-11-24T00:54:28.317Z"
+ }
+}

@@ -1,0 +1,962 @@
+{
+ "source": "search",
+ "projection": "full",
+ "post": {
+  "id": "cnt_09772f26bdbba96bf448a98973f3",
+  "matchedQueries": [],
+  "platform": "instagram",
+  "profileId": "prf_6d51004fd5557037b68d41b91b85",
+  "profileHandle": "marymayumicruz",
+  "profileDisplayName": "Mayumi Mary Cruz",
+  "format": "video",
+  "platformType": "reel",
+  "title": null,
+  "caption": "Mga ka OFW, sino dito ang matagal nang gustong matutong mag-drive? 👀🚗\n\nI used to think okay lang kahit hindi ako marunong… until I realized how much freedom it gives you. 🤍\n\nWhat’s stopping you from getting your license?\n\n#OFWLife #UAEFilipino #DrivingLicenseUAE #KabayanUAE",
+  "thumbnailMediaId": "med_a2b6d15f9ea88c44c75a6e4c8951",
+  "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DdA-OeLt0bb/thumbnail.webp",
+  "publishedAt": "2026-09-08T05:50:28.000Z",
+  "viewsCount": 7658,
+  "likesCount": 226,
+  "sharesCount": 16,
+  "commentsCount": 32,
+  "interactionsCount": 274,
+  "profileFollowersCount": 15267,
+  "mediaCount": 1,
+  "hashtags": [
+   "#ofwlife",
+   "#uaefilipino",
+   "#drivinglicenseuae",
+   "#kabayanuae"
+  ],
+  "mentions": [],
+  "platformId": "DdA-OeLt0bb",
+  "profilePlatformId": "3193445386",
+  "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/marymayumicruz/pfp.webp",
+  "media": [
+   {
+    "type": "video",
+    "duration": 20.6,
+    "caption": null,
+    "onScreenText": [
+     "Kamusta na yung",
+     "driving license plan mo?",
+     "Akala ko dati okay lang kahit hindi ako",
+     "marunong mag-drive... until I realized how",
+     "much freedom comes with being able to go",
+     "anywhere on your own.",
+     "Akala ko dati okay lang kahit hindi ako marunong mag-drive... until I realized how much freedom comes with being able to go",
+     "45"
+    ],
+    "transcript": "sa dinamirami ng manataho sa hinabahaba ng panahon sa dilawak-alawak ng mundo na hanap kita",
+    "transcriptSentimentPolarity": 0.06420513987541199,
+    "transcriptSentimentPolarityConfidence": 0.5241053104400635,
+    "tags": [],
+    "transcriptLanguage": "tl",
+    "transcriptChunks": [
+     {
+      "startSeconds": 0.007,
+      "endSeconds": 13.007,
+      "text": "sa dinamirami ng manataho sa hinabahaba ng panahon"
+     },
+     {
+      "startSeconds": 13.007,
+      "endSeconds": 21.007,
+      "text": "sa dilawak-alawak ng mundo na hanap kita"
+     }
+    ],
+    "frames": [
+     {
+      "id": "med_f91f6fad0eec59ebb89c8b4482ce",
+      "position": 1,
+      "timestampSeconds": 0.1,
+      "onScreenTextRegions": [
+       {
+        "text": "Kamusta na yung",
+        "polygon": [
+         {
+          "x": 0.225,
+          "y": 0.2046875
+         },
+         {
+          "x": 0.74722224,
+          "y": 0.2109375
+         },
+         {
+          "x": 0.74583334,
+          "y": 0.25
+         },
+         {
+          "x": 0.22361112,
+          "y": 0.24375
+         }
+        ]
+       },
+       {
+        "text": "driving license plan mo?",
+        "polygon": [
+         {
+          "x": 0.13055556,
+          "y": 0.246875
+         },
+         {
+          "x": 0.85,
+          "y": 0.246875
+         },
+         {
+          "x": 0.85,
+          "y": 0.2859375
+         },
+         {
+          "x": 0.13055556,
+          "y": 0.2859375
+         }
+        ]
+       },
+       {
+        "text": "Akala ko dati okay lang kahit hindi ako",
+        "polygon": [
+         {
+          "x": 0.17916666,
+          "y": 0.55625
+         },
+         {
+          "x": 0.81527776,
+          "y": 0.55625
+         },
+         {
+          "x": 0.81527776,
+          "y": 0.578125
+         },
+         {
+          "x": 0.17916666,
+          "y": 0.578125
+         }
+        ]
+       },
+       {
+        "text": "marunong mag-drive... until I realized how",
+        "polygon": [
+         {
+          "x": 0.1388889,
+          "y": 0.5796875
+         },
+         {
+          "x": 0.85,
+          "y": 0.578125
+         },
+         {
+          "x": 0.85,
+          "y": 0.6015625
+         },
+         {
+          "x": 0.1388889,
+          "y": 0.603125
+         }
+        ]
+       },
+       {
+        "text": "much freedom comes with being able to go",
+        "polygon": [
+         {
+          "x": 0.13055556,
+          "y": 0.6046875
+         },
+         {
+          "x": 0.86388886,
+          "y": 0.6046875
+         },
+         {
+          "x": 0.86388886,
+          "y": 0.6265625
+         },
+         {
+          "x": 0.13055556,
+          "y": 0.6265625
+         }
+        ]
+       },
+       {
+        "text": "anywhere on your own.",
+        "polygon": [
+         {
+          "x": 0.26666668,
+          "y": 0.628125
+         },
+         {
+          "x": 0.68472224,
+          "y": 0.628125
+         },
+         {
+          "x": 0.68472224,
+          "y": 0.65
+         },
+         {
+          "x": 0.26666668,
+          "y": 0.65
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdA-OeLt0bb/1_0.10.e6596af335bc44d8a9b9caa4d7ca0563.2743980_2802717.webp"
+     },
+     {
+      "id": "med_462d641279894b93c33eb93cf1a9",
+      "position": 2,
+      "timestampSeconds": 3.63,
+      "onScreenTextRegions": [
+       {
+        "text": "Kamusta na yung",
+        "polygon": [
+         {
+          "x": 0.23055555,
+          "y": 0.2078125
+         },
+         {
+          "x": 0.74722224,
+          "y": 0.2125
+         },
+         {
+          "x": 0.74583334,
+          "y": 0.246875
+         },
+         {
+          "x": 0.22916667,
+          "y": 0.2421875
+         }
+        ]
+       },
+       {
+        "text": "driving license plan mo?",
+        "polygon": [
+         {
+          "x": 0.12777779,
+          "y": 0.2453125
+         },
+         {
+          "x": 0.8472222,
+          "y": 0.2484375
+         },
+         {
+          "x": 0.84583336,
+          "y": 0.2875
+         },
+         {
+          "x": 0.12777779,
+          "y": 0.284375
+         }
+        ]
+       },
+       {
+        "text": "Akala ko dati okay lang kahit hindi ako",
+        "polygon": [
+         {
+          "x": 0.18194444,
+          "y": 0.55625
+         },
+         {
+          "x": 0.81527776,
+          "y": 0.55625
+         },
+         {
+          "x": 0.81527776,
+          "y": 0.578125
+         },
+         {
+          "x": 0.18194444,
+          "y": 0.578125
+         }
+        ]
+       },
+       {
+        "text": "marunong mag-drive... until I realized how",
+        "polygon": [
+         {
+          "x": 0.14444445,
+          "y": 0.5796875
+         },
+         {
+          "x": 0.85,
+          "y": 0.5796875
+         },
+         {
+          "x": 0.85,
+          "y": 0.6015625
+         },
+         {
+          "x": 0.14444445,
+          "y": 0.6015625
+         }
+        ]
+       },
+       {
+        "text": "much freedom comes with being able to go",
+        "polygon": [
+         {
+          "x": 0.13333334,
+          "y": 0.6046875
+         },
+         {
+          "x": 0.86388886,
+          "y": 0.6046875
+         },
+         {
+          "x": 0.86388886,
+          "y": 0.6265625
+         },
+         {
+          "x": 0.13333334,
+          "y": 0.6265625
+         }
+        ]
+       },
+       {
+        "text": "anywhere on your own.",
+        "polygon": [
+         {
+          "x": 0.26944444,
+          "y": 0.628125
+         },
+         {
+          "x": 0.7125,
+          "y": 0.628125
+         },
+         {
+          "x": 0.7125,
+          "y": 0.65
+         },
+         {
+          "x": 0.26944444,
+          "y": 0.65
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdA-OeLt0bb/2_3.63.e6596af335bc44d8a9b9caa4d7ca0563.2802718_2844189.webp"
+     },
+     {
+      "id": "med_e906ee8c25a6270b7bd8b12d177b",
+      "position": 3,
+      "timestampSeconds": 4.87,
+      "onScreenTextRegions": [
+       {
+        "text": "Kamusta na yung",
+        "polygon": [
+         {
+          "x": 0.23055555,
+          "y": 0.2078125
+         },
+         {
+          "x": 0.74444443,
+          "y": 0.2125
+         },
+         {
+          "x": 0.7430556,
+          "y": 0.246875
+         },
+         {
+          "x": 0.22916667,
+          "y": 0.2421875
+         }
+        ]
+       },
+       {
+        "text": "driving license plan mo?",
+        "polygon": [
+         {
+          "x": 0.13333334,
+          "y": 0.246875
+         },
+         {
+          "x": 0.85,
+          "y": 0.246875
+         },
+         {
+          "x": 0.85,
+          "y": 0.2859375
+         },
+         {
+          "x": 0.13333334,
+          "y": 0.2859375
+         }
+        ]
+       },
+       {
+        "text": "Akala ko dati okay lang kahit hindi ako marunong mag-drive... until I realized how much freedom comes with being able to go",
+        "polygon": [
+         {
+          "x": 0.13055556,
+          "y": 0.55625
+         },
+         {
+          "x": 0.86388886,
+          "y": 0.55625
+         },
+         {
+          "x": 0.86388886,
+          "y": 0.6265625
+         },
+         {
+          "x": 0.13055556,
+          "y": 0.6265625
+         }
+        ]
+       },
+       {
+        "text": "anywhere on your own.",
+        "polygon": [
+         {
+          "x": 0.26944444,
+          "y": 0.628125
+         },
+         {
+          "x": 0.7152778,
+          "y": 0.628125
+         },
+         {
+          "x": 0.7152778,
+          "y": 0.65
+         },
+         {
+          "x": 0.26944444,
+          "y": 0.65
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdA-OeLt0bb/3_4.87.e6596af335bc44d8a9b9caa4d7ca0563.2844190_2892893.webp"
+     },
+     {
+      "id": "med_01d7efe6b5d8b3483707d79a6cb3",
+      "position": 4,
+      "timestampSeconds": 6.93,
+      "onScreenTextRegions": [
+       {
+        "text": "Kamusta na yung",
+        "polygon": [
+         {
+          "x": 0.23055555,
+          "y": 0.2078125
+         },
+         {
+          "x": 0.74444443,
+          "y": 0.2125
+         },
+         {
+          "x": 0.7430556,
+          "y": 0.246875
+         },
+         {
+          "x": 0.22916667,
+          "y": 0.2421875
+         }
+        ]
+       },
+       {
+        "text": "driving license plan mo?",
+        "polygon": [
+         {
+          "x": 0.13333334,
+          "y": 0.2453125
+         },
+         {
+          "x": 0.8472222,
+          "y": 0.2453125
+         },
+         {
+          "x": 0.8472222,
+          "y": 0.284375
+         },
+         {
+          "x": 0.13333334,
+          "y": 0.284375
+         }
+        ]
+       },
+       {
+        "text": "45",
+        "polygon": [
+         {
+          "x": 0,
+          "y": 0.3609375
+         },
+         {
+          "x": 0.056944445,
+          "y": 0.3609375
+         },
+         {
+          "x": 0.056944445,
+          "y": 0.390625
+         },
+         {
+          "x": 0,
+          "y": 0.390625
+         }
+        ]
+       },
+       {
+        "text": "Akala ko dati okay lang kahit hindi ako",
+        "polygon": [
+         {
+          "x": 0.17916666,
+          "y": 0.55625
+         },
+         {
+          "x": 0.81527776,
+          "y": 0.55625
+         },
+         {
+          "x": 0.81527776,
+          "y": 0.578125
+         },
+         {
+          "x": 0.17916666,
+          "y": 0.578125
+         }
+        ]
+       },
+       {
+        "text": "marunong mag-drive... until I realized how",
+        "polygon": [
+         {
+          "x": 0.14166667,
+          "y": 0.58125
+         },
+         {
+          "x": 0.8486111,
+          "y": 0.578125
+         },
+         {
+          "x": 0.85,
+          "y": 0.6
+         },
+         {
+          "x": 0.14166667,
+          "y": 0.603125
+         }
+        ]
+       },
+       {
+        "text": "much freedom comes with being able to go",
+        "polygon": [
+         {
+          "x": 0.13055556,
+          "y": 0.6046875
+         },
+         {
+          "x": 0.86388886,
+          "y": 0.6046875
+         },
+         {
+          "x": 0.86388886,
+          "y": 0.6265625
+         },
+         {
+          "x": 0.13055556,
+          "y": 0.6265625
+         }
+        ]
+       },
+       {
+        "text": "anywhere on your own.",
+        "polygon": [
+         {
+          "x": 0.26944444,
+          "y": 0.628125
+         },
+         {
+          "x": 0.7152778,
+          "y": 0.628125
+         },
+         {
+          "x": 0.7152778,
+          "y": 0.65
+         },
+         {
+          "x": 0.26944444,
+          "y": 0.65
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdA-OeLt0bb/4_6.93.e6596af335bc44d8a9b9caa4d7ca0563.2892894_2940021.webp"
+     },
+     {
+      "id": "med_1ff8a97eae43e9a056a5ce3d9798",
+      "position": 5,
+      "timestampSeconds": 10.53,
+      "onScreenTextRegions": [
+       {
+        "text": "Kamusta na yung",
+        "polygon": [
+         {
+          "x": 0.23055555,
+          "y": 0.2078125
+         },
+         {
+          "x": 0.74444443,
+          "y": 0.2125
+         },
+         {
+          "x": 0.7430556,
+          "y": 0.246875
+         },
+         {
+          "x": 0.22916667,
+          "y": 0.2421875
+         }
+        ]
+       },
+       {
+        "text": "driving license plan mo?",
+        "polygon": [
+         {
+          "x": 0.13333334,
+          "y": 0.246875
+         },
+         {
+          "x": 0.85,
+          "y": 0.246875
+         },
+         {
+          "x": 0.85,
+          "y": 0.2859375
+         },
+         {
+          "x": 0.13333334,
+          "y": 0.2859375
+         }
+        ]
+       },
+       {
+        "text": "Akala ko dati okay lang kahit hindi ako",
+        "polygon": [
+         {
+          "x": 0.18194444,
+          "y": 0.55625
+         },
+         {
+          "x": 0.81805557,
+          "y": 0.55625
+         },
+         {
+          "x": 0.81805557,
+          "y": 0.578125
+         },
+         {
+          "x": 0.18194444,
+          "y": 0.578125
+         }
+        ]
+       },
+       {
+        "text": "marunong mag-drive... until I realized how",
+        "polygon": [
+         {
+          "x": 0.14444445,
+          "y": 0.5796875
+         },
+         {
+          "x": 0.85,
+          "y": 0.5796875
+         },
+         {
+          "x": 0.85,
+          "y": 0.6015625
+         },
+         {
+          "x": 0.14444445,
+          "y": 0.6015625
+         }
+        ]
+       },
+       {
+        "text": "much freedom comes with being able to go",
+        "polygon": [
+         {
+          "x": 0.13055556,
+          "y": 0.6046875
+         },
+         {
+          "x": 0.86388886,
+          "y": 0.6046875
+         },
+         {
+          "x": 0.86388886,
+          "y": 0.6265625
+         },
+         {
+          "x": 0.13055556,
+          "y": 0.6265625
+         }
+        ]
+       },
+       {
+        "text": "anywhere on your own.",
+        "polygon": [
+         {
+          "x": 0.26944444,
+          "y": 0.628125
+         },
+         {
+          "x": 0.7152778,
+          "y": 0.628125
+         },
+         {
+          "x": 0.7152778,
+          "y": 0.65
+         },
+         {
+          "x": 0.26944444,
+          "y": 0.65
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdA-OeLt0bb/5_10.53.e6596af335bc44d8a9b9caa4d7ca0563.2940022_2986007.webp"
+     },
+     {
+      "id": "med_4df62f049db43575ede062780b74",
+      "position": 6,
+      "timestampSeconds": 14.1,
+      "onScreenTextRegions": [
+       {
+        "text": "Kamusta na yung",
+        "polygon": [
+         {
+          "x": 0.23055555,
+          "y": 0.2078125
+         },
+         {
+          "x": 0.74444443,
+          "y": 0.2125
+         },
+         {
+          "x": 0.7430556,
+          "y": 0.246875
+         },
+         {
+          "x": 0.22916667,
+          "y": 0.2421875
+         }
+        ]
+       },
+       {
+        "text": "driving license plan mo?",
+        "polygon": [
+         {
+          "x": 0.13333334,
+          "y": 0.246875
+         },
+         {
+          "x": 0.85,
+          "y": 0.246875
+         },
+         {
+          "x": 0.85,
+          "y": 0.2859375
+         },
+         {
+          "x": 0.13333334,
+          "y": 0.2859375
+         }
+        ]
+       },
+       {
+        "text": "Akala ko dati okay lang kahit hindi ako",
+        "polygon": [
+         {
+          "x": 0.18194444,
+          "y": 0.55625
+         },
+         {
+          "x": 0.81805557,
+          "y": 0.55625
+         },
+         {
+          "x": 0.81805557,
+          "y": 0.578125
+         },
+         {
+          "x": 0.18194444,
+          "y": 0.578125
+         }
+        ]
+       },
+       {
+        "text": "marunong mag-drive... until I realized how",
+        "polygon": [
+         {
+          "x": 0.14166667,
+          "y": 0.5796875
+         },
+         {
+          "x": 0.85,
+          "y": 0.578125
+         },
+         {
+          "x": 0.85,
+          "y": 0.6015625
+         },
+         {
+          "x": 0.14166667,
+          "y": 0.603125
+         }
+        ]
+       },
+       {
+        "text": "much freedom comes with being able to go",
+        "polygon": [
+         {
+          "x": 0.13333334,
+          "y": 0.6046875
+         },
+         {
+          "x": 0.86388886,
+          "y": 0.6046875
+         },
+         {
+          "x": 0.86388886,
+          "y": 0.6265625
+         },
+         {
+          "x": 0.13333334,
+          "y": 0.6265625
+         }
+        ]
+       },
+       {
+        "text": "anywhere on your own.",
+        "polygon": [
+         {
+          "x": 0.26944444,
+          "y": 0.628125
+         },
+         {
+          "x": 0.7125,
+          "y": 0.628125
+         },
+         {
+          "x": 0.7125,
+          "y": 0.65
+         },
+         {
+          "x": 0.26944444,
+          "y": 0.65
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdA-OeLt0bb/6_14.10.e6596af335bc44d8a9b9caa4d7ca0563.2986008_3036733.webp"
+     }
+    ]
+   }
+  ],
+  "profileEmails": [],
+  "engagementRatePerViews": 3.577957691303212,
+  "engagementRatePerFollowers": 1.5626782251625413,
+  "viewsRatePerFollowers": 43.67514543173263,
+  "profileFollowingCount": 4836,
+  "profilePostsCount": 1554,
+  "coAuthors": [],
+  "profileBio": "🎥 UGC Creator | Storytelling with Purpose\n🎤 Event Host | MC\n🇦🇪 Licensed UAE Creator\n✨ Lifestyle • Beauty • Experiences\n📄 Lic. 1417114 | 4404081",
+  "profileVerified": false,
+  "locationPlatformId": null,
+  "locationName": null,
+  "locationAddress": null,
+  "locationCity": null,
+  "locationCitySource": null,
+  "locationCityConfidence": null,
+  "locationProvince": null,
+  "locationProvinceSource": null,
+  "locationProvinceConfidence": null,
+  "locationCountry": null,
+  "locationCountryCode": null,
+  "locationCountrySource": null,
+  "locationCountryConfidence": null,
+  "locationCompleteAddress": null,
+  "locationCoordinates": null,
+  "locationCoordinatesSource": null,
+  "locationCoordinatesConfidence": null,
+  "profileLocationPlatformId": null,
+  "profileLocationCompleteAddress": null,
+  "profileLocationLatitude": null,
+  "profileLocationLongitude": null,
+  "audioPlatformId": "18340192534084726",
+  "audioTitle": "Nahanap Kita",
+  "audioAuthor": "amielsol2",
+  "audioType": "licensed",
+  "audioCopyrighted": true,
+  "commentsGlobalSentimentPolarity": 0,
+  "commentsGlobalSentimentPolarityConfidence": 0,
+  "captionLanguage": "fil",
+  "popularComments": [
+   {
+    "platformId": "18016129541734440",
+    "profilePlatformId": "51785244558",
+    "profileHandle": "sugaroowardrobe23",
+    "content": "Eto naba ang sugn ko to push, 🤭",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": 0.2327011674642563,
+    "sentimentPolarityConfidence": 0.4395895302295685,
+    "publishedAt": "2026-09-10T23:01:53.000Z",
+    "createdAt": "2026-09-21T05:53:24.774Z",
+    "updatedAt": "2026-11-21T08:43:48.637Z"
+   },
+   {
+    "platformId": "18210083986366755",
+    "profilePlatformId": "25289174884",
+    "profileHandle": "titomax_27",
+    "content": "❤️❤️❤️",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": 0.9481908082962036,
+    "sentimentPolarityConfidence": 0.9618304371833801,
+    "publishedAt": "2026-09-10T14:28:45.000Z",
+    "createdAt": "2026-09-21T05:53:24.774Z",
+    "updatedAt": "2026-11-21T08:43:48.637Z"
+   },
+   {
+    "platformId": "18101298854006273",
+    "profilePlatformId": "1903917675",
+    "profileHandle": "thatmarquii7",
+    "content": "Wishing praying pushing 🙏🏼🤞🏻👊🏻",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": 0.8912532329559326,
+    "sentimentPolarityConfidence": 0.9237380027770996,
+    "publishedAt": "2026-09-08T11:46:34.000Z",
+    "createdAt": "2026-09-21T05:53:24.774Z",
+    "updatedAt": "2026-11-21T08:43:48.637Z"
+   },
+   {
+    "platformId": "17912329941462037",
+    "profilePlatformId": "68343341683",
+    "profileHandle": "lorrainelovemiranda",
+    "content": "Parang gusto na🥹😃🙏 😍",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": 0.9332268238067627,
+    "sentimentPolarityConfidence": 0.9553792476654053,
+    "publishedAt": "2026-09-08T09:05:50.000Z",
+    "createdAt": "2026-09-21T05:53:24.774Z",
+    "updatedAt": "2026-11-21T08:43:48.637Z"
+   },
+   {
+    "platformId": "18133134652654001",
+    "profilePlatformId": "23761731",
+    "profileHandle": "ablanche",
+    "content": "This is for me! Wahahhaha",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": 0.9796342849731445,
+    "sentimentPolarityConfidence": 0.9864184260368347,
+    "publishedAt": "2026-09-08T05:51:17.000Z",
+    "createdAt": "2026-09-21T05:53:24.774Z",
+    "updatedAt": "2026-11-21T08:43:48.637Z"
+   }
+  ],
+  "createdAt": "2026-09-20T16:22:34.725Z",
+  "updatedAt": "2026-11-24T06:34:17.183Z"
+ }
+}

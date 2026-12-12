@@ -1,0 +1,478 @@
+{
+ "source": "search",
+ "projection": "full",
+ "post": {
+  "id": "cnt_ce0927868d03ec099cf648c9438b",
+  "matchedQueries": [],
+  "platform": "instagram",
+  "profileId": "prf_42e550fd3051ace824ad7692fd16",
+  "profileHandle": "timeoutdubai",
+  "profileDisplayName": "Time Out Dubai",
+  "format": "carousel",
+  "platformType": "carousel_album",
+  "title": null,
+  "caption": "Getting your driving licence in the UAE? There’s a new rule you need to know about.\n\nStarting January 1, 2027, learner drivers will automatically fail their practical driving test if they make even one serious mistake, regardless of their overall score.\n\nSwipe to find out more.",
+  "thumbnailMediaId": "med_fa3af6f28604fde0f65b305d3d67",
+  "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DfCC7-TDdfr/thumbnail.webp",
+  "publishedAt": "2026-10-28T08:52:03.000Z",
+  "viewsCount": null,
+  "likesCount": 3878,
+  "sharesCount": 0,
+  "commentsCount": 96,
+  "interactionsCount": 3974,
+  "profileFollowersCount": 1361435,
+  "mediaCount": 3,
+  "hashtags": [],
+  "mentions": [],
+  "platformId": "DfCC7-TDdfr",
+  "profilePlatformId": "1602788213",
+  "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/timeoutdubai/pfp.webp",
+  "media": [
+   {
+    "type": "image",
+    "duration": null,
+    "caption": null,
+    "onScreenText": [
+     "Dubai introduces automatic fail rule for driving tests"
+    ],
+    "transcript": null,
+    "transcriptSentimentPolarity": null,
+    "transcriptSentimentPolarityConfidence": null,
+    "tags": [],
+    "transcriptLanguage": null,
+    "transcriptChunks": null,
+    "frames": [
+     {
+      "id": "med_66110c48ef6e52e9d744b7d4967b",
+      "position": 1,
+      "timestampSeconds": 0,
+      "onScreenTextRegions": [
+       {
+        "text": "Dubai introduces automatic fail rule for driving tests",
+        "polygon": [
+         {
+          "x": 0.17037037,
+          "y": 0.60625
+         },
+         {
+          "x": 0.825,
+          "y": 0.60625
+         },
+         {
+          "x": 0.825,
+          "y": 0.6861111
+         },
+         {
+          "x": 0.17037037,
+          "y": 0.6861111
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DfCC7-TDdfr/0/1_0.00.49ac740082335751660bd952afcc6096.38036_148211.webp"
+     }
+    ]
+   },
+   {
+    "type": "image",
+    "duration": null,
+    "caption": null,
+    "onScreenText": [
+     "Starting January 1,2027,learner drivers will automatically fail their driving test if",
+     "they make just one serious mistake, even if",
+     "they achieve the minimum passing score"
+    ],
+    "transcript": null,
+    "transcriptSentimentPolarity": null,
+    "transcriptSentimentPolarityConfidence": null,
+    "tags": [],
+    "transcriptLanguage": null,
+    "transcriptChunks": null,
+    "frames": [
+     {
+      "id": "med_e2ab01ffefcfa2209d3f0b4a5bce",
+      "position": 2,
+      "timestampSeconds": 0,
+      "onScreenTextRegions": [
+       {
+        "text": "Starting January 1,2027,learner drivers will automatically fail their driving test if",
+        "polygon": [
+         {
+          "x": 0.14351852,
+          "y": 0.5138889
+         },
+         {
+          "x": 0.85,
+          "y": 0.5138889
+         },
+         {
+          "x": 0.85,
+          "y": 0.575
+         },
+         {
+          "x": 0.14351852,
+          "y": 0.575
+         }
+        ]
+       },
+       {
+        "text": "they make just one serious mistake, even if",
+        "polygon": [
+         {
+          "x": 0.14814815,
+          "y": 0.5777778
+         },
+         {
+          "x": 0.8851852,
+          "y": 0.5777778
+         },
+         {
+          "x": 0.8851852,
+          "y": 0.60625
+         },
+         {
+          "x": 0.14814815,
+          "y": 0.60625
+         }
+        ]
+       },
+       {
+        "text": "they achieve the minimum passing score",
+        "polygon": [
+         {
+          "x": 0.14814815,
+          "y": 0.6097222
+         },
+         {
+          "x": 0.84814817,
+          "y": 0.6097222
+         },
+         {
+          "x": 0.84814817,
+          "y": 0.6375
+         },
+         {
+          "x": 0.14814815,
+          "y": 0.6375
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DfCC7-TDdfr/1/1_0.00.49ac740082335751660bd952afcc6096.148212_346199.webp"
+     }
+    ]
+   },
+   {
+    "type": "image",
+    "duration": null,
+    "caption": null,
+    "onScreenText": [
+     "What mistakes could lead to an",
+     "automatic fail?",
+     "- Losing control of the car\n- Hitting a kerb or barrier\n- Ignoring traffic signs or signals\n- Making dangerous errors when",
+     "changing gears Forcing the examiner to intervene to prevent danger"
+    ],
+    "transcript": null,
+    "transcriptSentimentPolarity": null,
+    "transcriptSentimentPolarityConfidence": null,
+    "tags": [],
+    "transcriptLanguage": null,
+    "transcriptChunks": null,
+    "frames": [
+     {
+      "id": "med_0c7b9940b5e80802dd6f1cc0b814",
+      "position": 3,
+      "timestampSeconds": 0,
+      "onScreenTextRegions": [
+       {
+        "text": "What mistakes could lead to an",
+        "polygon": [
+         {
+          "x": 0.18981482,
+          "y": 0.34861112
+         },
+         {
+          "x": 0.7814815,
+          "y": 0.34861112
+         },
+         {
+          "x": 0.7814815,
+          "y": 0.37638888
+         },
+         {
+          "x": 0.18981482,
+          "y": 0.37638888
+         }
+        ]
+       },
+       {
+        "text": "automatic fail?",
+        "polygon": [
+         {
+          "x": 0.18981482,
+          "y": 0.3826389
+         },
+         {
+          "x": 0.47685185,
+          "y": 0.3826389
+         },
+         {
+          "x": 0.47685185,
+          "y": 0.41111112
+         },
+         {
+          "x": 0.18981482,
+          "y": 0.41111112
+         }
+        ]
+       },
+       {
+        "text": "- Losing control of the car\n- Hitting a kerb or barrier\n- Ignoring traffic signs or signals\n- Making dangerous errors when",
+        "polygon": [
+         {
+          "x": 0.19166666,
+          "y": 0.48125
+         },
+         {
+          "x": 0.8101852,
+          "y": 0.48125
+         },
+         {
+          "x": 0.8101852,
+          "y": 0.61388886
+         },
+         {
+          "x": 0.19166666,
+          "y": 0.61388886
+         }
+        ]
+       },
+       {
+        "text": "changing gears Forcing the examiner to intervene to prevent danger",
+        "polygon": [
+         {
+          "x": 0.18703704,
+          "y": 0.6201389
+         },
+         {
+          "x": 0.8648148,
+          "y": 0.6201389
+         },
+         {
+          "x": 0.8648148,
+          "y": 0.71875
+         },
+         {
+          "x": 0.18703704,
+          "y": 0.71875
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DfCC7-TDdfr/2/1_0.00.49ac740082335751660bd952afcc6096.346200_481709.webp"
+     }
+    ]
+   }
+  ],
+  "profileEmails": [
+   "contact@timeoutdubai.com"
+  ],
+  "engagementRatePerViews": null,
+  "engagementRatePerFollowers": 0.29672261139791145,
+  "viewsRatePerFollowers": null,
+  "profileFollowingCount": 27,
+  "profilePostsCount": 5933,
+  "coAuthors": [],
+  "profileBio": "Dubai’s best things to do, restaurants and attractions, curated by local experts",
+  "profileVerified": true,
+  "locationPlatformId": null,
+  "locationName": null,
+  "locationAddress": null,
+  "locationCity": null,
+  "locationCitySource": null,
+  "locationCityConfidence": null,
+  "locationProvince": null,
+  "locationProvinceSource": null,
+  "locationProvinceConfidence": null,
+  "locationCountry": null,
+  "locationCountryCode": null,
+  "locationCountrySource": null,
+  "locationCountryConfidence": null,
+  "locationCompleteAddress": null,
+  "locationCoordinates": null,
+  "locationCoordinatesSource": null,
+  "locationCoordinatesConfidence": null,
+  "profileLocationPlatformId": null,
+  "profileLocationCompleteAddress": null,
+  "profileLocationLatitude": 0,
+  "profileLocationLongitude": 0,
+  "audioPlatformId": null,
+  "audioTitle": null,
+  "audioAuthor": null,
+  "audioType": null,
+  "audioCopyrighted": null,
+  "commentsGlobalSentimentPolarity": 0,
+  "commentsGlobalSentimentPolarityConfidence": 0,
+  "captionLanguage": "en",
+  "popularComments": [
+   {
+    "platformId": "18226609615341833",
+    "profilePlatformId": "73376621429",
+    "profileHandle": "david.vijay19",
+    "content": "Indians 😉 to fail max ( btw am Indian, i know how we drive in our country😂)",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": 0.7687752842903137,
+    "sentimentPolarityConfidence": 0.8211684226989746,
+    "publishedAt": "2026-11-02T08:23:23.000Z",
+    "createdAt": "2026-11-02T10:27:34.889Z",
+    "updatedAt": "2026-11-21T00:08:07.279Z"
+   },
+   {
+    "platformId": "17900414532396399",
+    "profilePlatformId": "240841668",
+    "profileHandle": "erienysourial",
+    "content": "I don't think the problem is the learners",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": -0.2946496605873108,
+    "sentimentPolarityConfidence": 0.5834386348724365,
+    "publishedAt": "2026-10-30T14:46:21.000Z",
+    "createdAt": "2026-11-02T10:27:34.889Z",
+    "updatedAt": "2026-11-21T00:08:07.279Z"
+   },
+   {
+    "platformId": "18156067111522485",
+    "profilePlatformId": "16014825710",
+    "profileHandle": "gee9.s",
+    "content": "how about the ones who driver very slow in first lines😩",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": -0.9148098826408386,
+    "sentimentPolarityConfidence": 0.9371753931045532,
+    "publishedAt": "2026-10-29T20:01:42.000Z",
+    "createdAt": "2026-11-02T10:27:34.889Z",
+    "updatedAt": "2026-11-21T00:08:07.279Z"
+   },
+   {
+    "platformId": "18136413166660078",
+    "profilePlatformId": "1267659708",
+    "profileHandle": "al_g1984",
+    "content": "Need better examiners guys…",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": -0.7791026830673218,
+    "sentimentPolarityConfidence": 0.8547435402870178,
+    "publishedAt": "2026-10-29T15:56:55.000Z",
+    "createdAt": "2026-11-02T10:27:34.889Z",
+    "updatedAt": "2026-11-21T00:08:07.279Z"
+   },
+   {
+    "platformId": "18095186369172185",
+    "profilePlatformId": "12294234594",
+    "profileHandle": "arshi.shaiikh",
+    "content": "This isn’t new… it has always existed… 1 major mistake and you’re failed right away.. minors up to 3/5 are allowed…",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": -0.4735330045223236,
+    "sentimentPolarityConfidence": 0.5065891742706299,
+    "publishedAt": "2026-10-29T15:31:51.000Z",
+    "createdAt": "2026-11-02T10:27:34.889Z",
+    "updatedAt": "2026-11-21T00:08:07.279Z"
+   },
+   {
+    "platformId": "17929933722182520",
+    "profilePlatformId": "47549090672",
+    "profileHandle": "mysticflow.x.mahfuz",
+    "content": "Which driving school is the best in all-rounder basis?",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": 0.001867444720119238,
+    "sentimentPolarityConfidence": 0.9908304214477539,
+    "publishedAt": "2026-10-29T13:11:50.000Z",
+    "createdAt": "2026-11-02T10:27:34.889Z",
+    "updatedAt": "2026-11-21T00:08:07.279Z"
+   },
+   {
+    "platformId": "18003963233797006",
+    "profilePlatformId": "70451874979",
+    "profileHandle": "g__kohli3",
+    "content": "AI correcting our driving skills. HABIBI in Dubai AI already fines your bank account before your indicator even click 😂",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": -0.5761014223098755,
+    "sentimentPolarityConfidence": 0.7358666658401489,
+    "publishedAt": "2026-10-29T11:55:43.000Z",
+    "createdAt": "2026-11-02T10:27:34.889Z",
+    "updatedAt": "2026-11-21T00:08:07.279Z"
+   },
+   {
+    "platformId": "17887336146689341",
+    "profilePlatformId": "259530378",
+    "profileHandle": "idogiveafork",
+    "content": "💰💰💰💰💸💸💸",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": 0.6635710597038269,
+    "sentimentPolarityConfidence": 0.7161085605621338,
+    "publishedAt": "2026-10-29T09:17:38.000Z",
+    "createdAt": "2026-11-02T10:27:34.889Z",
+    "updatedAt": "2026-11-21T00:08:07.279Z"
+   },
+   {
+    "platformId": "18376313662242795",
+    "profilePlatformId": "43187394",
+    "profileHandle": "cedricvanlabeke",
+    "content": "You’re saying this wasn’t the case yet?! People could still pass? That explains the driving I see on E11 and E44…",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": -0.09792053699493408,
+    "sentimentPolarityConfidence": 0.7088881731033325,
+    "publishedAt": "2026-10-29T07:21:57.000Z",
+    "createdAt": "2026-11-02T10:27:34.889Z",
+    "updatedAt": "2026-11-21T00:08:07.279Z"
+   },
+   {
+    "platformId": "18091438631302335",
+    "profilePlatformId": "26129922835",
+    "profileHandle": "laststopcargarage",
+    "content": "very nice initiative...",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": 0.9113620519638062,
+    "sentimentPolarityConfidence": 0.9453797340393066,
+    "publishedAt": "2026-10-29T07:05:02.000Z",
+    "createdAt": "2026-11-02T10:27:34.889Z",
+    "updatedAt": "2026-11-21T00:08:07.279Z"
+   },
+   {
+    "platformId": "18060569459798426",
+    "profilePlatformId": "235307917",
+    "profileHandle": "malekfayoumi",
+    "content": "Seems about fair to me",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": 0.5251712203025818,
+    "sentimentPolarityConfidence": 0.5608133673667908,
+    "publishedAt": "2026-10-29T05:58:57.000Z",
+    "createdAt": "2026-11-02T10:27:34.889Z",
+    "updatedAt": "2026-11-21T00:08:07.279Z"
+   },
+   {
+    "platformId": "17903996850607094",
+    "profilePlatformId": "1427277517",
+    "profileHandle": "afnan.mushtaq",
+    "content": "How come is this a new rule ?\nIts already fail if you commit one of these mistakes mentioned.",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": -0.30086660385131836,
+    "sentimentPolarityConfidence": 0.6711389422416687,
+    "publishedAt": "2026-10-29T05:52:22.000Z",
+    "createdAt": "2026-11-02T10:27:34.889Z",
+    "updatedAt": "2026-11-21T00:08:07.279Z"
+   }
+  ],
+  "createdAt": "2026-11-02T10:27:18.774Z",
+  "updatedAt": "2026-11-23T21:28:18.409Z"
+ }
+}

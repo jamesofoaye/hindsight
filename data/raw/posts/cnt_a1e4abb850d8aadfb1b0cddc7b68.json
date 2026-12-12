@@ -1,0 +1,589 @@
+{
+ "source": "search",
+ "projection": "full",
+ "post": {
+  "id": "cnt_a1e4abb850d8aadfb1b0cddc7b68",
+  "matchedQueries": [],
+  "platform": "instagram",
+  "profileId": "prf_972f4612b886555ead1adf98ab2f",
+  "profileHandle": "news18kerala",
+  "profileDisplayName": "News18 Kerala",
+  "format": "video",
+  "platformType": "reel",
+  "title": null,
+  "caption": "Dubai Driving License | ദുബായ് ഡ്രൈവിങ് ലൈസൻസ് ഇനി എളുപ്പത്തിൽ നേടാം |AI Smart Yard Test | RTA \n\n#dubaidrivinglicense #rta #ai #smartyardtest",
+  "thumbnailMediaId": "med_756940f4aefafebe8cb19ca5741d",
+  "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/Dd9QoJAFCGI/thumbnail.webp",
+  "publishedAt": "2026-10-01T15:44:42.000Z",
+  "viewsCount": 11432,
+  "likesCount": 101,
+  "sharesCount": 100,
+  "commentsCount": 1,
+  "interactionsCount": 202,
+  "profileFollowersCount": 580988,
+  "mediaCount": 1,
+  "hashtags": [
+   "#dubaidrivinglicense",
+   "#rta",
+   "#ai",
+   "#smartyardtest"
+  ],
+  "mentions": [],
+  "platformId": "Dd9QoJAFCGI",
+  "profilePlatformId": "8119209607",
+  "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/news18kerala/pfp.webp",
+  "media": [
+   {
+    "type": "video",
+    "duration": 52.616,
+    "caption": null,
+    "onScreenText": [
+     "NEWS 18\nಕೆಟ್ಟೋ",
+     "NEWS 18\nவெளியூ",
+     "NEWS18 KERALA",
+     "PASS",
+     "NEWS 18\n602280",
+     "98",
+     "SCORE: 98/100",
+     "NEWS 18\nಗೆಳಿಯೋ",
+     "NEWS 18\nಕೆಯಿತೊ",
+     "NEWS 18\nஇறையூ",
+     "NEWS18\nஇதிவை",
+     "NEWS 18\nഈറ്റൽ"
+    ],
+    "transcript": "துபையில் driving license yard परीट்சையில் பராஜை பிடுன்னவர்கு தங்கள் வெருத்திய பிடவகுள் கிருத்திமாய் கண்டு மனசிலாக்கான் சகாயிக்கின்னா அத்யாதுனிக AI smart testing system roads and transport authority அவுதிரிப்பிச்சு பரிஷார்த்திவுடே வாகனம் சஞ்சரிச்சா பாத உல்படே வெருத்திய வலிய தெட்டிகளும் பிடுன் செரிய தெட்டிகளும் interactive 3D mapலுடை டரைவரமார்க்கு நேரிட்டு காணான் இ சம்விதானத்திலுட சாதிக்கின்னும் Computer Vision, Facial Recognition, Real-Time Kinematic Positioning துடங்கியா சாங்கைதிக வித்தைகள் அடுச்தானமாக்கி பரவிர்த்திக்கின்னா ஒரு system 2 centimeter விரே கிருத்தையோடையான வாகனத்திந்தே சானவும் பார்க்கிங்கும் நிரிட்சிக்கின்து மனிஷ்சை எடபடல்களில்லாதே நிரம்மிதபுத்து தன்னையான பரிச்சுதனா வலம் நிஷ்பஷ்மாய் நிரமையிக்கின்து டெஸ்டின்னிடையிலே அபக்கட சாதிதாதையோடுவாக்கான் automatic emergency braking சம்விதானும் வாகனங்களிலும்டு கூடாதே பரிஷ்சன விபரங்கள் டரைவிங்ஞ் ச்கூலுமாய் நேரிட்டு பெந்திப்பிக்கின்துலுடே ஓர்யோ படுதாவின் கூடுதல் பரிஷிலனம் அவிஷ்சமாய் மேக்கலக்கல் கண்டத்தி அது நனுச்சிரிச்சு பரிஷிலனம் நல்கானிம் சாதியும்",
+    "transcriptSentimentPolarity": 0.42529287934303284,
+    "transcriptSentimentPolarityConfidence": 0.48078495264053345,
+    "tags": [],
+    "transcriptLanguage": "ta",
+    "transcriptChunks": [
+     {
+      "startSeconds": 0.133,
+      "endSeconds": 3.133,
+      "text": "துபையில் driving license yard परीट்சையில் பராஜை பிடுன்னவர்கு"
+     },
+     {
+      "startSeconds": 3.133,
+      "endSeconds": 6.593,
+      "text": "தங்கள் வெருத்திய பிடவகுள் கிருத்திமாய் கண்டு மனசிலாக்கான் சகாயிக்கின்னா"
+     },
+     {
+      "startSeconds": 6.593,
+      "endSeconds": 10.913,
+      "text": "அத்யாதுனிக AI smart testing system roads and transport authority அவுதிரிப்பிச்சு"
+     },
+     {
+      "startSeconds": 10.913,
+      "endSeconds": 15.013,
+      "text": "பரிஷார்த்திவுடே வாகனம் சஞ்சரிச்சா பாத உல்படே வெருத்திய வலிய தெட்டிகளும்"
+     },
+     {
+      "startSeconds": 15.013,
+      "endSeconds": 19.213,
+      "text": "பிடுன் செரிய தெட்டிகளும் interactive 3D mapலுடை டரைவரமார்க்கு நேரிட்டு காணான்"
+     },
+     {
+      "startSeconds": 19.213,
+      "endSeconds": 20.813,
+      "text": "இ சம்விதானத்திலுட சாதிக்கின்னும்"
+     },
+     {
+      "startSeconds": 20.813,
+      "endSeconds": 24.973,
+      "text": "Computer Vision, Facial Recognition, Real-Time Kinematic Positioning துடங்கியா"
+     },
+     {
+      "startSeconds": 24.973,
+      "endSeconds": 27.313,
+      "text": "சாங்கைதிக வித்தைகள் அடுச்தானமாக்கி பரவிர்த்திக்கின்னா"
+     },
+     {
+      "startSeconds": 27.313,
+      "endSeconds": 30.713,
+      "text": "ஒரு system 2 centimeter விரே கிருத்தையோடையான வாகனத்திந்தே"
+     },
+     {
+      "startSeconds": 30.713,
+      "endSeconds": 32.513,
+      "text": "சானவும் பார்க்கிங்கும் நிரிட்சிக்கின்து"
+     },
+     {
+      "startSeconds": 32.513,
+      "endSeconds": 34.013,
+      "text": "மனிஷ்சை எடபடல்களில்லாதே"
+     },
+     {
+      "startSeconds": 34.013,
+      "endSeconds": 37.213,
+      "text": "நிரம்மிதபுத்து தன்னையான பரிச்சுதனா வலம் நிஷ்பஷ்மாய் நிரமையிக்கின்து"
+     },
+     {
+      "startSeconds": 37.213,
+      "endSeconds": 39.413,
+      "text": "டெஸ்டின்னிடையிலே அபக்கட சாதிதாதையோடுவாக்கான்"
+     },
+     {
+      "startSeconds": 39.413,
+      "endSeconds": 42.613,
+      "text": "automatic emergency braking சம்விதானும் வாகனங்களிலும்டு"
+     },
+     {
+      "startSeconds": 42.613,
+      "endSeconds": 43.213,
+      "text": "கூடாதே"
+     },
+     {
+      "startSeconds": 43.213,
+      "endSeconds": 44.213,
+      "text": "பரிஷ்சன விபரங்கள்"
+     },
+     {
+      "startSeconds": 44.213,
+      "endSeconds": 45.713,
+      "text": "டரைவிங்ஞ் ச்கூலுமாய் நேரிட்டு"
+     },
+     {
+      "startSeconds": 45.713,
+      "endSeconds": 46.713,
+      "text": "பெந்திப்பிக்கின்துலுடே"
+     },
+     {
+      "startSeconds": 46.713,
+      "endSeconds": 50.213,
+      "text": "ஓர்யோ படுதாவின் கூடுதல் பரிஷிலனம் அவிஷ்சமாய் மேக்கலக்கல் கண்டத்தி"
+     },
+     {
+      "startSeconds": 50.213,
+      "endSeconds": 52.613,
+      "text": "அது நனுச்சிரிச்சு பரிஷிலனம் நல்கானிம் சாதியும்"
+     }
+    ],
+    "frames": [
+     {
+      "id": "med_05a56aed5047d2d471fd47c5a4f6",
+      "position": 1,
+      "timestampSeconds": 0,
+      "onScreenTextRegions": [
+       {
+        "text": "NEWS 18\nಕೆಟ್ಟೋ",
+        "polygon": [
+         {
+          "x": 0.14444445,
+          "y": 0.5375
+         },
+         {
+          "x": 0.45694444,
+          "y": 0.5375
+         },
+         {
+          "x": 0.45694444,
+          "y": 0.6359375
+         },
+         {
+          "x": 0.14444445,
+          "y": 0.6359375
+         }
+        ]
+       },
+       {
+        "text": "NEWS 18\nவெளியூ",
+        "polygon": [
+         {
+          "x": 0.07361111,
+          "y": 0.8851563
+         },
+         {
+          "x": 0.35555556,
+          "y": 0.8851563
+         },
+         {
+          "x": 0.35555556,
+          "y": 0.975
+         },
+         {
+          "x": 0.07361111,
+          "y": 0.975
+         }
+        ]
+       },
+       {
+        "text": "NEWS18 KERALA",
+        "polygon": [
+         {
+          "x": 0.49166667,
+          "y": 0.9625
+         },
+         {
+          "x": 0.9597222,
+          "y": 0.9625
+         },
+         {
+          "x": 0.9597222,
+          "y": 0.9796875
+         },
+         {
+          "x": 0.49166667,
+          "y": 0.9796875
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd9QoJAFCGI/1_0.00.1307e7868e9b4a3b490d6780e6ec011a.2155084_2208579.webp"
+     },
+     {
+      "id": "med_7538e910aea7dd59d4ab2d9eebd0",
+      "position": 2,
+      "timestampSeconds": 11.04,
+      "onScreenTextRegions": [
+       {
+        "text": "PASS",
+        "polygon": [
+         {
+          "x": 0.6402778,
+          "y": 0.39296874
+         },
+         {
+          "x": 0.7236111,
+          "y": 0.38828126
+         },
+         {
+          "x": 0.7277778,
+          "y": 0.41328126
+         },
+         {
+          "x": 0.64444447,
+          "y": 0.41796875
+         }
+        ]
+       },
+       {
+        "text": "PASS",
+        "polygon": [
+         {
+          "x": 0.6875,
+          "y": 0.44765624
+         },
+         {
+          "x": 0.7916667,
+          "y": 0.45234376
+         },
+         {
+          "x": 0.7875,
+          "y": 0.48203126
+         },
+         {
+          "x": 0.68333334,
+          "y": 0.47734374
+         }
+        ]
+       },
+       {
+        "text": "NEWS 18\n602280",
+        "polygon": [
+         {
+          "x": 0.14166667,
+          "y": 0.5375
+         },
+         {
+          "x": 0.45416668,
+          "y": 0.5375
+         },
+         {
+          "x": 0.45416668,
+          "y": 0.634375
+         },
+         {
+          "x": 0.14166667,
+          "y": 0.634375
+         }
+        ]
+       },
+       {
+        "text": "98",
+        "polygon": [
+         {
+          "x": 0.40138888,
+          "y": 0.74296874
+         },
+         {
+          "x": 0.5013889,
+          "y": 0.73828125
+         },
+         {
+          "x": 0.5083333,
+          "y": 0.7789062
+         },
+         {
+          "x": 0.40833333,
+          "y": 0.7835938
+         }
+        ]
+       },
+       {
+        "text": "SCORE: 98/100",
+        "polygon": [
+         {
+          "x": 0.3375,
+          "y": 0.84453124
+         },
+         {
+          "x": 0.6472222,
+          "y": 0.8335937
+         },
+         {
+          "x": 0.6513889,
+          "y": 0.86796874
+         },
+         {
+          "x": 0.3402778,
+          "y": 0.87890625
+         }
+        ]
+       },
+       {
+        "text": "NEWS 18\nಗೆಳಿಯೋ",
+        "polygon": [
+         {
+          "x": 0.07361111,
+          "y": 0.884375
+         },
+         {
+          "x": 0.35833332,
+          "y": 0.884375
+         },
+         {
+          "x": 0.35833332,
+          "y": 0.9765625
+         },
+         {
+          "x": 0.07361111,
+          "y": 0.9765625
+         }
+        ]
+       },
+       {
+        "text": "NEWS18 KERALA",
+        "polygon": [
+         {
+          "x": 0.4888889,
+          "y": 0.959375
+         },
+         {
+          "x": 0.9625,
+          "y": 0.959375
+         },
+         {
+          "x": 0.9625,
+          "y": 0.98125
+         },
+         {
+          "x": 0.4888889,
+          "y": 0.98125
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd9QoJAFCGI/2_11.04.1307e7868e9b4a3b490d6780e6ec011a.2208580_2258469.webp"
+     },
+     {
+      "id": "med_8ae32267c2ed2bb4f3e9ba892bcd",
+      "position": 3,
+      "timestampSeconds": 20.56,
+      "onScreenTextRegions": [
+       {
+        "text": "NEWS 18\nಕೆಯಿತೊ",
+        "polygon": [
+         {
+          "x": 0.14166667,
+          "y": 0.5375
+         },
+         {
+          "x": 0.45694444,
+          "y": 0.5375
+         },
+         {
+          "x": 0.45694444,
+          "y": 0.6375
+         },
+         {
+          "x": 0.14166667,
+          "y": 0.6375
+         }
+        ]
+       },
+       {
+        "text": "NEWS 18\nஇறையூ",
+        "polygon": [
+         {
+          "x": 0.07361111,
+          "y": 0.8875
+         },
+         {
+          "x": 0.35277778,
+          "y": 0.8875
+         },
+         {
+          "x": 0.35277778,
+          "y": 0.9765625
+         },
+         {
+          "x": 0.07361111,
+          "y": 0.9765625
+         }
+        ]
+       },
+       {
+        "text": "NEWS18 KERALA",
+        "polygon": [
+         {
+          "x": 0.49166667,
+          "y": 0.9625
+         },
+         {
+          "x": 0.9597222,
+          "y": 0.9625
+         },
+         {
+          "x": 0.9597222,
+          "y": 0.9796875
+         },
+         {
+          "x": 0.49166667,
+          "y": 0.9796875
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd9QoJAFCGI/3_20.56.1307e7868e9b4a3b490d6780e6ec011a.2258470_2306133.webp"
+     },
+     {
+      "id": "med_8899b468693b8c165f58d95d0ba4",
+      "position": 4,
+      "timestampSeconds": 52.56,
+      "onScreenTextRegions": [
+       {
+        "text": "NEWS18\nஇதிவை",
+        "polygon": [
+         {
+          "x": 0.14444445,
+          "y": 0.5375
+         },
+         {
+          "x": 0.45694444,
+          "y": 0.5375
+         },
+         {
+          "x": 0.45694444,
+          "y": 0.6359375
+         },
+         {
+          "x": 0.14444445,
+          "y": 0.6359375
+         }
+        ]
+       },
+       {
+        "text": "NEWS 18\nഈറ്റൽ",
+        "polygon": [
+         {
+          "x": 0.07361111,
+          "y": 0.8875
+         },
+         {
+          "x": 0.35277778,
+          "y": 0.8875
+         },
+         {
+          "x": 0.35277778,
+          "y": 0.9765625
+         },
+         {
+          "x": 0.07361111,
+          "y": 0.9765625
+         }
+        ]
+       },
+       {
+        "text": "NEWS18 KERALA",
+        "polygon": [
+         {
+          "x": 0.49166667,
+          "y": 0.9625
+         },
+         {
+          "x": 0.9597222,
+          "y": 0.9625
+         },
+         {
+          "x": 0.9597222,
+          "y": 0.9796875
+         },
+         {
+          "x": 0.49166667,
+          "y": 0.9796875
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd9QoJAFCGI/4_52.56.1307e7868e9b4a3b490d6780e6ec011a.2306134_2354151.webp"
+     }
+    ]
+   }
+  ],
+  "profileEmails": [],
+  "engagementRatePerViews": 1.7669699090272921,
+  "engagementRatePerFollowers": 0.05615447484446322,
+  "viewsRatePerFollowers": 3.178009685256948,
+  "profileFollowingCount": 2,
+  "profilePostsCount": 10136,
+  "coAuthors": [],
+  "profileBio": "For more videos, visit our YouTube Channel : https://rb.gy/w0k33i",
+  "profileVerified": true,
+  "locationPlatformId": null,
+  "locationName": null,
+  "locationAddress": null,
+  "locationCity": null,
+  "locationCitySource": null,
+  "locationCityConfidence": null,
+  "locationProvince": null,
+  "locationProvinceSource": null,
+  "locationProvinceConfidence": null,
+  "locationCountry": null,
+  "locationCountryCode": null,
+  "locationCountrySource": null,
+  "locationCountryConfidence": null,
+  "locationCompleteAddress": null,
+  "locationCoordinates": null,
+  "locationCoordinatesSource": null,
+  "locationCoordinatesConfidence": null,
+  "profileLocationPlatformId": null,
+  "profileLocationCompleteAddress": null,
+  "profileLocationLatitude": null,
+  "profileLocationLongitude": null,
+  "audioPlatformId": "18494619364096729",
+  "audioTitle": "Original audio",
+  "audioAuthor": "news18kerala",
+  "audioType": "original",
+  "audioCopyrighted": false,
+  "commentsGlobalSentimentPolarity": 0,
+  "commentsGlobalSentimentPolarityConfidence": 0,
+  "captionLanguage": "ml",
+  "popularComments": [
+   {
+    "platformId": "18113994520832027",
+    "profilePlatformId": "76429638189",
+    "profileHandle": "abdulrahim_nazeer",
+    "content": "അപ്പോൾ ഇനി ഡ്രൈവിംഗ് ടെസ്റ്റ് ലൈസൻസ് കിട്ടി വരുമ്പോൾ ഒരു സംഖ്യ ചിലവാകും 🙏",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": 0.26746371388435364,
+    "sentimentPolarityConfidence": 0.43494561314582825,
+    "publishedAt": "2026-10-02T04:10:53.000Z",
+    "createdAt": "2026-10-03T20:53:41.766Z",
+    "updatedAt": "2026-11-20T23:22:00.655Z"
+   }
+  ],
+  "createdAt": "2026-10-02T09:35:54.848Z",
+  "updatedAt": "2026-11-24T04:21:35.065Z"
+ }
+}

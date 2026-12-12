@@ -1,0 +1,1817 @@
+{
+ "source": "search",
+ "projection": "full",
+ "post": {
+  "id": "cnt_912dae6b1c669756042cd1158249",
+  "matchedQueries": [],
+  "platform": "instagram",
+  "profileId": "prf_886251e8b01810ddf775ab480db3",
+  "profileHandle": "dubaisecret_",
+  "profileDisplayName": "Dubai Secret",
+  "format": "carousel",
+  "platformType": "carousel_album",
+  "title": null,
+  "caption": "Your Dubai driving licence from zero: every step and what it really costs in 2026 🚗\n\nWe checked RTA's own pages today. Apply on the RTA website with your Emirates ID, pick a driving school (it calls you within 3 working days) and your learning permit comes by SMS. RTA fees: learning permit AED 100, traffic file AED 200, handbook AED 50, an eye test at an approved centre AED 140 to 180, AED 220 for each test (knowledge, yard, road) and AED 300 for the licence at 21+ (AED 100 under 21), plus two AED 20 fees. That's AED 1,350 in RTA fees, before the eye test, if you pass every test first time.\n\nThe big part is the school. Beginners usually book 20 hours. On the price lists we read today, a 20-hour course works out at about AED 4,800 to 6,300 all-in with VAT, depending on the school and your timings (shifts and weekends cost more). Every extra hour is AED 100 to 150, and each retest about AED 290.\n\nFrom 1 January 2027 (Cabinet Decision 174 of 2026) you fail the practical test below 75%, and even with 75% if you cause danger or the examiner has to step in: touching a kerb or barrier, a gear mistake, ignoring a sign. Already hold a licence from home? When you apply, RTA checks automatically if you qualify for a \"golden chance\".\n\nWhich step was the hardest for you? 👇\n\nSend this to a friend who's about to start lessons.\n\nFollow @dubaisecret_ for every Dubai fee before you pay it.\n\n📸 Images: illustrative\nSource: RTA service pages (updated 10 Nov 2026), UAE Legislation Platform (Cabinet Decision 174 of 2026), published price lists of Dubai Driving Center and Galadari Motor Driving Centre (16 Nov 2026). Rates can change.\n\n#dubai #uae #drivinglicence #dubailife #mydubai",
+  "thumbnailMediaId": "med_c40dc3b2beea3bc827b64463b2ee",
+  "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DfzoP3xDIEp/thumbnail.webp",
+  "publishedAt": "2026-11-16T15:00:56.000Z",
+  "viewsCount": null,
+  "likesCount": 443,
+  "sharesCount": null,
+  "commentsCount": 2,
+  "interactionsCount": 445,
+  "profileFollowersCount": 379646,
+  "mediaCount": 9,
+  "hashtags": [
+   "#dubai",
+   "#uae",
+   "#drivinglicence",
+   "#dubailife",
+   "#mydubai"
+  ],
+  "mentions": [
+   {
+    "id": "prf_886251e8b01810ddf775ab480db3",
+    "platformId": "72684117962",
+    "profileHandle": "dubaisecret_"
+   }
+  ],
+  "platformId": "DfzoP3xDIEp",
+  "profilePlatformId": "72684117962",
+  "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/dubaisecret_/pfp.webp",
+  "media": [
+   {
+    "type": "image",
+    "duration": null,
+    "caption": null,
+    "onScreenText": [
+     "STEP BY STEP",
+     "AED ?,???\nTHE REAL TOTAL",
+     "dubaisecret\nYOUR DUBAI DRIVING LICENCE\nFROM ZERO: EVERY STEP\nAND THE REAL COST\n2008 PRICES, CHECKED TODAY",
+     "2026 PRICES, CHECKED TODAY"
+    ],
+    "transcript": null,
+    "transcriptSentimentPolarity": null,
+    "transcriptSentimentPolarityConfidence": null,
+    "tags": [],
+    "transcriptLanguage": null,
+    "transcriptChunks": null,
+    "frames": [
+     {
+      "id": "med_0f3794b6505c7bf1f957eecf13ce",
+      "position": 1,
+      "timestampSeconds": 0,
+      "onScreenTextRegions": [
+       {
+        "text": "STEP BY STEP",
+        "polygon": [
+         {
+          "x": 0.050925925,
+          "y": 0.03259259
+         },
+         {
+          "x": 0.25555557,
+          "y": 0.03259259
+         },
+         {
+          "x": 0.25555557,
+          "y": 0.06740741
+         },
+         {
+          "x": 0.050925925,
+          "y": 0.06740741
+         }
+        ]
+       },
+       {
+        "text": "AED ?,???\nTHE REAL TOTAL",
+        "polygon": [
+         {
+          "x": 0.69814813,
+          "y": 0.30296296
+         },
+         {
+          "x": 0.92777777,
+          "y": 0.30296296
+         },
+         {
+          "x": 0.92777777,
+          "y": 0.40296295
+         },
+         {
+          "x": 0.69814813,
+          "y": 0.40296295
+         }
+        ]
+       },
+       {
+        "text": "dubaisecret\nYOUR DUBAI DRIVING LICENCE\nFROM ZERO: EVERY STEP\nAND THE REAL COST\n2008 PRICES, CHECKED TODAY",
+        "polygon": [
+         {
+          "x": 0.031481482,
+          "y": 0.62666667
+         },
+         {
+          "x": 0.97037035,
+          "y": 0.62666667
+         },
+         {
+          "x": 0.97037035,
+          "y": 0.88
+         },
+         {
+          "x": 0.031481482,
+          "y": 0.88
+         }
+        ]
+       },
+       {
+        "text": "2026 PRICES, CHECKED TODAY",
+        "polygon": [
+         {
+          "x": 0.23425926,
+          "y": 0.8940741
+         },
+         {
+          "x": 0.76203704,
+          "y": 0.8940741
+         },
+         {
+          "x": 0.76203704,
+          "y": 0.9325926
+         },
+         {
+          "x": 0.23425926,
+          "y": 0.9325926
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DfzoP3xDIEp/0/1_0.00.webp"
+     }
+    ]
+   },
+   {
+    "type": "image",
+    "duration": null,
+    "caption": null,
+    "onScreenText": [
+     "STEP 1: SIGN UP",
+     "2",
+     "3",
+     "APPLY ON THE RTA",
+     "PICK A DRIVING SCHOOL:",
+     "EYE TEST AT AN",
+     "IT CALLS YOU WITHIN 3",
+     "APPROVED CENTRE:",
+     "WEBSITE WITH",
+     "WORKING DAYS",
+     "YOUR EMIRATES ID",
+     "AED 140 TO 180",
+     "YOUR LEARNING PERMIT COMES BY SMS.",
+     "SWIPE RIGHT"
+    ],
+    "transcript": null,
+    "transcriptSentimentPolarity": null,
+    "transcriptSentimentPolarityConfidence": null,
+    "tags": [],
+    "transcriptLanguage": null,
+    "transcriptChunks": null,
+    "frames": [
+     {
+      "id": "med_8c4771dfc780a41b7041efdb5def",
+      "position": 2,
+      "timestampSeconds": 0,
+      "onScreenTextRegions": [
+       {
+        "text": "STEP 1: SIGN UP",
+        "polygon": [
+         {
+          "x": 0.29907408,
+          "y": 0.5496296
+         },
+         {
+          "x": 0.6990741,
+          "y": 0.5496296
+         },
+         {
+          "x": 0.6990741,
+          "y": 0.6059259
+         },
+         {
+          "x": 0.29907408,
+          "y": 0.6059259
+         }
+        ]
+       },
+       {
+        "text": "2",
+        "polygon": [
+         {
+          "x": 0.475,
+          "y": 0.6533333
+         },
+         {
+          "x": 0.525,
+          "y": 0.6533333
+         },
+         {
+          "x": 0.525,
+          "y": 0.70962965
+         },
+         {
+          "x": 0.475,
+          "y": 0.70962965
+         }
+        ]
+       },
+       {
+        "text": "3",
+        "polygon": [
+         {
+          "x": 0.7972222,
+          "y": 0.65481484
+         },
+         {
+          "x": 0.837963,
+          "y": 0.65481484
+         },
+         {
+          "x": 0.837963,
+          "y": 0.70592594
+         },
+         {
+          "x": 0.7972222,
+          "y": 0.70592594
+         }
+        ]
+       },
+       {
+        "text": "APPLY ON THE RTA",
+        "polygon": [
+         {
+          "x": 0.04074074,
+          "y": 0.72962964
+         },
+         {
+          "x": 0.32037038,
+          "y": 0.72962964
+         },
+         {
+          "x": 0.32037038,
+          "y": 0.76592594
+         },
+         {
+          "x": 0.04074074,
+          "y": 0.76592594
+         }
+        ]
+       },
+       {
+        "text": "PICK A DRIVING SCHOOL:",
+        "polygon": [
+         {
+          "x": 0.3472222,
+          "y": 0.72962964
+         },
+         {
+          "x": 0.65,
+          "y": 0.72962964
+         },
+         {
+          "x": 0.65,
+          "y": 0.75777775
+         },
+         {
+          "x": 0.3472222,
+          "y": 0.75777775
+         }
+        ]
+       },
+       {
+        "text": "EYE TEST AT AN",
+        "polygon": [
+         {
+          "x": 0.69722223,
+          "y": 0.72962964
+         },
+         {
+          "x": 0.93703705,
+          "y": 0.72962964
+         },
+         {
+          "x": 0.93703705,
+          "y": 0.7637037
+         },
+         {
+          "x": 0.69722223,
+          "y": 0.7637037
+         }
+        ]
+       },
+       {
+        "text": "IT CALLS YOU WITHIN 3",
+        "polygon": [
+         {
+          "x": 0.35555556,
+          "y": 0.76222223
+         },
+         {
+          "x": 0.6425926,
+          "y": 0.76222223
+         },
+         {
+          "x": 0.6425926,
+          "y": 0.79037035
+         },
+         {
+          "x": 0.35555556,
+          "y": 0.79037035
+         }
+        ]
+       },
+       {
+        "text": "APPROVED CENTRE:",
+        "polygon": [
+         {
+          "x": 0.6675926,
+          "y": 0.7688889
+         },
+         {
+          "x": 0.97037035,
+          "y": 0.7688889
+         },
+         {
+          "x": 0.97037035,
+          "y": 0.8059259
+         },
+         {
+          "x": 0.6675926,
+          "y": 0.8059259
+         }
+        ]
+       },
+       {
+        "text": "WEBSITE WITH",
+        "polygon": [
+         {
+          "x": 0.06666667,
+          "y": 0.77037036
+         },
+         {
+          "x": 0.29074073,
+          "y": 0.77037036
+         },
+         {
+          "x": 0.29074073,
+          "y": 0.80444443
+         },
+         {
+          "x": 0.06666667,
+          "y": 0.80444443
+         }
+        ]
+       },
+       {
+        "text": "WORKING DAYS",
+        "polygon": [
+         {
+          "x": 0.40462962,
+          "y": 0.79555553
+         },
+         {
+          "x": 0.5935185,
+          "y": 0.79555553
+         },
+         {
+          "x": 0.5935185,
+          "y": 0.8237037
+         },
+         {
+          "x": 0.40462962,
+          "y": 0.8237037
+         }
+        ]
+       },
+       {
+        "text": "YOUR EMIRATES ID",
+        "polygon": [
+         {
+          "x": 0.03888889,
+          "y": 0.80814815
+         },
+         {
+          "x": 0.32037038,
+          "y": 0.80814815
+         },
+         {
+          "x": 0.32037038,
+          "y": 0.8466667
+         },
+         {
+          "x": 0.03888889,
+          "y": 0.8466667
+         }
+        ]
+       },
+       {
+        "text": "AED 140 TO 180",
+        "polygon": [
+         {
+          "x": 0.69166666,
+          "y": 0.80814815
+         },
+         {
+          "x": 0.9453704,
+          "y": 0.80814815
+         },
+         {
+          "x": 0.9453704,
+          "y": 0.8466667
+         },
+         {
+          "x": 0.69166666,
+          "y": 0.8466667
+         }
+        ]
+       },
+       {
+        "text": "YOUR LEARNING PERMIT COMES BY SMS.",
+        "polygon": [
+         {
+          "x": 0.23981482,
+          "y": 0.8674074
+         },
+         {
+          "x": 0.7537037,
+          "y": 0.8674074
+         },
+         {
+          "x": 0.7537037,
+          "y": 0.89555556
+         },
+         {
+          "x": 0.23981482,
+          "y": 0.89555556
+         }
+        ]
+       },
+       {
+        "text": "SWIPE RIGHT",
+        "polygon": [
+         {
+          "x": 0.7907407,
+          "y": 0.9362963
+         },
+         {
+          "x": 0.9259259,
+          "y": 0.9362963
+         },
+         {
+          "x": 0.9259259,
+          "y": 0.9592593
+         },
+         {
+          "x": 0.7907407,
+          "y": 0.9592593
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DfzoP3xDIEp/1/1_0.00.webp"
+     }
+    ]
+   },
+   {
+    "type": "image",
+    "duration": null,
+    "caption": null,
+    "onScreenText": [
+     "STEP 2: THEORY",
+     "THEORY CLASSES, THEN THE",
+     "KNOWLEDGE TEST: 40 QUESTIONS,",
+     "PASS WITH 30. RTA FEE: AED 220.",
+     "SWIPE RIGHT",
+     "»"
+    ],
+    "transcript": null,
+    "transcriptSentimentPolarity": null,
+    "transcriptSentimentPolarityConfidence": null,
+    "tags": [],
+    "transcriptLanguage": null,
+    "transcriptChunks": null,
+    "frames": [
+     {
+      "id": "med_761634a1ace75e24c05cb3664135",
+      "position": 3,
+      "timestampSeconds": 0,
+      "onScreenTextRegions": [
+       {
+        "text": "STEP 2: THEORY",
+        "polygon": [
+         {
+          "x": 0.29907408,
+          "y": 0.6392593
+         },
+         {
+          "x": 0.6990741,
+          "y": 0.6392593
+         },
+         {
+          "x": 0.6990741,
+          "y": 0.69555557
+         },
+         {
+          "x": 0.29907408,
+          "y": 0.69555557
+         }
+        ]
+       },
+       {
+        "text": "THEORY CLASSES, THEN THE",
+        "polygon": [
+         {
+          "x": 0.19351852,
+          "y": 0.72814816
+         },
+         {
+          "x": 0.8064815,
+          "y": 0.72814816
+         },
+         {
+          "x": 0.8064815,
+          "y": 0.7777778
+         },
+         {
+          "x": 0.19351852,
+          "y": 0.7777778
+         }
+        ]
+       },
+       {
+        "text": "KNOWLEDGE TEST: 40 QUESTIONS,",
+        "polygon": [
+         {
+          "x": 0.12685186,
+          "y": 0.782963
+         },
+         {
+          "x": 0.86296296,
+          "y": 0.7859259
+         },
+         {
+          "x": 0.86296296,
+          "y": 0.83925927
+         },
+         {
+          "x": 0.12685186,
+          "y": 0.83555555
+         }
+        ]
+       },
+       {
+        "text": "PASS WITH 30. RTA FEE: AED 220.",
+        "polygon": [
+         {
+          "x": 0.13518518,
+          "y": 0.84518516
+         },
+         {
+          "x": 0.8574074,
+          "y": 0.84518516
+         },
+         {
+          "x": 0.8574074,
+          "y": 0.8940741
+         },
+         {
+          "x": 0.13518518,
+          "y": 0.8940741
+         }
+        ]
+       },
+       {
+        "text": "SWIPE RIGHT",
+        "polygon": [
+         {
+          "x": 0.7907407,
+          "y": 0.9362963
+         },
+         {
+          "x": 0.92407405,
+          "y": 0.9362963
+         },
+         {
+          "x": 0.92407405,
+          "y": 0.9592593
+         },
+         {
+          "x": 0.7907407,
+          "y": 0.9592593
+         }
+        ]
+       },
+       {
+        "text": "»",
+        "polygon": [
+         {
+          "x": 0.9259259,
+          "y": 0.94222224
+         },
+         {
+          "x": 0.9435185,
+          "y": 0.94222224
+         },
+         {
+          "x": 0.9435185,
+          "y": 0.9548148
+         },
+         {
+          "x": 0.9259259,
+          "y": 0.9548148
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DfzoP3xDIEp/2/1_0.00.webp"
+     }
+    ]
+   },
+   {
+    "type": "image",
+    "duration": null,
+    "caption": null,
+    "onScreenText": [
+     "STEP 3: DRIVING CLASSES",
+     "BEGINNERS USUALLY BOOK",
+     "20 HOURS. EVERY EXTRA",
+     "HOUR COSTS AED 100 TO 150.",
+     "SWIPE RIGHT",
+     "»"
+    ],
+    "transcript": null,
+    "transcriptSentimentPolarity": null,
+    "transcriptSentimentPolarityConfidence": null,
+    "tags": [],
+    "transcriptLanguage": null,
+    "transcriptChunks": null,
+    "frames": [
+     {
+      "id": "med_6907f690be7f6968dbbfff6250c4",
+      "position": 4,
+      "timestampSeconds": 0,
+      "onScreenTextRegions": [
+       {
+        "text": "STEP 3: DRIVING CLASSES",
+        "polygon": [
+         {
+          "x": 0.18148148,
+          "y": 0.6392593
+         },
+         {
+          "x": 0.81666666,
+          "y": 0.6392593
+         },
+         {
+          "x": 0.81666666,
+          "y": 0.6940741
+         },
+         {
+          "x": 0.18148148,
+          "y": 0.6940741
+         }
+        ]
+       },
+       {
+        "text": "BEGINNERS USUALLY BOOK",
+        "polygon": [
+         {
+          "x": 0.20925926,
+          "y": 0.7266667
+         },
+         {
+          "x": 0.7888889,
+          "y": 0.7266667
+         },
+         {
+          "x": 0.7888889,
+          "y": 0.77481484
+         },
+         {
+          "x": 0.20925926,
+          "y": 0.77481484
+         }
+        ]
+       },
+       {
+        "text": "20 HOURS. EVERY EXTRA",
+        "polygon": [
+         {
+          "x": 0.22870371,
+          "y": 0.7859259
+         },
+         {
+          "x": 0.76944447,
+          "y": 0.7859259
+         },
+         {
+          "x": 0.76944447,
+          "y": 0.8340741
+         },
+         {
+          "x": 0.22870371,
+          "y": 0.8340741
+         }
+        ]
+       },
+       {
+        "text": "HOUR COSTS AED 100 TO 150.",
+        "polygon": [
+         {
+          "x": 0.17777778,
+          "y": 0.8437037
+         },
+         {
+          "x": 0.81666666,
+          "y": 0.8437037
+         },
+         {
+          "x": 0.81666666,
+          "y": 0.89185184
+         },
+         {
+          "x": 0.17777778,
+          "y": 0.89185184
+         }
+        ]
+       },
+       {
+        "text": "SWIPE RIGHT",
+        "polygon": [
+         {
+          "x": 0.7907407,
+          "y": 0.9362963
+         },
+         {
+          "x": 0.92407405,
+          "y": 0.9362963
+         },
+         {
+          "x": 0.92407405,
+          "y": 0.9592593
+         },
+         {
+          "x": 0.7907407,
+          "y": 0.9592593
+         }
+        ]
+       },
+       {
+        "text": "»",
+        "polygon": [
+         {
+          "x": 0.9259259,
+          "y": 0.94074076
+         },
+         {
+          "x": 0.9435185,
+          "y": 0.94074076
+         },
+         {
+          "x": 0.9435185,
+          "y": 0.9548148
+         },
+         {
+          "x": 0.9259259,
+          "y": 0.9548148
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DfzoP3xDIEp/3/1_0.00.webp"
+     }
+    ]
+   },
+   {
+    "type": "image",
+    "duration": null,
+    "caption": null,
+    "onScreenText": [
+     "STEP 4: THE DRIVING TESTS\n1\nARD TEST:\nRKING AND\nNOEUVRES\n2\nTHE SCHOOL'S\nASSESSMENT DRIVE\n3\nTHE RTA ROAD",
+     "3",
+     "YARD TEST: THE SCHOOL'S THE RTA ROAD PARKING AND MANOEUVRES ASSESSMENT DRIVE RTA CHARGES AED 220 FOR EACH YARD AND ROAD TEST.",
+     "THE RTA ROAD TEST",
+     "SWIPE RIGHT"
+    ],
+    "transcript": null,
+    "transcriptSentimentPolarity": null,
+    "transcriptSentimentPolarityConfidence": null,
+    "tags": [],
+    "transcriptLanguage": null,
+    "transcriptChunks": null,
+    "frames": [
+     {
+      "id": "med_5be2ce56b620c126671a5861f676",
+      "position": 5,
+      "timestampSeconds": 0,
+      "onScreenTextRegions": [
+       {
+        "text": "STEP 4: THE DRIVING TESTS\n1\nARD TEST:\nRKING AND\nNOEUVRES\n2\nTHE SCHOOL'S\nASSESSMENT DRIVE\n3\nTHE RTA ROAD",
+        "polygon": [
+         {
+          "x": 0.15833333,
+          "y": 0.54814816
+         },
+         {
+          "x": 0.83981484,
+          "y": 0.54814816
+         },
+         {
+          "x": 0.83981484,
+          "y": 0.8059259
+         },
+         {
+          "x": 0.15833333,
+          "y": 0.8059259
+         }
+        ]
+       },
+       {
+        "text": "3",
+        "polygon": [
+         {
+          "x": 0.7972222,
+          "y": 0.6562963
+         },
+         {
+          "x": 0.837963,
+          "y": 0.6562963
+         },
+         {
+          "x": 0.837963,
+          "y": 0.70592594
+         },
+         {
+          "x": 0.7972222,
+          "y": 0.70592594
+         }
+        ]
+       },
+       {
+        "text": "YARD TEST: THE SCHOOL'S THE RTA ROAD PARKING AND MANOEUVRES ASSESSMENT DRIVE RTA CHARGES AED 220 FOR EACH YARD AND ROAD TEST.",
+        "polygon": [
+         {
+          "x": 0.07037037,
+          "y": 0.72814816
+         },
+         {
+          "x": 0.8518519,
+          "y": 0.72814816
+         },
+         {
+          "x": 0.8518519,
+          "y": 0.89555556
+         },
+         {
+          "x": 0.07037037,
+          "y": 0.89555556
+         }
+        ]
+       },
+       {
+        "text": "THE RTA ROAD TEST",
+        "polygon": [
+         {
+          "x": 0.6675926,
+          "y": 0.72814816
+         },
+         {
+          "x": 0.9685185,
+          "y": 0.72814816
+         },
+         {
+          "x": 0.9685185,
+          "y": 0.76592594
+         },
+         {
+          "x": 0.6675926,
+          "y": 0.76592594
+         }
+        ]
+       },
+       {
+        "text": "SWIPE RIGHT",
+        "polygon": [
+         {
+          "x": 0.7925926,
+          "y": 0.9362963
+         },
+         {
+          "x": 0.92407405,
+          "y": 0.9362963
+         },
+         {
+          "x": 0.92407405,
+          "y": 0.9592593
+         },
+         {
+          "x": 0.7925926,
+          "y": 0.9592593
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DfzoP3xDIEp/4/1_0.00.webp"
+     }
+    ]
+   },
+   {
+    "type": "image",
+    "duration": null,
+    "caption": null,
+    "onScreenText": [
+     "FAIL A TEST?",
+     "EACH RETEST",
+     "EXTRA CLASSES",
+     "~AED 290",
+     "AED 100-150",
+     "RTA 220 + SCHOOL FEE",
+     "PER HOUR, IF THE SCHOOL ASKS",
+     "FROM 1 JAN 2027: ONE DANGEROUS MISTAKE = FAIL.",
+     "SWIPE RIGHT"
+    ],
+    "transcript": null,
+    "transcriptSentimentPolarity": null,
+    "transcriptSentimentPolarityConfidence": null,
+    "tags": [],
+    "transcriptLanguage": null,
+    "transcriptChunks": null,
+    "frames": [
+     {
+      "id": "med_23a7e7d620f41c18e7465e8bb571",
+      "position": 6,
+      "timestampSeconds": 0,
+      "onScreenTextRegions": [
+       {
+        "text": "FAIL A TEST?",
+        "polygon": [
+         {
+          "x": 0.3361111,
+          "y": 0.59185183
+         },
+         {
+          "x": 0.662037,
+          "y": 0.59185183
+         },
+         {
+          "x": 0.662037,
+          "y": 0.6533333
+         },
+         {
+          "x": 0.3361111,
+          "y": 0.6533333
+         }
+        ]
+       },
+       {
+        "text": "EACH RETEST",
+        "polygon": [
+         {
+          "x": 0.19537038,
+          "y": 0.70444447
+         },
+         {
+          "x": 0.34537038,
+          "y": 0.70444447
+         },
+         {
+          "x": 0.34537038,
+          "y": 0.7325926
+         },
+         {
+          "x": 0.19537038,
+          "y": 0.7325926
+         }
+        ]
+       },
+       {
+        "text": "EXTRA CLASSES",
+        "polygon": [
+         {
+          "x": 0.6388889,
+          "y": 0.70444447
+         },
+         {
+          "x": 0.8185185,
+          "y": 0.70444447
+         },
+         {
+          "x": 0.8185185,
+          "y": 0.7325926
+         },
+         {
+          "x": 0.6388889,
+          "y": 0.7325926
+         }
+        ]
+       },
+       {
+        "text": "~AED 290",
+        "polygon": [
+         {
+          "x": 0.12777779,
+          "y": 0.7355555
+         },
+         {
+          "x": 0.41296297,
+          "y": 0.73925924
+         },
+         {
+          "x": 0.41111112,
+          "y": 0.80814815
+         },
+         {
+          "x": 0.12685186,
+          "y": 0.80444443
+         }
+        ]
+       },
+       {
+        "text": "AED 100-150",
+        "polygon": [
+         {
+          "x": 0.537037,
+          "y": 0.7407407
+         },
+         {
+          "x": 0.9203704,
+          "y": 0.7407407
+         },
+         {
+          "x": 0.9203704,
+          "y": 0.80296296
+         },
+         {
+          "x": 0.537037,
+          "y": 0.80296296
+         }
+        ]
+       },
+       {
+        "text": "RTA 220 + SCHOOL FEE",
+        "polygon": [
+         {
+          "x": 0.16018519,
+          "y": 0.8111111
+         },
+         {
+          "x": 0.38055557,
+          "y": 0.8111111
+         },
+         {
+          "x": 0.38055557,
+          "y": 0.8377778
+         },
+         {
+          "x": 0.16018519,
+          "y": 0.8377778
+         }
+        ]
+       },
+       {
+        "text": "PER HOUR, IF THE SCHOOL ASKS",
+        "polygon": [
+         {
+          "x": 0.57592595,
+          "y": 0.8111111
+         },
+         {
+          "x": 0.8787037,
+          "y": 0.8111111
+         },
+         {
+          "x": 0.8787037,
+          "y": 0.8377778
+         },
+         {
+          "x": 0.57592595,
+          "y": 0.8377778
+         }
+        ]
+       },
+       {
+        "text": "FROM 1 JAN 2027: ONE DANGEROUS MISTAKE = FAIL.",
+        "polygon": [
+         {
+          "x": 0.16203703,
+          "y": 0.8659259
+         },
+         {
+          "x": 0.8324074,
+          "y": 0.8659259
+         },
+         {
+          "x": 0.8324074,
+          "y": 0.8940741
+         },
+         {
+          "x": 0.16203703,
+          "y": 0.8940741
+         }
+        ]
+       },
+       {
+        "text": "SWIPE RIGHT",
+        "polygon": [
+         {
+          "x": 0.7907407,
+          "y": 0.9362963
+         },
+         {
+          "x": 0.92407405,
+          "y": 0.9362963
+         },
+         {
+          "x": 0.92407405,
+          "y": 0.9592593
+         },
+         {
+          "x": 0.7907407,
+          "y": 0.9592593
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DfzoP3xDIEp/5/1_0.00.webp"
+     }
+    ]
+   },
+   {
+    "type": "image",
+    "duration": null,
+    "caption": null,
+    "onScreenText": [
+     "STEP 5: YOUR LICENCE\nPASS THE ROAD TEST, PAY AED 300\n[21+] OR AED 100 [UNDER 21].\nVALID 2 YEARS, OR 1 UNDER 21.",
+     "SWIPE RIGHT",
+     "»"
+    ],
+    "transcript": null,
+    "transcriptSentimentPolarity": null,
+    "transcriptSentimentPolarityConfidence": null,
+    "tags": [],
+    "transcriptLanguage": null,
+    "transcriptChunks": null,
+    "frames": [
+     {
+      "id": "med_d491a067dd7f9d6765c362aa73d7",
+      "position": 7,
+      "timestampSeconds": 0,
+      "onScreenTextRegions": [
+       {
+        "text": "STEP 5: YOUR LICENCE\nPASS THE ROAD TEST, PAY AED 300\n[21+] OR AED 100 [UNDER 21].\nVALID 2 YEARS, OR 1 UNDER 21.",
+        "polygon": [
+         {
+          "x": 0.12314815,
+          "y": 0.6392593
+         },
+         {
+          "x": 0.875,
+          "y": 0.6392593
+         },
+         {
+          "x": 0.875,
+          "y": 0.89185184
+         },
+         {
+          "x": 0.12314815,
+          "y": 0.89185184
+         }
+        ]
+       },
+       {
+        "text": "SWIPE RIGHT",
+        "polygon": [
+         {
+          "x": 0.7888889,
+          "y": 0.9325926
+         },
+         {
+          "x": 0.92777777,
+          "y": 0.9325926
+         },
+         {
+          "x": 0.92777777,
+          "y": 0.96074075
+         },
+         {
+          "x": 0.7888889,
+          "y": 0.96074075
+         }
+        ]
+       },
+       {
+        "text": "»",
+        "polygon": [
+         {
+          "x": 0.9259259,
+          "y": 0.94222224
+         },
+         {
+          "x": 0.9435185,
+          "y": 0.94222224
+         },
+         {
+          "x": 0.9435185,
+          "y": 0.9548148
+         },
+         {
+          "x": 0.9259259,
+          "y": 0.9548148
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DfzoP3xDIEp/6/1_0.00.webp"
+     }
+    ]
+   },
+   {
+    "type": "image",
+    "duration": null,
+    "caption": null,
+    "onScreenText": [
+     "NCC HH BIC\n9 + -",
+     "MI%",
+     "9",
+     "X",
+     "8",
+     "6",
+     "5",
+     "3",
+     "4",
+     "2",
+     "THE REAL TOTAL",
+     "RTA FEES ONLY",
+     "WITH 20 HRS OF CLASSES\nAED 4,800-\n6,300\nALL-IN • RATES CAN CHANGE",
+     "AED 1,350",
+     "+ EYE TEST, IF YOU PASS FIRST TIME",
+     "EACH FAILED TEST ADDS ~AED 290",
+     "SWIPE RIGHT"
+    ],
+    "transcript": null,
+    "transcriptSentimentPolarity": null,
+    "transcriptSentimentPolarityConfidence": null,
+    "tags": [],
+    "transcriptLanguage": null,
+    "transcriptChunks": null,
+    "frames": [
+     {
+      "id": "med_a277bdbcbf4da97363243b7d37f4",
+      "position": 8,
+      "timestampSeconds": 0,
+      "onScreenTextRegions": [
+       {
+        "text": "NCC HH BIC\n9 + -",
+        "polygon": [
+         {
+          "x": 0.121296294,
+          "y": 0.1562963
+         },
+         {
+          "x": 0.325,
+          "y": 0.1562963
+         },
+         {
+          "x": 0.325,
+          "y": 0.20962963
+         },
+         {
+          "x": 0.121296294,
+          "y": 0.20962963
+         }
+        ]
+       },
+       {
+        "text": "MI%",
+        "polygon": [
+         {
+          "x": 0.0712963,
+          "y": 0.20592593
+         },
+         {
+          "x": 0.11203704,
+          "y": 0.19703704
+         },
+         {
+          "x": 0.117592596,
+          "y": 0.21407408
+         },
+         {
+          "x": 0.07777778,
+          "y": 0.22296296
+         }
+        ]
+       },
+       {
+        "text": "9",
+        "polygon": [
+         {
+          "x": 0.20648149,
+          "y": 0.19777778
+         },
+         {
+          "x": 0.22222222,
+          "y": 0.21111111
+         },
+         {
+          "x": 0.21203704,
+          "y": 0.21925926
+         },
+         {
+          "x": 0.19537038,
+          "y": 0.20592593
+         }
+        ]
+       },
+       {
+        "text": "X",
+        "polygon": [
+         {
+          "x": 0.25555557,
+          "y": 0.21777777
+         },
+         {
+          "x": 0.28148147,
+          "y": 0.20592593
+         },
+         {
+          "x": 0.29537037,
+          "y": 0.22518519
+         },
+         {
+          "x": 0.26944444,
+          "y": 0.23703703
+         }
+        ]
+       },
+       {
+        "text": "8",
+        "polygon": [
+         {
+          "x": 0.1574074,
+          "y": 0.20888889
+         },
+         {
+          "x": 0.17685185,
+          "y": 0.22444445
+         },
+         {
+          "x": 0.16018519,
+          "y": 0.23777778
+         },
+         {
+          "x": 0.14074074,
+          "y": 0.22222222
+         }
+        ]
+       },
+       {
+        "text": "6",
+        "polygon": [
+         {
+          "x": 0.21018519,
+          "y": 0.22962964
+         },
+         {
+          "x": 0.22777778,
+          "y": 0.22296296
+         },
+         {
+          "x": 0.23796296,
+          "y": 0.24222222
+         },
+         {
+          "x": 0.22037037,
+          "y": 0.24814814
+         }
+        ]
+       },
+       {
+        "text": "5",
+        "polygon": [
+         {
+          "x": 0.16018519,
+          "y": 0.24444444
+         },
+         {
+          "x": 0.17777778,
+          "y": 0.23777778
+         },
+         {
+          "x": 0.18981482,
+          "y": 0.25703704
+         },
+         {
+          "x": 0.17222223,
+          "y": 0.2637037
+         }
+        ]
+       },
+       {
+        "text": "3",
+        "polygon": [
+         {
+          "x": 0.22685185,
+          "y": 0.25925925
+         },
+         {
+          "x": 0.24537037,
+          "y": 0.25185186
+         },
+         {
+          "x": 0.2574074,
+          "y": 0.27185184
+         },
+         {
+          "x": 0.23888889,
+          "y": 0.27925926
+         }
+        ]
+       },
+       {
+        "text": "X",
+        "polygon": [
+         {
+          "x": 0.3,
+          "y": 0.2488889
+         },
+         {
+          "x": 0.31944445,
+          "y": 0.26518518
+         },
+         {
+          "x": 0.30092594,
+          "y": 0.28
+         },
+         {
+          "x": 0.28148147,
+          "y": 0.2637037
+         }
+        ]
+       },
+       {
+        "text": "4",
+        "polygon": [
+         {
+          "x": 0.11296296,
+          "y": 0.2548148
+         },
+         {
+          "x": 0.1388889,
+          "y": 0.2548148
+         },
+         {
+          "x": 0.1388889,
+          "y": 0.2762963
+         },
+         {
+          "x": 0.11296296,
+          "y": 0.2762963
+         }
+        ]
+       },
+       {
+        "text": "2",
+        "polygon": [
+         {
+          "x": 0.17777778,
+          "y": 0.27333334
+         },
+         {
+          "x": 0.19629629,
+          "y": 0.26740742
+         },
+         {
+          "x": 0.2074074,
+          "y": 0.2888889
+         },
+         {
+          "x": 0.18888889,
+          "y": 0.29481483
+         }
+        ]
+       },
+       {
+        "text": "THE REAL TOTAL",
+        "polygon": [
+         {
+          "x": 0.29722223,
+          "y": 0.52
+         },
+         {
+          "x": 0.7027778,
+          "y": 0.52
+         },
+         {
+          "x": 0.7027778,
+          "y": 0.5748148
+         },
+         {
+          "x": 0.29722223,
+          "y": 0.5748148
+         }
+        ]
+       },
+       {
+        "text": "RTA FEES ONLY",
+        "polygon": [
+         {
+          "x": 0.18703704,
+          "y": 0.6296296
+         },
+         {
+          "x": 0.3537037,
+          "y": 0.6296296
+         },
+         {
+          "x": 0.3537037,
+          "y": 0.6577778
+         },
+         {
+          "x": 0.18703704,
+          "y": 0.6577778
+         }
+        ]
+       },
+       {
+        "text": "WITH 20 HRS OF CLASSES\nAED 4,800-\n6,300\nALL-IN • RATES CAN CHANGE",
+        "polygon": [
+         {
+          "x": 0.56296295,
+          "y": 0.6296296
+         },
+         {
+          "x": 0.8925926,
+          "y": 0.6296296
+         },
+         {
+          "x": 0.8925926,
+          "y": 0.8377778
+         },
+         {
+          "x": 0.56296295,
+          "y": 0.8377778
+         }
+        ]
+       },
+       {
+        "text": "AED 1,350",
+        "polygon": [
+         {
+          "x": 0.121296294,
+          "y": 0.6659259
+         },
+         {
+          "x": 0.42037037,
+          "y": 0.6659259
+         },
+         {
+          "x": 0.42037037,
+          "y": 0.73407406
+         },
+         {
+          "x": 0.121296294,
+          "y": 0.73407406
+         }
+        ]
+       },
+       {
+        "text": "+ EYE TEST, IF YOU PASS FIRST TIME",
+        "polygon": [
+         {
+          "x": 0.10185185,
+          "y": 0.73925924
+         },
+         {
+          "x": 0.4398148,
+          "y": 0.73925924
+         },
+         {
+          "x": 0.4398148,
+          "y": 0.76074076
+         },
+         {
+          "x": 0.10185185,
+          "y": 0.76074076
+         }
+        ]
+       },
+       {
+        "text": "EACH FAILED TEST ADDS ~AED 290",
+        "polygon": [
+         {
+          "x": 0.2712963,
+          "y": 0.8659259
+         },
+         {
+          "x": 0.7185185,
+          "y": 0.8659259
+         },
+         {
+          "x": 0.7185185,
+          "y": 0.8940741
+         },
+         {
+          "x": 0.2712963,
+          "y": 0.8940741
+         }
+        ]
+       },
+       {
+        "text": "SWIPE RIGHT",
+        "polygon": [
+         {
+          "x": 0.7925926,
+          "y": 0.9362963
+         },
+         {
+          "x": 0.92407405,
+          "y": 0.9362963
+         },
+         {
+          "x": 0.92407405,
+          "y": 0.9592593
+         },
+         {
+          "x": 0.7925926,
+          "y": 0.9592593
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DfzoP3xDIEp/7/1_0.00.webp"
+     }
+    ]
+   },
+   {
+    "type": "image",
+    "duration": null,
+    "caption": null,
+    "onScreenText": [
+     "QUICK RECAP AED 140-180 EYE TEST AED 220 EACH RTA TEST AED 300 LICENCE [21+]",
+     "AED 4,800-6,300 → REAL TOTAL, 20 HOURS",
+     "FOLLOW @DUBAISECRET_\nFOR EVERY DUBAI FEE BEFORE\nYOU PAY IT"
+    ],
+    "transcript": null,
+    "transcriptSentimentPolarity": null,
+    "transcriptSentimentPolarityConfidence": null,
+    "tags": [],
+    "transcriptLanguage": null,
+    "transcriptChunks": null,
+    "frames": [
+     {
+      "id": "med_3e53bcec9eea314275e0d68a9e23",
+      "position": 9,
+      "timestampSeconds": 0,
+      "onScreenTextRegions": [
+       {
+        "text": "QUICK RECAP AED 140-180 EYE TEST AED 220 EACH RTA TEST AED 300 LICENCE [21+]",
+        "polygon": [
+         {
+          "x": 0.107407406,
+          "y": 0.21407408
+         },
+         {
+          "x": 0.5648148,
+          "y": 0.21407408
+         },
+         {
+          "x": 0.5648148,
+          "y": 0.39037037
+         },
+         {
+          "x": 0.107407406,
+          "y": 0.39037037
+         }
+        ]
+       },
+       {
+        "text": "AED 4,800-6,300 → REAL TOTAL, 20 HOURS",
+        "polygon": [
+         {
+          "x": 0.11111111,
+          "y": 0.40148148
+         },
+         {
+          "x": 0.8324074,
+          "y": 0.40148148
+         },
+         {
+          "x": 0.8324074,
+          "y": 0.44074073
+         },
+         {
+          "x": 0.11111111,
+          "y": 0.44074073
+         }
+        ]
+       },
+       {
+        "text": "FOLLOW @DUBAISECRET_\nFOR EVERY DUBAI FEE BEFORE\nYOU PAY IT",
+        "polygon": [
+         {
+          "x": 0.1037037,
+          "y": 0.74666667
+         },
+         {
+          "x": 0.8962963,
+          "y": 0.74666667
+         },
+         {
+          "x": 0.8962963,
+          "y": 0.9451852
+         },
+         {
+          "x": 0.1037037,
+          "y": 0.9451852
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DfzoP3xDIEp/8/1_0.00.webp"
+     }
+    ]
+   }
+  ],
+  "profileEmails": [
+   "hello@dubaisecret.com"
+  ],
+  "engagementRatePerViews": null,
+  "engagementRatePerFollowers": 0.11793202874891343,
+  "viewsRatePerFollowers": null,
+  "profileFollowingCount": 235,
+  "profilePostsCount": 2663,
+  "coAuthors": [],
+  "profileBio": "🇦🇪 Fastest-growing source for what’s happening in Dubai\n✨ Updates • Viral • Hot Spots\n📩 Hello@DubaiSecret.com\n🔔 Follow to stay in the loop",
+  "profileVerified": true,
+  "locationPlatformId": null,
+  "locationName": null,
+  "locationAddress": null,
+  "locationCity": null,
+  "locationCitySource": null,
+  "locationCityConfidence": null,
+  "locationProvince": null,
+  "locationProvinceSource": null,
+  "locationProvinceConfidence": null,
+  "locationCountry": null,
+  "locationCountryCode": null,
+  "locationCountrySource": null,
+  "locationCountryConfidence": null,
+  "locationCompleteAddress": null,
+  "locationCoordinates": null,
+  "locationCoordinatesSource": null,
+  "locationCoordinatesConfidence": null,
+  "profileLocationPlatformId": null,
+  "profileLocationCompleteAddress": null,
+  "profileLocationLatitude": null,
+  "profileLocationLongitude": null,
+  "audioPlatformId": null,
+  "audioTitle": null,
+  "audioAuthor": null,
+  "audioType": null,
+  "audioCopyrighted": null,
+  "commentsGlobalSentimentPolarity": 0,
+  "commentsGlobalSentimentPolarityConfidence": 0,
+  "captionLanguage": "en",
+  "popularComments": [
+   {
+    "platformId": "18241788670318932",
+    "profilePlatformId": "5599087282",
+    "profileHandle": "abu_slam_behlim",
+    "content": "What about lumsup?",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": 0.0001654764637351036,
+    "sentimentPolarityConfidence": 0.9821627736091614,
+    "publishedAt": "2026-11-16T16:41:40.000Z",
+    "createdAt": "2026-11-17T19:42:38.300Z",
+    "updatedAt": "2026-11-21T03:40:06.948Z"
+   },
+   {
+    "platformId": "18052408841813551",
+    "profilePlatformId": "5748858716",
+    "profileHandle": "jenniferjupita",
+    "content": "In Germany we pay between 3000€ to 5000€ 😂",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": -0.0035278797149658203,
+    "sentimentPolarityConfidence": 0.6067870855331421,
+    "publishedAt": "2026-11-16T15:47:10.000Z",
+    "createdAt": "2026-11-17T19:42:38.300Z",
+    "updatedAt": "2026-11-21T03:40:06.948Z"
+   }
+  ],
+  "createdAt": "2026-11-17T19:07:40.300Z",
+  "updatedAt": "2026-11-24T04:08:57.290Z"
+ }
+}

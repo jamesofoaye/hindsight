@@ -1,0 +1,643 @@
+{
+ "name": "29_tl_licence",
+ "request": {
+  "operator": "or",
+  "queries": [
+   {
+    "name": "caption",
+    "operator": "and",
+    "filters": {
+     "caption": {
+      "includesExactly": {
+       "values": [
+        "lisensya",
+        "driving lisensya",
+        "lisensya sa dubai"
+       ]
+      }
+     }
+    },
+    "queries": [
+     {
+      "operator": "or",
+      "filters": {
+       "caption": {
+        "includesExactly": {
+         "values": [
+          "uae",
+          "u.a.e",
+          "dubai",
+          "abu dhabi",
+          "abudhabi",
+          "sharjah",
+          "ajman",
+          "al ain",
+          "ras al khaimah",
+          "fujairah",
+          "mussafah",
+          "emirates driving"
+         ]
+        }
+       },
+       "transcript": {
+        "includesExactly": {
+         "values": [
+          "uae",
+          "u.a.e",
+          "dubai",
+          "abu dhabi",
+          "abudhabi",
+          "sharjah",
+          "ajman",
+          "al ain",
+          "ras al khaimah",
+          "fujairah",
+          "mussafah",
+          "emirates driving"
+         ]
+        }
+       },
+       "onScreenText": {
+        "includesExactly": {
+         "values": [
+          "uae",
+          "u.a.e",
+          "dubai",
+          "abu dhabi",
+          "abudhabi",
+          "sharjah",
+          "ajman",
+          "al ain",
+          "ras al khaimah",
+          "fujairah",
+          "mussafah",
+          "emirates driving"
+         ]
+        }
+       },
+       "hashtags": {
+        "includesFuzzy": {
+         "values": [
+          "uae",
+          "dubai",
+          "abudhabi",
+          "sharjah"
+         ],
+         "operator": "or"
+        }
+       },
+       "locationCountryCode": {
+        "includes": [
+         "AE"
+        ]
+       }
+      }
+     }
+    ]
+   },
+   {
+    "name": "said",
+    "operator": "and",
+    "filters": {
+     "transcript": {
+      "includesExactly": {
+       "values": [
+        "lisensya",
+        "driving lisensya",
+        "lisensya sa dubai"
+       ]
+      }
+     }
+    },
+    "queries": [
+     {
+      "operator": "or",
+      "filters": {
+       "caption": {
+        "includesExactly": {
+         "values": [
+          "uae",
+          "u.a.e",
+          "dubai",
+          "abu dhabi",
+          "abudhabi",
+          "sharjah",
+          "ajman",
+          "al ain",
+          "ras al khaimah",
+          "fujairah",
+          "mussafah",
+          "emirates driving"
+         ]
+        }
+       },
+       "transcript": {
+        "includesExactly": {
+         "values": [
+          "uae",
+          "u.a.e",
+          "dubai",
+          "abu dhabi",
+          "abudhabi",
+          "sharjah",
+          "ajman",
+          "al ain",
+          "ras al khaimah",
+          "fujairah",
+          "mussafah",
+          "emirates driving"
+         ]
+        }
+       },
+       "onScreenText": {
+        "includesExactly": {
+         "values": [
+          "uae",
+          "u.a.e",
+          "dubai",
+          "abu dhabi",
+          "abudhabi",
+          "sharjah",
+          "ajman",
+          "al ain",
+          "ras al khaimah",
+          "fujairah",
+          "mussafah",
+          "emirates driving"
+         ]
+        }
+       },
+       "hashtags": {
+        "includesFuzzy": {
+         "values": [
+          "uae",
+          "dubai",
+          "abudhabi",
+          "sharjah"
+         ],
+         "operator": "or"
+        }
+       },
+       "locationCountryCode": {
+        "includes": [
+         "AE"
+        ]
+       }
+      }
+     }
+    ]
+   },
+   {
+    "name": "onscreen",
+    "operator": "and",
+    "filters": {
+     "onScreenText": {
+      "includesExactly": {
+       "values": [
+        "lisensya",
+        "driving lisensya",
+        "lisensya sa dubai"
+       ]
+      }
+     }
+    },
+    "queries": [
+     {
+      "operator": "or",
+      "filters": {
+       "caption": {
+        "includesExactly": {
+         "values": [
+          "uae",
+          "u.a.e",
+          "dubai",
+          "abu dhabi",
+          "abudhabi",
+          "sharjah",
+          "ajman",
+          "al ain",
+          "ras al khaimah",
+          "fujairah",
+          "mussafah",
+          "emirates driving"
+         ]
+        }
+       },
+       "transcript": {
+        "includesExactly": {
+         "values": [
+          "uae",
+          "u.a.e",
+          "dubai",
+          "abu dhabi",
+          "abudhabi",
+          "sharjah",
+          "ajman",
+          "al ain",
+          "ras al khaimah",
+          "fujairah",
+          "mussafah",
+          "emirates driving"
+         ]
+        }
+       },
+       "onScreenText": {
+        "includesExactly": {
+         "values": [
+          "uae",
+          "u.a.e",
+          "dubai",
+          "abu dhabi",
+          "abudhabi",
+          "sharjah",
+          "ajman",
+          "al ain",
+          "ras al khaimah",
+          "fujairah",
+          "mussafah",
+          "emirates driving"
+         ]
+        }
+       },
+       "hashtags": {
+        "includesFuzzy": {
+         "values": [
+          "uae",
+          "dubai",
+          "abudhabi",
+          "sharjah"
+         ],
+         "operator": "or"
+        }
+       },
+       "locationCountryCode": {
+        "includes": [
+         "AE"
+        ]
+       }
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "projection": "basic",
+ "sort": "viewsCount:desc",
+ "totalCount": 7,
+ "pulled": 7,
+ "creditsConsumed": 14,
+ "pages": [
+  {
+   "data": {
+    "aggregations": {
+     "totalViewsCount": 628811,
+     "averageViewsCount": 89830.14285714286,
+     "totalInteractionsCount": 21379,
+     "averageInteractionsCount": 3054.1428571428573
+    },
+    "results": [
+     {
+      "id": "cnt_e80581dcd789fb3b520e4e0906aa",
+      "matchedQueries": [
+       "said"
+      ],
+      "platform": "tiktok",
+      "profileId": "prf_061ccfb48e986602ab42247c52ad",
+      "profileHandle": "tv5newsph",
+      "profileDisplayName": "TV5 News",
+      "format": "video",
+      "platformType": "video",
+      "title": null,
+      "caption": "#FrontlineWeekend | Literal na napasabak sa giyera ang ilan nating kababayan sa Russia. Ang alok kasi sa kanilang trabahong construction worker at tagalinis, sa pagiging sundalo nauwi.",
+      "thumbnailMediaId": "med_2fc7ca08e28185a81a0cf150d790",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7713233653882522901/thumbnail.webp",
+      "publishedAt": "2026-11-28T14:46:03.000Z",
+      "viewsCount": 240700,
+      "likesCount": 9983,
+      "sharesCount": 1059,
+      "commentsCount": 465,
+      "interactionsCount": 11507,
+      "profileFollowersCount": 7443104,
+      "mediaCount": 1,
+      "hashtags": [
+       "#frontlineweekend"
+      ],
+      "mentions": [],
+      "platformId": "7713233653882522901",
+      "profilePlatformId": "6972052025697682433",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/tv5newsph/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 246,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_cdcd1e8f9b3c50f37f7d5c76bc0f",
+      "matchedQueries": [
+       "said"
+      ],
+      "platform": "youtube",
+      "profileId": "prf_3b3dc47d29b564e61e582666dbe3",
+      "profileHandle": "raffytulfoinaction",
+      "profileDisplayName": "Raffy Tulfo in Action",
+      "format": "video",
+      "platformType": "video",
+      "title": "MGA PINANGKUANG MAGING FRUIT PICKER SA NEW ZEALAND, MAY ISINUMBONG!",
+      "caption": "⚠️PARA SA INYONG MGA SUMBONG AT REKLAMO ⚠️\n\nMaaari po kayong magtungo sa ACTION CENTER ng RAFFY TULFO IN ACTION sa TV5 Media Center, Reliance Cor. Sheridan St., Mandaluyong mula 9:00AM-3:00PM, tuwing Lunes hanggang Biyernes. Mangyari lamang po na magdala ng vaccination card at huwag nang magsama ng bata. Kung kayo naman ay senior citizen o may karamdaman, magpadala na lamang po kayo ng inyong representative sa aming tanggapan. Gaya po ng aming paalala, LIBRE at WALA PONG BAYAD ang serbisyong aming ibinibigay kaya 'wag na 'wag po kayong magpapaloko sa mga scammers na mangangako na pauunahin kayo sa pila at maniningil ng bayad.\n\n#RTIA #TULFO #IDOLRAFFY  #WANTEDSARADYO\n#SUMBONGATAKSYON #RAFFYTULFO #RAFFY #TULFO #RAFFYTULFOINACTION #WSR #TULFOLIVE",
+      "thumbnailMediaId": "med_7f960e8f975e6e18f2fb5b1179fe",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/youtube/OD3StNR3inc/thumbnail.webp",
+      "publishedAt": "2026-11-10T11:00:02.000Z",
+      "viewsCount": 212128,
+      "likesCount": 1040,
+      "sharesCount": null,
+      "commentsCount": 203,
+      "interactionsCount": 1243,
+      "profileFollowersCount": 30100000,
+      "mediaCount": 1,
+      "hashtags": [
+       "#rtia",
+       "#tulfo",
+       "#idolraffy",
+       "#wantedsaradyo",
+       "#sumbongataksyon",
+       "#raffytulfo",
+       "#raffy",
+       "#raffytulfoinaction",
+       "#wsr",
+       "#tulfolive"
+      ],
+      "mentions": [],
+      "platformId": "OD3StNR3inc",
+      "profilePlatformId": "UCxhygwqQ1ZMoBGQM2yEcNug",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/youtube/raffytulfoinaction/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 811,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_3a8ed528ac33e99676ea8494d5a1",
+      "matchedQueries": [
+       "said"
+      ],
+      "platform": "tiktok",
+      "profileId": "prf_d4aa69024341e730b06e2061c392",
+      "profileHandle": "master_kabatang16",
+      "profileDisplayName": "MASTER KABATANG",
+      "format": "video",
+      "platformType": "video",
+      "title": null,
+      "caption": "@MHJ HR @drewmhjhrconsultancy @sarahsaim_official @Wewe in Dubai @Miss_H👸🏼🇵🇭🇦🇪 @PARENG MARLO ✅ @PARENG JOEMAR @_Ⓙⓧⓢⓗⓤⓐ🖤 ",
+      "thumbnailMediaId": "med_a0bf02993570e02be45eeff10aec",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7626689467012648212/thumbnail.webp",
+      "publishedAt": "2026-04-09T09:30:24.000Z",
+      "viewsCount": 86300,
+      "likesCount": 2874,
+      "sharesCount": 930,
+      "commentsCount": 691,
+      "interactionsCount": 4495,
+      "profileFollowersCount": 166603,
+      "mediaCount": 1,
+      "hashtags": [],
+      "mentions": [
+       {
+        "id": null,
+        "platformId": null,
+        "profileHandle": "mhj"
+       },
+       {
+        "id": null,
+        "platformId": null,
+        "profileHandle": "drewmhjhrconsultancy"
+       },
+       {
+        "id": null,
+        "platformId": null,
+        "profileHandle": "sarahsaim_official"
+       },
+       {
+        "id": null,
+        "platformId": null,
+        "profileHandle": "wewe"
+       },
+       {
+        "id": null,
+        "platformId": null,
+        "profileHandle": "miss_h"
+       },
+       {
+        "id": null,
+        "platformId": null,
+        "profileHandle": "pareng"
+       },
+       {
+        "id": null,
+        "platformId": null,
+        "profileHandle": "pareng"
+       },
+       {
+        "id": null,
+        "platformId": null,
+        "profileHandle": "_"
+       }
+      ],
+      "platformId": "7626689467012648212",
+      "profilePlatformId": "6823874739293094918",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/master_kabatang16/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 172,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_1a32bcbf515716b7e994f50a91e5",
+      "matchedQueries": [
+       "said"
+      ],
+      "platform": "tiktok",
+      "profileId": "prf_d4aa69024341e730b06e2061c392",
+      "profileHandle": "master_kabatang16",
+      "profileDisplayName": "MASTER KABATANG",
+      "format": "video",
+      "platformType": "video",
+      "title": null,
+      "caption": "SELF SPONSORED VISA ‼️‼️@7Emirats Associate ",
+      "thumbnailMediaId": "med_fa08b807939f069c2741429a577a",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7626774419179982100/thumbnail.webp",
+      "publishedAt": "2026-04-09T15:00:04.000Z",
+      "viewsCount": 44900,
+      "likesCount": 1229,
+      "sharesCount": 429,
+      "commentsCount": 174,
+      "interactionsCount": 1832,
+      "profileFollowersCount": 166603,
+      "mediaCount": 1,
+      "hashtags": [],
+      "mentions": [
+       {
+        "id": null,
+        "platformId": null,
+        "profileHandle": "7emirats"
+       }
+      ],
+      "platformId": "7626774419179982100",
+      "profilePlatformId": "6823874739293094918",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/master_kabatang16/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 130,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_77be9429a0ccf8b26abf0fb1d183",
+      "matchedQueries": [
+       "said"
+      ],
+      "platform": "tiktok",
+      "profileId": "prf_d4aa69024341e730b06e2061c392",
+      "profileHandle": "master_kabatang16",
+      "profileDisplayName": "MASTER KABATANG",
+      "format": "video",
+      "platformType": "video",
+      "title": null,
+      "caption": "@7Emirats Associate ",
+      "thumbnailMediaId": "med_3945fe2784228d9671f553c1a886",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7624265297670851860/thumbnail.webp",
+      "publishedAt": "2026-04-02T20:43:27.000Z",
+      "viewsCount": 26200,
+      "likesCount": 1203,
+      "sharesCount": 222,
+      "commentsCount": 247,
+      "interactionsCount": 1672,
+      "profileFollowersCount": 166603,
+      "mediaCount": 1,
+      "hashtags": [],
+      "mentions": [
+       {
+        "id": null,
+        "platformId": null,
+        "profileHandle": "7emirats"
+       }
+      ],
+      "platformId": "7624265297670851860",
+      "profilePlatformId": "6823874739293094918",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/master_kabatang16/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 108,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_850fc9b4d552fe03d186971359f3",
+      "matchedQueries": [
+       "onscreen"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_1615914084d877639677a1b3d8c9",
+      "profileHandle": "galadarimotordrivingcentre",
+      "profileDisplayName": "Galadari Driving School",
+      "format": "video",
+      "platformType": "reel",
+      "title": null,
+      "caption": "Learning to Drive with Confidence..\n\nWatch our Filipino student share their real experience taking driving lessons at GMDC! See how they went from super nervous about the test to feeling completely confident behind the wheel. The atmosphere was amazing, and the instructors were there to support them every step of the way. ✨ \n\n#DubaiLife #KabayanDubai #LearnToDrive #GMDC",
+      "thumbnailMediaId": "med_73adbbacb0341118e8724ee76518",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DfFTip6MeWb/thumbnail.webp",
+      "publishedAt": "2026-10-29T15:15:55.000Z",
+      "viewsCount": 9456,
+      "likesCount": 181,
+      "sharesCount": 0,
+      "commentsCount": 33,
+      "interactionsCount": 214,
+      "profileFollowersCount": 71435,
+      "mediaCount": 1,
+      "hashtags": [
+       "#dubailife",
+       "#kabayandubai",
+       "#learntodrive",
+       "#gmdc"
+      ],
+      "mentions": [],
+      "platformId": "DfFTip6MeWb",
+      "profilePlatformId": "1969770571",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/galadarimotordrivingcentre/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 42.769,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_dc76c79a8971f5f6dd15d6b88469",
+      "matchedQueries": [
+       "said"
+      ],
+      "platform": "tiktok",
+      "profileId": "prf_d4aa69024341e730b06e2061c392",
+      "profileHandle": "master_kabatang16",
+      "profileDisplayName": "MASTER KABATANG",
+      "format": "video",
+      "platformType": "video",
+      "title": null,
+      "caption": "@7Emirats Associate  ",
+      "thumbnailMediaId": "med_f54b69c0ba3fe40afa7fd02538f1",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7629099312118615317/thumbnail.webp",
+      "publishedAt": "2026-04-15T21:21:55.000Z",
+      "viewsCount": 9127,
+      "likesCount": 307,
+      "sharesCount": 53,
+      "commentsCount": 56,
+      "interactionsCount": 416,
+      "profileFollowersCount": 166709,
+      "mediaCount": 1,
+      "hashtags": [],
+      "mentions": [
+       {
+        "id": null,
+        "platformId": null,
+        "profileHandle": "7emirats"
+       }
+      ],
+      "platformId": "7629099312118615317",
+      "profilePlatformId": "6823874739293094918",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/master_kabatang16/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 74,
+        "caption": null
+       }
+      ]
+     }
+    ]
+   },
+   "metadata": {
+    "requestId": "req_62GMG8xtXyyOJQwQq6Cjkc4Tgjg2",
+    "executionTime": 1863,
+    "timestamp": 1797061626552,
+    "creditsConsumed": 14,
+    "pagination": {
+     "offset": 0,
+     "limit": 100,
+     "totalCount": 7
+    }
+   }
+  }
+ ]
+}

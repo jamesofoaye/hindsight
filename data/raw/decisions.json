@@ -1,0 +1,911 @@
+{
+ "523a69": {
+  "keep": true,
+  "emirate": "Dubai",
+  "emirate_evidence": "says 'moving to Dubai' and 'RTA approved driving school'",
+  "sponsored": "false",
+  "sponsored_why": "no brand tagged or promoted",
+  "kind": "tips",
+  "topics": [
+   "foreign_licence_exchange",
+   "process"
+  ],
+  "why": "Explains a Pakistani licence cannot be swapped and what that means"
+ },
+ "c1e00c": {
+  "keep": true,
+  "emirate": "Dubai",
+  "emirate_evidence": "says 'moving to Dubai' and 'RTA-approved driving schools'",
+  "sponsored": "false",
+  "sponsored_why": "no brand tagged or promoted",
+  "kind": "tips",
+  "topics": [
+   "foreign_licence_exchange",
+   "process"
+  ],
+  "why": "Explains an Indian licence cannot be swapped and what that means"
+ },
+ "dfc5d5": {
+  "keep": true,
+  "emirate": "Dubai",
+  "emirate_evidence": "caption cites Dubai's RTA licence swaps",
+  "sponsored": "false",
+  "sponsored_why": "no brand tagged or promoted",
+  "kind": "tips",
+  "topics": [
+   "foreign_licence_exchange"
+  ],
+  "why": "Which foreign licences swap without lessons or a test"
+ },
+ "e95f0a": {
+  "keep": false,
+  "drop_reason": "thin: one line on licence exchange inside a general moving guide; same creator's dfc5d5 covers it"
+ },
+ "ac87cc": {
+  "keep": false,
+  "drop_reason": "no speech or text beyond a one-line caption"
+ },
+ "f05601": {
+  "keep": true,
+  "emirate": null,
+  "emirate_evidence": "UAE only ('Africans in UAE'); no emirate named in the part reviewed",
+  "sponsored": "false",
+  "sponsored_why": "no brand tagged or promoted",
+  "kind": "experience",
+  "topics": [
+   "motivation",
+   "fear_of_driving"
+  ],
+  "why": "Personal account of deciding to get a licence despite a fear of the road"
+ },
+ "9ef6a0": {
+  "keep": true,
+  "emirate": "Dubai",
+  "emirate_evidence": "Oriane location city Dubai; Excellence Driving School is a Dubai school",
+  "sponsored": "unknown",
+  "sponsored_why": "radio page interviewing a tagged driving school; no offer or price, but could be a paid feature",
+  "kind": "tips",
+  "topics": [
+   "road_test",
+   "why_people_fail"
+  ],
+  "why": "A school's head of operations on why learners fail the road test"
+ },
+ "135c13": {
+  "keep": false,
+  "drop_reason": "one-line meme about failing the garage parking test; no detail"
+ },
+ "34b533": {
+  "keep": false,
+  "drop_reason": "school advert (Eco Drive, with a sales contact number)"
+ },
+ "e316b6": {
+  "keep": true,
+  "emirate": "Dubai",
+  "emirate_evidence": "says 'failed my driving test in Dubai'",
+  "sponsored": "true",
+  "sponsored_why": "tags @cars24uae and pitches its financing",
+  "kind": "experience",
+  "topics": [
+   "road_test",
+   "fail",
+   "retake"
+  ],
+  "why": "Failed 28 times combined and is on the final road test"
+ },
+ "6b8e13": {
+  "keep": true,
+  "emirate": "Dubai",
+  "emirate_evidence": "#RTAtest, Oriane location city Dubai",
+  "sponsored": "false",
+  "sponsored_why": "no brand tagged or promoted",
+  "kind": "experience",
+  "topics": [
+   "road_test",
+   "fail",
+   "assessment"
+  ],
+  "why": "Long account of failing assessments and tests 28 times"
+ },
+ "5123be": {
+  "keep": true,
+  "emirate": null,
+  "emirate_evidence": "caption says UAE and #rtatest (RTA is Dubai's authority); emirate not confirmed in the part reviewed",
+  "sponsored": "false",
+  "sponsored_why": "no brand tagged or promoted",
+  "kind": "experience",
+  "topics": [
+   "theory_test",
+   "parking_test",
+   "road_test",
+   "fail"
+  ],
+  "why": "15-minute account of every test stage"
+ },
+ "5431c3": {
+  "keep": true,
+  "emirate": "Dubai",
+  "emirate_evidence": "caption names Dubai's RTA",
+  "sponsored": "false",
+  "sponsored_why": "no brand tagged or promoted",
+  "kind": "tips",
+  "topics": [
+   "retake",
+   "cost"
+  ],
+  "why": "What a failed practical test costs: four compulsory sessions plus the retest fee"
+ },
+ "07e863": {
+  "keep": true,
+  "emirate": "Dubai",
+  "emirate_evidence": "caption 'Got My Dubai Driving License'",
+  "sponsored": "unknown",
+  "sponsored_why": "tags @dubber_gadi; no offer or price stated",
+  "kind": "experience",
+  "topics": [
+   "foreign_licence_exchange"
+  ],
+  "why": "Swapped a UK licence for a Dubai one in about ten minutes"
+ },
+ "832720": {
+  "keep": false,
+  "drop_reason": "news headline only, no speech or detail"
+ },
+ "dc8f42": {
+  "keep": false,
+  "drop_reason": "about renewing a licence expired for 10+ years, not a first licence"
+ },
+ "8973f3": {
+  "keep": false,
+  "drop_reason": "motivational prompt with a song as audio; no experience or tip"
+ },
+ "b12b3b": {
+  "keep": true,
+  "emirate": null,
+  "emirate_evidence": "caption says UAE; no emirate in the caption, and the transcript is unreliable (Malayalam speech labelled Tamil)",
+  "sponsored": "false",
+  "sponsored_why": "news feature, no brand promoted",
+  "kind": "experience",
+  "topics": [
+   "motivation",
+   "why_get_a_licence"
+  ],
+  "why": "Feature on how a UAE licence changes a worker's prospects",
+  "language_reviewed": "ml",
+  "language_note": "Oriane labels the speech Tamil; the caption and channel are Malayalam"
+ },
+ "0a7520": {
+  "keep": true,
+  "emirate": "Dubai",
+  "emirate_evidence": "says 'here in Dubai'",
+  "sponsored": "false",
+  "sponsored_why": "no brand tagged or promoted",
+  "kind": "experience",
+  "topics": [
+   "assessment",
+   "fail",
+   "retake"
+  ],
+  "why": "Failed the internal assessment for hesitating; four more hours of lessons required"
+ },
+ "1c3dee": {
+  "keep": false,
+  "drop_reason": "a single spoken sentence; the same learner's three other posts are kept"
+ },
+ "9ede8f": {
+  "keep": true,
+  "emirate": "Dubai",
+  "emirate_evidence": "says 'final driving test here in Dubai'",
+  "sponsored": "false",
+  "sponsored_why": "no brand tagged or promoted",
+  "kind": "experience",
+  "topics": [
+   "road_test",
+   "nerves"
+  ],
+  "why": "The hour before the final road test"
+ },
+ "d577d5": {
+  "keep": true,
+  "emirate": "Dubai",
+  "emirate_evidence": "caption 'I can finally drive in Dubai'",
+  "sponsored": "unknown",
+  "sponsored_why": "Excellence Driving branding is on screen; no offer or tag",
+  "kind": "experience",
+  "topics": [
+   "road_test",
+   "pass"
+  ],
+  "why": "Passed the RTA road test (same learner's journey)"
+ },
+ "dc7b68": {
+  "keep": false,
+  "drop_reason": "news report on Dubai's AI yard test, not experience or tips"
+ },
+ "dbdad8": {
+  "keep": false,
+  "drop_reason": "school advert (Eco Drive instalment offer)"
+ },
+ "521e2a": {
+  "keep": true,
+  "emirate": "Dubai",
+  "emirate_evidence": "caption 'Dubai allows eligible residents to exchange'",
+  "sponsored": "false",
+  "sponsored_why": "no brand tagged or promoted",
+  "kind": "tips",
+  "topics": [
+   "foreign_licence_exchange"
+  ],
+  "why": "Who can exchange a foreign licence without a test",
+  "language_reviewed": "en",
+  "language_note": "the audio is a Hindi song; the content is the English caption"
+ },
+ "fc15e2": {
+  "keep": true,
+  "emirate": "Dubai",
+  "emirate_evidence": "on-screen 'When u pass the final driving test in Dubai'",
+  "sponsored": "false",
+  "sponsored_why": "no brand tagged or promoted",
+  "kind": "experience",
+  "topics": [
+   "road_test",
+   "pass",
+   "attempts"
+  ],
+  "why": "Most-viewed pass post; asks viewers how many attempts they needed"
+ },
+ "c9438b": {
+  "keep": false,
+  "drop_reason": "duplicate of the 2027 automatic-fail rule already kept from dubaisecret_ (9dbce0)"
+ },
+ "a1cb87": {
+  "keep": true,
+  "emirate": "Ras Al Khaimah",
+  "emirate_evidence": "says 'getting driving license in Ras Al Khaimah'",
+  "sponsored": "unknown",
+  "sponsored_why": "names Belhasa Driving Center as her school; no offer or tag seen",
+  "kind": "experience",
+  "topics": [
+   "total_cost",
+   "process",
+   "pass",
+   "timeline"
+  ],
+  "why": "Four first-attempt passes in three months for AED 3,300 total"
+ },
+ "40a42c": {
+  "keep": false,
+  "drop_reason": "about a vehicle inspection service, not a driving licence"
+ },
+ "fd31b0": {
+  "keep": true,
+  "emirate": "Dubai",
+  "emirate_evidence": "says 'Dubai ka driving licence'",
+  "sponsored": "false",
+  "sponsored_why": "no brand tagged or promoted",
+  "kind": "experience",
+  "topics": [
+   "total_cost",
+   "timeline",
+   "process"
+  ],
+  "why": "Says the licence cost about 2.5 lakh rupees and over five months"
+ },
+ "9dbce0": {
+  "keep": true,
+  "emirate": "UAE-wide",
+  "emirate_evidence": "caption 'your UAE driving test' under the UAE traffic law",
+  "sponsored": "false",
+  "sponsored_why": "no brand tagged or promoted",
+  "kind": "rules",
+  "topics": [
+   "rule_change_2027",
+   "road_test"
+  ],
+  "why": "From 1 Jan 2027 one serious mistake fails the test even at 75%"
+ },
+ "158249": {
+  "keep": true,
+  "emirate": "Dubai",
+  "emirate_evidence": "caption 'Your Dubai driving licence from zero'",
+  "sponsored": "false",
+  "sponsored_why": "no brand tagged or promoted",
+  "kind": "tips",
+  "topics": [
+   "process",
+   "total_cost"
+  ],
+  "why": "Every step and the cost, checked against RTA's pages"
+ },
+ "cc6d8d": {
+  "keep": false,
+  "drop_reason": "no usable caption or transcript; only thanks a tagged company"
+ },
+ "425d44": {
+  "keep": true,
+  "emirate": "Dubai",
+  "emirate_evidence": "on-screen DriveDubai and RTA",
+  "sponsored": "unknown",
+  "sponsored_why": "Drive Dubai branding is on screen; no offer or tag",
+  "kind": "experience",
+  "topics": [
+   "timeline",
+   "fail",
+   "pass"
+  ],
+  "why": "Took more than a year, with reschedules and failures"
+ },
+ "cbe703": {
+  "keep": false,
+  "drop_reason": "one-line caption, no speech or detail"
+ },
+ "bc571b": {
+  "keep": true,
+  "emirate": "Abu Dhabi",
+  "emirate_evidence": "title 'Pass Abu Dhabi (UAE) Driving Test (Golden Chance)'",
+  "sponsored": "false",
+  "sponsored_why": "no brand tagged and no offer in the title, caption or mentions",
+  "self_promotion": false,
+  "kind": "experience",
+  "topics": [
+   "golden_chance",
+   "road_test",
+   "pass"
+  ],
+  "why": "Passed the Golden Chance road test first try and explains how"
+ },
+ "9ae024": {
+  "keep": true,
+  "emirate": "Abu Dhabi",
+  "emirate_evidence": "title 'Abu Dhabi Driving license test'",
+  "sponsored": "false",
+  "sponsored_why": "no brand tagged and no offer in the title, caption or mentions",
+  "self_promotion": false,
+  "kind": "experience",
+  "topics": [
+   "road_test",
+   "fail"
+  ],
+  "why": "Follows a friend through a failed road test"
+ },
+ "3a8ede": {
+  "keep": true,
+  "emirate": "Abu Dhabi",
+  "emirate_evidence": "title 'Abu Dhabi driving test failed'",
+  "sponsored": "false",
+  "sponsored_why": "no brand tagged and no offer in the title, caption or mentions",
+  "self_promotion": false,
+  "kind": "experience",
+  "topics": [
+   "road_test",
+   "fail",
+   "smart_test"
+  ],
+  "why": "A friend fails the smart driving test; covers the mistakes"
+ },
+ "b4851b": {
+  "keep": true,
+  "emirate": "Abu Dhabi",
+  "emirate_evidence": "title 'ABUDHABI DRIVING LICENSE COST'",
+  "sponsored": "false",
+  "sponsored_why": "no brand tagged and no offer in the title, caption or mentions",
+  "self_promotion": false,
+  "kind": "experience",
+  "topics": [
+   "total_cost",
+   "golden_chance"
+  ],
+  "why": "Cost of the licence through Golden Chance, in Malayalam"
+ },
+ "57ce8c": {
+  "keep": true,
+  "emirate": "Abu Dhabi",
+  "emirate_evidence": "title 'How to Get an Abu Dhabi Driving License'",
+  "sponsored": "false",
+  "sponsored_why": "no brand tagged and no offer in the title, caption or mentions",
+  "self_promotion": false,
+  "kind": "experience",
+  "topics": [
+   "process",
+   "traffic_file",
+   "eye_test"
+  ],
+  "why": "Whole process from opening the file to receiving the card"
+ },
+ "f88119": {
+  "keep": true,
+  "emirate": "Abu Dhabi",
+  "emirate_evidence": "title 'Driving License in Abu Dhabi in Golden Chance'",
+  "sponsored": "false",
+  "sponsored_why": "no brand tagged and no offer in the title, caption or mentions",
+  "self_promotion": false,
+  "kind": "experience",
+  "topics": [
+   "golden_chance",
+   "road_test",
+   "pass"
+  ],
+  "why": "Golden Chance tips after a first-try road test pass"
+ },
+ "c969c6": {
+  "keep": true,
+  "emirate": "Abu Dhabi",
+  "emirate_evidence": "title 'How To Get Abu Dhabi License'",
+  "sponsored": "false",
+  "sponsored_why": "no brand tagged and no offer in the title, caption or mentions",
+  "self_promotion": false,
+  "kind": "experience",
+  "topics": [
+   "process",
+   "pass"
+  ],
+  "why": "Beginner's account of passing first try (no transcript returned)"
+ },
+ "6591f2": {
+  "keep": true,
+  "emirate": "Abu Dhabi",
+  "emirate_evidence": "title names ABUDHABI",
+  "sponsored": "false",
+  "sponsored_why": "no brand tagged and no offer in the title, caption or mentions",
+  "self_promotion": false,
+  "kind": "experience",
+  "topics": [
+   "process",
+   "timeline"
+  ],
+  "why": "20-minute step-by-step account of her own licence journey"
+ },
+ "0bb7e7": {
+  "keep": true,
+  "emirate": null,
+  "emirate_evidence": "title tags both #Dubai and #Abudhabi, so the emirate of this test is not certain",
+  "sponsored": "false",
+  "sponsored_why": "no brand tagged and no offer in the title, caption or mentions",
+  "self_promotion": false,
+  "kind": "experience",
+  "topics": [
+   "golden_chance",
+   "fail",
+   "total_cost",
+   "retake"
+  ],
+  "why": "Failed the Golden Chance test: what happens next and what it costs"
+ },
+ "a973b1": {
+  "keep": true,
+  "emirate": "Abu Dhabi",
+  "emirate_evidence": "title 'Failed Golden Chance Driving Test in Abu Dhabi'",
+  "sponsored": "false",
+  "sponsored_why": "no brand tagged and no offer in the title, caption or mentions",
+  "self_promotion": false,
+  "kind": "experience",
+  "topics": [
+   "golden_chance",
+   "fail",
+   "retake",
+   "total_cost"
+  ],
+  "why": "Procedure and fees after failing the Golden Chance test"
+ },
+ "183da6": {
+  "keep": true,
+  "emirate": "Abu Dhabi",
+  "emirate_evidence": "title 'Abu Dhabi Golden Chance License'",
+  "sponsored": "false",
+  "sponsored_why": "no brand tagged and no offer in the title, caption or mentions",
+  "self_promotion": false,
+  "kind": "experience",
+  "topics": [
+   "golden_chance",
+   "total_cost",
+   "process",
+   "pass"
+  ],
+  "why": "Full Golden Chance process and price, from his own pass"
+ },
+ "695bc7": {
+  "keep": true,
+  "emirate": "Abu Dhabi",
+  "emirate_evidence": "title 'Driving License in Abu Dhabi?? Cost Breakdown (2025)'",
+  "sponsored": "false",
+  "sponsored_why": "no brand tagged and no offer in the title, caption or mentions",
+  "self_promotion": false,
+  "kind": "experience",
+  "topics": [
+   "total_cost",
+   "process"
+  ],
+  "why": "Cost breakdown of the whole licence"
+ },
+ "29ae54": {
+  "keep": true,
+  "emirate": "Abu Dhabi",
+  "emirate_evidence": "title 'EDC Theory Test in Abu Dhabi'",
+  "sponsored": "false",
+  "sponsored_why": "no brand tagged and no offer in the title, caption or mentions",
+  "self_promotion": false,
+  "kind": "tips",
+  "topics": [
+   "theory_test",
+   "edc"
+  ],
+  "why": "How she passed the EDC theory test first time"
+ },
+ "29eb3b": {
+  "keep": true,
+  "emirate": "Abu Dhabi",
+  "emirate_evidence": "title 'DRIVING LICENSE IN ABU DHABI / EMIRATES DRIVING COMPANY'",
+  "sponsored": "false",
+  "sponsored_why": "names Emirates Driving Company as the school she attended; no offer or tag",
+  "self_promotion": false,
+  "kind": "experience",
+  "topics": [
+   "edc",
+   "process",
+   "road_training"
+  ],
+  "why": "Her route through Emirates Driving Company up to the road training card"
+ },
+ "f6602f": {
+  "keep": true,
+  "emirate": "Abu Dhabi",
+  "emirate_evidence": "title 'my experience in Abu Dhabi'",
+  "sponsored": "false",
+  "sponsored_why": "no brand tagged and no offer in the title, caption or mentions",
+  "self_promotion": false,
+  "kind": "experience",
+  "topics": [
+   "process",
+   "timeline",
+   "total_cost"
+  ],
+  "why": "Her own experience applying for the licence in Abu Dhabi"
+ },
+ "263f74": {
+  "keep": true,
+  "emirate": "Abu Dhabi",
+  "emirate_evidence": "title 'How to Apply Driving License in Abu Dhabi'",
+  "sponsored": "false",
+  "sponsored_why": "no brand tagged and no offer in the title, caption or mentions",
+  "self_promotion": false,
+  "kind": "tips",
+  "topics": [
+   "golden_chance",
+   "process"
+  ],
+  "why": "Golden Chance application steps, from a friend's experience"
+ },
+ "0d465d": {
+  "keep": true,
+  "emirate": "Abu Dhabi",
+  "emirate_evidence": "title names Abu Dhabi emirate",
+  "sponsored": "false",
+  "sponsored_why": "no brand tagged and no offer in the title, caption or mentions",
+  "self_promotion": false,
+  "kind": "experience",
+  "topics": [
+   "process",
+   "foreign_licence_exchange"
+  ],
+  "why": "His own steps to get the licence in Abu Dhabi with an Egyptian licence"
+ },
+ "25d7f9": {
+  "keep": true,
+  "emirate": "Abu Dhabi",
+  "emirate_evidence": "title 'Abu Dhabi Driving License total Cost'",
+  "sponsored": "false",
+  "sponsored_why": "no brand tagged and no offer in the title, caption or mentions",
+  "self_promotion": false,
+  "kind": "experience",
+  "topics": [
+   "total_cost",
+   "eye_test",
+   "theory_test",
+   "parking_test",
+   "road_test",
+   "pass"
+  ],
+  "why": "Total cost and each test, passed first attempt"
+ },
+ "c36612": {
+  "keep": true,
+  "emirate": "Abu Dhabi",
+  "emirate_evidence": "title 'Driving Test in Abu Dhabi 2025'",
+  "sponsored": "false",
+  "sponsored_why": "no brand tagged and no offer in the title, caption or mentions",
+  "self_promotion": false,
+  "kind": "experience",
+  "topics": [
+   "golden_chance",
+   "process",
+   "theory_test",
+   "pass"
+  ],
+  "why": "Got the licence first attempt through Golden Chance; step by step"
+ },
+ "d79501": {
+  "keep": true,
+  "emirate": "Abu Dhabi",
+  "emirate_evidence": "title names Abu Dhabi and Dubai; he says his own licence is from Abu Dhabi",
+  "sponsored": "false",
+  "sponsored_why": "no brand tagged and no offer in the title, caption or mentions",
+  "self_promotion": false,
+  "kind": "experience",
+  "topics": [
+   "process",
+   "total_cost",
+   "golden_chance"
+  ],
+  "why": "Steps and cost, from his own Abu Dhabi licence; also covers Dubai"
+ },
+ "190e84": {
+  "keep": true,
+  "emirate": "Abu Dhabi",
+  "emirate_evidence": "instructor introduces himself as based in Al Dhafra region (Abu Dhabi emirate)",
+  "sponsored": "false",
+  "sponsored_why": "an instructor's or channel's own content with their contact or product in it; no third-party sponsor seen",
+  "self_promotion": true,
+  "kind": "experience",
+  "topics": [
+   "golden_chance",
+   "road_test",
+   "pass"
+  ],
+  "why": "A student passes first try on Golden Chance"
+ },
+ "cfa60c": {
+  "keep": true,
+  "emirate": "Abu Dhabi",
+  "emirate_evidence": "title names Abu Dhabi, Mussafah",
+  "sponsored": "false",
+  "sponsored_why": "no brand tagged and no offer in the title, caption or mentions",
+  "self_promotion": false,
+  "kind": "tips",
+  "topics": [
+   "road_test",
+   "nerves"
+  ],
+  "why": "Beating fear and nerves in the road test at Mussafah"
+ },
+ "431295": {
+  "keep": true,
+  "emirate": "Abu Dhabi",
+  "emirate_evidence": "title 'difference between an Abu Dhabi licence and a Dubai licence'",
+  "sponsored": "false",
+  "sponsored_why": "no brand tagged and no offer in the title, caption or mentions",
+  "self_promotion": false,
+  "kind": "tips",
+  "topics": [
+   "process",
+   "abu_dhabi_vs_dubai"
+  ],
+  "why": "How an Abu Dhabi licence differs from a Dubai one"
+ },
+ "dc9361": {
+  "keep": true,
+  "emirate": "Abu Dhabi",
+  "emirate_evidence": "title 'Driving Licence file in Abu Dhabi with dubai visa'",
+  "sponsored": "false",
+  "sponsored_why": "no brand tagged and no offer in the title, caption or mentions",
+  "self_promotion": false,
+  "kind": "tips",
+  "topics": [
+   "traffic_file",
+   "visa"
+  ],
+  "why": "Opening an Abu Dhabi licence file on a Dubai visa"
+ },
+ "229e29": {
+  "keep": true,
+  "emirate": "Abu Dhabi",
+  "emirate_evidence": "title 'Total cost of driving licence for freshers in Abu Dhabi'",
+  "sponsored": "false",
+  "sponsored_why": "an instructor's or channel's own content with their contact or product in it; no third-party sponsor seen",
+  "self_promotion": true,
+  "kind": "tips",
+  "topics": [
+   "total_cost"
+  ],
+  "why": "Total cost for a first-time learner"
+ },
+ "be8495": {
+  "keep": true,
+  "emirate": "Abu Dhabi",
+  "emirate_evidence": "title 'Golden Chance In Abu Dhabi'",
+  "sponsored": "false",
+  "sponsored_why": "an instructor's or channel's own content with their contact or product in it; no third-party sponsor seen",
+  "self_promotion": true,
+  "kind": "tips",
+  "topics": [
+   "total_cost",
+   "golden_chance"
+  ],
+  "why": "Total cost through Golden Chance"
+ },
+ "ca35c9": {
+  "keep": true,
+  "emirate": "Abu Dhabi",
+  "emirate_evidence": "title 'Parking Test Abu Dhabi'",
+  "sponsored": "false",
+  "sponsored_why": "an instructor's or channel's own content with their contact or product in it; no third-party sponsor seen",
+  "self_promotion": true,
+  "kind": "tips",
+  "topics": [
+   "parking_test"
+  ],
+  "why": "Most-viewed Abu Dhabi post: how to pass the parallel parking test"
+ },
+ "7f9a52": {
+  "keep": true,
+  "emirate": "Abu Dhabi",
+  "emirate_evidence": "title 'How to Pass Driving Test in Abu Dhabi'",
+  "sponsored": "false",
+  "sponsored_why": "an instructor's or channel's own content with their contact or product in it; no third-party sponsor seen",
+  "self_promotion": true,
+  "kind": "tips",
+  "topics": [
+   "road_test",
+   "smart_test"
+  ],
+  "why": "How to pass the smart driving test (no transcript returned)"
+ },
+ "2a352b": {
+  "keep": true,
+  "emirate": "Abu Dhabi",
+  "emirate_evidence": "title 'DRIVING TEST IN ABU DHABI UAE | FINAL ROAD TEST'",
+  "sponsored": "false",
+  "sponsored_why": "an instructor's or channel's own content with their contact or product in it; no third-party sponsor seen",
+  "self_promotion": true,
+  "kind": "tips",
+  "topics": [
+   "road_test"
+  ],
+  "why": "How to pass the final road test (no transcript returned)"
+ },
+ "c02f20": {
+  "keep": true,
+  "emirate": "Abu Dhabi",
+  "emirate_evidence": "title '7 Biggest Mistake Abu Dhabi Final Road Test'",
+  "sponsored": "false",
+  "sponsored_why": "an instructor's or channel's own content with their contact or product in it; no third-party sponsor seen",
+  "self_promotion": true,
+  "kind": "tips",
+  "topics": [
+   "road_test",
+   "mistakes"
+  ],
+  "why": "Seven mistakes to avoid in the final road test"
+ },
+ "43de0c": {
+  "keep": true,
+  "emirate": "Abu Dhabi",
+  "emirate_evidence": "title 'Abudhabi road test key points and tips'",
+  "sponsored": "false",
+  "sponsored_why": "an instructor's or channel's own content with their contact or product in it; no third-party sponsor seen",
+  "self_promotion": true,
+  "kind": "tips",
+  "topics": [
+   "road_test"
+  ],
+  "why": "Road test key points, from getting into the car"
+ },
+ "0c7c87": {
+  "keep": true,
+  "emirate": "Abu Dhabi",
+  "emirate_evidence": "title names Abu Dhabi",
+  "sponsored": "false",
+  "sponsored_why": "an instructor's or channel's own content with their contact or product in it; no third-party sponsor seen",
+  "self_promotion": true,
+  "kind": "tips",
+  "topics": [
+   "road_test",
+   "golden_chance",
+   "female_instructor"
+  ],
+  "why": "A woman instructor on passing the road test first time on Golden Chance"
+ },
+ "0c9d9d": {
+  "keep": true,
+  "emirate": "Abu Dhabi",
+  "emirate_evidence": "title names Mussafah, Abu Dhabi",
+  "sponsored": "false",
+  "sponsored_why": "an instructor's or channel's own content with their contact or product in it; no third-party sponsor seen",
+  "self_promotion": true,
+  "kind": "tips",
+  "topics": [
+   "road_test",
+   "fail",
+   "mistakes",
+   "female_instructor"
+  ],
+  "why": "A failed mock road test in Mussafah and the mistakes behind it"
+ },
+ "d17b4a": {
+  "keep": true,
+  "emirate": "Abu Dhabi",
+  "emirate_evidence": "title 'Parking Test ABU DHABI'",
+  "sponsored": "false",
+  "sponsored_why": "an instructor's or channel's own content with their contact or product in it; no third-party sponsor seen",
+  "self_promotion": true,
+  "kind": "tips",
+  "topics": [
+   "parking_test"
+  ],
+  "why": "Parallel parking for the parking test in three steps"
+ },
+ "500c67": {
+  "keep": true,
+  "emirate": "Abu Dhabi",
+  "emirate_evidence": "title 'Abu Dhabi Driving License Theory Test 2025'",
+  "sponsored": "false",
+  "sponsored_why": "an instructor's or channel's own content with their contact or product in it; no third-party sponsor seen",
+  "self_promotion": true,
+  "kind": "tips",
+  "topics": [
+   "theory_test"
+  ],
+  "why": "50 theory test questions and answers"
+ },
+ "b2de15": {
+  "keep": true,
+  "emirate": "Abu Dhabi",
+  "emirate_evidence": "title names the Abu Dhabi theory test",
+  "sponsored": "false",
+  "sponsored_why": "an instructor's or channel's own content with their contact or product in it; no third-party sponsor seen",
+  "self_promotion": true,
+  "kind": "tips",
+  "topics": [
+   "theory_test"
+  ],
+  "why": "500+ theory test questions in Arabic (no transcript returned)"
+ },
+ "1c3ee5": {
+  "keep": true,
+  "emirate": "Abu Dhabi",
+  "emirate_evidence": "title 'Eye Test Driving License Abu Dhabi'",
+  "sponsored": "false",
+  "sponsored_why": "no brand tagged and no offer in the title, caption or mentions",
+  "self_promotion": false,
+  "kind": "tips",
+  "topics": [
+   "eye_test"
+  ],
+  "why": "How the licence eye test works"
+ },
+ "79291a": {
+  "keep": true,
+  "emirate": "Abu Dhabi",
+  "emirate_evidence": "title 'Abu Dhabi Golden Chance Driving License 2026'",
+  "sponsored": "false",
+  "sponsored_why": "no brand tagged and no offer in the title, caption or mentions",
+  "self_promotion": false,
+  "kind": "tips",
+  "topics": [
+   "golden_chance",
+   "total_cost",
+   "process"
+  ],
+  "why": "Golden Chance cost and steps in 2026"
+ },
+ "b9b275": {
+  "keep": true,
+  "emirate": "Abu Dhabi",
+  "emirate_evidence": "title 'Abu Dhabi UAE ... Al Dhafra Region'",
+  "sponsored": "false",
+  "sponsored_why": "an instructor's or channel's own content with their contact or product in it; no third-party sponsor seen",
+  "self_promotion": true,
+  "kind": "tips",
+  "topics": [
+   "parking_test"
+  ],
+  "why": "Parallel parking test in Al Dhafra region"
+ },
+ "4ad88f": {
+  "keep": false,
+  "drop_reason": "no transcript and the caption only promotes an instructor's phone number"
+ },
+ "36f1d7": {
+  "keep": false,
+  "drop_reason": "a translation company's advert; no transcript returned"
+ }
+}

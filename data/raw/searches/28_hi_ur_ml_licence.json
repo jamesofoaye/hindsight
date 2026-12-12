@@ -1,0 +1,2106 @@
+{
+ "name": "28_hi_ur_ml_licence",
+ "request": {
+  "operator": "or",
+  "queries": [
+   {
+    "name": "caption",
+    "operator": "and",
+    "filters": {
+     "caption": {
+      "includesExactly": {
+       "values": [
+        "ड्राइविंग लाइसेंस",
+        "ड्राइविंग लाइसेन्स",
+        "ड्राइविंग टेस्ट",
+        "गोल्डन चांस",
+        "ڈرائیونگ لائسنس",
+        "ڈرائیونگ لائسینس",
+        "ڈرائیونگ ٹیسٹ",
+        "گولڈن چانس",
+        "ഡ്രൈവിംഗ് ലൈസൻസ്",
+        "ഡ്രൈവിങ് ലൈസൻസ്",
+        "ഡ്രൈവിംഗ് ടെസ്റ്റ്",
+        "ലൈസൻസ്"
+       ]
+      }
+     }
+    },
+    "queries": [
+     {
+      "operator": "or",
+      "filters": {
+       "caption": {
+        "includesExactly": {
+         "values": [
+          "अबू धाबी",
+          "अबूधाबी",
+          "आबू धाबी",
+          "यूएई",
+          "दुबई",
+          "ابوظہبی",
+          "ابو ظہبی",
+          "ابوظبی",
+          "ابو ظبی",
+          "دبئی",
+          "متحدہ عرب امارات",
+          "അബുദാബി",
+          "അബൂദാബി",
+          "യുഎഇ",
+          "ദുബായ്",
+          "ദുബൈ",
+          "uae",
+          "abu dhabi",
+          "abudhabi",
+          "dubai",
+          "sharjah"
+         ]
+        }
+       },
+       "transcript": {
+        "includesExactly": {
+         "values": [
+          "अबू धाबी",
+          "अबूधाबी",
+          "आबू धाबी",
+          "यूएई",
+          "दुबई",
+          "ابوظہبی",
+          "ابو ظہبی",
+          "ابوظبی",
+          "ابو ظبی",
+          "دبئی",
+          "متحدہ عرب امارات",
+          "അബുദാബി",
+          "അബൂദാബി",
+          "യുഎഇ",
+          "ദുബായ്",
+          "ദുബൈ",
+          "uae",
+          "abu dhabi",
+          "abudhabi",
+          "dubai",
+          "sharjah"
+         ]
+        }
+       },
+       "onScreenText": {
+        "includesExactly": {
+         "values": [
+          "अबू धाबी",
+          "अबूधाबी",
+          "आबू धाबी",
+          "यूएई",
+          "दुबई",
+          "ابوظہبی",
+          "ابو ظہبی",
+          "ابوظبی",
+          "ابو ظبی",
+          "دبئی",
+          "متحدہ عرب امارات",
+          "അബുദാബി",
+          "അബൂദാബി",
+          "യുഎഇ",
+          "ദുബായ്",
+          "ദുബൈ",
+          "uae",
+          "abu dhabi",
+          "abudhabi",
+          "dubai",
+          "sharjah"
+         ]
+        }
+       },
+       "hashtags": {
+        "includesFuzzy": {
+         "values": [
+          "uae",
+          "abudhabi",
+          "dubai",
+          "sharjah"
+         ],
+         "operator": "or"
+        }
+       },
+       "locationCountryCode": {
+        "includes": [
+         "AE"
+        ]
+       }
+      }
+     }
+    ]
+   },
+   {
+    "name": "said",
+    "operator": "and",
+    "filters": {
+     "transcript": {
+      "includesExactly": {
+       "values": [
+        "ड्राइविंग लाइसेंस",
+        "ड्राइविंग लाइसेन्स",
+        "ड्राइविंग टेस्ट",
+        "गोल्डन चांस",
+        "ڈرائیونگ لائسنس",
+        "ڈرائیونگ لائسینس",
+        "ڈرائیونگ ٹیسٹ",
+        "گولڈن چانس",
+        "ഡ്രൈവിംഗ് ലൈസൻസ്",
+        "ഡ്രൈവിങ് ലൈസൻസ്",
+        "ഡ്രൈവിംഗ് ടെസ്റ്റ്",
+        "ലൈസൻസ്"
+       ]
+      }
+     }
+    },
+    "queries": [
+     {
+      "operator": "or",
+      "filters": {
+       "caption": {
+        "includesExactly": {
+         "values": [
+          "अबू धाबी",
+          "अबूधाबी",
+          "आबू धाबी",
+          "यूएई",
+          "दुबई",
+          "ابوظہبی",
+          "ابو ظہبی",
+          "ابوظبی",
+          "ابو ظبی",
+          "دبئی",
+          "متحدہ عرب امارات",
+          "അബുദാബി",
+          "അബൂദാബി",
+          "യുഎഇ",
+          "ദുബായ്",
+          "ദുബൈ",
+          "uae",
+          "abu dhabi",
+          "abudhabi",
+          "dubai",
+          "sharjah"
+         ]
+        }
+       },
+       "transcript": {
+        "includesExactly": {
+         "values": [
+          "अबू धाबी",
+          "अबूधाबी",
+          "आबू धाबी",
+          "यूएई",
+          "दुबई",
+          "ابوظہبی",
+          "ابو ظہبی",
+          "ابوظبی",
+          "ابو ظبی",
+          "دبئی",
+          "متحدہ عرب امارات",
+          "അബുദാബി",
+          "അബൂദാബി",
+          "യുഎഇ",
+          "ദുബായ്",
+          "ദുബൈ",
+          "uae",
+          "abu dhabi",
+          "abudhabi",
+          "dubai",
+          "sharjah"
+         ]
+        }
+       },
+       "onScreenText": {
+        "includesExactly": {
+         "values": [
+          "अबू धाबी",
+          "अबूधाबी",
+          "आबू धाबी",
+          "यूएई",
+          "दुबई",
+          "ابوظہبی",
+          "ابو ظہبی",
+          "ابوظبی",
+          "ابو ظبی",
+          "دبئی",
+          "متحدہ عرب امارات",
+          "അബുദാബി",
+          "അബൂദാബി",
+          "യുഎഇ",
+          "ദുബായ്",
+          "ദുബൈ",
+          "uae",
+          "abu dhabi",
+          "abudhabi",
+          "dubai",
+          "sharjah"
+         ]
+        }
+       },
+       "hashtags": {
+        "includesFuzzy": {
+         "values": [
+          "uae",
+          "abudhabi",
+          "dubai",
+          "sharjah"
+         ],
+         "operator": "or"
+        }
+       },
+       "locationCountryCode": {
+        "includes": [
+         "AE"
+        ]
+       }
+      }
+     }
+    ]
+   },
+   {
+    "name": "onscreen",
+    "operator": "and",
+    "filters": {
+     "onScreenText": {
+      "includesExactly": {
+       "values": [
+        "ड्राइविंग लाइसेंस",
+        "ड्राइविंग लाइसेन्स",
+        "ड्राइविंग टेस्ट",
+        "गोल्डन चांस",
+        "ڈرائیونگ لائسنس",
+        "ڈرائیونگ لائسینس",
+        "ڈرائیونگ ٹیسٹ",
+        "گولڈن چانس",
+        "ഡ്രൈവിംഗ് ലൈസൻസ്",
+        "ഡ്രൈവിങ് ലൈസൻസ്",
+        "ഡ്രൈവിംഗ് ടെസ്റ്റ്",
+        "ലൈസൻസ്"
+       ]
+      }
+     }
+    },
+    "queries": [
+     {
+      "operator": "or",
+      "filters": {
+       "caption": {
+        "includesExactly": {
+         "values": [
+          "अबू धाबी",
+          "अबूधाबी",
+          "आबू धाबी",
+          "यूएई",
+          "दुबई",
+          "ابوظہبی",
+          "ابو ظہبی",
+          "ابوظبی",
+          "ابو ظبی",
+          "دبئی",
+          "متحدہ عرب امارات",
+          "അബുദാബി",
+          "അബൂദാബി",
+          "യുഎഇ",
+          "ദുബായ്",
+          "ദുബൈ",
+          "uae",
+          "abu dhabi",
+          "abudhabi",
+          "dubai",
+          "sharjah"
+         ]
+        }
+       },
+       "transcript": {
+        "includesExactly": {
+         "values": [
+          "अबू धाबी",
+          "अबूधाबी",
+          "आबू धाबी",
+          "यूएई",
+          "दुबई",
+          "ابوظہبی",
+          "ابو ظہبی",
+          "ابوظبی",
+          "ابو ظبی",
+          "دبئی",
+          "متحدہ عرب امارات",
+          "അബുദാബി",
+          "അബൂദാബി",
+          "യുഎഇ",
+          "ദുബായ്",
+          "ദുബൈ",
+          "uae",
+          "abu dhabi",
+          "abudhabi",
+          "dubai",
+          "sharjah"
+         ]
+        }
+       },
+       "onScreenText": {
+        "includesExactly": {
+         "values": [
+          "अबू धाबी",
+          "अबूधाबी",
+          "आबू धाबी",
+          "यूएई",
+          "दुबई",
+          "ابوظہبی",
+          "ابو ظہبی",
+          "ابوظبی",
+          "ابو ظبی",
+          "دبئی",
+          "متحدہ عرب امارات",
+          "അബുദാബി",
+          "അബൂദാബി",
+          "യുഎഇ",
+          "ദുബായ്",
+          "ദുബൈ",
+          "uae",
+          "abu dhabi",
+          "abudhabi",
+          "dubai",
+          "sharjah"
+         ]
+        }
+       },
+       "hashtags": {
+        "includesFuzzy": {
+         "values": [
+          "uae",
+          "abudhabi",
+          "dubai",
+          "sharjah"
+         ],
+         "operator": "or"
+        }
+       },
+       "locationCountryCode": {
+        "includes": [
+         "AE"
+        ]
+       }
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "projection": "basic",
+ "sort": "viewsCount:desc",
+ "totalCount": 35,
+ "pulled": 35,
+ "creditsConsumed": 70,
+ "pages": [
+  {
+   "data": {
+    "aggregations": {
+     "totalViewsCount": 1786447,
+     "averageViewsCount": 74435.29166666667,
+     "totalInteractionsCount": 97527,
+     "averageInteractionsCount": 2786.4857142857145
+    },
+    "results": [
+     {
+      "id": "cnt_a3796c1b4824dff1812e72b12b3b",
+      "matchedQueries": [
+       "caption"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_40223160a8bf66a5e1a00470e5e2",
+      "profileHandle": "mediaoneuae",
+      "profileDisplayName": "MediaOne UAE",
+      "format": "video",
+      "platformType": "reel",
+      "title": null,
+      "caption": "യുഎഇ യിൽ ജീവിതം മാറാൻ 'ഡ്രൈവിംഗ് ലൈസൻസ്' എടുക്കണം\n\n#drivinglicense #uae #driving #onestory #mediaone",
+      "thumbnailMediaId": "med_2aef3f2dc680887275c68a0aa8a3",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DgpGwiapMvw/thumbnail.webp",
+      "publishedAt": "2026-12-07T09:30:07.000Z",
+      "viewsCount": 423048,
+      "likesCount": 11886,
+      "sharesCount": null,
+      "commentsCount": 162,
+      "interactionsCount": 12048,
+      "profileFollowersCount": 421082,
+      "mediaCount": 1,
+      "hashtags": [
+       "#drivinglicense",
+       "#uae",
+       "#driving",
+       "#onestory",
+       "#mediaone"
+      ],
+      "mentions": [],
+      "platformId": "DgpGwiapMvw",
+      "profilePlatformId": "48974231185",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/mediaoneuae/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 74.511,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_76b1e81620fca15486c537aa4648",
+      "matchedQueries": [
+       "said"
+      ],
+      "platform": "youtube",
+      "profileId": "prf_fbfe3926daa6a981a7d29c132b21",
+      "profileHandle": "razagraphyunscripted",
+      "profileDisplayName": "RazaGraphyUnscripted",
+      "format": "video",
+      "platformType": "video",
+      "title": "IRAN WAR UPDATE🚨ईरान ने बदला क़ानून• ईरान के पास मिसाइलो का बड़ा शहर• अमरीका का ईरान ने गिराया ड्रोन",
+      "caption": "#razagraphynews #middleest #iran #iranisraelwar #iranwar #trending #israelnews\n\nWatch Big Breaking news from Middle East\nOur Second Channel :-\nhttps://www.youtube.com/c/razagraphy\n---------------\nInstagram : https://www.instagram.com/razagraphyunscripted\n----------------\nPLEASE SUBSCRIBE THE CHANNEL FOR MORE UPDATES.\n----------------\nAny complaint / Enquiry please write us :- razagraphy@gmail.com \n----------------\nTwitter : https://twitter.com/razagraphy\n--\nFacebook : https://www.facebook.com/RazaGraphyMedia\n----------------------------------\n\n⚖️ COPYRIGHT DISCLAIMER / LEGAL NOTICE ⚖️\n=====================================================\n\n► FAIR USE NOTICE:\nThis video contains copyrighted material, the use of which has not always been specifically authorized by the copyright owner. We are making such material available for the purposes of critique, news reporting, commentary, teaching, scholarship, and research. We believe this constitutes a 'Fair Use' of any such copyrighted material as provided for under:\n\n1. INDIAN COPYRIGHT LAW:\nUnder Section 52 of the Indian Copyright Act, 1957, \"Fair Dealing\" with any work for the purpose of private or personal use, criticism, review, or reporting of current events does not constitute an infringement of copyright.\n\n2. UNITED STATES COPYRIGHT LAW:\nUnder Section 107 of the US Copyright Act 1976, allowance is made for \"Fair Use\" for purposes such as criticism, comment, news reporting, teaching, scholarship, and research. Fair use is a use permitted by copyright statute that might otherwise be infringing. Non-profit, educational, or personal use tips the balance in favor of fair use.\n\n3. INTERNATIONAL LAWS:\nThis content complies with the Berne Convention and international copyright frameworks governing fair dealing, transformative use, and news reporting.\n\n► NO COPYRIGHT INFRINGEMENT INTENDED:\nAll rights and credit go directly to the rightful owners. No copyright infringement is intended. All images, video clips, and audio tracks used belong to their respective copyright holders.\n\n► FOR CONTENT REMOVAL / INQUIRIES:\nIf you are the legal owner of any content/media used in this video and wish to have it removed or modified, please contact us directly before taking any legal action or issuing a copyright strike:\n📩 Email: razagraphy@gmail.com \n\nWe will promptly address your concerns and remove the content immediately.\n=====================================================\n----------------------------------\n\n\nClarification :\nAs all you know we are a News Channel, we are providing news with verified\nreferences and proofs. Also we always follow the YouTube community guideline and Indian Government guidelines.\nWe don't support / promote any terrorist organization. We also don't promote violence, we are News channel agency and this is our work to provide news to our audience, that's only what we are doing.\nWe only support peace & love.\n------------------------------------\n\n\nDISCLAIMER:\n\nCopyright Disclaimer under section 107 of the Copyright Act 1976,\nallowance is made for “fair use” for purposes such as criticism,\ncomment, news reporting, teaching, scholarship, education and research.\nFair use is a use permitted by copyright statute that might otherwise\nbe infringing.\n\nOur motto is spreading love and exposing all harmful agendas, our motto\nis to expose fake news and provide you real news with proof and facts.\n\nOur Director / Anchor Mr.Mohd Raza Highly qualified and professional\nMedia animator, completed 4 yr Degree in Media Animation.\nI Also have 9 years of experience working in National News television.\n---------------------------------\nGratitude :\nWe are Thankful to #Youtube because of it we are able to work freely\nand providing you the real News without any pressure.\n\n\nThank You!\n\n#razagraphy #razagraphynews #razagraphylatestnews #razagraphymedia \n#razagraphyhindinews #razagraphyunscripted #razagraphyenglish",
+      "thumbnailMediaId": "med_d3a83e58e7e1053ba6d88dda2d72",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/youtube/WRq0e3aGf4g/thumbnail.webp",
+      "publishedAt": "2026-12-07T02:40:09.000Z",
+      "viewsCount": 354314,
+      "likesCount": 32063,
+      "sharesCount": null,
+      "commentsCount": 469,
+      "interactionsCount": 32532,
+      "profileFollowersCount": 2570000,
+      "mediaCount": 1,
+      "hashtags": [
+       "#razagraphynews",
+       "#middleest",
+       "#iran",
+       "#iranisraelwar",
+       "#iranwar",
+       "#trending",
+       "#israelnews",
+       "#youtube",
+       "#razagraphy",
+       "#razagraphylatestnews",
+       "#razagraphymedia",
+       "#razagraphyhindinews",
+       "#razagraphyunscripted",
+       "#razagraphyenglish"
+      ],
+      "mentions": [],
+      "platformId": "WRq0e3aGf4g",
+      "profilePlatformId": "UCKRQ_17qaTZJtMaajx_WHgQ",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/youtube/razagraphyunscripted/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 971,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_3be142a02773a5ae5ecdd9b6cf35",
+      "matchedQueries": [
+       "said"
+      ],
+      "platform": "tiktok",
+      "profileId": "prf_950b5858998ead3ac103bcd0202a",
+      "profileHandle": "sharoz_pashtun",
+      "profileDisplayName": "Sharoz Pashtun",
+      "format": "video",
+      "platformType": "video",
+      "title": null,
+      "caption": "Uae Driving License 🤩 #dontmissend #sharozpashtun #foryou #uaedrivinglicense #uae  @AL NASSIR DRIVING SCHOOL ABD🚘 ",
+      "thumbnailMediaId": "med_1aabdeb6dafe1853d57ac8e650f5",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7672065431150054676/thumbnail.webp",
+      "publishedAt": "2026-08-09T16:12:19.000Z",
+      "viewsCount": 310700,
+      "likesCount": 11400,
+      "sharesCount": 367,
+      "commentsCount": 268,
+      "interactionsCount": 12035,
+      "profileFollowersCount": 1172197,
+      "mediaCount": 1,
+      "hashtags": [
+       "#dontmissend",
+       "#sharozpashtun",
+       "#foryou",
+       "#uaedrivinglicense",
+       "#uae"
+      ],
+      "mentions": [
+       {
+        "id": "prf_cb5382ba010713a5b798a8322c1d",
+        "platformId": "7285812112940696584",
+        "profileHandle": "alnassirdrivingschoolmus"
+       }
+      ],
+      "platformId": "7672065431150054676",
+      "profilePlatformId": "6661080284835889157",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/sharoz_pashtun/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 64,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_ccb4ab00fadc2cf5b380e9732e57",
+      "matchedQueries": [
+       "said"
+      ],
+      "platform": "youtube",
+      "profileId": "prf_7b761a4b75f9ba8e2ad81c9f0a74",
+      "profileHandle": "cryptowalaindia",
+      "profileDisplayName": "CryptoWala",
+      "format": "video",
+      "platformType": "short",
+      "title": "Union Minister says No to Aadhar Ask cot Voter ID",
+      "caption": "Union Minister Rejects Aadhaar, Wants Voter ID Instead.\n\nUnion Panchayati Raj Minister Rajiv Ranjan Singh, also known as Lalan Singh, announced that Aadhaar will no longer be the primary basis for identifying beneficiaries and processing payments under his ministry's new scheme, the PM Viksit Gram Swaraj Yojana. Instead, beneficiaries will need to provide their voter ID (EPIC) number along with biometric authentication. According to Indian Express and Scroll, his reason was that an Aadhaar card can be made in five minutes.\n\nIn this video we break down what the minister actually said, what it means for the Aadhaar card linked to your bank, SIM, gas, ration and PAN, why this matters during the SIR electoral roll revision, and the bigger question: why does India need Aadhaar, PAN, voter ID, driving licence, ration card and passport when countries like UAE run everything on a single Emirates ID?\n\nAadhaar news, voter ID update, Lalan Singh statement, Panchayati Raj scheme, biometric authentication explained.\n\n#CryptoWala #Aadhaar #VoterID #LalanSingh",
+      "thumbnailMediaId": "med_9d766606508c953e535e357dcac7",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/youtube/G_xKK1UUQJo/thumbnail.webp",
+      "publishedAt": "2026-11-05T12:39:15.000Z",
+      "viewsCount": 245106,
+      "likesCount": 17327,
+      "sharesCount": null,
+      "commentsCount": 866,
+      "interactionsCount": 18193,
+      "profileFollowersCount": 417000,
+      "mediaCount": 1,
+      "hashtags": [
+       "#cryptowala",
+       "#aadhaar",
+       "#voterid",
+       "#lalansingh"
+      ],
+      "mentions": [],
+      "platformId": "G_xKK1UUQJo",
+      "profilePlatformId": "UCBXQDtsm8VOSfEkXbu9FmVw",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/youtube/cryptowalaindia/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 178,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_428bce2d6527f9b19db157379ddd",
+      "matchedQueries": [
+       "said"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_79552728514bd6bc574360cbcdb6",
+      "profileHandle": "itsromankhan",
+      "profileDisplayName": "Roman Khan",
+      "format": "video",
+      "platformType": "reel",
+      "title": null,
+      "caption": "Good news for our Clients Now you can get Any Car Bank Finance and Inhouse finance all Financing facilities available serious person call now. \nBusiness Owners and Company Owners can apply\nMore than 200 Gcc Cars Available \n\nFor Bank Financing you will get free\n✅ ZERO Down Payment\n📃 FREE Registration & Mulkiya\n🛡️ FREE Full Comprehensive Insurance\n🛠️ FREE First Service + Polish + Oil Filter Change\n⛽ FREE Full Fuel Tank + FREE Salik\n✔ Agency Maintained | Low Mileage\n✔ Available for Cash or Bank Financing\n✔ All Cars Are GCC Specs\n✔ Auto Loan Processing Anywhere in UAE\n✔ Pay First Installment After 3–4 Months\n✔ All Nationalities are Welcome\n✔ Newly Passed Drivers Accepted\n✔ Listed & Non-listed Companies can be Approved\n✔ Minimum Salary: AED 3,000\n✔ Even Without Driving\nFor Complete Information Call & Whatapp",
+      "thumbnailMediaId": "med_ca8fe377e36a3905510fdc3bc23f",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/Dd4OHF5oKjo/thumbnail.webp",
+      "publishedAt": "2026-09-29T16:50:13.000Z",
+      "viewsCount": 121010,
+      "likesCount": 11689,
+      "sharesCount": 22,
+      "commentsCount": 12,
+      "interactionsCount": 11723,
+      "profileFollowersCount": 1519066,
+      "mediaCount": 1,
+      "hashtags": [],
+      "mentions": [
+       {
+        "id": null,
+        "platformId": null,
+        "profileHandle": "cars4me.ae"
+       }
+      ],
+      "platformId": "Dd4OHF5oKjo",
+      "profilePlatformId": "1952139862",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/itsromankhan/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 98.532,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_ed5e06fd0903b7307735e9b6e161",
+      "matchedQueries": [
+       "said"
+      ],
+      "platform": "youtube",
+      "profileId": "prf_d47a4a40bd45d18e4887590e8fc1",
+      "profileHandle": "alizehjamali",
+      "profileDisplayName": "Alizeh Jamali",
+      "format": "video",
+      "platformType": "video",
+      "title": "Daily Vlogging Is Getting Difficult 😭 | Need Nepali Driving License ASAP #alizehjamali #vlog #viral",
+      "caption": "❤️ Thankyou so much for watching ❤️\n\n………. \n\nSocials : \n\n Instagram : https://www.instagram.com/alizeh.jamali?igsi=dXVwcmszcnN5bGVk&utm_source=qr\n\n\nTiktok : https://www.tiktok.com/@alizehjamalii?_r=1&_t=ZS-9933xu9xtDQ\n\n\nFacebook : https://www.facebook.com/share/184LvVnfWq/?mibextid=wwXIfr\n\n\n\n#alizehjamali #bengali #bangladesh #crew #aayuzeh #trendingvlogs #viralvlogs #pakistani #vlogger #vlogging #viral #pakistan #trending #india #nepal #nepali #love #vlog #dailyvlog #vlogs",
+      "thumbnailMediaId": "med_25e5a0f349210628736dece7444d",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/youtube/SArQwtJtm3A/thumbnail.webp",
+      "publishedAt": "2026-11-02T02:15:42.000Z",
+      "viewsCount": 81353,
+      "likesCount": 3486,
+      "sharesCount": null,
+      "commentsCount": 361,
+      "interactionsCount": 3847,
+      "profileFollowersCount": 871000,
+      "mediaCount": 1,
+      "hashtags": [
+       "#alizehjamali",
+       "#vlog",
+       "#viral",
+       "#bengali",
+       "#bangladesh",
+       "#crew",
+       "#aayuzeh",
+       "#trendingvlogs",
+       "#viralvlogs",
+       "#pakistani",
+       "#vlogger",
+       "#vlogging",
+       "#pakistan",
+       "#trending",
+       "#india",
+       "#nepal",
+       "#nepali",
+       "#love",
+       "#dailyvlog",
+       "#vlogs"
+      ],
+      "mentions": [
+       {
+        "id": null,
+        "platformId": null,
+        "profileHandle": "alizehjamalii"
+       }
+      ],
+      "platformId": "SArQwtJtm3A",
+      "profilePlatformId": "UCvwfEDUxYfpSckdXOI2Zdyw",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/youtube/alizehjamali/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 1071,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_2732292e882dec28893df614eab8",
+      "matchedQueries": [
+       "said"
+      ],
+      "platform": "tiktok",
+      "profileId": "prf_4d0cb0407d56605323cb930fdd88",
+      "profileHandle": "easyridetourism",
+      "profileDisplayName": "Easy Ride Tourism",
+      "format": "video",
+      "platformType": "video",
+      "title": null,
+      "caption": "🚖 GCC TAXI DRIVERS | EARN IN ARMENIA 🇦🇲 Are you a taxi driver living in Dubai, Qatar, Bahrain, Oman or the GCC? 🌍 Looking for new opportunities? Explore taxi-driving work opportunities in Armenia! 📍 Yerevan, Armenia 🇦🇲 Contact MARJ GLOBAL for more information about eligibility and the legal work process. #Armenia #Dubai #Qatar #Bahrain #Oman ",
+      "thumbnailMediaId": "med_6af12c2df3fbc8f2294d89d45a2d",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7713649583322041622/thumbnail.webp",
+      "publishedAt": "2026-11-29T17:40:02.000Z",
+      "viewsCount": 61600,
+      "likesCount": 2488,
+      "sharesCount": 701,
+      "commentsCount": 189,
+      "interactionsCount": 3378,
+      "profileFollowersCount": 122577,
+      "mediaCount": 1,
+      "hashtags": [
+       "#armenia",
+       "#dubai",
+       "#qatar",
+       "#bahrain",
+       "#oman"
+      ],
+      "mentions": [],
+      "platformId": "7713649583322041622",
+      "profilePlatformId": "7475074259649528854",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/easyridetourism/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 110,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_36fa93e66662787dd6b82f7f7d41",
+      "matchedQueries": [
+       "said"
+      ],
+      "platform": "youtube",
+      "profileId": "prf_9f1969e485dc0a467899fa17f067",
+      "profileHandle": "geonews",
+      "profileDisplayName": "Geo News",
+      "format": "video",
+      "platformType": "video",
+      "title": "Major Breaking News from Islamabad | Latest Pakistan Updates | 12PM Headlines Geo News (10 Dec 2026)",
+      "caption": "Major breaking news from Islamabad! Get the latest updates on important national developments, government decisions, political affairs and key announcements from Pakistan's capital.\n#Islamabad #BreakingNews #PakistanNews #IslamabadNews #PakistanPolitics #LatestUpdates #GeoNews #geoheadlines \nTimeStamp / Chapters : 12 PM Headlines Geo News (10 Dec 2026)\n00:00 - Pakistan-US Political Consultations Begin After 10 Years\n01:08 - Rain and Snowfall Bring Cold Weather Across Pakistan\n02:14 - FIA and Hockey Federation Investigate Human Smuggling\n02:48 - National Assembly Session: MQM Boycott Talks and Political Developments\n03:37 - Bilawal Bhutto May Meet Opposition Leaders for Talks\n04:09 - Government Collects Rs526 Billion Through Petroleum Levy\n04:43 - Diesel Price Reduced by Rs2, Petrol Price Unchanged\n05:35 - Rana Sanaullah Calls for Parliamentary Debate on New Provinces\n06:14 - Ali Muhammad Khan Questions PTI's Negotiation Strategy\n06:53 - Human Rights Day: Leaders Call for Protection of Rights\n08:04 - Ishaq Dar and UK Foreign Secretary Discuss Reko Diq Attack\n08:35 - KP Police Salaries Increased by Up to 75%\n09:05 - Six Arrested Over Anti-Pakistan Slogans in Karachi\n09:36 - Lahore High Court Upholds Widow's Inheritance Rights\n10:09 - Saudi Arabia Issues Security Alert in Jazan\n10:21 - Trump Says US Is Nearing Victory in Iran War\n10:44 - Islamabad High Court Hears Petition Against Sealing Fazlur Rehman's House\n11:01 - Lahore High Court Rules on Disciplinary Action Against Retired Employees\n11:34 - Mohsin Naqvi Sets January 15 Deadline for Margalla Road Projects\n12:10 - Chief Justice Yahya Afridi Calls for Effective Protection of Human Rights\n12:55 - Major Raja Muhammad Hussain Shaheed's 55th Martyrdom Anniversary\n14:01 - NCCIA Raids Karachi Call Centre, Arrests 10 Suspects\n14:20 - Sharjeel Memon Discusses Transporters' Issues\n14:49 - Israel Opposition Leader Seeks to Form New Government\n15:24 - Nvidia CEO Jensen Huang's Salary Set at $1\n16:05 - Cyclone Ditwah Floods Sri Lanka, Maldives Issues Yellow Alert\n16:42 - Sharjah Warriors Beat Dubai Capitals in ILT20\n17:07 - Real Madrid Defeat Arsenal 4-2 in Champions League\n17:26 - 19th International Urdu Conference Begins in Karachi\n17:45 - Dune: Part Three Premieres in London\n18:08 - Lollywood Star Babra Sharif Celebrates Her Birthday\n\nStay informed with the latest developments involving the federal government, national security, politics and other important issues.\nSearch Keywords\n- Islamabad breaking news today\n- Major news from Islamabad\n- Pakistan breaking news 10 December 2026\n- Islamabad latest updates\n- Pakistan political news today\n- Federal government latest news\n- Islamabad news headlines\n- Pakistan national news\n- Latest government announcements\n- Geo News 12PM Headlines\n\n\nWatch Geo News 12PM Headlines for breaking news, top stories and the latest updates from Pakistan and around the world.\n\nSubscribe to Geo News for reliable news coverage, live updates and the latest headlines\n\n\nGeo News is Pakistan's Number. 1 news channel, catering to a diverse audience with the latest updates on local and global political developments, sports, business, and entertainment. Known for its dedicated news services and top-notch coverage of breaking events, Geo News has established a markedly distinct position in the electronic media landscape. The ethos of transparency and accountability lies at the heart of Geo's principles, solidifying its stature as one of the most trusted sources of information both within Pakistan and beyond. \n\nDo not miss an important news update ever. Subscribe and hit the bell icon to subscribe to Geo News alerts https://bit.ly/3rDNo5j\nWatch Geo News LiveStream: https://www.youtube.com/live/9mXKvBYgZ_E\nFor More Videos Subscribe - https://www.youtube.com/geonews\nFor more Geo Digital Videos Watch on : https://www.youtube.com/channel/UCF0QNWftPjgTul56ANdm2xA\n\nVisit our Website for More Latest Update - https://www.geo.tv/\n Twitter Urdu: https://twitter.com/geonews_urdu\n  Twitter Eng: https://twitter.com/geonews_english\n  Facebook Urdu: https://www.facebook.com/GeoUrduDotTv/\n  Facebook Eng: https://www.facebook.com/GeoEnglishdotTV/\n  Instagram Urdu: https://www.instagram.com/geourdudottv/\n  Instagram Eng: https://www.instagram.com/geonewsdottv/\n  TikTok: https://www.tiktok.com/@geonews\n\nGeo | Geo News | Geo Today News|Geo News Updates | Geo News Live | Geo Youtube Channel | Geo Channel | Today Geo TV Live | Geo TV | Geo Live TV | Geo Live News  | Geo Live | Geo News Live Streaming |Today News | Live News | Breaking News | Latest News | Pakistan Breaking News | Breaking News Today | News Headlines | Headlines News | Pakistan News | Headlines | Live News",
+      "thumbnailMediaId": "med_0427cf57b2865c12a69b7adc6d5e",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/youtube/7ycQ6HP4Llw/thumbnail.webp",
+      "publishedAt": "2026-12-10T07:50:42.000Z",
+      "viewsCount": 39970,
+      "likesCount": 378,
+      "sharesCount": null,
+      "commentsCount": 4,
+      "interactionsCount": 382,
+      "profileFollowersCount": 21300000,
+      "mediaCount": 1,
+      "hashtags": [
+       "#islamabad",
+       "#breakingnews",
+       "#pakistannews",
+       "#islamabadnews",
+       "#pakistanpolitics",
+       "#latestupdates",
+       "#geonews",
+       "#geoheadlines"
+      ],
+      "mentions": [
+       {
+        "id": "prf_9f1969e485dc0a467899fa17f067",
+        "platformId": "UC_vt34wimdCzdkrzVejwX9g",
+        "profileHandle": "geonews"
+       }
+      ],
+      "platformId": "7ycQ6HP4Llw",
+      "profilePlatformId": "UC_vt34wimdCzdkrzVejwX9g",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/youtube/geonews/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 1098,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_0177bc7f9a3990e7a13a198d8a7f",
+      "matchedQueries": [
+       "said"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_af14de072dc66ebcfa7ff553c7a3",
+      "profileHandle": "reporter_neha_",
+      "profileDisplayName": "Neha Dhonchak",
+      "format": "video",
+      "platformType": "reel",
+      "title": null,
+      "caption": "हिसार में Taxi ड्राइवरों के लिए सुनहरा मौका ! जाने क्या खास है 24 जून को ? #Taxidriver #hisar",
+      "thumbnailMediaId": "med_608ca531a9d3804f66ad9eaf389b",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DZXl-3oslGu/thumbnail.webp",
+      "publishedAt": "2026-06-09T14:39:32.000Z",
+      "viewsCount": 25331,
+      "likesCount": 372,
+      "sharesCount": 243,
+      "commentsCount": 0,
+      "interactionsCount": 615,
+      "profileFollowersCount": 61935,
+      "mediaCount": 1,
+      "hashtags": [
+       "#hisar",
+       "#taxidriver"
+      ],
+      "mentions": [],
+      "platformId": "DZXl-3oslGu",
+      "profilePlatformId": "48979288010",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/reporter_neha_/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 77.666,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_4a2b093f48d4e742a1b1a407b5f4",
+      "matchedQueries": [
+       "caption"
+      ],
+      "platform": "tiktok",
+      "profileId": "prf_1d20be140cc2b8af65cb1d01d697",
+      "profileHandle": "mediaonetv.in",
+      "profileDisplayName": "MediaOne TV",
+      "format": "video",
+      "platformType": "video",
+      "title": null,
+      "caption": "ഡ്രൈവർക്ക് ആറുമാസം തടവും 1 ലക്ഷം ദിർഹം (26 ലക്ഷം രൂപ ) പിഴയും ശിക്ഷ, കൂടാതെ, പ്രതി ഉപയോഗിച്ച വാഹനം കണ്ടുകെട്ടാനും, ശിക്ഷാ കാലാവധിക്ക് ശേഷം മൂന്ന് വർഷത്തേക്ക് ഡ്രൈവിംഗ് ലൈസൻസ് സസ്പെൻഡ് ചെയ്യാനും അബൂദബി കോടതി ഉത്തരവിട്ടു Abu Dhabi driver gets 6 months in jail, Dh100,000 fine for driving against the flow of traffic The driver, whose car was impounded, was intoxicated",
+      "thumbnailMediaId": "med_9d4ae146cf6cccc7b72cec53c98b",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7674967761843473682/thumbnail.webp",
+      "publishedAt": "2026-08-17T11:54:47.000Z",
+      "viewsCount": 20600,
+      "likesCount": 308,
+      "sharesCount": 47,
+      "commentsCount": 1,
+      "interactionsCount": 356,
+      "profileFollowersCount": 213849,
+      "mediaCount": 1,
+      "hashtags": [],
+      "mentions": [],
+      "platformId": "7674967761843473682",
+      "profilePlatformId": "6767667545476465666",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/mediaonetv.in/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 32,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_805d479d10badd01e2692743916f",
+      "matchedQueries": [
+       "caption"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_c1853923f41fbfe31b0837fcd8c4",
+      "profileHandle": "shafeequemaster",
+      "profileDisplayName": "Shafeeque Master",
+      "format": "video",
+      "platformType": "reel",
+      "title": null,
+      "caption": "ദുബായ് ഡ്രൈവിംഗ് ലൈസൻസ്  ഇത് വരെ എടുത്തില്ലേ? \n@ecodriveuae #drivinlicense #dubadrives #driverslovers❤️👌 #offer",
+      "thumbnailMediaId": "med_bf63a613cb1e35cfb42dee32ef82",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DgHwCF9oFtQ/thumbnail.webp",
+      "publishedAt": "2026-11-24T10:35:46.000Z",
+      "viewsCount": 16260,
+      "likesCount": 70,
+      "sharesCount": null,
+      "commentsCount": 19,
+      "interactionsCount": 89,
+      "profileFollowersCount": 52507,
+      "mediaCount": 1,
+      "hashtags": [
+       "#drivinlicense",
+       "#dubadrives",
+       "#driverslovers",
+       "#offer"
+      ],
+      "mentions": [
+       {
+        "id": "prf_d57d91749dab3450b569fa6f32fa",
+        "platformId": "48824067804",
+        "profileHandle": "ecodriveuae"
+       }
+      ],
+      "platformId": "DgHwCF9oFtQ",
+      "profilePlatformId": "7644989870",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/shafeequemaster/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 78.699,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_391ff531182608aac5bf2a060713",
+      "matchedQueries": [
+       "said"
+      ],
+      "platform": "youtube",
+      "profileId": "prf_481066786bb773f09969c70adead",
+      "profileHandle": "hazivlogss",
+      "profileDisplayName": "Hazivlogs",
+      "format": "video",
+      "platformType": "video",
+      "title": "ഇതാണ് എന്റെ നാട്… പാലക്കാട്!🌴",
+      "caption": "#Palakkad #MalayalamVlog #HaziVlogs #VillageLife #KeralaVlog #home",
+      "thumbnailMediaId": "med_ab188a7539b921c30e13c045fca9",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/youtube/VgmWJ0b27hc/thumbnail.webp",
+      "publishedAt": "2026-12-03T16:18:55.000Z",
+      "viewsCount": 15811,
+      "likesCount": 122,
+      "sharesCount": null,
+      "commentsCount": 12,
+      "interactionsCount": 134,
+      "profileFollowersCount": 19400,
+      "mediaCount": 1,
+      "hashtags": [
+       "#palakkad",
+       "#malayalamvlog",
+       "#hazivlogs",
+       "#villagelife",
+       "#keralavlog",
+       "#home"
+      ],
+      "mentions": [],
+      "platformId": "VgmWJ0b27hc",
+      "profilePlatformId": "UCd1gzzJnCcH-Ui6nzLB9p3w",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/youtube/hazivlogss/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 989,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_93eabf9f3819a1ed79ea42c4a598",
+      "matchedQueries": [
+       "said"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_15d1ec88be3309cbd79a95375912",
+      "profileHandle": "vinay_bansal_mehandi_artist",
+      "profileDisplayName": "Vinay",
+      "format": "video",
+      "platformType": "reel",
+      "title": null,
+      "caption": "Dubai work krne Vali team Team @vinaybansalmehandiartist \nFor booking 👉8929984006 Classes 👉8287554032\n.\n.\n#bridalmehndi #vinaybansalmehandiartist #henna #mehndi #henna wedding hennaart hennaartist mehndidesigns hennatattoo mehendi mehndidesign hennadesign mehndiartist hennadesigns mehndiart bride bridalhenna hennainspire art hennalove indianwedding bridalmehndi bridal vinaybansalmehandiartist mehendi mehndi\nmehandimehndidesign\nmehndiartist reels trending viral...",
+      "thumbnailMediaId": "med_b17b5b81362268a80512635dd45d",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DdwVulDhiED/thumbnail.webp",
+      "publishedAt": "2026-09-26T15:21:58.000Z",
+      "viewsCount": 14228,
+      "likesCount": 382,
+      "sharesCount": 23,
+      "commentsCount": 7,
+      "interactionsCount": 412,
+      "profileFollowersCount": 168104,
+      "mediaCount": 1,
+      "hashtags": [
+       "#bridalmehndi",
+       "#vinaybansalmehandiartist",
+       "#henna",
+       "#mehndi"
+      ],
+      "mentions": [
+       {
+        "id": null,
+        "platformId": null,
+        "profileHandle": "vinaybansalmehandiartist"
+       }
+      ],
+      "platformId": "DdwVulDhiED",
+      "profilePlatformId": "47863107679",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/vinay_bansal_mehandi_artist/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 40.54,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_a1e4abb850d8aadfb1b0cddc7b68",
+      "matchedQueries": [
+       "caption"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_972f4612b886555ead1adf98ab2f",
+      "profileHandle": "news18kerala",
+      "profileDisplayName": "News18 Kerala",
+      "format": "video",
+      "platformType": "reel",
+      "title": null,
+      "caption": "Dubai Driving License | ദുബായ് ഡ്രൈവിങ് ലൈസൻസ് ഇനി എളുപ്പത്തിൽ നേടാം |AI Smart Yard Test | RTA \n\n#dubaidrivinglicense #rta #ai #smartyardtest",
+      "thumbnailMediaId": "med_756940f4aefafebe8cb19ca5741d",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/Dd9QoJAFCGI/thumbnail.webp",
+      "publishedAt": "2026-10-01T15:44:42.000Z",
+      "viewsCount": 11432,
+      "likesCount": 101,
+      "sharesCount": 100,
+      "commentsCount": 1,
+      "interactionsCount": 202,
+      "profileFollowersCount": 580988,
+      "mediaCount": 1,
+      "hashtags": [
+       "#dubaidrivinglicense",
+       "#rta",
+       "#ai",
+       "#smartyardtest"
+      ],
+      "mentions": [],
+      "platformId": "Dd9QoJAFCGI",
+      "profilePlatformId": "8119209607",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/news18kerala/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 52.616,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_83ce5a6ac42dab7ed9e2da3dfe95",
+      "matchedQueries": [
+       "caption"
+      ],
+      "platform": "tiktok",
+      "profileId": "prf_701cea113cc8ff01774357517e48",
+      "profileHandle": "gulfvartha",
+      "profileDisplayName": "gulf vartha",
+      "format": "video",
+      "platformType": "video",
+      "title": null,
+      "caption": "#creatorsearchinsights  വെറും 3400 ന് കമ്പനി ലൈസൻസ് കിട്ടുന്ന ബെസ്റ്റ് ടൈം ഇതാണ്.. 100% Ownership  10 business activities included  #gulfvartha  #dubai #businessideas #foryou ",
+      "thumbnailMediaId": "med_d99a0272c09862cf9fb62060450f",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7617206963062967572/thumbnail.webp",
+      "publishedAt": "2026-03-14T20:13:32.000Z",
+      "viewsCount": 10900,
+      "likesCount": 103,
+      "sharesCount": 32,
+      "commentsCount": 0,
+      "interactionsCount": 135,
+      "profileFollowersCount": 202596,
+      "mediaCount": 1,
+      "hashtags": [
+       "#creatorsearchinsights",
+       "#gulfvartha",
+       "#dubai",
+       "#businessideas",
+       "#foryou"
+      ],
+      "mentions": [],
+      "platformId": "7617206963062967572",
+      "profilePlatformId": "6755512574659937286",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/gulfvartha/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 88,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_190c676281d44f484499bf5d565d",
+      "matchedQueries": [
+       "said"
+      ],
+      "platform": "youtube",
+      "profileId": "prf_e76ea3b8036eee2aa1bf172da9d8",
+      "profileHandle": "movie_analysis_7",
+      "profileDisplayName": "MOVIE ANALYSIS ",
+      "format": "video",
+      "platformType": "short",
+      "title": "#aura",
+      "caption": "Radhe Radhe 🌸🌹 Jai Shree Krishna 💖 Radhe Krishna bhajan Radha Rani bhajan Status Shree Ganesh Bhajan Status Bholenath Bhajan status Khatu Shyam Bhakti Khatu Shyam Bhajan Status Khatu Premi Khatu Lovers Jai Maa Kali Kali maa bhajan status Maa kali bhajan Jai maa kali bhajan song Jai Shree Krishna Shiv Parwati status Ohm Namah Shivay Shiv Mantra Mata Rani Bhajan Status Shani Dev Status Vishnu Bhagwan Status Maa Laxmi Bhajan Status Laxmi Narayan Status Kanha Ji Status Hanuman ji status Radhakrishnan -816 Shiv Amritwani Hanuman Chalisa Shiv Chalisa Maa Durga Chalisa Maa Sherawali Bhajan Status Radhekrishna Love Status Morning Bhajan Kirtan Morning Chalisa #bhajan #bhaktisong #bhakti #hindugod #shiva #kali #maakali #kalimaa #kalipuja #kalimata #shivparvatistatus #radhkrishana #radharanibhajan #shivchalisa #durgachalisa #maadurgastatus #khatu #khatushyamstatus #khatushyam #khatushyambhajan #khatunaresh #hanumanjibhajan #jaishreeram #jaishreeshyam #jaimaalaxmi #harinarayana #shanidev #durgapuja #ganesh #ganeshchaturthi #ganesha #ganeshutsav #hindudeity #hindugod #bhajanmarg #mostpopular #toptrendingbhajan #dailybhajan #radhekrishna-816. #youtubeshorts #ytshorts #yt #youtubeshort #trending #trendingshorts #trend #viralshort #viral #viralvideo #viralshorts #shortsvideo #shortsfeed #shortvideo #shorts #short #status #subscribe #share #like . . . . . . . . . . . . . . . . . . . . . . . . If You Like My Videos Please Like, Share And Subscribe My YouTube Channel.. ✨ 🌸 Thank You 🌸#bhakti #bajrangbali #youtubeshorts #shortsbajrangbali #jaibajrangbali #jaybajrangbali #jai_bajrangbali\n#bajrangbalijikijai #bajrangbaliðÿ #bajrangbalikijaiðÿ #jaibajrangbaliðÿ #mahaveer_bajrangbaliðÿ #mene_kaha_bhai_mera_dil_naram_hain__dimaag_garam_hain_bakki_sab_mere_bajrangbali_ka_karam_hainðÿ,",
+      "thumbnailMediaId": "med_a03de835ae8cce3c8c3ea2ab7ee8",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/youtube/VYd-C48EbNw/thumbnail.webp",
+      "publishedAt": "2026-11-04T11:30:19.000Z",
+      "viewsCount": 9051,
+      "likesCount": null,
+      "sharesCount": null,
+      "commentsCount": 3,
+      "interactionsCount": 3,
+      "profileFollowersCount": 587000,
+      "mediaCount": 1,
+      "hashtags": [
+       "#aura",
+       "#bhajan",
+       "#bhaktisong",
+       "#bhakti",
+       "#hindugod",
+       "#shiva",
+       "#kali",
+       "#maakali",
+       "#kalimaa",
+       "#kalipuja",
+       "#kalimata",
+       "#shivparvatistatus",
+       "#radhkrishana",
+       "#radharanibhajan",
+       "#shivchalisa",
+       "#durgachalisa",
+       "#maadurgastatus",
+       "#khatu",
+       "#khatushyamstatus",
+       "#khatushyam",
+       "#khatushyambhajan",
+       "#khatunaresh",
+       "#hanumanjibhajan",
+       "#jaishreeram",
+       "#jaishreeshyam",
+       "#jaimaalaxmi",
+       "#harinarayana",
+       "#shanidev",
+       "#durgapuja",
+       "#ganesh",
+       "#ganeshchaturthi",
+       "#ganesha",
+       "#ganeshutsav",
+       "#hindudeity",
+       "#bhajanmarg",
+       "#mostpopular",
+       "#toptrendingbhajan",
+       "#dailybhajan",
+       "#radhekrishna",
+       "#youtubeshorts",
+       "#ytshorts",
+       "#yt",
+       "#youtubeshort",
+       "#trending",
+       "#trendingshorts",
+       "#trend",
+       "#viralshort",
+       "#viral",
+       "#viralvideo",
+       "#viralshorts",
+       "#shortsvideo",
+       "#shortsfeed",
+       "#shortvideo",
+       "#shorts",
+       "#short",
+       "#status",
+       "#subscribe",
+       "#share",
+       "#like",
+       "#bajrangbali",
+       "#shortsbajrangbali",
+       "#jaibajrangbali",
+       "#jaybajrangbali",
+       "#jai_bajrangbali",
+       "#bajrangbalijikijai",
+       "#bajrangbaliðÿ",
+       "#bajrangbalikijaiðÿ",
+       "#jaibajrangbaliðÿ",
+       "#mahaveer_bajrangbaliðÿ",
+       "#mene_kaha_bhai_mera_dil_naram_hain__dimaag_garam_hain_bakki_sab_mere_bajrangbali_ka_karam_hainðÿ"
+      ],
+      "mentions": [],
+      "platformId": "VYd-C48EbNw",
+      "profilePlatformId": "UCsucDjVLejFY8qj2LZGjqVA",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/youtube/movie_analysis_7/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 140,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_b6dd8c7d6605b32808c428a20ab6",
+      "matchedQueries": [
+       "said"
+      ],
+      "platform": "tiktok",
+      "profileId": "prf_4d0cb0407d56605323cb930fdd88",
+      "profileHandle": "easyridetourism",
+      "profileDisplayName": "Easy Ride Tourism",
+      "format": "video",
+      "platformType": "video",
+      "title": null,
+      "caption": "🇵🇰 PAKISTAN TO ARMENIA 🇦🇲 | MARJ GLOBAL at the First Armenian Business Conference 2026 A proud moment for MARJ GLOBAL! 🌍🇦🇲 Representing our company in Armenia and attending the First Armenian Business Conference in Yerevan. Building international connections, exploring business opportunities and creating bridges between Pakistan, Armenia and the GCC. New connections. New opportunities. A global vision. MARJ GLOBAL – Connecting the World. 🌍 #Armenia #Dubai #Qatar #Bahrain #Oman ",
+      "thumbnailMediaId": "med_f817d598d186fcfc02e7b4f8f69f",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7712517600491703574/thumbnail.webp",
+      "publishedAt": "2026-11-26T16:27:25.000Z",
+      "viewsCount": 6555,
+      "likesCount": 690,
+      "sharesCount": 52,
+      "commentsCount": 36,
+      "interactionsCount": 778,
+      "profileFollowersCount": 122577,
+      "mediaCount": 1,
+      "hashtags": [
+       "#armenia",
+       "#dubai",
+       "#qatar",
+       "#bahrain",
+       "#oman"
+      ],
+      "mentions": [],
+      "platformId": "7712517600491703574",
+      "profilePlatformId": "7475074259649528854",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/easyridetourism/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 111,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_05203cc49c7048ee0d3e3061de02",
+      "matchedQueries": [
+       "caption"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_6137f778b97161be2812205778af",
+      "profileHandle": "meen_panikkaran",
+      "profileDisplayName": "fisherman",
+      "format": "video",
+      "platformType": "reel",
+      "title": null,
+      "caption": "യുഎഇ ഹെവി ബസ് ലൈസൻസ് വേണം Location Abudaabi \n\n#rasalkhaimah #fishermans #pravasilife😔😔✈️✈️",
+      "thumbnailMediaId": "med_41ee00222c469ea624e946c5ad9e",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DgpgYh5IoPJ/thumbnail.webp",
+      "publishedAt": "2026-12-07T13:19:09.000Z",
+      "viewsCount": 5097,
+      "likesCount": 3,
+      "sharesCount": null,
+      "commentsCount": 15,
+      "interactionsCount": 18,
+      "profileFollowersCount": 7558,
+      "mediaCount": 1,
+      "hashtags": [
+       "#rasalkhaimah",
+       "#fishermans",
+       "#pravasilife"
+      ],
+      "mentions": [],
+      "platformId": "DgpgYh5IoPJ",
+      "profilePlatformId": "45814390816",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/meen_panikkaran/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 35.966,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_1a95612d823abdf7256dc558222e",
+      "matchedQueries": [
+       "caption"
+      ],
+      "platform": "tiktok",
+      "profileId": "prf_701cea113cc8ff01774357517e48",
+      "profileHandle": "gulfvartha",
+      "profileDisplayName": "gulf vartha",
+      "format": "video",
+      "platformType": "video",
+      "title": null,
+      "caption": "വെറും 1222 ദിർഹംസ്ന് കമ്പനി ലൈസൻസ്,  സംവിധാനം ദുബായിൽ  വിസ വേണ്ടവർക്ക് അതിനുള്ള സൗകര്യവുമുണ്ട്.. #dubai #business #visaupdate #foryoupage #foryou ",
+      "thumbnailMediaId": "med_818f03016468c16b75d01fac4cd0",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7677601930880912660/thumbnail.webp",
+      "publishedAt": "2026-08-24T14:16:43.000Z",
+      "viewsCount": 4393,
+      "likesCount": 30,
+      "sharesCount": 8,
+      "commentsCount": 1,
+      "interactionsCount": 39,
+      "profileFollowersCount": 202596,
+      "mediaCount": 1,
+      "hashtags": [
+       "#dubai",
+       "#business",
+       "#visaupdate",
+       "#foryoupage",
+       "#foryou"
+      ],
+      "mentions": [],
+      "platformId": "7677601930880912660",
+      "profilePlatformId": "6755512574659937286",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/gulfvartha/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 88,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_c83fc1798ec1343519547f0f9526",
+      "matchedQueries": [
+       "caption"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_22da492b56d601fa7e6d476fb0cc",
+      "profileHandle": "byline_gulf",
+      "profileDisplayName": "Byline Gulf",
+      "format": "video",
+      "platformType": "reel",
+      "title": null,
+      "caption": "ദുബായിലെ ഡ്രൈവിംഗ് ലൈസൻസ് ടെസ്റ്റുകൾ ഇനി എ ഐ നിരീക്ഷിക്കും. \n#uae #rta #dubai🇦🇪 #drivingtest #license",
+      "thumbnailMediaId": "med_a28561bf72fa31460de7b0898b18",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/Dd4mJvaIOfU/thumbnail.webp",
+      "publishedAt": "2026-09-29T20:17:43.000Z",
+      "viewsCount": 3798,
+      "likesCount": 44,
+      "sharesCount": 85,
+      "commentsCount": 0,
+      "interactionsCount": 129,
+      "profileFollowersCount": 32510,
+      "mediaCount": 1,
+      "hashtags": [
+       "#uae",
+       "#rta",
+       "#dubai",
+       "#drivingtest",
+       "#license"
+      ],
+      "mentions": [],
+      "platformId": "Dd4mJvaIOfU",
+      "profilePlatformId": "65803899376",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/byline_gulf/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 89.933,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_12a36075387678973288e5e23a1b",
+      "matchedQueries": [
+       "said"
+      ],
+      "platform": "tiktok",
+      "profileId": "prf_328dbfee76d3209b6b5932f6ddd4",
+      "profileHandle": "explorereview",
+      "profileDisplayName": "explorereview",
+      "format": "video",
+      "platformType": "video",
+      "title": null,
+      "caption": null,
+      "thumbnailMediaId": "med_2902b9afd7bdab505af059954644",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7715855016367508749/thumbnail.webp",
+      "publishedAt": "2026-12-05T16:18:19.000Z",
+      "viewsCount": 3748,
+      "likesCount": 380,
+      "sharesCount": 35,
+      "commentsCount": 18,
+      "interactionsCount": 433,
+      "profileFollowersCount": 61292,
+      "mediaCount": 1,
+      "hashtags": [],
+      "mentions": [],
+      "platformId": "7715855016367508749",
+      "profilePlatformId": "7292437303073915946",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/explorereview/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 245,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_03c317fbc1a6cef54c694965ef5a",
+      "matchedQueries": [
+       "caption"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_184507b6b6c68922c4e953e778cb",
+      "profileHandle": "sulthanglobalservices",
+      "profileDisplayName": "Sulthan Global Services - SGS",
+      "format": "video",
+      "platformType": "reel",
+      "title": null,
+      "caption": "ദുബായിൽ സ്വന്തമായി ഒരു ബിസിനസ് തുടങ്ങാൻ ആഗ്രഹിക്കുന്നുണ്ടോ? 🇦🇪\n\nകൃത്യമായ വിവരങ്ങളില്ലാതെ നിങ്ങളുടെ പണം നഷ്ടപ്പെടുത്തരുത്! ബിസിനസ് തുടങ്ങുന്നതിന് മുമ്പ് ശരിയായ കൺസൾട്ടേഷനും വ്യക്തമായ മാർഗനിർദേശവും ഉറപ്പാക്കുക.\n\nനിങ്ങളുടെ ബിസിനസിന് അനുയോജ്യമായ ലൈസൻസ്, ശരിയായ ആക്ടിവിറ്റി, ലീഗൽ ഡോക്യുമെന്റേഷൻ, വിസ, ബാങ്ക് അക്കൗണ്ട് തുടങ്ങി എല്ലാ കാര്യങ്ങളും നിയമപരമായും കൃത്യമായും പൂർത്തിയാക്കാൻ Sulthan Global Services നിങ്ങളോടൊപ്പമുണ്ട്. \n\n#dubai #dubaibusiness #businesssetup #dubaimalayali",
+      "thumbnailMediaId": "med_35678bf638db9796bb5e9966fdc5",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DfesvjdAkt0/thumbnail.webp",
+      "publishedAt": "2026-11-08T11:57:06.000Z",
+      "viewsCount": 1469,
+      "likesCount": 10,
+      "sharesCount": null,
+      "commentsCount": 1,
+      "interactionsCount": 11,
+      "profileFollowersCount": 6540,
+      "mediaCount": 1,
+      "hashtags": [
+       "#dubai",
+       "#dubaibusiness",
+       "#businesssetup",
+       "#dubaimalayali"
+      ],
+      "mentions": [],
+      "platformId": "DfesvjdAkt0",
+      "profilePlatformId": "67687368808",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/sulthanglobalservices/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 31.239,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_7b56253167a14260ad93e595ba05",
+      "matchedQueries": [
+       "caption"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_045a0427e0c9e0d1d9aa28146372",
+      "profileHandle": "gloria_international",
+      "profileDisplayName": "GLORIA _ INTERNATIONAL",
+      "format": "video",
+      "platformType": "reel",
+      "title": null,
+      "caption": "യുഎഇയിൽ സ്കൂൾ ബസ് ഡ്രൈവർമാർക്ക് സൗജന്യ നിയമനം\n\nകൊച്ചി: യുഎഇയിലെ സ്കൂൾ ബസ് ഡ്രൈവർ ഒഴിവുകളിലേക്ക് ഗ്ലോറിയ ഇന്റർനാഷണൽ റിക്രൂട്ട്മെന്റ് സർവീസസ് വഴി നിയമനം നടത്തുന്നു. 25–49 വയസ്സുള്ള ഉദ്യോഗാർത്ഥികൾക്ക് അപേക്ഷിക്കാം.\n\n- **UAE ലൈസൻസ് No. 6 (Valid / Expired):** AED 2,400–2,500\n- **GCC ബസ് ലൈസൻസ് (Valid / Expired):** AED 1,500; ലൈസൻസ് നേടിയ ശേഷം AED 2,500.\n\n**സൗജന്യ വിസ, വിമാനടിക്കറ്റ്, ലൈസൻസ് ചെലവ് എന്നിവ കമ്പനി വഹിക്കും.**\n\n**ഇന്റർവ്യൂ:** 2026 നവംബർ 14 \n**സ്ഥലം:** ലിറ്റിൽ ഫ്ലവർ എൻജിനീയറിങ് ഇൻസ്റ്റിറ്റ്യൂട്ട്, കളമശ്ശേരി, കൊച്ചി.\n\n**ബന്ധപ്പെടുക:** 81290 30051 | 8891235491\n\n**GLORIA INTERNATIONAL RECRUITMENT SERVICES** \nRA Registration No: B-3535/KER/PER/100/5/11539/2026",
+      "thumbnailMediaId": "med_2686d0b62a2428fd682d06048f53",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DfpK41YsPK4/thumbnail.webp",
+      "publishedAt": "2026-11-12T13:32:51.000Z",
+      "viewsCount": 660,
+      "likesCount": 1,
+      "sharesCount": null,
+      "commentsCount": 0,
+      "interactionsCount": 1,
+      "profileFollowersCount": 7032,
+      "mediaCount": 1,
+      "hashtags": [],
+      "mentions": [],
+      "platformId": "DfpK41YsPK4",
+      "profilePlatformId": "64368224888",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/gloria_international/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 8,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_4548d852d43c1aaf12944440ebb7",
+      "matchedQueries": [
+       "caption"
+      ],
+      "platform": "youtube",
+      "profileId": "prf_210ecae69f9965995891dea41788",
+      "profileHandle": "manoramanews",
+      "profileDisplayName": "Manorama News",
+      "format": "video",
+      "platformType": "video",
+      "title": "റസ്റ്ററന്റ് ലൈസൻസ് സസ്പെൻഷൻ: ബോംബെ ഹൈക്കോടതിയെ സമീപിച്ച് ഗൗരി ഖാൻ | Gauri Khan | Torii Restaurant",
+      "caption": "ഭക്ഷ്യസുരക്ഷാ മാനദണ്ഡങ്ങൾ പാലിച്ചില്ലെന്ന് കണ്ടെത്തിയതിനെ തുടർന്ന് റസ്റ്ററന്റ് ലൈസൻസ് സസ്പെൻഡ് ചെയ്ത മഹാരാഷ്ട്ര എഫ്ഡിഎയുടെ നടപടിക്കെതിരെ ചലച്ചിത്രനിർമാതാവും നടൻ ഷാരൂഖ് ഖാന്റെ പങ്കാളിയുമായ ഗൗരി ഖാൻ ബോംബെ ഹൈക്കോടതിയെ സമീപിച്ചു. \n\n #GauriKhan #ToriiRestaurant #BombayHighCourt #MaharashtraFDA #ShahRukhKhan \n\n \n#KeralaNews #ManoramaNews #malayalamnews #malayalamlatestnews #malayalamnewsupdates മനോരമ ന്യൂസ് #malayalamnewsvideos #keralanewsvideos \n\nFollow us: Official website www.manoramanews.com\n\nDownload Mobile App : \niOS: https://apps.apple.com/us/app/manorama-news/id859192592\nAndroid: https://play.google.com/store/apps/details?id=com.manoramaonline.mmtv&hl=en\n\n\nThe official YouTube channel of Manorama News: Subscribe to the #ManoramaNews YouTube Channel https://goo.gl/EQDKUB\n\nStay Tuned For the Latest News Updates and In-Depth Analysis of News From Kerala, India and Around the World! \n\n\nFollow Us\nFaceBook : https://www.facebook.com/manoramanews\nX : https://x.com/manoramanews\nInstagram : https://www.instagram.com/manoramanews\nThreadshttps://www.threads.com/@manoramanews\nShareChat : https://sharechat.com/profile/manoramanews\nWhatsApp: https://whatsapp.com/channel/0029Va7NsJ86GcGNBt3Knj3r\n\nWatch the latest Episodes of ManoramaNews, NereChowe https://goo.gl/QWdAg2\nWatch the latest Episodes of ManoramaNews, ParayatheVayya https://goo.gl/C50rur\nWatch the latest Episodes of ManoramaNews, ThiruvaEthirva https://goo.gl/2HYnQC\nWatch the latest Episodes of ManoramaNews, Fasttrack https://goo.gl/SJJ6cf\nWatch the latest Episodes of ManoramaNews, Veedu https://goo.gl/enX1bV\n\n#MalayalamLiveNews #KeralaNewLive\n\nManorama News, Kerala’s No. 1 news and infotainment channel, is a unit of MM TV Ltd., Malayala Manorama’s television venture. Manorama News was launched on August 17, 2006. The channel inherited the innate strengths of the Malayala Manorama daily newspaper and its editorial values: accuracy, credibility and fairness. It raised the bar in Malayalam television news coverage and stands for unbiased reporting, intelligent commentary and innovative programs. MM TV has offices across the country and overseas, including in major cities in Kerala, Metros and in Dubai, UAE.",
+      "thumbnailMediaId": "med_8d408ae238b7f5f5f8ba8073e1ce",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/youtube/wG1BwYFQaPQ/thumbnail.webp",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "viewsCount": 13,
+      "likesCount": 1,
+      "sharesCount": null,
+      "commentsCount": 0,
+      "interactionsCount": 1,
+      "profileFollowersCount": 10800000,
+      "mediaCount": 1,
+      "hashtags": [
+       "#gaurikhan",
+       "#toriirestaurant",
+       "#bombayhighcourt",
+       "#maharashtrafda",
+       "#shahrukhkhan",
+       "#keralanews",
+       "#manoramanews",
+       "#malayalamnews",
+       "#malayalamlatestnews",
+       "#malayalamnewsupdates",
+       "#malayalamnewsvideos",
+       "#keralanewsvideos",
+       "#malayalamlivenews",
+       "#keralanewlive"
+      ],
+      "mentions": [
+       {
+        "id": "prf_210ecae69f9965995891dea41788",
+        "platformId": "UCP0uG-mcMImgKnJz-VjJZmQ",
+        "profileHandle": "manoramanews"
+       }
+      ],
+      "platformId": "wG1BwYFQaPQ",
+      "profilePlatformId": "UCP0uG-mcMImgKnJz-VjJZmQ",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/youtube/manoramanews/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 136,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_0bbd6bab09bb6df700610605646b",
+      "matchedQueries": [
+       "caption"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_cb00519ceee0b85f0576d4c55318",
+      "profileHandle": "skypalaceglobal",
+      "profileDisplayName": "Sky Palace Global",
+      "format": "image",
+      "platformType": "image",
+      "title": null,
+      "caption": "Design services licence in Dubai: from black & white… to full colour 🎨\n\nYou're the one who brings brands to life. Logos, bags, cups, feeds, all of it.\n\nNow give your OWN studio the colour drop:\n🖌️ Design services trade licence\n🏢 Free zone or Dubai mainland, we help you choose\n🛂 Your residence visa + team visas later\n\nWe handle the setup. You handle the creativity.\n\n📲 WhatsApp +971 52 792 3915 or DM us \"DESIGN\". Link in bio.\n💾 Save this for the day you go solo.\n\nനിങ്ങളുടെ ഡിസൈൻ സ്റ്റുഡിയോ ദുബായിൽ തുടങ്ങാം. ലൈസൻസ് ഞങ്ങൾ ശരിയാക്കാം 🎨\n\n#DesignStudio #DesignServices #GraphicDesignerDubai #BrandDesign #BusinessSetupDubai #DubaiTradeLicence #TradeLicenseDubai #StartABusinessInDubai #FreelanceDubai #DubaiFreeZone #DubaiMainland #UAEBusinessSetup #CreativeBusiness #SmallBusinessUAE #DubaiEntrepreneur #DubaiCreatives #MalayaliInUAE #DubaiMalayali #TamilInDubai #FilipinoInDubai #SkyPalaceGlobal",
+      "thumbnailMediaId": "med_8bda74465d0a7d9f1fed3ff455e1",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DgsMi0ym5-o/thumbnail.webp",
+      "publishedAt": "2026-12-08T14:15:33.000Z",
+      "viewsCount": null,
+      "likesCount": 0,
+      "sharesCount": null,
+      "commentsCount": 0,
+      "interactionsCount": 0,
+      "profileFollowersCount": 105624,
+      "mediaCount": 1,
+      "hashtags": [
+       "#designstudio",
+       "#designservices",
+       "#graphicdesignerdubai",
+       "#branddesign",
+       "#businesssetupdubai",
+       "#dubaitradelicence",
+       "#tradelicensedubai",
+       "#startabusinessindubai",
+       "#freelancedubai",
+       "#dubaifreezone",
+       "#dubaimainland",
+       "#uaebusinesssetup",
+       "#creativebusiness",
+       "#smallbusinessuae",
+       "#dubaientrepreneur",
+       "#dubaicreatives",
+       "#malayaliinuae",
+       "#dubaimalayali",
+       "#tamilindubai",
+       "#filipinoindubai",
+       "#skypalaceglobal"
+      ],
+      "mentions": [],
+      "platformId": "DgsMi0ym5-o",
+      "profilePlatformId": "70024035679",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/skypalaceglobal/pfp.webp",
+      "media": [
+       {
+        "type": "image",
+        "duration": null,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_5d67bd2ddfbdc1c352bd3fb072be",
+      "matchedQueries": [
+       "caption"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_cb00519ceee0b85f0576d4c55318",
+      "profileHandle": "skypalaceglobal",
+      "profileDisplayName": "Sky Palace Global",
+      "format": "image",
+      "platformType": "image",
+      "title": null,
+      "caption": "Business setup in Dubai: typing centre or textile shop? 🎁\n\nEveryone is posting their year wrapped, so here is Dubai's 2026 in one stat:\n🖨️ A: Typing & Photocopying, 1,411 new licences\n🧵 B: Textile Trading, 1,399 new licences\n\nA 12-licence gap. Practically a tie 👀\n\nWhich would you start in 2027? Vote A or B in the comments. Whichever you choose, we set up the trade licence, visa and every step in between.\n\n📲 WhatsApp +971 52 792 3915 or DM \"WRAPPED\". Link in bio.\n\nടൈപ്പിംഗ് സെന്ററോ ടെക്സ്റ്റൈൽ ഷോപ്പോ? ലൈസൻസ് ഞങ്ങൾ ശരിയാക്കാം 💼\n\n#BusinessSetupDubai #DubaiTradeLicence #TradeLicenseDubai #StartABusinessInDubai #DubaiBusiness #UAEBusinessSetup #TypingCentre #TypingCenterDubai #TextileTrading #TextileBusiness #SmallBusinessUAE #DubaiEntrepreneur #DubaiMainland #FreeZoneUAE #MalayaliInUAE #DubaiMalayali #PravasiBusiness #TamilInDubai #Wrapped2026 #SkyPalaceGlobal",
+      "thumbnailMediaId": "med_b7be716efc942f37adaa9022fc1b",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DgnC8yUDLm4/thumbnail.webp",
+      "publishedAt": "2026-12-06T14:15:32.000Z",
+      "viewsCount": null,
+      "likesCount": 0,
+      "sharesCount": null,
+      "commentsCount": 0,
+      "interactionsCount": 0,
+      "profileFollowersCount": 105723,
+      "mediaCount": 1,
+      "hashtags": [
+       "#businesssetupdubai",
+       "#dubaitradelicence",
+       "#tradelicensedubai",
+       "#startabusinessindubai",
+       "#dubaibusiness",
+       "#uaebusinesssetup",
+       "#typingcentre",
+       "#typingcenterdubai",
+       "#textiletrading",
+       "#textilebusiness",
+       "#smallbusinessuae",
+       "#dubaientrepreneur",
+       "#dubaimainland",
+       "#freezoneuae",
+       "#malayaliinuae",
+       "#dubaimalayali",
+       "#pravasibusiness",
+       "#tamilindubai",
+       "#wrapped2026",
+       "#skypalaceglobal"
+      ],
+      "mentions": [],
+      "platformId": "DgnC8yUDLm4",
+      "profilePlatformId": "70024035679",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/skypalaceglobal/pfp.webp",
+      "media": [
+       {
+        "type": "image",
+        "duration": null,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_64a9972ee8a6677bd8829a0d48a3",
+      "matchedQueries": [
+       "caption"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_cb00519ceee0b85f0576d4c55318",
+      "profileHandle": "skypalaceglobal",
+      "profileDisplayName": "Sky Palace Global",
+      "format": "image",
+      "platformType": "image",
+      "title": null,
+      "caption": "Building maintenance licence in Dubai: why is nobody talking about this? 👀\n\nThe work is everywhere:\n🏠 Roofs\n🏛️ Columns\n🧱 Walls\n🛠️ Floors\n\nAnd 1,369 people opened a Building Maintenance company in Dubai this year. If you already fix buildings for a boss, this is your sign to do it under your own trade licence.\n\nWe set up the licence, office options and visas for your team. You bring the skills.\n\n📲 WhatsApp +971 52 792 3915 or DM us \"FIX\". Link in bio.\n💾 Save this for the day you start your own company.\n\nമെയിന്റനൻസ് ജോലി ഇനി സ്വന്തം കമ്പനിയായി. ലൈസൻസ് ഞങ്ങൾ ശരിയാക്കാം 🔧\n\n#BuildingMaintenance #BusinessSetupDubai #DubaiTradeLicence #TradeLicenseDubai #StartABusinessInDubai #DubaiBusiness #UAEBusinessSetup #MaintenanceCompany #ContractingCompany #FitOutDubai #DubaiMainland #FreeZoneUAE #SmallBusinessUAE #DubaiEntrepreneur #TechnicianLife #MalayaliInUAE #DubaiMalayali #PravasiBusiness #TamilInDubai #UnderratedBusiness #SkyPalaceGlobal",
+      "thumbnailMediaId": "med_44d6a6d3d454841d62481e3759f7",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DgppIJTDGeL/thumbnail.webp",
+      "publishedAt": "2026-12-07T14:27:36.000Z",
+      "viewsCount": null,
+      "likesCount": 0,
+      "sharesCount": null,
+      "commentsCount": 0,
+      "interactionsCount": 0,
+      "profileFollowersCount": 105723,
+      "mediaCount": 1,
+      "hashtags": [
+       "#buildingmaintenance",
+       "#businesssetupdubai",
+       "#dubaitradelicence",
+       "#tradelicensedubai",
+       "#startabusinessindubai",
+       "#dubaibusiness",
+       "#uaebusinesssetup",
+       "#maintenancecompany",
+       "#contractingcompany",
+       "#fitoutdubai",
+       "#dubaimainland",
+       "#freezoneuae",
+       "#smallbusinessuae",
+       "#dubaientrepreneur",
+       "#technicianlife",
+       "#malayaliinuae",
+       "#dubaimalayali",
+       "#pravasibusiness",
+       "#tamilindubai",
+       "#underratedbusiness",
+       "#skypalaceglobal"
+      ],
+      "mentions": [],
+      "platformId": "DgppIJTDGeL",
+      "profilePlatformId": "70024035679",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/skypalaceglobal/pfp.webp",
+      "media": [
+       {
+        "type": "image",
+        "duration": null,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_9103690fcd90d88bab6494d71333",
+      "matchedQueries": [
+       "caption"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_a4d8a8d5fc90e8a1927f4148cea5",
+      "profileHandle": "pravasivarthaofficial",
+      "profileDisplayName": "",
+      "format": "image",
+      "platformType": "image",
+      "title": null,
+      "caption": "ജീവിതശൈലീ രോഗങ്ങൾ തടയുന്നതിനായി ഭക്ഷ്യ ഉത്പ്പന്നങ്ങളിലെ ഉപ്പിന്റെയും പഞ്ചസാരയുടെയും അളവിന് കർശന നിയന്ത്രണങ്ങളേർപ്പെടുത്തി യുഎഇ ആരോഗ്യ-പ്രതിരോധ മന്ത്രാലയം. പുതിയ മാനദണ്ഡങ്ങൾ ലംഘിക്കുന്ന ഭക്ഷ്യ നിർമ്മാണ കമ്പനികൾക്ക് അഞ്ച് ലക്ഷം ദിർഹം വരെ പിഴ ചുമത്താൻ ഉത്തരവായി. രാജ്യത്ത് വിൽക്കുന്ന ഭക്ഷണസാധനങ്ങളുടെ തനിമയാർന്ന രുചി നഷ്ടപ്പെടാതെ തന്നെ പോഷകമൂല്യം വർദ്ധിപ്പിക്കാനാണ് ഈ നടപടി. പ്രാദേശികമായി ഉത്പ്പാദിപ്പിക്കുന്നവയ്ക്കും വിദേശത്തുനിന്ന് ഇറക്കുമതി ചെയ്യുന്നവയ്ക്കും ഒരുപോലെ ബാധകമായ ഈ നിയമം ഒക്ടോബർ ഒന്ന് മുതൽ പ്രാബല്യത്തിൽ വന്നു. അമിതവണ്ണം, പ്രമേഹം, ഉയർന്ന രക്തസമ്മർദ്ദം, ഹൃദ്രോഗം എന്നിവ തടയുകയാണ് ലക്ഷ്യം. യുഎഇയിലെ ജനങ്ങൾ സുരക്ഷിത അളവിലും കൂടുതൽ  ഉപ്പ് ഉപയോഗിക്കുന്നതായി മുൻകാല പഠനങ്ങളിൽ കണ്ടെത്തിയ പശ്ചാത്തലത്തിലാണ് മന്ത്രാലയത്തിന്റെ തീരുമാനം.നിയമ ലംഘനം നടത്തുന്നവർക്ക് 5,000 ദിർഹം മുതൽ 500,000 ദിർഹം വരെ പിഴ ഈടാക്കും. ഇതിനുപുറമേ ആറുമാസം വരെ പ്രവർത്തന വിലക്കും ലൈസൻസ് റദ്ദാക്കലും ഉൾപ്പെടെയുള്ള കടുത്ത ശിക്ഷാ നടപടികൾ നേരിടേണ്ടിവരും. നിയമങ്ങൾ കൃത്യമായി പാലിക്കുന്നുണ്ടെന്ന് ഉറപ്പുവരുത്താൻ രാജ്യത്തുടനീളം പരിശോധനകളും ലാബ് ടെസ്റ്റുകളും ശക്തമാക്കിയിട്ടുണ്ട്.\n\n#UAEFoodSafety #UAEHealth #UAEFoodRules #UAENews #PravasiVartha\n\n[ UAE Food Safety Rules, UAE Sugar and Salt Regulations, UAE Food Law 2026, UAE Food Fines, AED 500000 Fine, UAE Ministry of Health, UAE Food Industry, UAE Health Regulations, UAE Latest News, UAE Malayalam News ]",
+      "thumbnailMediaId": "med_ae36532e23e52af2220d1bb2646c",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/Dfb6yPoRMxu/thumbnail.webp",
+      "publishedAt": "2026-11-08T11:25:00.000Z",
+      "viewsCount": null,
+      "likesCount": 3,
+      "sharesCount": null,
+      "commentsCount": 0,
+      "interactionsCount": 3,
+      "profileFollowersCount": 84171,
+      "mediaCount": 1,
+      "hashtags": [
+       "#uaefoodsafety",
+       "#uaehealth",
+       "#uaefoodrules",
+       "#uaenews",
+       "#pravasivartha"
+      ],
+      "mentions": [],
+      "platformId": "Dfb6yPoRMxu",
+      "profilePlatformId": "65453073250",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/pravasivarthaofficial/pfp.webp",
+      "media": [
+       {
+        "type": "image",
+        "duration": null,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_a3d5188d7998d72cf7801e099fb6",
+      "matchedQueries": [
+       "caption"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_a4d8a8d5fc90e8a1927f4148cea5",
+      "profileHandle": "pravasivarthaofficial",
+      "profileDisplayName": "",
+      "format": "image",
+      "platformType": "image",
+      "title": null,
+      "caption": "14 പേരുടെ മരണത്തിനിടയാക്കിയ ഫുജൈറ വാഹനാപകടത്തിന് പിന്നാലെ, ഹെവി വാഹന ഡ്രൈവർമാർക്ക് കർശന മുന്നറിയിപ്പുമായി യു.എ.ഇ ആഭ്യന്തര മന്ത്രാലയം രംഗത്തെത്തി. ഗതാഗത നിയമലംഘനങ്ങൾ നടത്തുന്ന ട്രക്ക് ഡ്രൈവർമാർക്ക് 3,000 ദിർഹം വരെ പിഴയും ഒരു വർഷത്തേക്ക് ഡ്രൈവിങ് ലൈസൻസ് സസ്പെൻഷനും ലഭിക്കുമെന്ന് മന്ത്രാലയം ഓർമ്മിപ്പിച്ചു. 2017-ലെ മിനിസ്റ്റീരിയൽ റെസല്യൂഷൻ നമ്പർ 178 പ്രകാരം, ഹെവി വാഹനങ്ങളുമായി ബന്ധപ്പെട്ട 11 പ്രധാന ഗതാഗത നിയമലംഘനങ്ങളും അവയ്ക്കുള്ള ശിക്ഷാനടപടികളുമാണ് ആഭ്യന്തര മന്ത്രാലയം സോഷ്യൽ മീഡിയയിലൂടെ പങ്കുവെച്ചത്. അശ്രദ്ധമായി വാഹനമോടിച്ച് സ്വന്തം വാഹനമോ മറ്റ് വാഹനങ്ങളോ മറിയാൻ ഇടയാക്കുന്ന (Overturning) ഹെവി വാഹന ഡ്രൈവർമാർക്ക് 3,000 ദിർഹം പിഴ ചുമത്തും. കൂടാതെ, ലൈസൻസ് പിടിച്ചെടുക്കുന്ന തീയതി മുതൽ ഒരു വർഷത്തേക്ക് ഡ്രൈവിങ് ലൈസൻസ് സസ്പെൻഡ് ചെയ്യുകയും ചെയ്യും.",
+      "thumbnailMediaId": "med_3bdd272c64ef547e8c2cc899c00d",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/Dfvz4U2IH5n/thumbnail.webp",
+      "publishedAt": "2026-11-15T03:25:42.000Z",
+      "viewsCount": null,
+      "likesCount": 21,
+      "sharesCount": null,
+      "commentsCount": 0,
+      "interactionsCount": 21,
+      "profileFollowersCount": 84171,
+      "mediaCount": 1,
+      "hashtags": [],
+      "mentions": [],
+      "platformId": "Dfvz4U2IH5n",
+      "profilePlatformId": "65453073250",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/pravasivarthaofficial/pfp.webp",
+      "media": [
+       {
+        "type": "image",
+        "duration": null,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_c22ec8d02286b5c761e7022f80e7",
+      "matchedQueries": [
+       "caption"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_cb00519ceee0b85f0576d4c55318",
+      "profileHandle": "skypalaceglobal",
+      "profileDisplayName": "Sky Palace Global",
+      "format": "image",
+      "platformType": "image",
+      "title": null,
+      "caption": "Mobile phones & accessories trading licence in Dubai 📱 When life gives you…\n\n📱 Cases\n🔌 Chargers\n🎧 Earbuds\n🔋 Power banks\n\n…open your own phone shop 🛍️\n\nIf you're the friend everyone asks \"which charger should I buy?\", this is your business.\n📈 1,515 new Dubai licences with this activity in 2026\n🏬 Shop, online store or wholesale\n\nWe set up the trading licence and your visa, start to finish.\n\n💬 DM us \"PHONE\" or WhatsApp +971 52 792 3915. Link in bio.\n📤 Share this with your gadget-obsessed friend.\n\nമൊബൈൽ ഷോപ്പ് സ്വന്തമായി തുടങ്ങാം 📱 ട്രേഡ് ലൈസൻസ് ഞങ്ങൾ ശരിയാക്കാം.\n\n#MobileShopDubai #MobileAccessories #PhoneAccessories #ElectronicsTrading #TradingCompanyDubai #TradeLicenseDubai #BusinessSetupDubai #StartABusinessInDubai #DubaiFreeZone #DubaiMainland #DubaiEntrepreneur #SmallBusinessUAE #DubaiStartup #EcommerceUAE #GadgetsDubai #WhenLifeGivesYou #MalayaliInUAE #IndiansInDubai #PinoyInDubai #SkyPalaceGlobal",
+      "thumbnailMediaId": "med_1d0d67424c68ed9f11bb939db983",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DgaK-v-Ek-r/thumbnail.webp",
+      "publishedAt": "2026-12-01T14:15:35.000Z",
+      "viewsCount": null,
+      "likesCount": 1,
+      "sharesCount": null,
+      "commentsCount": 0,
+      "interactionsCount": 1,
+      "profileFollowersCount": 105540,
+      "mediaCount": 1,
+      "hashtags": [
+       "#mobileshopdubai",
+       "#mobileaccessories",
+       "#phoneaccessories",
+       "#electronicstrading",
+       "#tradingcompanydubai",
+       "#tradelicensedubai",
+       "#businesssetupdubai",
+       "#startabusinessindubai",
+       "#dubaifreezone",
+       "#dubaimainland",
+       "#dubaientrepreneur",
+       "#smallbusinessuae",
+       "#dubaistartup",
+       "#ecommerceuae",
+       "#gadgetsdubai",
+       "#whenlifegivesyou",
+       "#malayaliinuae",
+       "#indiansindubai",
+       "#pinoyindubai",
+       "#skypalaceglobal"
+      ],
+      "mentions": [],
+      "platformId": "DgaK-v-Ek-r",
+      "profilePlatformId": "70024035679",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/skypalaceglobal/pfp.webp",
+      "media": [
+       {
+        "type": "image",
+        "duration": null,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_d90a07b4269629cb7d88ed6e31bb",
+      "matchedQueries": [
+       "caption"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_a4d8a8d5fc90e8a1927f4148cea5",
+      "profileHandle": "pravasivarthaofficial",
+      "profileDisplayName": "",
+      "format": "carousel",
+      "platformType": "carousel_album",
+      "title": null,
+      "caption": "പുതിയ ഗതാഗത നിയന്ത്രണ നിയമത്തിന് കീഴിൽ യുഎഇക്കാർക്ക് രജിസ്റ്റർ ചെയ്യാവുന്ന വാഹനങ്ങളുടെ എണ്ണത്തിൽ പരിധി ഏർപ്പെടുത്താനുള്ള തീരുമാനം താൽക്കാലികമായി മാറ്റിവെച്ചതായി യുഎഇ ആഭ്യന്തര മന്ത്രാലയം. ഇതുമായി ബന്ധപ്പെട്ട പുനപരിശോധന നടപടികൾ പൂർത്തിയാകുന്നതുവരെ നിയമം നടപ്പിലാക്കില്ല. വാഹന ഉടമകളുടെ അവകാശങ്ങൾ, കുടുംബങ്ങളുടെയും നിക്ഷേപകരുടെയും ആവശ്യങ്ങൾ, ക്ലാസിക്, ആഡംബര വാഹനങ്ങൾ ഉൾപ്പെടെയുള്ളവയുടെ ഉപയോഗ രീതി എന്നിവ വിശദമായി വിലയിരുത്തിയാകും അന്തിമ മാനദണ്ഡങ്ങൾ രൂപീകരിക്കുക. 2027 ജനുവരി 1 മുതൽ പ്രാബല്യത്തിൽ വരാനിരുന്ന ഫെഡറൽ ഗതാഗത നിയന്ത്രണ നിയമങ്ങൾ അനുസരിച്ച്, രണ്ടിൽ കൂടുതൽ വാഹനങ്ങൾ രജിസ്റ്റർ ചെയ്യുകയോ പുതുക്കുകയോ ചെയ്യുന്ന താമസക്കാർക്ക് ഓരോ അധിക വാഹനത്തിനും കൂടുതൽ ഫീസ് ചുമത്താനും, ഒരാൾക്ക് പരമാവധി ലൈസൻസ് ചെയ്യാവുന്ന വാഹനങ്ങളുടെ എണ്ണം അഞ്ചായി നിജപ്പെടുത്താനുമായിരുന്നു മുൻ തീരുമാനം. ഈ നിബന്ധനയാണ് ഇപ്പോൾ താൽക്കാലികമായി മാറ്റിവെച്ചിരിക്കുന്നത്‌.\n\n#UAETrafficRules #UAEVehicleRegistration #UAECarRules #UAENews #PravasiVartha\n\nUAE Traffic Rules 2027, UAE Vehicle Registration, UAE Car Ownership Rules, UAE Vehicle Limit Suspended, UAE Ministry of Interior, UAE New Traffic Law, UAE Car Registration Updates, UAE Driving Rules, UAE Malayalam News",
+      "thumbnailMediaId": "med_6a25a1872bc3ed60e308c08b7094",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DfkptKniOdD/thumbnail.webp",
+      "publishedAt": "2026-11-10T19:25:02.000Z",
+      "viewsCount": null,
+      "likesCount": 6,
+      "sharesCount": null,
+      "commentsCount": 0,
+      "interactionsCount": 6,
+      "profileFollowersCount": 84103,
+      "mediaCount": 2,
+      "hashtags": [
+       "#uaetrafficrules",
+       "#uaevehicleregistration",
+       "#uaecarrules",
+       "#uaenews",
+       "#pravasivartha"
+      ],
+      "mentions": [],
+      "platformId": "DfkptKniOdD",
+      "profilePlatformId": "65453073250",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/pravasivarthaofficial/pfp.webp",
+      "media": [
+       {
+        "type": "image",
+        "duration": null,
+        "caption": null
+       },
+       {
+        "type": "image",
+        "duration": null,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_daf20d23d5c7d2e377977dc336fc",
+      "matchedQueries": [
+       "caption"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_cb00519ceee0b85f0576d4c55318",
+      "profileHandle": "skypalaceglobal",
+      "profileDisplayName": "Sky Palace Global",
+      "format": "image",
+      "platformType": "image",
+      "title": null,
+      "caption": "Cafeteria trade licence in the UAE ☕ Who's that? 👀 …just soft launching my own café.\n\nThe question we hear every week: \"Can I open a cafeteria in a free zone?\"\n✅ Yes: partner free zones like RAKEZ and SPC list it\n✅ Or Dubai mainland, with a municipality layout approval for your shop\n\nWe pick the route that fits your spot, then do the trade name, approvals, licence and visa for you.\n\n💬 Comment \"CAFE\" or WhatsApp +971 52 792 3915. Link in bio.\n🔖 Save this and send it to the friend who keeps saying \"one day I'll open a café\".\n\nസ്വന്തം കഫറ്റീരിയ തുടങ്ങാം ☕ ലൈസൻസ് ഞങ്ങൾ ശരിയാക്കാം!\n\n#CafeteriaBusiness #CafeBusinessDubai #TradeLicenseDubai #BusinessSetupDubai #FreeZoneUAE #DubaiMainland #StartABusinessInDubai #FoodBusinessDubai #RestaurantBusiness #SmallBusinessUAE #DubaiEntrepreneur #KarakChai #CoffeeShopDubai #SoftLaunch #DubaiBusiness #UAEBusiness #MalayaliInUAE #DubaiMalayali #Pravasi #SkyPalaceGlobal",
+      "thumbnailMediaId": "med_daf6ec69f526032a2af72f1fdb27",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DgkeJ41DRUC/thumbnail.webp",
+      "publishedAt": "2026-12-05T14:15:32.000Z",
+      "viewsCount": null,
+      "likesCount": 0,
+      "sharesCount": null,
+      "commentsCount": 0,
+      "interactionsCount": 0,
+      "profileFollowersCount": 105723,
+      "mediaCount": 1,
+      "hashtags": [
+       "#cafeteriabusiness",
+       "#cafebusinessdubai",
+       "#tradelicensedubai",
+       "#businesssetupdubai",
+       "#freezoneuae",
+       "#dubaimainland",
+       "#startabusinessindubai",
+       "#foodbusinessdubai",
+       "#restaurantbusiness",
+       "#smallbusinessuae",
+       "#dubaientrepreneur",
+       "#karakchai",
+       "#coffeeshopdubai",
+       "#softlaunch",
+       "#dubaibusiness",
+       "#uaebusiness",
+       "#malayaliinuae",
+       "#dubaimalayali",
+       "#pravasi",
+       "#skypalaceglobal"
+      ],
+      "mentions": [],
+      "platformId": "DgkeJ41DRUC",
+      "profilePlatformId": "70024035679",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/skypalaceglobal/pfp.webp",
+      "media": [
+       {
+        "type": "image",
+        "duration": null,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_eec114654debf3e070e9db1b93a8",
+      "matchedQueries": [
+       "caption"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_cb00519ceee0b85f0576d4c55318",
+      "profileHandle": "skypalaceglobal",
+      "profileDisplayName": "Sky Palace Global",
+      "format": "image",
+      "platformType": "image",
+      "title": null,
+      "caption": "Party business from home in Dubai? Yes, you can, with a Dubai eTrader licence 🎈\n\nWe listen & we don't judge 🤫\nConfession #1: you plan every friend's birthday 🎂\nConfession #2: you own way too many balloons 🎈\nConfession #3: you want to make it official… from home 🙈\n\n✅ Parties & Entertainments Services on a home-based eTrader licence\n✅ No external approval needed\n📈 1,553 new Dubai licences with this activity in 2026\n\nWe set up the licence and paperwork for you.\n\n💬 Comment \"PARTY\" or WhatsApp +971 52 792 3915. Link in bio.\n🔁 Send this to the friend who throws the best parties.\n\nവീട്ടിൽ നിന്ന് തന്നെ പാർട്ടി ബിസിനസ് 🎉 ലൈസൻസ് ഞങ്ങൾ ചെയ്തുതരാം.\n\n#PartyBusinessDubai #PartyPlannerDubai #EventPlannerDubai #KidsPartyDubai #BirthdayPartyDubai #HomeBusinessDubai #HomeBusinessUAE #DubaiETrader #ETraderLicense #TradeLicenseDubai #BusinessSetupDubai #StartABusinessInDubai #DubaiEntrepreneur #SmallBusinessUAE #DubaiMums #WeListenAndWeDontJudge #MalayaliInUAE #DubaiMalayali #IndiansInDubai #PinoyInDubai #SkyPalaceGlobal",
+      "thumbnailMediaId": "med_43b047b94c215d985d87b65b177b",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DgScltYlWDk/thumbnail.webp",
+      "publishedAt": "2026-11-28T14:15:32.000Z",
+      "viewsCount": null,
+      "likesCount": 1,
+      "sharesCount": null,
+      "commentsCount": 0,
+      "interactionsCount": 1,
+      "profileFollowersCount": 105540,
+      "mediaCount": 1,
+      "hashtags": [
+       "#1",
+       "#2",
+       "#3",
+       "#partybusinessdubai",
+       "#partyplannerdubai",
+       "#eventplannerdubai",
+       "#kidspartydubai",
+       "#birthdaypartydubai",
+       "#homebusinessdubai",
+       "#homebusinessuae",
+       "#dubaietrader",
+       "#etraderlicense",
+       "#tradelicensedubai",
+       "#businesssetupdubai",
+       "#startabusinessindubai",
+       "#dubaientrepreneur",
+       "#smallbusinessuae",
+       "#dubaimums",
+       "#welistenandwedontjudge",
+       "#malayaliinuae",
+       "#dubaimalayali",
+       "#indiansindubai",
+       "#pinoyindubai",
+       "#skypalaceglobal"
+      ],
+      "mentions": [],
+      "platformId": "DgScltYlWDk",
+      "profilePlatformId": "70024035679",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/skypalaceglobal/pfp.webp",
+      "media": [
+       {
+        "type": "image",
+        "duration": null,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_f7df36942bbb536a3fe522576c3f",
+      "matchedQueries": [
+       "caption"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_cb00519ceee0b85f0576d4c55318",
+      "profileHandle": "skypalaceglobal",
+      "profileDisplayName": "Sky Palace Global",
+      "format": "image",
+      "platformType": "image",
+      "title": null,
+      "caption": "Electronics trading licence in Dubai: pack an order with me 📦\n\n*tap* 📱 mobile phones\n*tap* ⌚ watches\n*tap* 💻 computers\n*tap* 💿 software\n*tap* 🔌 electronic parts\n\nThat's the top 5 tech trading businesses people started in Dubai in 2026. Every one of them needs a trading licence first.\n\nWe set it up for you:\n🧾 Electronics trading licence, free zone or mainland\n🛂 Your residence visa + team visas later\n📦 You focus on the orders\n\n📲 WhatsApp +971 52 792 3915 or DM us \"BOX\". Link in bio.\n💾 Save this for when your side hustle gets serious.\n\nമൊബൈൽ, ലാപ്‌ടോപ്പ് ട്രേഡിങ് കമ്പനി ദുബായിൽ തുടങ്ങാം. ലൈസൻസ് ഞങ്ങൾ ശരിയാക്കാം 📦\n\n#ElectronicsTrading #MobilePhoneBusiness #TradingCompanyDubai #BusinessSetupDubai #DubaiTradeLicence #TradeLicenseDubai #StartABusinessInDubai #DubaiFreeZone #DubaiMainland #UAEBusinessSetup #ImportExportDubai #GadgetBusiness #SmallBusinessUAE #DubaiEntrepreneur #PackWithMe #MalayaliInUAE #DubaiMalayali #TamilInDubai #FilipinoInDubai #SkyPalaceGlobal",
+      "thumbnailMediaId": "med_ad67f6a8e01e2a52fd6c133c4df3",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DguxWEOG_3J/thumbnail.webp",
+      "publishedAt": "2026-12-09T14:15:37.000Z",
+      "viewsCount": null,
+      "likesCount": 0,
+      "sharesCount": null,
+      "commentsCount": 0,
+      "interactionsCount": 0,
+      "profileFollowersCount": 105624,
+      "mediaCount": 1,
+      "hashtags": [
+       "#electronicstrading",
+       "#mobilephonebusiness",
+       "#tradingcompanydubai",
+       "#businesssetupdubai",
+       "#dubaitradelicence",
+       "#tradelicensedubai",
+       "#startabusinessindubai",
+       "#dubaifreezone",
+       "#dubaimainland",
+       "#uaebusinesssetup",
+       "#importexportdubai",
+       "#gadgetbusiness",
+       "#smallbusinessuae",
+       "#dubaientrepreneur",
+       "#packwithme",
+       "#malayaliinuae",
+       "#dubaimalayali",
+       "#tamilindubai",
+       "#filipinoindubai",
+       "#skypalaceglobal"
+      ],
+      "mentions": [],
+      "platformId": "DguxWEOG_3J",
+      "profilePlatformId": "70024035679",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/skypalaceglobal/pfp.webp",
+      "media": [
+       {
+        "type": "image",
+        "duration": null,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_fe871add1ea7565134ef0e4704d2",
+      "matchedQueries": [
+       "caption"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_045a0427e0c9e0d1d9aa28146372",
+      "profileHandle": "gloria_international",
+      "profileDisplayName": "GLORIA _ INTERNATIONAL",
+      "format": "image",
+      "platformType": "image",
+      "title": null,
+      "caption": "യുഎഇയിൽ സ്കൂൾ ബസ് ഡ്രൈവർമാർക്ക് സൗജന്യ നിയമനം\n\nകൊച്ചി: യുഎഇയിലെ സ്കൂൾ ബസ് ഡ്രൈവർ ഒഴിവുകളിലേക്ക് ഗ്ലോറിയ ഇന്റർനാഷണൽ റിക്രൂട്ട്മെന്റ് സർവീസസ് വഴി നിയമനം നടത്തുന്നു. 25–49 വയസ്സുള്ള ഉദ്യോഗാർത്ഥികൾക്ക് അപേക്ഷിക്കാം.\n\n- **UAE ലൈസൻസ് No. 6 (Valid / Expired):** AED 2,400–2,500\n- **GCC ബസ് ലൈസൻസ് (Valid / Expired):** AED 1,500; ലൈസൻസ് നേടിയ ശേഷം AED 2,500.\n\n**സൗജന്യ വിസ, വിമാനടിക്കറ്റ്, ലൈസൻസ് ചെലവ് എന്നിവ കമ്പനി വഹിക്കും.**\n\n**ഇന്റർവ്യൂ:** 2026 നവംബർ 14 \n**സ്ഥലം:** ലിറ്റിൽ ഫ്ലവർ എൻജിനീയറിങ് ഇൻസ്റ്റിറ്റ്യൂട്ട്, കളമശ്ശേരി, കൊച്ചി.\n\n**ബന്ധപ്പെടുക:** 81290 30051 | 8891235491\n\n**GLORIA INTERNATIONAL RECRUITMENT SERVICES** \nRA Registration No: B-3535/KER/PER/100/5/11539/2026",
+      "thumbnailMediaId": "med_a7c23af076dfb2ad0c63dcb60028",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DfonlmBBzNb/thumbnail.webp",
+      "publishedAt": "2026-11-12T08:23:32.000Z",
+      "viewsCount": null,
+      "likesCount": 1,
+      "sharesCount": null,
+      "commentsCount": 0,
+      "interactionsCount": 1,
+      "profileFollowersCount": 7034,
+      "mediaCount": 1,
+      "hashtags": [],
+      "mentions": [],
+      "platformId": "DfonlmBBzNb",
+      "profilePlatformId": "64368224888",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/gloria_international/pfp.webp",
+      "media": [
+       {
+        "type": "image",
+        "duration": null,
+        "caption": null
+       }
+      ]
+     }
+    ]
+   },
+   "metadata": {
+    "requestId": "req_6aOtTvrppkG0KAKaaE25j0z5pLN4",
+    "executionTime": 950,
+    "timestamp": 1797061624422,
+    "creditsConsumed": 70,
+    "pagination": {
+     "offset": 0,
+     "limit": 100,
+     "totalCount": 35
+    }
+   }
+  }
+ ]
+}

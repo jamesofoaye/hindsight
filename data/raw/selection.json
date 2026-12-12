@@ -1,0 +1,205 @@
+{
+ "indexed": [
+  "cnt_e98647fed27d99ff3b11775123be",
+  "cnt_59d1cb25aa98a3d5d83e540a7520",
+  "cnt_bab68a3527fe89c27a25ecd577d5",
+  "cnt_6387d56e692ae62d00d7a29ede8f",
+  "cnt_939c43f0c8e13c6198bb8f1c3dee",
+  "cnt_a5b6a55700c80e4bd47321a1cb87",
+  "cnt_dbe9e93b541ff34ea0d03c07e863",
+  "cnt_071c077b0bc210ac4a51d9cbe703",
+  "cnt_c77fa3365d98afdb6b8a57f05601",
+  "cnt_ac011abc39390f7a32e4b9cc6d8d",
+  "cnt_e874bb470cf129ad094642425d44",
+  "cnt_830b460aedfb2324737811fc15e2",
+  "cnt_224e93483c68ea01f3b54be316b6",
+  "cnt_883d953ee044fecb9d03076b8e13",
+  "cnt_09772f26bdbba96bf448a98973f3",
+  "cnt_a3796c1b4824dff1812e72b12b3b",
+  "cnt_912dae6b1c669756042cd1158249",
+  "cnt_fa756938a520c68f5069829dbce0",
+  "cnt_ce0927868d03ec099cf648c9438b",
+  "cnt_88349f4698e1f32f2999c6dfc5d5",
+  "cnt_305b4e1bc58f4f9a7226fec1e00c",
+  "cnt_500713d6e35b1514ba24c0523a69",
+  "cnt_7a614df4df90617183b224e95f0a",
+  "cnt_33d3d194459dc950ee71d4521e2a",
+  "cnt_4102480c32e6be48be0668fd31b0",
+  "cnt_a47bb6370907db16c92e6c34b533",
+  "cnt_a9214a81b6b18f1470a5829ef6a0",
+  "cnt_4fec92590597582350a7c2832720",
+  "cnt_a1e4abb850d8aadfb1b0cddc7b68",
+  "cnt_3b84acb84e45aba8264aae5431c3",
+  "cnt_ffb9d45307e841da68d5d8ac87cc",
+  "cnt_8feb96c1ea1fba8b4b3c9adbdad8",
+  "cnt_e1fdf5569cc155f53663c6dc8f42",
+  "cnt_f835a42311b61a4cdfcab6135c13",
+  "cnt_88791d5b6e6db203ba5d1240a42c"
+ ],
+ "acquire": [
+  {
+   "platform": "youtube",
+   "platformId": "ySgxpNJ6AGk"
+  },
+  {
+   "platform": "youtube",
+   "platformId": "ZmFVE1iugoE"
+  },
+  {
+   "platform": "youtube",
+   "platformId": "9VJbZyYAB5s"
+  },
+  {
+   "platform": "youtube",
+   "platformId": "m176lwf-Ly8"
+  },
+  {
+   "platform": "youtube",
+   "platformId": "nk9ongz5ibM"
+  },
+  {
+   "platform": "youtube",
+   "platformId": "bADY0CPopa0"
+  },
+  {
+   "platform": "youtube",
+   "platformId": "Mft1EHLU1i0"
+  },
+  {
+   "platform": "youtube",
+   "platformId": "oz8WSE_Kzj0"
+  },
+  {
+   "platform": "youtube",
+   "platformId": "pM8gsQhx9AM"
+  },
+  {
+   "platform": "youtube",
+   "platformId": "OU_NsMLbefI"
+  },
+  {
+   "platform": "youtube",
+   "platformId": "stcInVlfVdo"
+  },
+  {
+   "platform": "youtube",
+   "platformId": "eHSSME9pmtM"
+  },
+  {
+   "platform": "youtube",
+   "platformId": "IZZbn2fVHII"
+  },
+  {
+   "platform": "youtube",
+   "platformId": "nJ4_5Vlanc0"
+  },
+  {
+   "platform": "youtube",
+   "platformId": "0PxHmsP1tFc"
+  },
+  {
+   "platform": "youtube",
+   "platformId": "h4tjg-xZqBU"
+  },
+  {
+   "platform": "youtube",
+   "platformId": "a_sDrjQTbBw"
+  },
+  {
+   "platform": "youtube",
+   "platformId": "0ABzL71_Kck"
+  },
+  {
+   "platform": "youtube",
+   "platformId": "C0_cWvJTAuE"
+  },
+  {
+   "platform": "youtube",
+   "platformId": "JFN6Q2KVSXo"
+  },
+  {
+   "platform": "youtube",
+   "platformId": "zR4Hu_vBcgA"
+  },
+  {
+   "platform": "youtube",
+   "platformId": "cmINH75YmDo"
+  },
+  {
+   "platform": "youtube",
+   "platformId": "BEJBR-LLxE8"
+  },
+  {
+   "platform": "youtube",
+   "platformId": "0KJnJmEqxUM"
+  },
+  {
+   "platform": "youtube",
+   "platformId": "o1VOgBrC8g0"
+  },
+  {
+   "platform": "youtube",
+   "platformId": "ZytHMKABQoo"
+  },
+  {
+   "platform": "youtube",
+   "platformId": "SUZiT3L3pak"
+  },
+  {
+   "platform": "youtube",
+   "platformId": "Y6RPhZ8Ywwc"
+  },
+  {
+   "platform": "youtube",
+   "platformId": "ISgGLaAr0Oo"
+  },
+  {
+   "platform": "youtube",
+   "platformId": "u8mDXTs45r0"
+  },
+  {
+   "platform": "youtube",
+   "platformId": "IQw8p-rP_iY"
+  },
+  {
+   "platform": "youtube",
+   "platformId": "6D15i-cN3_Q"
+  },
+  {
+   "platform": "youtube",
+   "platformId": "vBT-X7YgSX4"
+  },
+  {
+   "platform": "youtube",
+   "platformId": "qTE0FZsC9ek"
+  },
+  {
+   "platform": "youtube",
+   "platformId": "UAvBaTA1uF8"
+  },
+  {
+   "platform": "youtube",
+   "platformId": "fozPzNSXJ7E"
+  },
+  {
+   "platform": "youtube",
+   "platformId": "0BCzocrehRQ"
+  },
+  {
+   "platform": "youtube",
+   "platformId": "zxUqqQWI8QE"
+  },
+  {
+   "platform": "youtube",
+   "platformId": "EsafolIeUcE"
+  },
+  {
+   "platform": "youtube",
+   "platformId": "KWdLX2bFTYc"
+  },
+  {
+   "platform": "youtube",
+   "platformId": "NOIxwqAGP7c"
+  }
+ ]
+}

@@ -1,0 +1,442 @@
+{
+ "source": "search",
+ "projection": "full",
+ "post": {
+  "id": "cnt_59d1cb25aa98a3d5d83e540a7520",
+  "matchedQueries": [],
+  "platform": "tiktok",
+  "profileId": "prf_7c55b3513870b2d0de7470da3df0",
+  "profileHandle": "misspopsasa",
+  "profileDisplayName": "Misspopsasa",
+  "format": "video",
+  "platformType": "video",
+  "title": null,
+  "caption": "WISH ME LUCK ON THE NEXT ONE 🥲  -btw this was the internal assessment only! #drivinglessons #drivingtest #drivinglicense #dubaidrivinglicense ",
+  "thumbnailMediaId": "med_6b63690cd2b255ca7ca47a90be23",
+  "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7688637127751421204/thumbnail.webp",
+  "publishedAt": "2026-09-23T07:58:57.000Z",
+  "viewsCount": 17000,
+  "likesCount": 336,
+  "sharesCount": 5,
+  "commentsCount": 35,
+  "interactionsCount": 376,
+  "profileFollowersCount": 393838,
+  "mediaCount": 1,
+  "hashtags": [
+   "#drivinglessons",
+   "#drivingtest",
+   "#drivinglicense",
+   "#dubaidrivinglicense"
+  ],
+  "mentions": [],
+  "platformId": "7688637127751421204",
+  "profilePlatformId": "6541659864103124994",
+  "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/misspopsasa/pfp.webp",
+  "media": [
+   {
+    "type": "video",
+    "duration": 62,
+    "caption": null,
+    "onScreenText": [
+     "so basically",
+     "of 17 till",
+     "Okay,"
+    ],
+    "transcript": "Guys, it's such a sad day here in Dubai for me because I just failed my driving test. I was so confident at the start. I was not nervous. I was super chill. And then just that one silly mistake of mine being hesitant caused me to fail. So basically, I need to do an extra four hours of lessons again and then go for the test. Yup. Thankfully, I got the unlimited package. So crazy how I've been driving from at the age of 17 to now and I still could fail a driving test. It sucks. It sucks. It hurts me. Okay. I feel like sharing this with you guys makes me feel a whole lot better now. And yeah, more lessons. Yay. And hopefully I pass the next test.",
+    "transcriptSentimentPolarity": -0.8887210488319397,
+    "transcriptSentimentPolarityConfidence": 0.9277102947235107,
+    "tags": [],
+    "transcriptLanguage": "en",
+    "transcriptChunks": [
+     {
+      "startSeconds": 0.186,
+      "endSeconds": 6.826,
+      "text": "Guys, it's such a sad day here in Dubai for me because I just failed my driving test."
+     },
+     {
+      "startSeconds": 8.906,
+      "endSeconds": 15.226,
+      "text": "I was so confident at the start. I was not nervous. I was super chill. And then just that one"
+     },
+     {
+      "startSeconds": 15.226,
+      "endSeconds": 24.666,
+      "text": "silly mistake of mine being hesitant caused me to fail. So basically, I need to do an extra four"
+     },
+     {
+      "startSeconds": 24.666,
+      "endSeconds": 34.026,
+      "text": "hours of lessons again and then go for the test. Yup. Thankfully, I got the unlimited package."
+     },
+     {
+      "startSeconds": 34.026,
+      "endSeconds": 44.106,
+      "text": "So crazy how I've been driving from at the age of 17 to now and I still could fail a driving test."
+     },
+     {
+      "startSeconds": 44.106,
+      "endSeconds": 51.146,
+      "text": "It sucks. It sucks. It hurts me. Okay. I feel like sharing this with you guys makes me feel a whole"
+     },
+     {
+      "startSeconds": 51.146,
+      "endSeconds": 59.786,
+      "text": "lot better now. And yeah, more lessons. Yay. And hopefully I pass the next test."
+     }
+    ],
+    "frames": [
+     {
+      "id": "med_ff2b1725d5eaad4e086d13e85ac7",
+      "position": 1,
+      "timestampSeconds": 4.67,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7688637127751421204/1_4.67.e2b38690a75af8fa52182481c4d1d096.3092188_3120655.webp"
+     },
+     {
+      "id": "med_bd1de71fe0010fad6ee74a26365b",
+      "position": 2,
+      "timestampSeconds": 9,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7688637127751421204/2_9.00.e2b38690a75af8fa52182481c4d1d096.3120656_3151405.webp"
+     },
+     {
+      "id": "med_dbee0efe44c73b52a8e639e379ed",
+      "position": 3,
+      "timestampSeconds": 21.2,
+      "onScreenTextRegions": [
+       {
+        "text": "so basically",
+        "polygon": [
+         {
+          "x": 0.3559028,
+          "y": 0.72753906
+         },
+         {
+          "x": 0.6423611,
+          "y": 0.7314453
+         },
+         {
+          "x": 0.640625,
+          "y": 0.7705078
+         },
+         {
+          "x": 0.35416666,
+          "y": 0.76660156
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7688637127751421204/3_21.20.e2b38690a75af8fa52182481c4d1d096.3151406_3177113.webp"
+     },
+     {
+      "id": "med_93e656d0f010ce54e6d4ea004f19",
+      "position": 4,
+      "timestampSeconds": 34.83,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7688637127751421204/4_34.83.e2b38690a75af8fa52182481c4d1d096.3177114_3209799.webp"
+     },
+     {
+      "id": "med_3979e165407523a308d5fe7ece7b",
+      "position": 5,
+      "timestampSeconds": 39.07,
+      "onScreenTextRegions": [
+       {
+        "text": "of 17 till",
+        "polygon": [
+         {
+          "x": 0.41493055,
+          "y": 0.7324219
+         },
+         {
+          "x": 0.5850694,
+          "y": 0.7324219
+         },
+         {
+          "x": 0.5850694,
+          "y": 0.7626953
+         },
+         {
+          "x": 0.41493055,
+          "y": 0.7626953
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7688637127751421204/5_39.07.e2b38690a75af8fa52182481c4d1d096.3209800_3245319.webp"
+     },
+     {
+      "id": "med_68d0186bf69be58104f5b856e039",
+      "position": 6,
+      "timestampSeconds": 46.97,
+      "onScreenTextRegions": [
+       {
+        "text": "Okay,",
+        "polygon": [
+         {
+          "x": 0.4253472,
+          "y": 0.72753906
+         },
+         {
+          "x": 0.5694444,
+          "y": 0.73535156
+         },
+         {
+          "x": 0.5642361,
+          "y": 0.76953125
+         },
+         {
+          "x": 0.4184028,
+          "y": 0.76171875
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7688637127751421204/6_46.97.e2b38690a75af8fa52182481c4d1d096.3245320_3278213.webp"
+     }
+    ]
+   }
+  ],
+  "profileEmails": [
+   "misspopsasa@outlook.com"
+  ],
+  "engagementRatePerViews": 2.211764705882353,
+  "engagementRatePerFollowers": 0.10058855002675227,
+  "viewsRatePerFollowers": 4.5478865703584805,
+  "profileFollowingCount": 937,
+  "profilePostsCount": 1272,
+  "coAuthors": [],
+  "profileBio": "Malaysian mama living in Dubai 🇦🇪 \nmisspopsasa@outlook.com\nUAE permit: 1543205",
+  "profileVerified": false,
+  "locationPlatformId": "22535865202704635",
+  "locationName": "Dubai",
+  "locationAddress": "Emirates",
+  "locationCity": "Dubai",
+  "locationCitySource": "inferred",
+  "locationCityConfidence": 0.99,
+  "locationProvince": "Dubai",
+  "locationProvinceSource": "inferred",
+  "locationProvinceConfidence": 0.99,
+  "locationCountry": "United Arab Emirates",
+  "locationCountryCode": "AE",
+  "locationCountrySource": "inferred",
+  "locationCountryConfidence": 0.99,
+  "locationCompleteAddress": "Dubai, Emirates, United Arab Emirates",
+  "locationCoordinates": {
+   "latitude": 25.12899032873837,
+   "longitude": 55.31816661125282
+  },
+  "locationCoordinatesSource": "inferred",
+  "locationCoordinatesConfidence": 0.99,
+  "profileLocationPlatformId": null,
+  "profileLocationCompleteAddress": null,
+  "profileLocationLatitude": null,
+  "profileLocationLongitude": null,
+  "audioPlatformId": "7688637170333518599",
+  "audioTitle": "original sound - Misspopsasa",
+  "audioAuthor": "Misspopsasa",
+  "audioType": "original",
+  "audioCopyrighted": false,
+  "commentsGlobalSentimentPolarity": 0.40254290989468267,
+  "commentsGlobalSentimentPolarityConfidence": 0.4894784091488237,
+  "captionLanguage": "en",
+  "popularComments": [
+   {
+    "platformId": "7688644378432914197",
+    "profilePlatformId": "6519985018738196482",
+    "profileHandle": "nerry91",
+    "content": "which part did u made a mistake? Bukit test Ka? lol",
+    "likesCount": 6,
+    "repliesCount": 3,
+    "sentimentPolarity": -0.014719158411026001,
+    "sentimentPolarityConfidence": 0.36775314807891846,
+    "publishedAt": "2026-09-23T08:27:25.000Z",
+    "createdAt": "2026-10-01T14:20:58.384Z",
+    "updatedAt": "2026-11-19T16:30:58.227Z"
+   },
+   {
+    "platformId": "7688638594551186197",
+    "profilePlatformId": "6968951801534579714",
+    "profileHandle": "orgeoussssssilerrrrr",
+    "content": "fighting 💓💪💪💪. good luck next time 🍀🍀🍀",
+    "likesCount": 6,
+    "repliesCount": 2,
+    "sentimentPolarity": 0.9379957914352417,
+    "sentimentPolarityConfidence": 0.9559014439582825,
+    "publishedAt": "2026-09-23T08:04:54.000Z",
+    "createdAt": "2026-10-01T14:20:58.384Z",
+    "updatedAt": "2026-11-19T16:30:58.227Z"
+   },
+   {
+    "platformId": "7688918724258693896",
+    "profilePlatformId": "6795708277297710081",
+    "profileHandle": "gnanamfamily",
+    "content": "ohh didn't you have Malaysian drivers license? here in Qatar they allow to convert Malaysian drivers licence to Qatar's.",
+    "likesCount": 4,
+    "repliesCount": 3,
+    "sentimentPolarity": -0.02345133014023304,
+    "sentimentPolarityConfidence": 0.9372255206108093,
+    "publishedAt": "2026-09-24T02:11:56.000Z",
+    "createdAt": "2026-10-01T14:20:58.384Z",
+    "updatedAt": "2026-11-19T16:30:58.227Z"
+   },
+   {
+    "platformId": "7688640215598940936",
+    "profilePlatformId": "6704075490608022530",
+    "profileHandle": "bbyima87",
+    "content": "gagal tidak ber erti kalah...cuba dan terus cuba lg..semangat miss,usaha tangga kejayaan..u can do it..good luck[Menyentuh hati]",
+    "likesCount": 3,
+    "repliesCount": 1,
+    "sentimentPolarity": 0.8200661540031433,
+    "sentimentPolarityConfidence": 0.8754615783691406,
+    "publishedAt": "2026-09-23T08:11:09.000Z",
+    "createdAt": "2026-10-01T14:20:58.384Z",
+    "updatedAt": "2026-11-19T16:30:58.227Z"
+   },
+   {
+    "platformId": "7688715995670315784",
+    "profilePlatformId": "7084509298534024193",
+    "profileHandle": "vievnr",
+    "content": "Babe same here i came to aussie last year i was suppose to sit for a driving test cos i have to surrender my international license.i punyalah confident cos i was rider maut with kona baring while i was in malaysia.sial i failed!then i took another 3 weeks to 4 lesson which was irritating n this was a mind n emotionally akward.one friend said hey that she failed 3 times in dubai before she passed.so i think ur not alone cheers u can ace it!!!",
+    "likesCount": 2,
+    "repliesCount": 2,
+    "sentimentPolarity": -0.2711374759674072,
+    "sentimentPolarityConfidence": 0.534107506275177,
+    "publishedAt": "2026-09-23T13:05:03.000Z",
+    "createdAt": "2026-10-01T14:20:58.384Z",
+    "updatedAt": "2026-11-19T16:30:58.227Z"
+   },
+   {
+    "platformId": "7688698617490883335",
+    "profilePlatformId": "7281886761919120386",
+    "profileHandle": "axlfoley8",
+    "content": "I failed the golden chance. then had to do 20hrs of lessons. then failed parking test due to sticky handbrake in the test vehicle. after that passed. dont worry, just take it as it is, and move on. this is the Dubai way.",
+    "likesCount": 2,
+    "repliesCount": 1,
+    "sentimentPolarity": -0.4776690602302551,
+    "sentimentPolarityConfidence": 0.5720094442367554,
+    "publishedAt": "2026-09-23T11:57:41.000Z",
+    "createdAt": "2026-10-01T14:20:58.384Z",
+    "updatedAt": "2026-11-19T16:30:58.227Z"
+   },
+   {
+    "platformId": "7688637944727831297",
+    "profilePlatformId": "6879066989064438785",
+    "profileHandle": "anisaryanie",
+    "content": "😂😂😂",
+    "likesCount": 2,
+    "repliesCount": 1,
+    "sentimentPolarity": 0.9059286117553711,
+    "sentimentPolarityConfidence": 0.9266835451126099,
+    "publishedAt": "2026-09-23T08:02:25.000Z",
+    "createdAt": "2026-10-01T14:20:58.384Z",
+    "updatedAt": "2026-11-19T16:30:58.227Z"
+   },
+   {
+    "platformId": "7691317730892530450",
+    "profilePlatformId": "6897176295780795394",
+    "profileHandle": "teh_lailing",
+    "content": "Never give up",
+    "likesCount": 1,
+    "repliesCount": 1,
+    "sentimentPolarity": 0.6872501373291016,
+    "sentimentPolarityConfidence": 0.7907166481018066,
+    "publishedAt": "2026-09-30T13:21:07.000Z",
+    "createdAt": "2026-10-01T14:20:58.384Z",
+    "updatedAt": "2026-11-19T16:30:58.227Z"
+   },
+   {
+    "platformId": "7688810803957515029",
+    "profilePlatformId": "7537374947183346705",
+    "profileHandle": "marry.wichlas",
+    "content": "I’ll have my rta on Friday 🥲 Zero experience driving from before and it’s my first try for final road test, I’m having so much anxiety 🥴",
+    "likesCount": 1,
+    "repliesCount": 1,
+    "sentimentPolarity": -0.4055294394493103,
+    "sentimentPolarityConfidence": 0.5028142333030701,
+    "publishedAt": "2026-09-23T19:13:14.000Z",
+    "createdAt": "2026-10-01T14:20:58.384Z",
+    "updatedAt": "2026-11-19T16:30:58.227Z"
+   },
+   {
+    "platformId": "7690227276797920020",
+    "profilePlatformId": "6919745790328587269",
+    "profileHandle": "lim_dbeauty",
+    "content": "same with me too sis.",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": 0.09643062949180603,
+    "sentimentPolarityConfidence": 0.7307894825935364,
+    "publishedAt": "2026-09-27T14:49:41.000Z",
+    "createdAt": "2026-10-01T14:20:58.384Z",
+    "updatedAt": "2026-11-19T16:30:58.227Z"
+   },
+   {
+    "platformId": "7689892114675434271",
+    "profilePlatformId": "6792828347686913030",
+    "profileHandle": "ecaj027",
+    "content": "You will pass the test next time. More lessons is great! Ask your coach to review all possible test scenarios. They should be simulating the test with you!!! Good luck!",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": 0.8903997540473938,
+    "sentimentPolarityConfidence": 0.9115884900093079,
+    "publishedAt": "2026-09-26T17:09:24.000Z",
+    "createdAt": "2026-10-01T14:20:58.384Z",
+    "updatedAt": "2026-11-19T16:30:58.227Z"
+   },
+   {
+    "platformId": "7689850123718886196",
+    "profilePlatformId": "6850453506760557573",
+    "profileHandle": "justmepeaches_",
+    "content": "manual keeee😭😭",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": -0.3600822687149048,
+    "sentimentPolarityConfidence": 0.6384910941123962,
+    "publishedAt": "2026-09-26T14:26:02.000Z",
+    "createdAt": "2026-10-01T14:20:58.384Z",
+    "updatedAt": "2026-11-19T16:30:58.227Z"
+   },
+   {
+    "platformId": "7689380637173891862",
+    "profilePlatformId": "7634608480221905942",
+    "profileHandle": "strella7143",
+    "content": "I failed twice but I finally bought my driver's license",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": -0.0006680786609649658,
+    "sentimentPolarityConfidence": 0.502463698387146,
+    "publishedAt": "2026-09-25T08:04:54.000Z",
+    "createdAt": "2026-10-01T14:20:58.384Z",
+    "updatedAt": "2026-11-19T16:30:58.227Z"
+   },
+   {
+    "platformId": "7688950205936501526",
+    "profilePlatformId": "7391608640958333984",
+    "profileHandle": "edwardsfamily.uk.my",
+    "content": "I’m about to get mine in Abu Dhabi. I have my Malaysian driving license here with me. I know we can’t convert. Any tips? 😂",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": 0.3918457329273224,
+    "sentimentPolarityConfidence": 0.5103049278259277,
+    "publishedAt": "2026-09-24T04:15:07.000Z",
+    "createdAt": "2026-10-01T14:20:58.384Z",
+    "updatedAt": "2026-11-19T16:30:58.227Z"
+   },
+   {
+    "platformId": "7688854011176911622",
+    "profilePlatformId": "7679544915882034193",
+    "profileHandle": "sharonston08",
+    "content": "I PASSED MY Exam !!! I cried, I\ndouted, I studied... and I made it. If you're still preparing, don't give up.\nI'm happy to share my secret with you. We rise together",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": 0.9431215524673462,
+    "sentimentPolarityConfidence": 0.9582064747810364,
+    "publishedAt": "2026-09-23T22:00:51.000Z",
+    "createdAt": "2026-10-01T14:20:58.384Z",
+    "updatedAt": "2026-11-19T16:30:58.227Z"
+   }
+  ],
+  "createdAt": "2026-09-30T12:51:47.122Z",
+  "updatedAt": "2026-11-23T19:05:36.628Z"
+ }
+}

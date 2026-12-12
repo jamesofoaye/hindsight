@@ -1,0 +1,618 @@
+{
+ "source": "acquire",
+ "projection": "full",
+ "post": {
+  "id": "cnt_3441a3b8976b7bd5c3008636f1d7",
+  "matchedQueries": [],
+  "platform": "youtube",
+  "profileId": "prf_f30a232075894fdf1f6f2c06cb41",
+  "profileHandle": "indexlegaltranslationhamda2412",
+  "profileDisplayName": "INDEX LEGAL TRANSLATION HAMDAN BRANCH",
+  "format": "video",
+  "platformType": "video",
+  "title": "How to convert a foreign driving license in Abu Dhabi?",
+  "caption": "How to convert your foreign driving license in Abu Dhabi if you have an European or American driving license or a license from South Africa, Japan, Singapore, or Ukraine. \nCountries eligible for driving license conversion in Abu Dhabi are:\nAlbania, Australia, Austria, Azerbaijan, Belgium, Bulgaria, Canada, China, Cyprus, Denmark, Finland, France, Germany, Greece, Hong Kong, Hungary, Iceland, Ireland, Israel, Italy, Japan, Latvia, Lithuania, Luxemburg, Malta, Montenegro, Netherlands, New Zealand, Norway, Poland, Portugal, Romania, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sweden, Switzerland, Turkey, UK, Ukraine, and The United States.\nhttps://legaltranslationabudhabi.com/service/driving-license-translation-abu-dhabi/",
+  "thumbnailMediaId": "med_f6bab928d3d9e8faeeb86c4c76fa",
+  "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/youtube/o1VOgBrC8g0/thumbnail.webp",
+  "publishedAt": "2023-05-16T07:22:46.000Z",
+  "viewsCount": 1278,
+  "likesCount": 13,
+  "sharesCount": null,
+  "commentsCount": 3,
+  "interactionsCount": 16,
+  "profileFollowersCount": 11,
+  "mediaCount": 1,
+  "hashtags": [],
+  "mentions": [],
+  "platformId": "o1VOgBrC8g0",
+  "profilePlatformId": "UC4XYBODtg6TIulaTVIN7XWA",
+  "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/youtube/indexlegaltranslationhamda2412/pfp.webp",
+  "media": [
+   {
+    "type": "video",
+    "duration": 257,
+    "caption": null,
+    "onScreenText": [
+     "How to co|",
+     "I=",
+     "How to convert your foreign driving license in A",
+     "I€",
+     "How to convert your foreign driving license in Abu Dhabi in 3 steps?",
+     "Step 1 Get your eye test done at any approved shop.",
+     "Approved shops: Yateem, Majestic, or ALJABER Optics",
+     "Cost: AED 100",
+     "Required documents: Your Emirates ID",
+     "The optician shop will upload THE",
+     "The optician shop will upload the eye test report to the traffic system.",
+     "Step 2 Get your foreign driving license translated to Arabic",
+     "Approved centers: Index legal translation, Lingoline, Business Gate etc Cost: AED 150",
+     "Required documents: UAE ID, Original license and one photograph",
+     "The translation center will do the translation and submit the application. Cost: AED 150",
+     "Step 3 pay license issuance fees through Tamm application Cost: AED"
+    ],
+    "transcript": null,
+    "transcriptSentimentPolarity": null,
+    "transcriptSentimentPolarityConfidence": null,
+    "tags": [],
+    "transcriptLanguage": null,
+    "transcriptChunks": null,
+    "frames": [
+     {
+      "id": "med_4d1942ed67d932e3f1ff66f3bed3",
+      "position": 1,
+      "timestampSeconds": 2.7,
+      "onScreenTextRegions": [
+       {
+        "text": "How to co|",
+        "polygon": [
+         {
+          "x": 0.08452138,
+          "y": 0.13611111
+         },
+         {
+          "x": 0.1904277,
+          "y": 0.13611111
+         },
+         {
+          "x": 0.1904277,
+          "y": 0.175
+         },
+         {
+          "x": 0.08452138,
+          "y": 0.175
+         }
+        ]
+       },
+       {
+        "text": "I=",
+        "polygon": [
+         {
+          "x": 0.7393075,
+          "y": 0.32083333
+         },
+         {
+          "x": 0.7657841,
+          "y": 0.32083333
+         },
+         {
+          "x": 0.7657841,
+          "y": 0.35277778
+         },
+         {
+          "x": 0.7393075,
+          "y": 0.35277778
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/o1VOgBrC8g0/1_2.70.6ac82d18a2544ba697600c3f68eec134.0_2083.webp"
+     },
+     {
+      "id": "med_13278d3eb1c7171a61bd103bad93",
+      "position": 2,
+      "timestampSeconds": 11.9,
+      "onScreenTextRegions": [
+       {
+        "text": "How to convert your foreign driving license in A",
+        "polygon": [
+         {
+          "x": 0.08553971,
+          "y": 0.1375
+         },
+         {
+          "x": 0.54480654,
+          "y": 0.1375
+         },
+         {
+          "x": 0.54480654,
+          "y": 0.17222223
+         },
+         {
+          "x": 0.08553971,
+          "y": 0.17222223
+         }
+        ]
+       },
+       {
+        "text": "I€",
+        "polygon": [
+         {
+          "x": 0.7311609,
+          "y": 0.32222223
+         },
+         {
+          "x": 0.76374745,
+          "y": 0.3125
+         },
+         {
+          "x": 0.7698574,
+          "y": 0.34861112
+         },
+         {
+          "x": 0.7372709,
+          "y": 0.35833332
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/o1VOgBrC8g0/2_11.90.6ac82d18a2544ba697600c3f68eec134.2084_6403.webp"
+     },
+     {
+      "id": "med_256032f87792db59fde035fc88d3",
+      "position": 3,
+      "timestampSeconds": 88.03,
+      "onScreenTextRegions": [
+       {
+        "text": "How to convert your foreign driving license in Abu Dhabi in 3 steps?",
+        "polygon": [
+         {
+          "x": 0.087576374,
+          "y": 0.14166667
+         },
+         {
+          "x": 0.7301426,
+          "y": 0.14166667
+         },
+         {
+          "x": 0.7301426,
+          "y": 0.17083333
+         },
+         {
+          "x": 0.087576374,
+          "y": 0.17083333
+         }
+        ]
+       },
+       {
+        "text": "Step 1 Get your eye test done at any approved shop.",
+        "polygon": [
+         {
+          "x": 0.088594705,
+          "y": 0.17916666
+         },
+         {
+          "x": 0.5692464,
+          "y": 0.17916666
+         },
+         {
+          "x": 0.5692464,
+          "y": 0.20833333
+         },
+         {
+          "x": 0.088594705,
+          "y": 0.20833333
+         }
+        ]
+       },
+       {
+        "text": "Approved shops: Yateem, Majestic, or ALJABER Optics",
+        "polygon": [
+         {
+          "x": 0.08452138,
+          "y": 0.2125
+         },
+         {
+          "x": 0.6201629,
+          "y": 0.20972222
+         },
+         {
+          "x": 0.6201629,
+          "y": 0.24583334
+         },
+         {
+          "x": 0.08452138,
+          "y": 0.24861111
+         }
+        ]
+       },
+       {
+        "text": "Cost: AED 100",
+        "polygon": [
+         {
+          "x": 0.087576374,
+          "y": 0.25
+         },
+         {
+          "x": 0.23319755,
+          "y": 0.25
+         },
+         {
+          "x": 0.23319755,
+          "y": 0.27916667
+         },
+         {
+          "x": 0.087576374,
+          "y": 0.27916667
+         }
+        ]
+       },
+       {
+        "text": "Required documents: Your Emirates ID",
+        "polygon": [
+         {
+          "x": 0.087576374,
+          "y": 0.28611112
+         },
+         {
+          "x": 0.4562118,
+          "y": 0.28611112
+         },
+         {
+          "x": 0.4562118,
+          "y": 0.31388888
+         },
+         {
+          "x": 0.087576374,
+          "y": 0.31388888
+         }
+        ]
+       },
+       {
+        "text": "The optician shop will upload THE",
+        "polygon": [
+         {
+          "x": 0.088594705,
+          "y": 0.32222223
+         },
+         {
+          "x": 0.4215886,
+          "y": 0.32222223
+         },
+         {
+          "x": 0.4215886,
+          "y": 0.35277778
+         },
+         {
+          "x": 0.088594705,
+          "y": 0.35277778
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/o1VOgBrC8g0/3_88.03.6ac82d18a2544ba697600c3f68eec134.6404_23111.webp"
+     },
+     {
+      "id": "med_4b6b42e2e3ea14bc712e2e4985f9",
+      "position": 4,
+      "timestampSeconds": 217.2,
+      "onScreenTextRegions": [
+       {
+        "text": "How to convert your foreign driving license in Abu Dhabi in 3 steps?",
+        "polygon": [
+         {
+          "x": 0.087576374,
+          "y": 0.1388889
+         },
+         {
+          "x": 0.7281059,
+          "y": 0.1388889
+         },
+         {
+          "x": 0.7281059,
+          "y": 0.16944444
+         },
+         {
+          "x": 0.087576374,
+          "y": 0.16944444
+         }
+        ]
+       },
+       {
+        "text": "Step 1 Get your eye test done at any approved shop.",
+        "polygon": [
+         {
+          "x": 0.088594705,
+          "y": 0.17916666
+         },
+         {
+          "x": 0.5692464,
+          "y": 0.17916666
+         },
+         {
+          "x": 0.5692464,
+          "y": 0.20833333
+         },
+         {
+          "x": 0.088594705,
+          "y": 0.20833333
+         }
+        ]
+       },
+       {
+        "text": "Approved shops: Yateem, Majestic, or ALJABER Optics",
+        "polygon": [
+         {
+          "x": 0.088594705,
+          "y": 0.21944444
+         },
+         {
+          "x": 0.6171079,
+          "y": 0.21944444
+         },
+         {
+          "x": 0.6171079,
+          "y": 0.24166666
+         },
+         {
+          "x": 0.088594705,
+          "y": 0.24166666
+         }
+        ]
+       },
+       {
+        "text": "Cost: AED 100",
+        "polygon": [
+         {
+          "x": 0.087576374,
+          "y": 0.25
+         },
+         {
+          "x": 0.23319755,
+          "y": 0.25
+         },
+         {
+          "x": 0.23319755,
+          "y": 0.27916667
+         },
+         {
+          "x": 0.087576374,
+          "y": 0.27916667
+         }
+        ]
+       },
+       {
+        "text": "Required documents: Your Emirates ID",
+        "polygon": [
+         {
+          "x": 0.087576374,
+          "y": 0.28611112
+         },
+         {
+          "x": 0.4562118,
+          "y": 0.28611112
+         },
+         {
+          "x": 0.4562118,
+          "y": 0.31388888
+         },
+         {
+          "x": 0.087576374,
+          "y": 0.31388888
+         }
+        ]
+       },
+       {
+        "text": "The optician shop will upload the eye test report to the traffic system.",
+        "polygon": [
+         {
+          "x": 0.08350305,
+          "y": 0.30833334
+         },
+         {
+          "x": 0.7627291,
+          "y": 0.31944445
+         },
+         {
+          "x": 0.7617108,
+          "y": 0.36944443
+         },
+         {
+          "x": 0.08248472,
+          "y": 0.35833332
+         }
+        ]
+       },
+       {
+        "text": "Step 2 Get your foreign driving license translated to Arabic",
+        "polygon": [
+         {
+          "x": 0.088594705,
+          "y": 0.3611111
+         },
+         {
+          "x": 0.63747454,
+          "y": 0.3611111
+         },
+         {
+          "x": 0.63747454,
+          "y": 0.3888889
+         },
+         {
+          "x": 0.088594705,
+          "y": 0.3888889
+         }
+        ]
+       },
+       {
+        "text": "Approved centers: Index legal translation, Lingoline, Business Gate etc Cost: AED 150",
+        "polygon": [
+         {
+          "x": 0.087576374,
+          "y": 0.4
+         },
+         {
+          "x": 0.7576375,
+          "y": 0.4
+         },
+         {
+          "x": 0.7576375,
+          "y": 0.4611111
+         },
+         {
+          "x": 0.087576374,
+          "y": 0.4611111
+         }
+        ]
+       },
+       {
+        "text": "Required documents: UAE ID, Original license and one photograph",
+        "polygon": [
+         {
+          "x": 0.087576374,
+          "y": 0.46944445
+         },
+         {
+          "x": 0.71588594,
+          "y": 0.46944445
+         },
+         {
+          "x": 0.71588594,
+          "y": 0.49722221
+         },
+         {
+          "x": 0.087576374,
+          "y": 0.49722221
+         }
+        ]
+       },
+       {
+        "text": "The translation center will do the translation and submit the application. Cost: AED 150",
+        "polygon": [
+         {
+          "x": 0.088594705,
+          "y": 0.50416666
+         },
+         {
+          "x": 0.7535642,
+          "y": 0.50416666
+         },
+         {
+          "x": 0.7535642,
+          "y": 0.56666666
+         },
+         {
+          "x": 0.088594705,
+          "y": 0.56666666
+         }
+        ]
+       },
+       {
+        "text": "Step 3 pay license issuance fees through Tamm application Cost: AED",
+        "polygon": [
+         {
+          "x": 0.08553971,
+          "y": 0.575
+         },
+         {
+          "x": 0.63747454,
+          "y": 0.575
+         },
+         {
+          "x": 0.63747454,
+          "y": 0.64444447
+         },
+         {
+          "x": 0.08553971,
+          "y": 0.64444447
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/o1VOgBrC8g0/4_217.20.6ac82d18a2544ba697600c3f68eec134.23112_62595.webp"
+     }
+    ]
+   }
+  ],
+  "profileEmails": [],
+  "engagementRatePerViews": 1.2519561815336464,
+  "engagementRatePerFollowers": 145.45454545454547,
+  "viewsRatePerFollowers": 11618.181818181818,
+  "profileFollowingCount": null,
+  "profilePostsCount": 4,
+  "coAuthors": [],
+  "profileBio": "LEGAL TRANSLATION SERVICES IN ABU DHABI",
+  "profileVerified": false,
+  "locationPlatformId": null,
+  "locationName": null,
+  "locationAddress": null,
+  "locationCity": null,
+  "locationCitySource": null,
+  "locationCityConfidence": null,
+  "locationProvince": null,
+  "locationProvinceSource": null,
+  "locationProvinceConfidence": null,
+  "locationCountry": null,
+  "locationCountryCode": null,
+  "locationCountrySource": null,
+  "locationCountryConfidence": null,
+  "locationCompleteAddress": null,
+  "locationCoordinates": null,
+  "locationCoordinatesSource": null,
+  "locationCoordinatesConfidence": null,
+  "profileLocationPlatformId": null,
+  "profileLocationCompleteAddress": null,
+  "profileLocationLatitude": null,
+  "profileLocationLongitude": null,
+  "audioPlatformId": null,
+  "audioTitle": null,
+  "audioAuthor": null,
+  "audioType": null,
+  "audioCopyrighted": null,
+  "commentsGlobalSentimentPolarity": 0,
+  "commentsGlobalSentimentPolarityConfidence": 0,
+  "captionLanguage": null,
+  "popularComments": [
+   {
+    "platformId": "UgwAqXiSGe0Zme3banN4AaABAg",
+    "profilePlatformId": "UCjzfKFvklzD3WZ1P_rHcvkw",
+    "profileHandle": "agamdhillon3747",
+    "content": "I have canadian license but my nationality is indian on Emirates id card can i transfer my license to uae license without any road test?",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": -0.0016792342066764832,
+    "sentimentPolarityConfidence": 0.9949439167976379,
+    "publishedAt": "2026-03-17T07:57:54.299Z",
+    "createdAt": "2026-12-12T07:58:14.657Z",
+    "updatedAt": "2026-12-12T07:58:15.421Z"
+   },
+   {
+    "platformId": "UgwDIZ1Z8fHObWBZ-U94AaABAg",
+    "profilePlatformId": "UCbsTtn6t5rjAprgtam8rjBg",
+    "profileHandle": "ganzarwandashow467",
+    "content": "Can i change my Rwandan driving license to uae? Help me u guide me please",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": -0.0016497224569320679,
+    "sentimentPolarityConfidence": 0.9775844216346741,
+    "publishedAt": "2025-12-12T07:57:54.299Z",
+    "createdAt": "2026-12-12T07:58:14.657Z",
+    "updatedAt": "2026-12-12T07:58:15.421Z"
+   },
+   {
+    "platformId": "UgxwDfDPXnL-PjA3xUJ4AaABAg",
+    "profilePlatformId": "UC7XHiuN5unZU-DzyrFZLVvg",
+    "profileHandle": "asadali319319",
+    "content": "Very nice video",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": 0.9740075469017029,
+    "sentimentPolarityConfidence": 0.9819886684417725,
+    "publishedAt": "2025-12-12T07:57:54.299Z",
+    "createdAt": "2026-12-12T07:58:14.657Z",
+    "updatedAt": "2026-12-12T07:58:15.421Z"
+   }
+  ],
+  "createdAt": "2026-12-12T07:55:46.486Z",
+  "updatedAt": "2026-12-12T07:58:26.152Z"
+ }
+}

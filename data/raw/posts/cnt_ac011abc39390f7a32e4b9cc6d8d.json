@@ -1,0 +1,1629 @@
+{
+ "source": "search",
+ "projection": "full",
+ "post": {
+  "id": "cnt_ac011abc39390f7a32e4b9cc6d8d",
+  "matchedQueries": [],
+  "platform": "instagram",
+  "profileId": "prf_579d831d455e293963c53c8c8edd",
+  "profileHandle": "hazii_____",
+  "profileDisplayName": "HAZI Vlogz🦋",
+  "format": "video",
+  "platformType": "reel",
+  "title": null,
+  "caption": "Finally 🥹 thankuu @alaseel_global @al.aseel.ae \n.\n.\n.\n#uae #licence #couple #fyp #couple",
+  "thumbnailMediaId": "med_59519a4ec0a7ee7f800712c5f150",
+  "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DdyChnIItVd/thumbnail.webp",
+  "publishedAt": "2026-09-27T07:11:41.000Z",
+  "viewsCount": 46801,
+  "likesCount": 955,
+  "sharesCount": 84,
+  "commentsCount": 42,
+  "interactionsCount": 1081,
+  "profileFollowersCount": 45344,
+  "mediaCount": 1,
+  "hashtags": [
+   "#uae",
+   "#licence",
+   "#couple",
+   "#fyp"
+  ],
+  "mentions": [
+   {
+    "id": null,
+    "platformId": null,
+    "profileHandle": "alaseel_global"
+   },
+   {
+    "id": null,
+    "platformId": null,
+    "profileHandle": "al.aseel.ae"
+   },
+   {
+    "id": null,
+    "platformId": null,
+    "profileHandle": "mufii________"
+   },
+   {
+    "id": null,
+    "platformId": null,
+    "profileHandle": "hazi_talks"
+   },
+   {
+    "id": null,
+    "platformId": null,
+    "profileHandle": "alaseel_global"
+   }
+  ],
+  "platformId": "DdyChnIItVd",
+  "profilePlatformId": "48050121105",
+  "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/hazii_____/pfp.webp",
+  "media": [
+   {
+    "type": "video",
+    "duration": 59.765,
+    "caption": null,
+    "onScreenText": [
+     "ENT RABADISE",
+     "ENT PARADISE PE",
+     "BAA VE",
+     "A VE",
+     "E EAA HE",
+     "EADA HE",
+     "AA2",
+     "dأ",
+     "ld",
+     "BOS SCB PARADISE",
+     "E2",
+     "SCB",
+     "DUUHI",
+     "DUBAI ECONOMY",
+     "اقتماصة مى",
+     "شرطة ديي",
+     "DURAIPOUCE",
+     "DUBAI CE",
+     "DUSHI",
+     "اقتمادية دى",
+     "شرطة دب",
+     "شصد والسحة",
+     "DUBAT POLICE",
+     "DUBAI COU",
+     "...",
+     "amel",
+     "MAAYA FLOWERS CHEMICAL FERTILIZER TRADING L.L.C",
+     "الأص",
+     "seel",
+     "تسهيل",
+     "amer",
+     "OU B A L CCO MY",
+     "شرطةدي",
+     "TAS-HEEL",
+     "ess Hub",
+     "aseel",
+     "ness Hub",
+     "o",
+     "l",
+     "D U",
+     "@"
+    ],
+    "transcript": "I have no reason for it. And the reason is that I am going to be watching you. Everyone is the only one. We are not. But it's late. But it's not that long. I'm not going to be serious. That's not that long. I have no influence on the life of the Influencer license. I have no influence on the driving license. I have no influence on the driving license. Thank you, Sana. I have no thanks for this.",
+    "transcriptSentimentPolarity": -0.043048709630966187,
+    "transcriptSentimentPolarityConfidence": 0.5512301921844482,
+    "tags": [],
+    "transcriptLanguage": "en",
+    "transcriptChunks": [
+     {
+      "startSeconds": 0.016,
+      "endSeconds": 3.776,
+      "text": "I have no reason for it."
+     },
+     {
+      "startSeconds": 3.776,
+      "endSeconds": 7.776,
+      "text": "And the reason is that I am going to be watching you."
+     },
+     {
+      "startSeconds": 7.776,
+      "endSeconds": 10.016,
+      "text": "Everyone is the only one."
+     },
+     {
+      "startSeconds": 10.016,
+      "endSeconds": 12.576,
+      "text": "We are not."
+     },
+     {
+      "startSeconds": 12.576,
+      "endSeconds": 14.576,
+      "text": "But it's late."
+     },
+     {
+      "startSeconds": 14.576,
+      "endSeconds": 16.976,
+      "text": "But it's not that long."
+     },
+     {
+      "startSeconds": 18.976,
+      "endSeconds": 20.976,
+      "text": "I'm not going to be serious."
+     },
+     {
+      "startSeconds": 20.976,
+      "endSeconds": 22.016,
+      "text": "That's not that long."
+     },
+     {
+      "startSeconds": 22.016,
+      "endSeconds": 24.976,
+      "text": "I have no influence on the life of the Influencer license."
+     },
+     {
+      "startSeconds": 24.976,
+      "endSeconds": 28.896,
+      "text": "I have no influence on the driving license."
+     },
+     {
+      "startSeconds": 28.896,
+      "endSeconds": 30.896,
+      "text": "I have no influence on the driving license."
+     },
+     {
+      "startSeconds": 30.896,
+      "endSeconds": 31.896,
+      "text": "Thank you, Sana."
+     },
+     {
+      "startSeconds": 31.896,
+      "endSeconds": 72.896,
+      "text": "I have no thanks for this."
+     }
+    ],
+    "frames": [
+     {
+      "id": "med_234782debe6526cbbc85664d06e7",
+      "position": 1,
+      "timestampSeconds": 0.03,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdyChnIItVd/1_0.03.webp"
+     },
+     {
+      "id": "med_63d08981ebca829ff4e2915e6854",
+      "position": 2,
+      "timestampSeconds": 8.43,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdyChnIItVd/2_8.43.webp"
+     },
+     {
+      "id": "med_754b86e609de9ee64f014c6ef1c1",
+      "position": 3,
+      "timestampSeconds": 8.47,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdyChnIItVd/3_8.47.webp"
+     },
+     {
+      "id": "med_b92db81f066f7a6c7dbe44c275b7",
+      "position": 4,
+      "timestampSeconds": 8.6,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdyChnIItVd/4_8.60.webp"
+     },
+     {
+      "id": "med_8ae3aa866400dc8741c069d75915",
+      "position": 5,
+      "timestampSeconds": 8.63,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdyChnIItVd/5_8.63.webp"
+     },
+     {
+      "id": "med_a3f28b6cb12abda1c360da9be550",
+      "position": 6,
+      "timestampSeconds": 16.73,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdyChnIItVd/6_16.73.webp"
+     },
+     {
+      "id": "med_46f8f926aa62c568a5b390c216ad",
+      "position": 7,
+      "timestampSeconds": 16.97,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdyChnIItVd/7_16.97.webp"
+     },
+     {
+      "id": "med_803db3c967440c120620557d292a",
+      "position": 8,
+      "timestampSeconds": 17.2,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdyChnIItVd/8_17.20.webp"
+     },
+     {
+      "id": "med_3b511d4d4c61b6d73647b932a1de",
+      "position": 9,
+      "timestampSeconds": 17.23,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdyChnIItVd/9_17.23.webp"
+     },
+     {
+      "id": "med_dfaf20115c886facb4c691f1db33",
+      "position": 10,
+      "timestampSeconds": 17.27,
+      "onScreenTextRegions": [
+       {
+        "text": "ENT RABADISE",
+        "polygon": [
+         {
+          "x": 0.27638888,
+          "y": 0.33359376
+         },
+         {
+          "x": 0.7125,
+          "y": 0.33359376
+         },
+         {
+          "x": 0.7125,
+          "y": 0.39765626
+         },
+         {
+          "x": 0.27638888,
+          "y": 0.39765626
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdyChnIItVd/10_17.27.webp"
+     },
+     {
+      "id": "med_fe678c1eb0e64c83e0fb2d3e557b",
+      "position": 11,
+      "timestampSeconds": 17.3,
+      "onScreenTextRegions": [
+       {
+        "text": "ENT PARADISE PE",
+        "polygon": [
+         {
+          "x": 0.25277779,
+          "y": 0.32734376
+         },
+         {
+          "x": 0.7125,
+          "y": 0.32734376
+         },
+         {
+          "x": 0.7125,
+          "y": 0.546875
+         },
+         {
+          "x": 0.25277779,
+          "y": 0.546875
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdyChnIItVd/11_17.30.webp"
+     },
+     {
+      "id": "med_3d121ab6c803b9a7b635c5d8edb2",
+      "position": 12,
+      "timestampSeconds": 17.33,
+      "onScreenTextRegions": [
+       {
+        "text": "BAA VE",
+        "polygon": [
+         {
+          "x": 0.25694445,
+          "y": 0.33984375
+         },
+         {
+          "x": 0.7027778,
+          "y": 0.32421875
+         },
+         {
+          "x": 0.7097222,
+          "y": 0.37421876
+         },
+         {
+          "x": 0.2625,
+          "y": 0.38984376
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdyChnIItVd/12_17.33.webp"
+     },
+     {
+      "id": "med_8805fece0a343c7e24eade283ecf",
+      "position": 13,
+      "timestampSeconds": 17.37,
+      "onScreenTextRegions": [
+       {
+        "text": "A VE",
+        "polygon": [
+         {
+          "x": 0.25416666,
+          "y": 0.33515626
+         },
+         {
+          "x": 0.7027778,
+          "y": 0.31953126
+         },
+         {
+          "x": 0.7097222,
+          "y": 0.37109375
+         },
+         {
+          "x": 0.25972223,
+          "y": 0.38671875
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdyChnIItVd/13_17.37.webp"
+     },
+     {
+      "id": "med_b2c10b082e1e45b4e113d8b74a41",
+      "position": 14,
+      "timestampSeconds": 17.4,
+      "onScreenTextRegions": [
+       {
+        "text": "ENT PARADISE PE",
+        "polygon": [
+         {
+          "x": 0.25416666,
+          "y": 0.31640625
+         },
+         {
+          "x": 0.7083333,
+          "y": 0.31640625
+         },
+         {
+          "x": 0.7083333,
+          "y": 0.38046876
+         },
+         {
+          "x": 0.25416666,
+          "y": 0.38046876
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdyChnIItVd/14_17.40.webp"
+     },
+     {
+      "id": "med_586e8814cc1b95ca0472641a77f1",
+      "position": 15,
+      "timestampSeconds": 17.43,
+      "onScreenTextRegions": [
+       {
+        "text": "ENT PARADISE PE",
+        "polygon": [
+         {
+          "x": 0.2625,
+          "y": 0.309375
+         },
+         {
+          "x": 0.7125,
+          "y": 0.309375
+         },
+         {
+          "x": 0.7125,
+          "y": 0.38046876
+         },
+         {
+          "x": 0.2625,
+          "y": 0.38046876
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdyChnIItVd/15_17.43.webp"
+     },
+     {
+      "id": "med_68944e974174c3045f0f494f5f2b",
+      "position": 16,
+      "timestampSeconds": 17.47,
+      "onScreenTextRegions": [
+       {
+        "text": "E EAA HE",
+        "polygon": [
+         {
+          "x": 0.25694445,
+          "y": 0.32109374
+         },
+         {
+          "x": 0.70416665,
+          "y": 0.30703124
+         },
+         {
+          "x": 0.7083333,
+          "y": 0.35703126
+         },
+         {
+          "x": 0.2625,
+          "y": 0.37109375
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdyChnIItVd/16_17.47.webp"
+     },
+     {
+      "id": "med_ed3210bd1d97b58295ab029ca9d9",
+      "position": 17,
+      "timestampSeconds": 17.53,
+      "onScreenTextRegions": [
+       {
+        "text": "ENT PARADISE PE",
+        "polygon": [
+         {
+          "x": 0.2625,
+          "y": 0.29609376
+         },
+         {
+          "x": 0.7152778,
+          "y": 0.29609376
+         },
+         {
+          "x": 0.7152778,
+          "y": 0.36484376
+         },
+         {
+          "x": 0.2625,
+          "y": 0.36484376
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdyChnIItVd/17_17.53.webp"
+     },
+     {
+      "id": "med_d7994247ee98d8961619608467f3",
+      "position": 18,
+      "timestampSeconds": 17.57,
+      "onScreenTextRegions": [
+       {
+        "text": "EADA HE",
+        "polygon": [
+         {
+          "x": 0.26527777,
+          "y": 0.30703124
+         },
+         {
+          "x": 0.7083333,
+          "y": 0.29140624
+         },
+         {
+          "x": 0.7152778,
+          "y": 0.34296876
+         },
+         {
+          "x": 0.27083334,
+          "y": 0.35859376
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdyChnIItVd/18_17.57.webp"
+     },
+     {
+      "id": "med_1ba8c04b522109a1f1f2319120da",
+      "position": 19,
+      "timestampSeconds": 19.03,
+      "onScreenTextRegions": [
+       {
+        "text": "AA2",
+        "polygon": [
+         {
+          "x": 0.47777778,
+          "y": 0.22265625
+         },
+         {
+          "x": 0.9013889,
+          "y": 0.20859376
+         },
+         {
+          "x": 0.90833336,
+          "y": 0.26328126
+         },
+         {
+          "x": 0.48472223,
+          "y": 0.27734375
+         }
+        ]
+       },
+       {
+        "text": "dأ",
+        "polygon": [
+         {
+          "x": 0.87777776,
+          "y": 0.296875
+         },
+         {
+          "x": 0.9375,
+          "y": 0.296875
+         },
+         {
+          "x": 0.9375,
+          "y": 0.3140625
+         },
+         {
+          "x": 0.87777776,
+          "y": 0.3140625
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdyChnIItVd/19_19.03.webp"
+     },
+     {
+      "id": "med_c83615d25621ee16cc66066c8a87",
+      "position": 20,
+      "timestampSeconds": 19.07,
+      "onScreenTextRegions": [
+       {
+        "text": "ld",
+        "polygon": [
+         {
+          "x": 0.8208333,
+          "y": 0.296875
+         },
+         {
+          "x": 0.87777776,
+          "y": 0.296875
+         },
+         {
+          "x": 0.87777776,
+          "y": 0.3140625
+         },
+         {
+          "x": 0.8208333,
+          "y": 0.3140625
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdyChnIItVd/20_19.07.webp"
+     },
+     {
+      "id": "med_fd2453ab120b71205b714214e6e0",
+      "position": 21,
+      "timestampSeconds": 19.1,
+      "onScreenTextRegions": [
+       {
+        "text": "BOS SCB PARADISE",
+        "polygon": [
+         {
+          "x": 0.2736111,
+          "y": 0.20859376
+         },
+         {
+          "x": 0.96666664,
+          "y": 0.20859376
+         },
+         {
+          "x": 0.96666664,
+          "y": 0.27734375
+         },
+         {
+          "x": 0.2736111,
+          "y": 0.27734375
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdyChnIItVd/21_19.10.webp"
+     },
+     {
+      "id": "med_2a64258490b9439eb3c36b41404f",
+      "position": 22,
+      "timestampSeconds": 19.13,
+      "onScreenTextRegions": [
+       {
+        "text": "E2",
+        "polygon": [
+         {
+          "x": 0.24444444,
+          "y": 0.2171875
+         },
+         {
+          "x": 0.38333333,
+          "y": 0.2171875
+         },
+         {
+          "x": 0.38333333,
+          "y": 0.259375
+         },
+         {
+          "x": 0.24444444,
+          "y": 0.259375
+         }
+        ]
+       },
+       {
+        "text": "SCB",
+        "polygon": [
+         {
+          "x": 0.50277776,
+          "y": 0.2125
+         },
+         {
+          "x": 0.6597222,
+          "y": 0.2125
+         },
+         {
+          "x": 0.6597222,
+          "y": 0.2640625
+         },
+         {
+          "x": 0.50277776,
+          "y": 0.2640625
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdyChnIItVd/22_19.13.webp"
+     },
+     {
+      "id": "med_2e0882e358620fe129ddf314a114",
+      "position": 23,
+      "timestampSeconds": 19.17,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdyChnIItVd/23_19.17.webp"
+     },
+     {
+      "id": "med_811b88b6335180496b86c729a44a",
+      "position": 24,
+      "timestampSeconds": 19.2,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdyChnIItVd/24_19.20.webp"
+     },
+     {
+      "id": "med_3b79e06776d4b67f83ad1937c4f8",
+      "position": 25,
+      "timestampSeconds": 19.3,
+      "onScreenTextRegions": [
+       {
+        "text": "DUUHI",
+        "polygon": [
+         {
+          "x": 0.36805555,
+          "y": 0
+         },
+         {
+          "x": 0.47777778,
+          "y": 0.00078125
+         },
+         {
+          "x": 0.475,
+          "y": 0.01640625
+         },
+         {
+          "x": 0.36527777,
+          "y": 0.01015625
+         }
+        ]
+       },
+       {
+        "text": "DUBAI ECONOMY",
+        "polygon": [
+         {
+          "x": 0.041666668,
+          "y": 0.0125
+         },
+         {
+          "x": 0.16805555,
+          "y": 0.01875
+         },
+         {
+          "x": 0.16527778,
+          "y": 0.034375
+         },
+         {
+          "x": 0.03888889,
+          "y": 0.028125
+         }
+        ]
+       },
+       {
+        "text": "اقتماصة مى",
+        "polygon": [
+         {
+          "x": 0.043055557,
+          "y": 0.00625
+         },
+         {
+          "x": 0.16805555,
+          "y": 0.0109375
+         },
+         {
+          "x": 0.16666667,
+          "y": 0.021875
+         },
+         {
+          "x": 0.041666668,
+          "y": 0.0171875
+         }
+        ]
+       },
+       {
+        "text": "شرطة ديي",
+        "polygon": [
+         {
+          "x": 0.22222222,
+          "y": 0.01171875
+         },
+         {
+          "x": 0.32222223,
+          "y": 0.01953125
+         },
+         {
+          "x": 0.31805557,
+          "y": 0.03671875
+         },
+         {
+          "x": 0.21805556,
+          "y": 0.02890625
+         }
+        ]
+       },
+       {
+        "text": "DURAIPOUCE",
+        "polygon": [
+         {
+          "x": 0.22361112,
+          "y": 0.02578125
+         },
+         {
+          "x": 0.32222223,
+          "y": 0.03359375
+         },
+         {
+          "x": 0.31944445,
+          "y": 0.04609375
+         },
+         {
+          "x": 0.22083333,
+          "y": 0.03828125
+         }
+        ]
+       },
+       {
+        "text": "DUBAI CE",
+        "polygon": [
+         {
+          "x": 0.9375,
+          "y": 0.0375
+         },
+         {
+          "x": 0.99722224,
+          "y": 0.0375
+         },
+         {
+          "x": 0.99722224,
+          "y": 0.05
+         },
+         {
+          "x": 0.9375,
+          "y": 0.05
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdyChnIItVd/25_19.30.webp"
+     },
+     {
+      "id": "med_99b90e2595d1f8e844b331d0b84e",
+      "position": 26,
+      "timestampSeconds": 19.33,
+      "onScreenTextRegions": [
+       {
+        "text": "DUSHI",
+        "polygon": [
+         {
+          "x": 0.35277778,
+          "y": 0
+         },
+         {
+          "x": 0.4652778,
+          "y": 0
+         },
+         {
+          "x": 0.4652778,
+          "y": 0.015625
+         },
+         {
+          "x": 0.35277778,
+          "y": 0.015625
+         }
+        ]
+       },
+       {
+        "text": "DUBAI ECONOMY",
+        "polygon": [
+         {
+          "x": 0.027777778,
+          "y": 0.0125
+         },
+         {
+          "x": 0.15416667,
+          "y": 0.01875
+         },
+         {
+          "x": 0.15138888,
+          "y": 0.034375
+         },
+         {
+          "x": 0.025,
+          "y": 0.028125
+         }
+        ]
+       },
+       {
+        "text": "اقتمادية دى",
+        "polygon": [
+         {
+          "x": 0.02638889,
+          "y": 0.00625
+         },
+         {
+          "x": 0.15138888,
+          "y": 0.009375
+         },
+         {
+          "x": 0.15,
+          "y": 0.021875
+         },
+         {
+          "x": 0.025,
+          "y": 0.01875
+         }
+        ]
+       },
+       {
+        "text": "شرطة دب",
+        "polygon": [
+         {
+          "x": 0.20694445,
+          "y": 0.01171875
+         },
+         {
+          "x": 0.30833334,
+          "y": 0.01953125
+         },
+         {
+          "x": 0.30416667,
+          "y": 0.03671875
+         },
+         {
+          "x": 0.20277777,
+          "y": 0.02890625
+         }
+        ]
+       },
+       {
+        "text": "شصد والسحة",
+        "polygon": [
+         {
+          "x": 0.3513889,
+          "y": 0.00859375
+         },
+         {
+          "x": 0.4611111,
+          "y": 0.01640625
+         },
+         {
+          "x": 0.45833334,
+          "y": 0.02890625
+         },
+         {
+          "x": 0.34861112,
+          "y": 0.02109375
+         }
+        ]
+       },
+       {
+        "text": "DUBAT POLICE",
+        "polygon": [
+         {
+          "x": 0.20972222,
+          "y": 0.02578125
+         },
+         {
+          "x": 0.30833334,
+          "y": 0.03359375
+         },
+         {
+          "x": 0.30416667,
+          "y": 0.04609375
+         },
+         {
+          "x": 0.20694445,
+          "y": 0.03828125
+         }
+        ]
+       },
+       {
+        "text": "DUBAI COU",
+        "polygon": [
+         {
+          "x": 0.9236111,
+          "y": 0.0375
+         },
+         {
+          "x": 0.99722224,
+          "y": 0.0375
+         },
+         {
+          "x": 0.99722224,
+          "y": 0.05
+         },
+         {
+          "x": 0.9236111,
+          "y": 0.05
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdyChnIItVd/26_19.33.webp"
+     },
+     {
+      "id": "med_51ad479081a52084163a0bd1ed48",
+      "position": 27,
+      "timestampSeconds": 22.07,
+      "onScreenTextRegions": [
+       {
+        "text": "...",
+        "polygon": [
+         {
+          "x": 0.5875,
+          "y": 0.33828124
+         },
+         {
+          "x": 0.85833335,
+          "y": 0.33828124
+         },
+         {
+          "x": 0.85833335,
+          "y": 0.51484376
+         },
+         {
+          "x": 0.5875,
+          "y": 0.51484376
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdyChnIItVd/27_22.07.webp"
+     },
+     {
+      "id": "med_bf62f84545930ebe48ac686cca4d",
+      "position": 28,
+      "timestampSeconds": 25.07,
+      "onScreenTextRegions": [
+       {
+        "text": "amel",
+        "polygon": [
+         {
+          "x": 0.23055555,
+          "y": 0
+         },
+         {
+          "x": 0.30972221,
+          "y": 0
+         },
+         {
+          "x": 0.30972221,
+          "y": 0.0109375
+         },
+         {
+          "x": 0.23055555,
+          "y": 0.0109375
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdyChnIItVd/28_25.07.webp"
+     },
+     {
+      "id": "med_0940d13711391913f9256e1a4e6b",
+      "position": 29,
+      "timestampSeconds": 34.77,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdyChnIItVd/29_34.77.webp"
+     },
+     {
+      "id": "med_415e2fd157b732cf9389c722c66a",
+      "position": 30,
+      "timestampSeconds": 34.8,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdyChnIItVd/30_34.80.webp"
+     },
+     {
+      "id": "med_6688869f2ffd8cb0794b996f8c64",
+      "position": 31,
+      "timestampSeconds": 34.83,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdyChnIItVd/31_34.83.webp"
+     },
+     {
+      "id": "med_f6357130a911a4adedc998303895",
+      "position": 32,
+      "timestampSeconds": 34.9,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdyChnIItVd/32_34.90.webp"
+     },
+     {
+      "id": "med_a8099cae1544edfbe1db3c031b48",
+      "position": 33,
+      "timestampSeconds": 36.6,
+      "onScreenTextRegions": [
+       {
+        "text": "MAAYA FLOWERS CHEMICAL FERTILIZER TRADING L.L.C",
+        "polygon": [
+         {
+          "x": 0.54444444,
+          "y": 0.09140625
+         },
+         {
+          "x": 1,
+          "y": 0.09140625
+         },
+         {
+          "x": 1,
+          "y": 0.171875
+         },
+         {
+          "x": 0.54444444,
+          "y": 0.171875
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdyChnIItVd/33_36.60.webp"
+     },
+     {
+      "id": "med_411590f779504c6b698323176437",
+      "position": 34,
+      "timestampSeconds": 39.1,
+      "onScreenTextRegions": [
+       {
+        "text": "الأص",
+        "polygon": [
+         {
+          "x": 0,
+          "y": 0.071875
+         },
+         {
+          "x": 0.2125,
+          "y": 0.071875
+         },
+         {
+          "x": 0.2125,
+          "y": 0.1421875
+         },
+         {
+          "x": 0,
+          "y": 0.1421875
+         }
+        ]
+       },
+       {
+        "text": "seel",
+        "polygon": [
+         {
+          "x": 0,
+          "y": 0.1453125
+         },
+         {
+          "x": 0.2125,
+          "y": 0.1453125
+         },
+         {
+          "x": 0.2125,
+          "y": 0.20625
+         },
+         {
+          "x": 0,
+          "y": 0.20625
+         }
+        ]
+       },
+       {
+        "text": "تسهيل",
+        "polygon": [
+         {
+          "x": 0.6736111,
+          "y": 0.171875
+         },
+         {
+          "x": 0.74722224,
+          "y": 0.171875
+         },
+         {
+          "x": 0.74722224,
+          "y": 0.1828125
+         },
+         {
+          "x": 0.6736111,
+          "y": 0.1828125
+         }
+        ]
+       },
+       {
+        "text": "amer",
+        "polygon": [
+         {
+          "x": 0.55694443,
+          "y": 0.18125
+         },
+         {
+          "x": 0.6166667,
+          "y": 0.18125
+         },
+         {
+          "x": 0.6166667,
+          "y": 0.19375
+         },
+         {
+          "x": 0.55694443,
+          "y": 0.19375
+         }
+        ]
+       },
+       {
+        "text": "OU B A L CCO MY",
+        "polygon": [
+         {
+          "x": 0.775,
+          "y": 0.175
+         },
+         {
+          "x": 0.86388886,
+          "y": 0.175
+         },
+         {
+          "x": 0.86388886,
+          "y": 0.19375
+         },
+         {
+          "x": 0.775,
+          "y": 0.19375
+         }
+        ]
+       },
+       {
+        "text": "شرطةدي",
+        "polygon": [
+         {
+          "x": 0.9,
+          "y": 0.178125
+         },
+         {
+          "x": 0.9597222,
+          "y": 0.178125
+         },
+         {
+          "x": 0.9597222,
+          "y": 0.1890625
+         },
+         {
+          "x": 0.9,
+          "y": 0.1890625
+         }
+        ]
+       },
+       {
+        "text": "TAS-HEEL",
+        "polygon": [
+         {
+          "x": 0.6736111,
+          "y": 0.1828125
+         },
+         {
+          "x": 0.74444443,
+          "y": 0.1828125
+         },
+         {
+          "x": 0.74444443,
+          "y": 0.19375
+         },
+         {
+          "x": 0.6736111,
+          "y": 0.19375
+         }
+        ]
+       },
+       {
+        "text": "ess Hub",
+        "polygon": [
+         {
+          "x": 0,
+          "y": 0.2046875
+         },
+         {
+          "x": 0.20416667,
+          "y": 0.2046875
+         },
+         {
+          "x": 0.20416667,
+          "y": 0.228125
+         },
+         {
+          "x": 0,
+          "y": 0.228125
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdyChnIItVd/34_39.10.webp"
+     },
+     {
+      "id": "med_9053be0a670d6517c59af000824b",
+      "position": 35,
+      "timestampSeconds": 43,
+      "onScreenTextRegions": [
+       {
+        "text": "الأص",
+        "polygon": [
+         {
+          "x": 0,
+          "y": 0.0609375
+         },
+         {
+          "x": 0.23888889,
+          "y": 0.0609375
+         },
+         {
+          "x": 0.23888889,
+          "y": 0.1359375
+         },
+         {
+          "x": 0,
+          "y": 0.1359375
+         }
+        ]
+       },
+       {
+        "text": "aseel",
+        "polygon": [
+         {
+          "x": 0,
+          "y": 0.13203125
+         },
+         {
+          "x": 0.24583334,
+          "y": 0.13671875
+         },
+         {
+          "x": 0.24166666,
+          "y": 0.20859376
+         },
+         {
+          "x": 0,
+          "y": 0.20390625
+         }
+        ]
+       },
+       {
+        "text": "تسهيل",
+        "polygon": [
+         {
+          "x": 0.7361111,
+          "y": 0.1703125
+         },
+         {
+          "x": 0.80972224,
+          "y": 0.1703125
+         },
+         {
+          "x": 0.80972224,
+          "y": 0.18125
+         },
+         {
+          "x": 0.7361111,
+          "y": 0.18125
+         }
+        ]
+       },
+       {
+        "text": "amer",
+        "polygon": [
+         {
+          "x": 0.60833335,
+          "y": 0.1765625
+         },
+         {
+          "x": 0.67638886,
+          "y": 0.1765625
+         },
+         {
+          "x": 0.67638886,
+          "y": 0.19375
+         },
+         {
+          "x": 0.60833335,
+          "y": 0.19375
+         }
+        ]
+       },
+       {
+        "text": "TAS-HEEL",
+        "polygon": [
+         {
+          "x": 0.7361111,
+          "y": 0.18125
+         },
+         {
+          "x": 0.80972224,
+          "y": 0.18125
+         },
+         {
+          "x": 0.80972224,
+          "y": 0.19375
+         },
+         {
+          "x": 0.7361111,
+          "y": 0.19375
+         }
+        ]
+       },
+       {
+        "text": "ness Hub",
+        "polygon": [
+         {
+          "x": 0,
+          "y": 0.203125
+         },
+         {
+          "x": 0.23888889,
+          "y": 0.203125
+         },
+         {
+          "x": 0.23888889,
+          "y": 0.23125
+         },
+         {
+          "x": 0,
+          "y": 0.23125
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdyChnIItVd/35_43.00.webp"
+     },
+     {
+      "id": "med_45ea478b12bbb5c335b5b5f728ce",
+      "position": 36,
+      "timestampSeconds": 53.9,
+      "onScreenTextRegions": [
+       {
+        "text": "o",
+        "polygon": [
+         {
+          "x": 0.2361111,
+          "y": 0.1484375
+         },
+         {
+          "x": 0.3611111,
+          "y": 0.1484375
+         },
+         {
+          "x": 0.3611111,
+          "y": 0.178125
+         },
+         {
+          "x": 0.2361111,
+          "y": 0.178125
+         }
+        ]
+       },
+       {
+        "text": "تسهيل",
+        "polygon": [
+         {
+          "x": 0.48333332,
+          "y": 0.1609375
+         },
+         {
+          "x": 0.63055557,
+          "y": 0.1609375
+         },
+         {
+          "x": 0.63055557,
+          "y": 0.1828125
+         },
+         {
+          "x": 0.48333332,
+          "y": 0.1828125
+         }
+        ]
+       },
+       {
+        "text": "l",
+        "polygon": [
+         {
+          "x": 0.7152778,
+          "y": 0.1703125
+         },
+         {
+          "x": 0.88611114,
+          "y": 0.1703125
+         },
+         {
+          "x": 0.88611114,
+          "y": 0.1859375
+         },
+         {
+          "x": 0.7152778,
+          "y": 0.1859375
+         }
+        ]
+       },
+       {
+        "text": "amer",
+        "polygon": [
+         {
+          "x": 0.23888889,
+          "y": 0.178125
+         },
+         {
+          "x": 0.35555556,
+          "y": 0.178125
+         },
+         {
+          "x": 0.35555556,
+          "y": 0.2015625
+         },
+         {
+          "x": 0.23888889,
+          "y": 0.2015625
+         }
+        ]
+       },
+       {
+        "text": "TAS-HEEL",
+        "polygon": [
+         {
+          "x": 0.48194444,
+          "y": 0.1796875
+         },
+         {
+          "x": 0.62777776,
+          "y": 0.1828125
+         },
+         {
+          "x": 0.6263889,
+          "y": 0.2046875
+         },
+         {
+          "x": 0.47916666,
+          "y": 0.2015625
+         }
+        ]
+       },
+       {
+        "text": "DUBAI ECONOMY",
+        "polygon": [
+         {
+          "x": 0.7138889,
+          "y": 0.18125
+         },
+         {
+          "x": 0.88611114,
+          "y": 0.184375
+         },
+         {
+          "x": 0.88611114,
+          "y": 0.2015625
+         },
+         {
+          "x": 0.7125,
+          "y": 0.1984375
+         }
+        ]
+       },
+       {
+        "text": "D U",
+        "polygon": [
+         {
+          "x": 0.95694447,
+          "y": 0.175
+         },
+         {
+          "x": 1,
+          "y": 0.175
+         },
+         {
+          "x": 1,
+          "y": 0.2109375
+         },
+         {
+          "x": 0.95694447,
+          "y": 0.2109375
+         }
+        ]
+       },
+       {
+        "text": "@",
+        "polygon": [
+         {
+          "x": 0.90694445,
+          "y": 0.553125
+         },
+         {
+          "x": 0.93472224,
+          "y": 0.553125
+         },
+         {
+          "x": 0.93472224,
+          "y": 0.56875
+         },
+         {
+          "x": 0.90694445,
+          "y": 0.56875
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdyChnIItVd/36_53.90.webp"
+     },
+     {
+      "id": "med_392436e7d230c7f9853d2bf2212b",
+      "position": 37,
+      "timestampSeconds": 59.2,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdyChnIItVd/37_59.20.webp"
+     }
+    ]
+   }
+  ],
+  "profileEmails": [],
+  "engagementRatePerViews": 2.309779705561847,
+  "engagementRatePerFollowers": 2.372226733086089,
+  "viewsRatePerFollowers": 102.7035923544515,
+  "profileFollowingCount": 340,
+  "profilePostsCount": 255,
+  "coAuthors": [
+   {
+    "id": null,
+    "platformId": null,
+    "profileHandle": "al.aseel.ae"
+   }
+  ],
+  "profileBio": "Hazi vlog💤 & @hazi_talks \n▫️🇦🇪 Licensed Vlogger  - Permit no : 0211820\n▫️📩DM for collaboration\n@mufii________🐰",
+  "profileVerified": false,
+  "locationPlatformId": "687457010",
+  "locationName": "Dubai",
+  "locationAddress": null,
+  "locationCity": null,
+  "locationCitySource": null,
+  "locationCityConfidence": null,
+  "locationProvince": null,
+  "locationProvinceSource": null,
+  "locationProvinceConfidence": null,
+  "locationCountry": "United Arab Emirates",
+  "locationCountryCode": "AE",
+  "locationCountrySource": "inferred",
+  "locationCountryConfidence": 0.99,
+  "locationCompleteAddress": "Dubai, United Arab Emirates",
+  "locationCoordinates": {
+   "latitude": 25.269722,
+   "longitude": 55.309444
+  },
+  "locationCoordinatesSource": "platform",
+  "locationCoordinatesConfidence": null,
+  "profileLocationPlatformId": null,
+  "profileLocationCompleteAddress": null,
+  "profileLocationLatitude": null,
+  "profileLocationLongitude": null,
+  "audioPlatformId": "18635557153005252",
+  "audioTitle": "Original audio",
+  "audioAuthor": "hazii_____",
+  "audioType": "original",
+  "audioCopyrighted": false,
+  "commentsGlobalSentimentPolarity": 0,
+  "commentsGlobalSentimentPolarityConfidence": 0,
+  "captionLanguage": null,
+  "popularComments": [],
+  "createdAt": "2026-10-02T07:28:34.282Z",
+  "updatedAt": "2026-11-24T07:44:52.752Z"
+ }
+}

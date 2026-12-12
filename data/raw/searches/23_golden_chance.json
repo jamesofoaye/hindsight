@@ -1,0 +1,1187 @@
+{
+ "name": "23_golden_chance",
+ "request": {
+  "operator": "or",
+  "queries": [
+   {
+    "name": "caption",
+    "operator": "and",
+    "filters": {
+     "caption": {
+      "includesExactly": {
+       "values": [
+        "golden chance",
+        "golden opportunity"
+       ]
+      }
+     }
+    },
+    "queries": [
+     {
+      "operator": "or",
+      "filters": {
+       "caption": {
+        "includesExactly": {
+         "values": [
+          "uae",
+          "u.a.e",
+          "dubai",
+          "abu dhabi",
+          "abudhabi",
+          "sharjah",
+          "ajman",
+          "al ain",
+          "ras al khaimah",
+          "fujairah",
+          "mussafah",
+          "emirates driving"
+         ]
+        }
+       },
+       "transcript": {
+        "includesExactly": {
+         "values": [
+          "uae",
+          "u.a.e",
+          "dubai",
+          "abu dhabi",
+          "abudhabi",
+          "sharjah",
+          "ajman",
+          "al ain",
+          "ras al khaimah",
+          "fujairah",
+          "mussafah",
+          "emirates driving"
+         ]
+        }
+       },
+       "onScreenText": {
+        "includesExactly": {
+         "values": [
+          "uae",
+          "u.a.e",
+          "dubai",
+          "abu dhabi",
+          "abudhabi",
+          "sharjah",
+          "ajman",
+          "al ain",
+          "ras al khaimah",
+          "fujairah",
+          "mussafah",
+          "emirates driving"
+         ]
+        }
+       },
+       "hashtags": {
+        "includesFuzzy": {
+         "values": [
+          "uae",
+          "dubai",
+          "abudhabi",
+          "sharjah"
+         ],
+         "operator": "or"
+        }
+       },
+       "locationCountryCode": {
+        "includes": [
+         "AE"
+        ]
+       }
+      }
+     },
+     {
+      "operator": "or",
+      "filters": {
+       "caption": {
+        "includesExactly": {
+         "values": [
+          "licence",
+          "license",
+          "driving school",
+          "driving test",
+          "driving class",
+          "driving classes",
+          "driving lessons",
+          "driving instructor",
+          "instructor",
+          "learner",
+          "rta",
+          "driving institute",
+          "driving academy",
+          "driving center",
+          "driving centre"
+         ]
+        }
+       },
+       "transcript": {
+        "includesExactly": {
+         "values": [
+          "licence",
+          "license",
+          "driving school",
+          "driving test",
+          "driving class",
+          "driving classes",
+          "driving lessons",
+          "driving instructor",
+          "instructor",
+          "learner",
+          "rta",
+          "driving institute",
+          "driving academy",
+          "driving center",
+          "driving centre"
+         ]
+        }
+       },
+       "onScreenText": {
+        "includesExactly": {
+         "values": [
+          "licence",
+          "license",
+          "driving school",
+          "driving test",
+          "driving class",
+          "driving classes",
+          "driving lessons",
+          "driving instructor",
+          "instructor",
+          "learner",
+          "rta",
+          "driving institute",
+          "driving academy",
+          "driving center",
+          "driving centre"
+         ]
+        }
+       }
+      }
+     }
+    ]
+   },
+   {
+    "name": "said",
+    "operator": "and",
+    "filters": {
+     "transcript": {
+      "includesExactly": {
+       "values": [
+        "golden chance",
+        "golden opportunity"
+       ]
+      }
+     }
+    },
+    "queries": [
+     {
+      "operator": "or",
+      "filters": {
+       "caption": {
+        "includesExactly": {
+         "values": [
+          "uae",
+          "u.a.e",
+          "dubai",
+          "abu dhabi",
+          "abudhabi",
+          "sharjah",
+          "ajman",
+          "al ain",
+          "ras al khaimah",
+          "fujairah",
+          "mussafah",
+          "emirates driving"
+         ]
+        }
+       },
+       "transcript": {
+        "includesExactly": {
+         "values": [
+          "uae",
+          "u.a.e",
+          "dubai",
+          "abu dhabi",
+          "abudhabi",
+          "sharjah",
+          "ajman",
+          "al ain",
+          "ras al khaimah",
+          "fujairah",
+          "mussafah",
+          "emirates driving"
+         ]
+        }
+       },
+       "onScreenText": {
+        "includesExactly": {
+         "values": [
+          "uae",
+          "u.a.e",
+          "dubai",
+          "abu dhabi",
+          "abudhabi",
+          "sharjah",
+          "ajman",
+          "al ain",
+          "ras al khaimah",
+          "fujairah",
+          "mussafah",
+          "emirates driving"
+         ]
+        }
+       },
+       "hashtags": {
+        "includesFuzzy": {
+         "values": [
+          "uae",
+          "dubai",
+          "abudhabi",
+          "sharjah"
+         ],
+         "operator": "or"
+        }
+       },
+       "locationCountryCode": {
+        "includes": [
+         "AE"
+        ]
+       }
+      }
+     },
+     {
+      "operator": "or",
+      "filters": {
+       "caption": {
+        "includesExactly": {
+         "values": [
+          "licence",
+          "license",
+          "driving school",
+          "driving test",
+          "driving class",
+          "driving classes",
+          "driving lessons",
+          "driving instructor",
+          "instructor",
+          "learner",
+          "rta",
+          "driving institute",
+          "driving academy",
+          "driving center",
+          "driving centre"
+         ]
+        }
+       },
+       "transcript": {
+        "includesExactly": {
+         "values": [
+          "licence",
+          "license",
+          "driving school",
+          "driving test",
+          "driving class",
+          "driving classes",
+          "driving lessons",
+          "driving instructor",
+          "instructor",
+          "learner",
+          "rta",
+          "driving institute",
+          "driving academy",
+          "driving center",
+          "driving centre"
+         ]
+        }
+       },
+       "onScreenText": {
+        "includesExactly": {
+         "values": [
+          "licence",
+          "license",
+          "driving school",
+          "driving test",
+          "driving class",
+          "driving classes",
+          "driving lessons",
+          "driving instructor",
+          "instructor",
+          "learner",
+          "rta",
+          "driving institute",
+          "driving academy",
+          "driving center",
+          "driving centre"
+         ]
+        }
+       }
+      }
+     }
+    ]
+   },
+   {
+    "name": "onscreen",
+    "operator": "and",
+    "filters": {
+     "onScreenText": {
+      "includesExactly": {
+       "values": [
+        "golden chance",
+        "golden opportunity"
+       ]
+      }
+     }
+    },
+    "queries": [
+     {
+      "operator": "or",
+      "filters": {
+       "caption": {
+        "includesExactly": {
+         "values": [
+          "uae",
+          "u.a.e",
+          "dubai",
+          "abu dhabi",
+          "abudhabi",
+          "sharjah",
+          "ajman",
+          "al ain",
+          "ras al khaimah",
+          "fujairah",
+          "mussafah",
+          "emirates driving"
+         ]
+        }
+       },
+       "transcript": {
+        "includesExactly": {
+         "values": [
+          "uae",
+          "u.a.e",
+          "dubai",
+          "abu dhabi",
+          "abudhabi",
+          "sharjah",
+          "ajman",
+          "al ain",
+          "ras al khaimah",
+          "fujairah",
+          "mussafah",
+          "emirates driving"
+         ]
+        }
+       },
+       "onScreenText": {
+        "includesExactly": {
+         "values": [
+          "uae",
+          "u.a.e",
+          "dubai",
+          "abu dhabi",
+          "abudhabi",
+          "sharjah",
+          "ajman",
+          "al ain",
+          "ras al khaimah",
+          "fujairah",
+          "mussafah",
+          "emirates driving"
+         ]
+        }
+       },
+       "hashtags": {
+        "includesFuzzy": {
+         "values": [
+          "uae",
+          "dubai",
+          "abudhabi",
+          "sharjah"
+         ],
+         "operator": "or"
+        }
+       },
+       "locationCountryCode": {
+        "includes": [
+         "AE"
+        ]
+       }
+      }
+     },
+     {
+      "operator": "or",
+      "filters": {
+       "caption": {
+        "includesExactly": {
+         "values": [
+          "licence",
+          "license",
+          "driving school",
+          "driving test",
+          "driving class",
+          "driving classes",
+          "driving lessons",
+          "driving instructor",
+          "instructor",
+          "learner",
+          "rta",
+          "driving institute",
+          "driving academy",
+          "driving center",
+          "driving centre"
+         ]
+        }
+       },
+       "transcript": {
+        "includesExactly": {
+         "values": [
+          "licence",
+          "license",
+          "driving school",
+          "driving test",
+          "driving class",
+          "driving classes",
+          "driving lessons",
+          "driving instructor",
+          "instructor",
+          "learner",
+          "rta",
+          "driving institute",
+          "driving academy",
+          "driving center",
+          "driving centre"
+         ]
+        }
+       },
+       "onScreenText": {
+        "includesExactly": {
+         "values": [
+          "licence",
+          "license",
+          "driving school",
+          "driving test",
+          "driving class",
+          "driving classes",
+          "driving lessons",
+          "driving instructor",
+          "instructor",
+          "learner",
+          "rta",
+          "driving institute",
+          "driving academy",
+          "driving center",
+          "driving centre"
+         ]
+        }
+       }
+      }
+     }
+    ]
+   },
+   {
+    "name": "hashtag",
+    "operator": "and",
+    "filters": {
+     "hashtags": {
+      "includesFuzzy": {
+       "values": [
+        "goldenchance"
+       ],
+       "operator": "or"
+      }
+     }
+    },
+    "queries": [
+     {
+      "operator": "or",
+      "filters": {
+       "caption": {
+        "includesExactly": {
+         "values": [
+          "uae",
+          "u.a.e",
+          "dubai",
+          "abu dhabi",
+          "abudhabi",
+          "sharjah",
+          "ajman",
+          "al ain",
+          "ras al khaimah",
+          "fujairah",
+          "mussafah",
+          "emirates driving"
+         ]
+        }
+       },
+       "transcript": {
+        "includesExactly": {
+         "values": [
+          "uae",
+          "u.a.e",
+          "dubai",
+          "abu dhabi",
+          "abudhabi",
+          "sharjah",
+          "ajman",
+          "al ain",
+          "ras al khaimah",
+          "fujairah",
+          "mussafah",
+          "emirates driving"
+         ]
+        }
+       },
+       "onScreenText": {
+        "includesExactly": {
+         "values": [
+          "uae",
+          "u.a.e",
+          "dubai",
+          "abu dhabi",
+          "abudhabi",
+          "sharjah",
+          "ajman",
+          "al ain",
+          "ras al khaimah",
+          "fujairah",
+          "mussafah",
+          "emirates driving"
+         ]
+        }
+       },
+       "hashtags": {
+        "includesFuzzy": {
+         "values": [
+          "uae",
+          "dubai",
+          "abudhabi",
+          "sharjah"
+         ],
+         "operator": "or"
+        }
+       },
+       "locationCountryCode": {
+        "includes": [
+         "AE"
+        ]
+       }
+      }
+     },
+     {
+      "operator": "or",
+      "filters": {
+       "caption": {
+        "includesExactly": {
+         "values": [
+          "licence",
+          "license",
+          "driving school",
+          "driving test",
+          "driving class",
+          "driving classes",
+          "driving lessons",
+          "driving instructor",
+          "instructor",
+          "learner",
+          "rta",
+          "driving institute",
+          "driving academy",
+          "driving center",
+          "driving centre"
+         ]
+        }
+       },
+       "transcript": {
+        "includesExactly": {
+         "values": [
+          "licence",
+          "license",
+          "driving school",
+          "driving test",
+          "driving class",
+          "driving classes",
+          "driving lessons",
+          "driving instructor",
+          "instructor",
+          "learner",
+          "rta",
+          "driving institute",
+          "driving academy",
+          "driving center",
+          "driving centre"
+         ]
+        }
+       },
+       "onScreenText": {
+        "includesExactly": {
+         "values": [
+          "licence",
+          "license",
+          "driving school",
+          "driving test",
+          "driving class",
+          "driving classes",
+          "driving lessons",
+          "driving instructor",
+          "instructor",
+          "learner",
+          "rta",
+          "driving institute",
+          "driving academy",
+          "driving center",
+          "driving centre"
+         ]
+        }
+       }
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "projection": "basic",
+ "sort": "viewsCount:desc",
+ "totalCount": 11,
+ "pulled": 11,
+ "creditsConsumed": 22,
+ "pages": [
+  {
+   "data": {
+    "aggregations": {
+     "totalViewsCount": 1870771,
+     "averageViewsCount": 207863.44444444444,
+     "totalInteractionsCount": 47426,
+     "averageInteractionsCount": 4311.454545454545
+    },
+    "results": [
+     {
+      "id": "cnt_ce7ad116e72c9955f56d532f638b",
+      "matchedQueries": [
+       "said",
+       "onscreen"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_18fa7943aea7c24404c6f52349ba",
+      "profileHandle": "aniqasardar",
+      "profileDisplayName": "Aniqa Arsalan",
+      "format": "video",
+      "platformType": "reel",
+      "title": null,
+      "caption": "𝗚𝗲𝘁 𝘆𝗼𝘂𝗿 𝗗𝘂𝗯𝗮𝗶 𝗗𝗿𝗶𝘃𝗶𝗻𝗴 𝗟𝗶𝗰𝗲𝗻𝘀𝗲 𝗳𝗿𝗼𝗺 𝗷𝘂𝘀𝘁 𝗔𝗘𝗗 𝟲𝟵𝟴 𝗮𝘁 @ecodriveuae !\n\n✨𝗣𝗿𝗲𝗺𝗶𝘂𝗺 & 𝗺𝗼𝗱𝗲𝗿𝗻 𝗶𝗻𝘀𝘁𝗶𝘁𝘂𝘁𝗲 𝗶𝗻 𝘁𝗵𝗲 𝗵𝗲𝗮𝗿𝘁 𝗼𝗳 𝗗𝘂𝗯𝗮𝗶 𝘄𝗶𝘁𝗵 𝗩𝗜𝗣 𝗟𝗼𝘂𝗻𝗴𝗲, 𝗖𝗮𝗳𝗲, 𝗞𝗶𝗱𝘀 𝗣𝗹𝗮𝘆 𝗔𝗿𝗲𝗮 & 𝗙𝗥𝗘𝗘 𝗘𝘆𝗲 𝗧𝗲𝘀𝘁.\n\n✨𝗘𝗮𝘀𝘆 𝗽𝗮𝘆𝗺𝗲𝗻𝘁 𝗽𝗹𝗮𝗻𝘀, 𝗺𝗼𝗯𝗶𝗹𝗲 𝗮𝗽𝗽 𝘁𝗿𝗮𝗰𝗸𝗶𝗻𝗴 & 𝗲𝘅𝗽𝗲𝗿𝘁 𝗶𝗻𝘀𝘁𝗿𝘂𝗰𝘁𝗼𝗿𝘀.\n\n✨𝗛𝗼𝗺𝗲 𝗰𝗼𝘂𝗻𝘁𝗿𝘆 𝗹𝗶𝗰𝗲𝗻𝘀𝗲 𝗵𝗼𝗹𝗱𝗲𝗿𝘀 𝗳𝗿𝗼𝗺 𝗔𝗘𝗗 𝟭𝟴𝟵𝟬 𝗼𝗻𝗹𝘆.\n\n𝗟𝗶𝗺𝗶𝘁𝗲𝗱 𝘁𝗶𝗺𝗲 𝗼𝗳𝗳𝗲𝗿 - 𝗕𝗼𝗼𝗸 𝗻𝗼𝘄 0542495586",
+      "thumbnailMediaId": "med_d11d1f68fc4f10dd7c0709dec59a",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DeUNvcaNKCu/thumbnail.webp",
+      "publishedAt": "2026-10-10T13:45:16.000Z",
+      "viewsCount": 553150,
+      "likesCount": 19046,
+      "sharesCount": 0,
+      "commentsCount": 428,
+      "interactionsCount": 19474,
+      "profileFollowersCount": 872843,
+      "mediaCount": 1,
+      "hashtags": [],
+      "mentions": [
+       {
+        "id": "prf_d57d91749dab3450b569fa6f32fa",
+        "platformId": "48824067804",
+        "profileHandle": "ecodriveuae"
+       }
+      ],
+      "platformId": "DeUNvcaNKCu",
+      "profilePlatformId": "353545576",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/aniqasardar/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 73.512,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_fb80c12c9eb1573545958be45a65",
+      "matchedQueries": [
+       "said"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_a1f3e508df02afd1f86012955a55",
+      "profileHandle": "rani_rafees",
+      "profileDisplayName": "Rukhsana Rani Rafees",
+      "format": "video",
+      "platformType": "reel",
+      "title": null,
+      "caption": "Your driving licence journey starts here! 🚗✨ Amazing packages, fast-track classes, easy payments and a chance to win AED 5,000 every week! Don’t miss out! 🎉\n\n#DrivingSchoolDubai #DubaiDriving #DrivingLicence #UAEOffers",
+      "thumbnailMediaId": "med_128f3a6a8966c7604b777d8ac57e",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DfIHZ3dKvrT/thumbnail.webp",
+      "publishedAt": "2026-10-30T17:27:59.000Z",
+      "viewsCount": 481752,
+      "likesCount": 20199,
+      "sharesCount": 0,
+      "commentsCount": 103,
+      "interactionsCount": 20302,
+      "profileFollowersCount": 1304851,
+      "mediaCount": 1,
+      "hashtags": [
+       "#drivingschooldubai",
+       "#dubaidriving",
+       "#drivinglicence",
+       "#uaeoffers"
+      ],
+      "mentions": [],
+      "platformId": "DfIHZ3dKvrT",
+      "profilePlatformId": "1970768932",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/rani_rafees/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 60.09,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_82915e08b9d961dcf5d04ae11405",
+      "matchedQueries": [
+       "caption",
+       "onscreen",
+       "said"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_9f623c825730e5f0e3fa942fac00",
+      "profileHandle": "samir_irkan",
+      "profileDisplayName": "Ahmad Samir Abd Qad",
+      "format": "video",
+      "platformType": "reel",
+      "title": null,
+      "caption": "🚗 Ready to get your Dubai driving license? 😍 @ecodriveuae \n🔥 Driving course from AED 698!\n🎯 Golden Chance for just AED 1,890!\n💳 Easy payment plans\n📱 Mobile app & fast-track classes\n🎁 Register today for a chance to win AED 5,000 every week!\n📍 Eco Drive Driving Institute — Book today!\n\n#EcoDrive #DubaiDrivingLicense #DrivingSchoolDubai #DubaiOffers #UAE",
+      "thumbnailMediaId": "med_c852cc52e9185e0fbf897c351e41",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DezP0NnAbS_/thumbnail.webp",
+      "publishedAt": "2026-10-22T15:05:44.000Z",
+      "viewsCount": 266191,
+      "likesCount": 2130,
+      "sharesCount": 0,
+      "commentsCount": 51,
+      "interactionsCount": 2181,
+      "profileFollowersCount": 486687,
+      "mediaCount": 1,
+      "hashtags": [
+       "#ecodrive",
+       "#dubaidrivinglicense",
+       "#drivingschooldubai",
+       "#dubaioffers",
+       "#uae"
+      ],
+      "mentions": [
+       {
+        "id": "prf_d57d91749dab3450b569fa6f32fa",
+        "platformId": "48824067804",
+        "profileHandle": "ecodriveuae"
+       }
+      ],
+      "platformId": "DezP0NnAbS_",
+      "profilePlatformId": "1536462416",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/samir_irkan/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 80.199,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_40a0597059f2908c04e2cad88f09",
+      "matchedQueries": [
+       "caption"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_252df8c3a6c136b0bbb3b9f44009",
+      "profileHandle": "tuhadaludhianaa",
+      "profileDisplayName": "Isher singh khaira",
+      "format": "video",
+      "platformType": "reel",
+      "title": null,
+      "caption": "🇦🇪 Golden Opportunity for Indian Taxi Drivers in Dubai! 🚖\n\nJSDC Global brings you a recruitment opportunity with Kabi Taxi Dubai.\n\n💰 Salary: 2,500–4,000 AED + Monthly Commission\n🏠 Free accommodation for the first 3 months\n🍽️ 500 AED monthly food allowance\n👤 Age: 23–45 years\n🎓 Minimum qualification: 10th Pass\n🚘 Indian LMV Driving Licence (minimum 1 year old)\n\n📍 Final Interview: 2 December | Jalandhar City\n\n📢 Interviews starting soon in Jalandhar!\n\n📞 Contact JSDC Global: 98720-49988\n\nStart your career in Dubai today!\n\n#tuhadaludhianaa \n#ludhiana #dubaitaxi #jsdcconnect #taxidriver",
+      "thumbnailMediaId": "med_6cd76b7d9af09d7f389edd53fe7c",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/Dgbq21ih5XE/thumbnail.webp",
+      "publishedAt": "2026-12-02T04:14:03.000Z",
+      "viewsCount": 222014,
+      "likesCount": 1646,
+      "sharesCount": null,
+      "commentsCount": 3,
+      "interactionsCount": 1649,
+      "profileFollowersCount": 302986,
+      "mediaCount": 1,
+      "hashtags": [
+       "#tuhadaludhianaa",
+       "#ludhiana",
+       "#dubaitaxi",
+       "#jsdcconnect",
+       "#taxidriver"
+      ],
+      "mentions": [],
+      "platformId": "Dgbq21ih5XE",
+      "profilePlatformId": "48520737364",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/tuhadaludhianaa/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 61.75,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_b69aeea56b1bec6e1cdcd714fa7e",
+      "matchedQueries": [
+       "onscreen",
+       "said"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_d16b6366269993049524afc1bc17",
+      "profileHandle": "blog_by_madi",
+      "profileDisplayName": "Madi U Muhammad",
+      "format": "video",
+      "platformType": "reel",
+      "title": null,
+      "caption": "🚗 Ready to get your Dubai driving licence?\nStart your driving journey with Eco Drive Driving Institute, Al Quoz! ✨\nDriving packages start from just AED 698, with easy payment plans and no waiting time for classes & tests.\nPlus, enjoy convenient facilities including a VIP waiting area, female waiting area, kids’ play area & cafeteria. 💯\n📍 Eco Drive Driving Institute, Al Quoz, Dubai\n#EcoDrive #EcoDriveDrivingInstitute #DubaiDriving #DubaiDrivingLicense\n\n0503035962",
+      "thumbnailMediaId": "med_a2c3eeb1dd1c8f6c1ff644db94f3",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/Dd6jswWKK5b/thumbnail.webp",
+      "publishedAt": "2026-09-30T14:35:47.000Z",
+      "viewsCount": 172316,
+      "likesCount": 3,
+      "sharesCount": 19,
+      "commentsCount": 23,
+      "interactionsCount": 45,
+      "profileFollowersCount": 191795,
+      "mediaCount": 1,
+      "hashtags": [
+       "#ecodrive",
+       "#ecodrivedrivinginstitute",
+       "#dubaidriving",
+       "#dubaidrivinglicense"
+      ],
+      "mentions": [
+       {
+        "id": "prf_d57d91749dab3450b569fa6f32fa",
+        "platformId": "48824067804",
+        "profileHandle": "ecodriveuae"
+       }
+      ],
+      "platformId": "Dd6jswWKK5b",
+      "profilePlatformId": "1917919787",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/blog_by_madi/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 61.033,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_7b5dd72814cfc4ccbaafa9a67246",
+      "matchedQueries": [
+       "onscreen",
+       "said"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_1a2689984944b91b19e54329b0c3",
+      "profileHandle": "karelvagner_",
+      "profileDisplayName": "karel vágner",
+      "format": "video",
+      "platformType": "reel",
+      "title": null,
+      "caption": "Jak jsem si v Dubaji neudělal řidičák 🇦🇪🚗\n\n2. část zítra.\n\n#dubai #studentlife #dubailife #vlog #czsk",
+      "thumbnailMediaId": "med_5e49d079daded75c9e360361920e",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DeMtKFlNuZh/thumbnail.webp",
+      "publishedAt": "2026-10-07T15:43:28.000Z",
+      "viewsCount": 87151,
+      "likesCount": 2810,
+      "sharesCount": 0,
+      "commentsCount": 15,
+      "interactionsCount": 2825,
+      "profileFollowersCount": 12017,
+      "mediaCount": 1,
+      "hashtags": [
+       "#dubai",
+       "#studentlife",
+       "#dubailife",
+       "#vlog",
+       "#czsk"
+      ],
+      "mentions": [],
+      "platformId": "DeMtKFlNuZh",
+      "profilePlatformId": "5493916898",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/karelvagner_/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 57.433,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_5544f18b2a2bc676dbf256988926",
+      "matchedQueries": [
+       "said"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_66aaf94b263e6e29967f8dc921bf",
+      "profileHandle": "karelvagner",
+      "profileDisplayName": "K a r e l  V a g n e r",
+      "format": "video",
+      "platformType": "reel",
+      "title": null,
+      "caption": "🤔🙈 Jak mě Dubaj 4× vyhodila z řidičáku 😅 Slováci si svůj řidičák v Emirátech jednoduše vymění. My Češi máme kvůli administrativě cestu trošku „zábavnější“, takže po 30 letech za volantem a bez nehody jsem si mohl udělat řidičák pěkně znovu. 😂 Říkal jsem si: Co by se asi tak mohlo stát? První teoretický test 67 % – vyhazov. Takže ego stranou a začal jsem se fakt učit. Asi 15× testy nanečisto, pravidla v angličtině, krizové situace, videa… až jsem teorii konečně dal. Pak přišly jízdy. „Karle, dej si předtím pár hodin s instruktorem,“ radili mi ostatní. Samozřejmě jsem si je nedal. 😂 První praktická zkouška, konec asi za 3 minuty, druhá za 4 a třetí za 5. Tady totiž řeší opravdu všechno, zrcátka, blinkry, ruce na volantu, vzdálenost od obrubníku… A každý neúspěšný pokus znamená zhruba dalších 4 500 Kč za nový test nebo další jízdu a zkoušku. Takže moje „ekonomicky racionálnější varianta“ se začala pěkně prodražovat. 😂 Je tu samozřejmě i Platinum varianta zhruba za 80 tisíc Kč, VIP servis a místo malého Nissanu třeba Gčko. Ale když už jsme se s Kájou rozhodli, že přesun do Emirátů bude taky o vystoupení z komfortní zóny, dali jsme si to od podlahy, bez zkratek a ekonomicky racionálněji. Kája byl mimochodem podstatně úspěšnější než já. 🩶 Zpětně ale chápu, proč jsou tady tak přísní. V Emirátech žijí lidé ze spousty zemí, takový malý Babylon, každý s jinými řidičskými návyky. Proto chtějí, aby všichni jezdili podle místních pravidel. Stálo mě to dost času, nervů i peněz a moje řidičské sebevědomí dostalo po 30 letech brutální ránu. 😂 Pak jsem ale zjistil, že rozhodně nejsem jediný. Hromada našich známých to dala až na třetí, čtvrtý nebo pátý pokus, takže se moje ego zase trochu uklidnilo. 😂🙏 Nakonec jsem to dal 💪 a úplně upřímně, jsem strašně rád, že už to mám za sebou. Další dubajská zkušenost splněna. ✅ Mějte krásný den 🤟",
+      "thumbnailMediaId": "med_26ede81b4036d6f37852aadac2e7",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/Derf-xCoT1h/thumbnail.webp",
+      "publishedAt": "2026-10-19T14:45:07.000Z",
+      "viewsCount": 51646,
+      "likesCount": 325,
+      "sharesCount": 0,
+      "commentsCount": 14,
+      "interactionsCount": 339,
+      "profileFollowersCount": 66880,
+      "mediaCount": 1,
+      "hashtags": [],
+      "mentions": [],
+      "platformId": "Derf-xCoT1h",
+      "profilePlatformId": "306244404",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/karelvagner/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 50.269,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_a0d8effdb7fbb4413bf1bfacf02a",
+      "matchedQueries": [
+       "onscreen"
+      ],
+      "platform": "tiktok",
+      "profileId": "prf_3cac85bdcbeb3b42aa0fab23614b",
+      "profileHandle": "fathima_abdulla61",
+      "profileDisplayName": "fathima_abdulla",
+      "format": "video",
+      "platformType": "video",
+      "title": null,
+      "caption": "🚗💰 Learn to Drive & WIN BIG! Join Excellence Driving Centre and get a Scratch & Win coupon — win AED 500 every day! 🎉 Plus, every 10 days, one lucky winner takes home AED 10,000! 😍 Enjoy fast booking, 30+ locations, 600+ vehicles, free pick-up & drop-off, low waiting times and more! 📅 Offer valid until 30 October 2026 📞 Toll-Free: 600 515 154 Don’t wait — Learn Fast. Drive Confident. WIN BIG! 🚗✨@Excellence Driving UAE ",
+      "thumbnailMediaId": "med_8b073784db45965d2fe7806a930d",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7692808492851137844/thumbnail.webp",
+      "publishedAt": "2026-10-04T13:45:57.000Z",
+      "viewsCount": 31600,
+      "likesCount": 63,
+      "sharesCount": 2,
+      "commentsCount": 0,
+      "interactionsCount": 65,
+      "profileFollowersCount": 43487,
+      "mediaCount": 1,
+      "hashtags": [],
+      "mentions": [
+       {
+        "id": "prf_5e7aa68d4a5a8e73c38f1c9d2617",
+        "platformId": "7042186183120733190",
+        "profileHandle": "excellencedriving"
+       }
+      ],
+      "platformId": "7692808492851137844",
+      "profilePlatformId": "201824828079697920",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/fathima_abdulla61/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 82,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_9506bbf22add891181ccca7078b5",
+      "matchedQueries": [
+       "onscreen"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_8e43db1f13972c952a6cd89f14dd",
+      "profileHandle": "anywherejobs_",
+      "profileDisplayName": "AnywhereJobs",
+      "format": "video",
+      "platformType": "reel",
+      "title": null,
+      "caption": "Truck Mechanics, Belgium Is Hiring! 🇧🇪\n\nAnywhereJobs recruitment drive in the UAE for truck mechanic jobs in Belgium. Walk in for the interview.\n\n📅 6th December\n📍 Belhasa Driving Center, Sharjah Branch\n\n✅ Direct employment in Belgium\n💶 Salary from €1,800 per month\n🏠 Accommodation for the first month\n🌍 All nationalities welcome\n\nRequirements:\n\nTruck, trailer or heavy vehicle mechanic experience\nEnglish and/or French (mandatory)\nMechanic diploma preferred\n\nBring: Passport (18 months validity), CV, Emirates ID (12 months validity), B3 certificate, medical examination, mechanic diploma.\n\n📞 Call to apply: +971 55 2110461\n\n#truckmechanic #belgiumjobs #europejobs #recruitment",
+      "thumbnailMediaId": "med_d21e98ef51a086d127b26ebcf333",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DgPRki8zwsJ/thumbnail.webp",
+      "publishedAt": "2026-11-27T08:42:18.000Z",
+      "viewsCount": 4951,
+      "likesCount": 80,
+      "sharesCount": null,
+      "commentsCount": 0,
+      "interactionsCount": 80,
+      "profileFollowersCount": 19460,
+      "mediaCount": 1,
+      "hashtags": [
+       "#truckmechanic",
+       "#belgiumjobs",
+       "#europejobs",
+       "#recruitment"
+      ],
+      "mentions": [],
+      "platformId": "DgPRki8zwsJ",
+      "profilePlatformId": "55140615845",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/anywherejobs_/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 44.116,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_3b84acb84e45aba8264aae5431c3",
+      "matchedQueries": [
+       "caption"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_ac48ca001628c1f36a57a9113273",
+      "profileHandle": "kiosk.dubai",
+      "profileDisplayName": "Kiosk dubai 🇦🇪 کیوسک دبی",
+      "format": "image",
+      "platformType": "image",
+      "title": null,
+      "caption": "افرادی که در آزمون عملی رانندگی سازمان راه‌ها و حمل‌ونقل دبی (RTA) مردود می‌شوند، برای شرکت مجدد در آزمون باید چهار جلسه آموزش عملی اجباری را پشت سر بگذارند و هزینه آزمون مجدد را پرداخت کنند. طبق مقررات، هزینه استاندارد آزمون مجدد رانندگی ۲۲۰ درهم است که شامل ۲۰۰ درهم هزینه آزمون و ۲۰ درهم هزینه دانش و نوآوری می‌شود. هزینه چهار جلسه آموزشی نیز به‌صورت جداگانه و بر اساس تعرفه آموزشگاه رانندگی محاسبه خواهد شد.\n\nهمچنین امکان تغییر تاریخ آزمون تا ۲۴ ساعت قبل از زمان تعیین‌شده وجود دارد و افرادی که بخواهند آزمون خود را به تاریخ زودتری منتقل کنند، در صورت وجود ظرفیت می‌توانند با پرداخت ۳۲۰ درهم این کار را انجام دهند. غیبت در آزمون نیز به معنای لزوم رزرو مجدد و پرداخت دوباره هزینه خواهد بود.\n\nبر اساس مقررات RTA، اگر متقاضی ظرف شش ماه از آخرین نوبت آزمون خود در هیچ‌یک از آزمون‌های تئوری، پارکینگ یا جاده شرکت نکند، پرونده آموزشی او تعلیق خواهد شد. همچنین افرادی که پس از قبولی در آزمون جاده، ظرف یک سال برای صدور گواهینامه اقدام نکنند، ملزم به شرکت در آزمون ارزیابی خواهند بود. \n\nعلاوه بر آزمون استاندارد، RTA خدمات ویژه آزمون رانندگی VIP را با هزینه ۲٬۶۲۰ درهم ارائه می‌کند. همچنین آزمون فوری با هزینه ۴۲۰ درهم برای برخی متقاضیان واجد شرایط، از جمله دارندگان گواهینامه‌های غیرقابل‌تبدیل و متقاضیان طرح فرصت طلایی (Golden Chance)، در نظر گرفته شده است.\n\n.\nبا #کیوسک #دبی را از نو کشف کنید⁩",
+      "thumbnailMediaId": "med_9cbda3ef22fcac7559124885d716",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/Dev4qriMlsO/thumbnail.webp",
+      "publishedAt": "2026-10-21T07:36:14.000Z",
+      "viewsCount": null,
+      "likesCount": 3,
+      "sharesCount": 15,
+      "commentsCount": 3,
+      "interactionsCount": 21,
+      "profileFollowersCount": 344618,
+      "mediaCount": 1,
+      "hashtags": [
+       "#کیوسک",
+       "#دبی"
+      ],
+      "mentions": [],
+      "platformId": "Dev4qriMlsO",
+      "profilePlatformId": "59590755570",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/kiosk.dubai/pfp.webp",
+      "media": [
+       {
+        "type": "image",
+        "duration": null,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_912dae6b1c669756042cd1158249",
+      "matchedQueries": [
+       "caption"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_886251e8b01810ddf775ab480db3",
+      "profileHandle": "dubaisecret_",
+      "profileDisplayName": "Dubai Secret",
+      "format": "carousel",
+      "platformType": "carousel_album",
+      "title": null,
+      "caption": "Your Dubai driving licence from zero: every step and what it really costs in 2026 🚗\n\nWe checked RTA's own pages today. Apply on the RTA website with your Emirates ID, pick a driving school (it calls you within 3 working days) and your learning permit comes by SMS. RTA fees: learning permit AED 100, traffic file AED 200, handbook AED 50, an eye test at an approved centre AED 140 to 180, AED 220 for each test (knowledge, yard, road) and AED 300 for the licence at 21+ (AED 100 under 21), plus two AED 20 fees. That's AED 1,350 in RTA fees, before the eye test, if you pass every test first time.\n\nThe big part is the school. Beginners usually book 20 hours. On the price lists we read today, a 20-hour course works out at about AED 4,800 to 6,300 all-in with VAT, depending on the school and your timings (shifts and weekends cost more). Every extra hour is AED 100 to 150, and each retest about AED 290.\n\nFrom 1 January 2027 (Cabinet Decision 174 of 2026) you fail the practical test below 75%, and even with 75% if you cause danger or the examiner has to step in: touching a kerb or barrier, a gear mistake, ignoring a sign. Already hold a licence from home? When you apply, RTA checks automatically if you qualify for a \"golden chance\".\n\nWhich step was the hardest for you? 👇\n\nSend this to a friend who's about to start lessons.\n\nFollow @dubaisecret_ for every Dubai fee before you pay it.\n\n📸 Images: illustrative\nSource: RTA service pages (updated 10 Nov 2026), UAE Legislation Platform (Cabinet Decision 174 of 2026), published price lists of Dubai Driving Center and Galadari Motor Driving Centre (16 Nov 2026). Rates can change.\n\n#dubai #uae #drivinglicence #dubailife #mydubai",
+      "thumbnailMediaId": "med_c40dc3b2beea3bc827b64463b2ee",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DfzoP3xDIEp/thumbnail.webp",
+      "publishedAt": "2026-11-16T15:00:56.000Z",
+      "viewsCount": null,
+      "likesCount": 443,
+      "sharesCount": null,
+      "commentsCount": 2,
+      "interactionsCount": 445,
+      "profileFollowersCount": 379646,
+      "mediaCount": 9,
+      "hashtags": [
+       "#dubai",
+       "#uae",
+       "#drivinglicence",
+       "#dubailife",
+       "#mydubai"
+      ],
+      "mentions": [
+       {
+        "id": "prf_886251e8b01810ddf775ab480db3",
+        "platformId": "72684117962",
+        "profileHandle": "dubaisecret_"
+       }
+      ],
+      "platformId": "DfzoP3xDIEp",
+      "profilePlatformId": "72684117962",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/dubaisecret_/pfp.webp",
+      "media": [
+       {
+        "type": "image",
+        "duration": null,
+        "caption": null
+       },
+       {
+        "type": "image",
+        "duration": null,
+        "caption": null
+       },
+       {
+        "type": "image",
+        "duration": null,
+        "caption": null
+       },
+       {
+        "type": "image",
+        "duration": null,
+        "caption": null
+       },
+       {
+        "type": "image",
+        "duration": null,
+        "caption": null
+       },
+       {
+        "type": "image",
+        "duration": null,
+        "caption": null
+       },
+       {
+        "type": "image",
+        "duration": null,
+        "caption": null
+       },
+       {
+        "type": "image",
+        "duration": null,
+        "caption": null
+       },
+       {
+        "type": "image",
+        "duration": null,
+        "caption": null
+       }
+      ]
+     }
+    ]
+   },
+   "metadata": {
+    "requestId": "req_n2tVBcZ5J1qC9ASCTyghUjgSjtuX",
+    "executionTime": 1362,
+    "timestamp": 1797061613261,
+    "creditsConsumed": 22,
+    "pagination": {
+     "offset": 0,
+     "limit": 100,
+     "totalCount": 11
+    }
+   }
+  }
+ ]
+}

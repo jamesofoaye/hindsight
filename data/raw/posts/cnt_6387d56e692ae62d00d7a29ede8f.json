@@ -1,0 +1,824 @@
+{
+ "source": "search",
+ "projection": "full",
+ "post": {
+  "id": "cnt_6387d56e692ae62d00d7a29ede8f",
+  "matchedQueries": [],
+  "platform": "tiktok",
+  "profileId": "prf_7c55b3513870b2d0de7470da3df0",
+  "profileHandle": "misspopsasa",
+  "profileDisplayName": "Misspopsasa",
+  "format": "video",
+  "platformType": "video",
+  "title": null,
+  "caption": "FINAL RTA ROAD TEST Let’s gooooo! #rtaroadtest #dubai #",
+  "thumbnailMediaId": "med_15e7691b1abb946176d4c18143fa",
+  "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7699425032296271125/thumbnail.webp",
+  "publishedAt": "2026-10-22T09:41:32.000Z",
+  "viewsCount": 7058,
+  "likesCount": 105,
+  "sharesCount": 1,
+  "commentsCount": 6,
+  "interactionsCount": 112,
+  "profileFollowersCount": 393838,
+  "mediaCount": 1,
+  "hashtags": [
+   "#rtaroadtest",
+   "#dubai"
+  ],
+  "mentions": [],
+  "platformId": "7699425032296271125",
+  "profilePlatformId": "6541659864103124994",
+  "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/misspopsasa/pfp.webp",
+  "media": [
+   {
+    "type": "video",
+    "duration": 55,
+    "caption": null,
+    "onScreenText": [
+     "one hour before my",
+     "RTA ROAD TEST",
+     "I'll be going for my final driving test here in Dubai",
+     "in almost an hour",
+     "I kind of wanna get excited",
+     "cause I really wanna pass",
+     "I kind of wanna get excited cause I really wanna pass",
+     "you're confident but once you",
+     "get into a test car",
+     "CW7A",
+     "just need to remember all the",
+     "points",
+     "and just stay focused",
+     "you can tell when someone is",
+     "nervous",
+     "and I get my driver's license",
+     "today",
+     "X"
+    ],
+    "transcript": "So I'll be going for my final driving test here in Dubai in almost an hour. Just folding some socks to calm my nerves down. I kind of want to get excited because I really want to pass. But at the same time, I don't want to jinx it. You know, as much as you think you're a good driver, you know, you're steady, you're confident. But once you get into a test car, it's a whole different story, right? your nerves start to set in and you're just like feeling giddy. Just need to remember all the points and just stay focused. The important part is not to allow the assessor to smell your fear. You can tell when someone is nervous. You gotta stay calm, collected, even though you might be sweating under your pits, but that's okay. They can't see that. They might smell it though, but they can't see it. All the best to me. So fingers crossed everything works out and I get my drug license today. you",
+    "transcriptSentimentPolarity": 0.2639276385307312,
+    "transcriptSentimentPolarityConfidence": 0.6321851015090942,
+    "tags": [],
+    "transcriptLanguage": "en",
+    "transcriptChunks": [
+     {
+      "startSeconds": 0,
+      "endSeconds": 4.46,
+      "text": "So I'll be going for my final driving test here in Dubai in almost an hour."
+     },
+     {
+      "startSeconds": 5.72,
+      "endSeconds": 8.4,
+      "text": "Just folding some socks to calm my nerves down."
+     },
+     {
+      "startSeconds": 9.14,
+      "endSeconds": 12.56,
+      "text": "I kind of want to get excited because I really want to pass."
+     },
+     {
+      "startSeconds": 13.02,
+      "endSeconds": 15.22,
+      "text": "But at the same time, I don't want to jinx it."
+     },
+     {
+      "startSeconds": 15.22,
+      "endSeconds": 19.56,
+      "text": "You know, as much as you think you're a good driver, you know, you're steady, you're confident."
+     },
+     {
+      "startSeconds": 20.28,
+      "endSeconds": 25.14,
+      "text": "But once you get into a test car, it's a whole different story, right?"
+     },
+     {
+      "startSeconds": 25.14,
+      "endSeconds": 32.06,
+      "text": "your nerves start to set in and you're just like feeling giddy. Just need to remember all the points"
+     },
+     {
+      "startSeconds": 32.06,
+      "endSeconds": 38.68,
+      "text": "and just stay focused. The important part is not to allow the assessor to smell your fear. You can"
+     },
+     {
+      "startSeconds": 38.68,
+      "endSeconds": 43.44,
+      "text": "tell when someone is nervous. You gotta stay calm, collected, even though you might be sweating under"
+     },
+     {
+      "startSeconds": 43.44,
+      "endSeconds": 48.94,
+      "text": "your pits, but that's okay. They can't see that. They might smell it though, but they can't see it."
+     },
+     {
+      "startSeconds": 48.94,
+      "endSeconds": 54.06,
+      "text": "All the best to me. So fingers crossed everything works out and I get my drug license today."
+     },
+     {
+      "startSeconds": 55.14,
+      "endSeconds": 55.26,
+      "text": "you"
+     }
+    ],
+    "frames": [
+     {
+      "id": "med_ac711e5dcc699504798c39120ac1",
+      "position": 1,
+      "timestampSeconds": 2,
+      "onScreenTextRegions": [
+       {
+        "text": "one hour before my",
+        "polygon": [
+         {
+          "x": 0.27604166,
+          "y": 0.6894531
+         },
+         {
+          "x": 0.7065972,
+          "y": 0.6894531
+         },
+         {
+          "x": 0.7065972,
+          "y": 0.7167969
+         },
+         {
+          "x": 0.27604166,
+          "y": 0.7167969
+         }
+        ]
+       },
+       {
+        "text": "RTA ROAD TEST",
+        "polygon": [
+         {
+          "x": 0.27604166,
+          "y": 0.7207031
+         },
+         {
+          "x": 0.7152778,
+          "y": 0.7207031
+         },
+         {
+          "x": 0.7152778,
+          "y": 0.7470703
+         },
+         {
+          "x": 0.27604166,
+          "y": 0.7470703
+         }
+        ]
+       },
+       {
+        "text": "I'll be going for my final driving test here in Dubai",
+        "polygon": [
+         {
+          "x": 0.25,
+          "y": 0.8125
+         },
+         {
+          "x": 0.7447917,
+          "y": 0.8125
+         },
+         {
+          "x": 0.7447917,
+          "y": 0.8564453
+         },
+         {
+          "x": 0.25,
+          "y": 0.8564453
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7699425032296271125/1_2.00.7e382b54cd29d9b4a61773ced7973802.2834098_2877517.webp"
+     },
+     {
+      "id": "med_94d0d6775cd93dfb9e948a265230",
+      "position": 2,
+      "timestampSeconds": 4.83,
+      "onScreenTextRegions": [
+       {
+        "text": "one hour before my",
+        "polygon": [
+         {
+          "x": 0.27256945,
+          "y": 0.6855469
+         },
+         {
+          "x": 0.7065972,
+          "y": 0.6855469
+         },
+         {
+          "x": 0.7065972,
+          "y": 0.71875
+         },
+         {
+          "x": 0.27256945,
+          "y": 0.71875
+         }
+        ]
+       },
+       {
+        "text": "RTA ROAD TEST",
+        "polygon": [
+         {
+          "x": 0.2690972,
+          "y": 0.71875
+         },
+         {
+          "x": 0.6579861,
+          "y": 0.7158203
+         },
+         {
+          "x": 0.6597222,
+          "y": 0.7480469
+         },
+         {
+          "x": 0.27083334,
+          "y": 0.7519531
+         }
+        ]
+       },
+       {
+        "text": "in almost an hour",
+        "polygon": [
+         {
+          "x": 0.3611111,
+          "y": 0.8261719
+         },
+         {
+          "x": 0.6388889,
+          "y": 0.8261719
+         },
+         {
+          "x": 0.6388889,
+          "y": 0.84375
+         },
+         {
+          "x": 0.3611111,
+          "y": 0.84375
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7699425032296271125/2_4.83.7e382b54cd29d9b4a61773ced7973802.2877518_2928261.webp"
+     },
+     {
+      "id": "med_4e3c96cb4962ca01a82ee0ada9c5",
+      "position": 3,
+      "timestampSeconds": 5.63,
+      "onScreenTextRegions": [
+       {
+        "text": "one hour before my",
+        "polygon": [
+         {
+          "x": 0.27256945,
+          "y": 0.6875
+         },
+         {
+          "x": 0.7152778,
+          "y": 0.6875
+         },
+         {
+          "x": 0.7152778,
+          "y": 0.7207031
+         },
+         {
+          "x": 0.27256945,
+          "y": 0.7207031
+         }
+        ]
+       },
+       {
+        "text": "RTA ROAD TEST",
+        "polygon": [
+         {
+          "x": 0.27604166,
+          "y": 0.7167969
+         },
+         {
+          "x": 0.6510417,
+          "y": 0.7167969
+         },
+         {
+          "x": 0.6510417,
+          "y": 0.75
+         },
+         {
+          "x": 0.27604166,
+          "y": 0.75
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7699425032296271125/3_5.63.7e382b54cd29d9b4a61773ced7973802.2928262_2976223.webp"
+     },
+     {
+      "id": "med_9fe9cb1851b2d25547040706d258",
+      "position": 4,
+      "timestampSeconds": 9.2,
+      "onScreenTextRegions": [
+       {
+        "text": "one hour before my",
+        "polygon": [
+         {
+          "x": 0.27604166,
+          "y": 0.6894531
+         },
+         {
+          "x": 0.7065972,
+          "y": 0.6894531
+         },
+         {
+          "x": 0.7065972,
+          "y": 0.7167969
+         },
+         {
+          "x": 0.27604166,
+          "y": 0.7167969
+         }
+        ]
+       },
+       {
+        "text": "RTA ROAD TEST",
+        "polygon": [
+         {
+          "x": 0.27256945,
+          "y": 0.71777344
+         },
+         {
+          "x": 0.71875,
+          "y": 0.7138672
+         },
+         {
+          "x": 0.71875,
+          "y": 0.7470703
+         },
+         {
+          "x": 0.27256945,
+          "y": 0.75
+         }
+        ]
+       },
+       {
+        "text": "I kind of wanna get excited",
+        "polygon": [
+         {
+          "x": 0.2777778,
+          "y": 0.8144531
+         },
+         {
+          "x": 0.7065972,
+          "y": 0.8144531
+         },
+         {
+          "x": 0.7065972,
+          "y": 0.8359375
+         },
+         {
+          "x": 0.2777778,
+          "y": 0.8359375
+         }
+        ]
+       },
+       {
+        "text": "cause I really wanna pass",
+        "polygon": [
+         {
+          "x": 0.2951389,
+          "y": 0.8378906
+         },
+         {
+          "x": 0.7013889,
+          "y": 0.8378906
+         },
+         {
+          "x": 0.7013889,
+          "y": 0.8544922
+         },
+         {
+          "x": 0.2951389,
+          "y": 0.8544922
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7699425032296271125/4_9.20.7e382b54cd29d9b4a61773ced7973802.2976224_3032433.webp"
+     },
+     {
+      "id": "med_5debc6d25358b22b7895640e6f3f",
+      "position": 5,
+      "timestampSeconds": 11.43,
+      "onScreenTextRegions": [
+       {
+        "text": "I kind of wanna get excited cause I really wanna pass",
+        "polygon": [
+         {
+          "x": 0.2777778,
+          "y": 0.8154297
+         },
+         {
+          "x": 0.7048611,
+          "y": 0.8154297
+         },
+         {
+          "x": 0.7048611,
+          "y": 0.8701172
+         },
+         {
+          "x": 0.2777778,
+          "y": 0.8701172
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7699425032296271125/5_11.43.7e382b54cd29d9b4a61773ced7973802.3032434_3110729.webp"
+     },
+     {
+      "id": "med_be768c6b86db550483c6d769bb1a",
+      "position": 6,
+      "timestampSeconds": 23.03,
+      "onScreenTextRegions": [
+       {
+        "text": "you're confident but once you",
+        "polygon": [
+         {
+          "x": 0.2534722,
+          "y": 0.8125
+         },
+         {
+          "x": 0.7291667,
+          "y": 0.8105469
+         },
+         {
+          "x": 0.7309028,
+          "y": 0.8378906
+         },
+         {
+          "x": 0.2534722,
+          "y": 0.8388672
+         }
+        ]
+       },
+       {
+        "text": "get into a test car",
+        "polygon": [
+         {
+          "x": 0.35243055,
+          "y": 0.8339844
+         },
+         {
+          "x": 0.6440972,
+          "y": 0.8330078
+         },
+         {
+          "x": 0.6458333,
+          "y": 0.8544922
+         },
+         {
+          "x": 0.35243055,
+          "y": 0.8564453
+         }
+        ]
+       },
+       {
+        "text": "CW7A",
+        "polygon": [
+         {
+          "x": 0.048611112,
+          "y": 0.95214844
+         },
+         {
+          "x": 0.11111111,
+          "y": 0.95214844
+         },
+         {
+          "x": 0.11111111,
+          "y": 1
+         },
+         {
+          "x": 0.048611112,
+          "y": 1
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7699425032296271125/6_23.03.7e382b54cd29d9b4a61773ced7973802.3110730_3191133.webp"
+     },
+     {
+      "id": "med_8b54cba65b506e930e85cb71e346",
+      "position": 7,
+      "timestampSeconds": 30.6,
+      "onScreenTextRegions": [
+       {
+        "text": "just need to remember all the",
+        "polygon": [
+         {
+          "x": 0.25,
+          "y": 0.8144531
+         },
+         {
+          "x": 0.7291667,
+          "y": 0.8105469
+         },
+         {
+          "x": 0.7309028,
+          "y": 0.8330078
+         },
+         {
+          "x": 0.25,
+          "y": 0.8359375
+         }
+        ]
+       },
+       {
+        "text": "points",
+        "polygon": [
+         {
+          "x": 0.44618055,
+          "y": 0.8359375
+         },
+         {
+          "x": 0.5503472,
+          "y": 0.8359375
+         },
+         {
+          "x": 0.5503472,
+          "y": 0.8564453
+         },
+         {
+          "x": 0.44618055,
+          "y": 0.8564453
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7699425032296271125/7_30.60.7e382b54cd29d9b4a61773ced7973802.3191134_3275093.webp"
+     },
+     {
+      "id": "med_321d38ac4dc151bcca5db85c7054",
+      "position": 8,
+      "timestampSeconds": 33.83,
+      "onScreenTextRegions": [
+       {
+        "text": "and just stay focused",
+        "polygon": [
+         {
+          "x": 0.31770834,
+          "y": 0.8222656
+         },
+         {
+          "x": 0.6649306,
+          "y": 0.8183594
+         },
+         {
+          "x": 0.6649306,
+          "y": 0.84472656
+         },
+         {
+          "x": 0.31944445,
+          "y": 0.8486328
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7699425032296271125/8_33.83.7e382b54cd29d9b4a61773ced7973802.3275094_3353581.webp"
+     },
+     {
+      "id": "med_46c2994686e9e818611ac565aad8",
+      "position": 9,
+      "timestampSeconds": 38.83,
+      "onScreenTextRegions": [
+       {
+        "text": "you can tell when someone is",
+        "polygon": [
+         {
+          "x": 0.2534722,
+          "y": 0.8144531
+         },
+         {
+          "x": 0.7291667,
+          "y": 0.8125
+         },
+         {
+          "x": 0.7309028,
+          "y": 0.8359375
+         },
+         {
+          "x": 0.2534722,
+          "y": 0.8378906
+         }
+        ]
+       },
+       {
+        "text": "nervous",
+        "polygon": [
+         {
+          "x": 0.4340278,
+          "y": 0.8359375
+         },
+         {
+          "x": 0.5659722,
+          "y": 0.8359375
+         },
+         {
+          "x": 0.5659722,
+          "y": 0.8535156
+         },
+         {
+          "x": 0.4340278,
+          "y": 0.8535156
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7699425032296271125/9_38.83.7e382b54cd29d9b4a61773ced7973802.3353582_3422663.webp"
+     },
+     {
+      "id": "med_6a2cba782a6a787ff2aa3b9c420d",
+      "position": 10,
+      "timestampSeconds": 52.8,
+      "onScreenTextRegions": [
+       {
+        "text": "and I get my driver's license",
+        "polygon": [
+         {
+          "x": 0.2690972,
+          "y": 0.8144531
+         },
+         {
+          "x": 0.7152778,
+          "y": 0.8125
+         },
+         {
+          "x": 0.7152778,
+          "y": 0.8339844
+         },
+         {
+          "x": 0.27083334,
+          "y": 0.8359375
+         }
+        ]
+       },
+       {
+        "text": "today",
+        "polygon": [
+         {
+          "x": 0.44618055,
+          "y": 0.8359375
+         },
+         {
+          "x": 0.5434028,
+          "y": 0.8359375
+         },
+         {
+          "x": 0.5434028,
+          "y": 0.8544922
+         },
+         {
+          "x": 0.44618055,
+          "y": 0.8544922
+         }
+        ]
+       },
+       {
+        "text": "X",
+        "polygon": [
+         {
+          "x": 0.609375,
+          "y": 0.85839844
+         },
+         {
+          "x": 0.6666667,
+          "y": 0.85058594
+         },
+         {
+          "x": 0.671875,
+          "y": 0.86328125
+         },
+         {
+          "x": 0.6145833,
+          "y": 0.87109375
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7699425032296271125/10_52.80.7e382b54cd29d9b4a61773ced7973802.3422664_3475015.webp"
+     },
+     {
+      "id": "med_277c63726acfe69ff83424305c30",
+      "position": 11,
+      "timestampSeconds": 54.4,
+      "onScreenTextRegions": [
+       {
+        "text": "and I get my driver's license",
+        "polygon": [
+         {
+          "x": 0.27604166,
+          "y": 0.8144531
+         },
+         {
+          "x": 0.7152778,
+          "y": 0.8144531
+         },
+         {
+          "x": 0.7152778,
+          "y": 0.8359375
+         },
+         {
+          "x": 0.27604166,
+          "y": 0.8359375
+         }
+        ]
+       },
+       {
+        "text": "today",
+        "polygon": [
+         {
+          "x": 0.44618055,
+          "y": 0.8359375
+         },
+         {
+          "x": 0.5399306,
+          "y": 0.8359375
+         },
+         {
+          "x": 0.5399306,
+          "y": 0.8544922
+         },
+         {
+          "x": 0.44618055,
+          "y": 0.8544922
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7699425032296271125/11_54.40.7e382b54cd29d9b4a61773ced7973802.3475016_3547097.webp"
+     }
+    ]
+   }
+  ],
+  "profileEmails": [
+   "misspopsasa@outlook.com"
+  ],
+  "engagementRatePerViews": 1.586851799376594,
+  "engagementRatePerFollowers": 0.028361610534312486,
+  "viewsRatePerFollowers": 1.7872879209926564,
+  "profileFollowingCount": 937,
+  "profilePostsCount": 1272,
+  "coAuthors": [],
+  "profileBio": "Malaysian mama living in Dubai 🇦🇪 \nmisspopsasa@outlook.com\nUAE permit: 1543205",
+  "profileVerified": false,
+  "locationPlatformId": "22535865202704635",
+  "locationName": "Dubai",
+  "locationAddress": "Emirates",
+  "locationCity": "Dubai",
+  "locationCitySource": "inferred",
+  "locationCityConfidence": 0.99,
+  "locationProvince": "Dubai",
+  "locationProvinceSource": "inferred",
+  "locationProvinceConfidence": 0.99,
+  "locationCountry": "United Arab Emirates",
+  "locationCountryCode": "AE",
+  "locationCountrySource": "inferred",
+  "locationCountryConfidence": 0.99,
+  "locationCompleteAddress": "Dubai, Emirates, United Arab Emirates",
+  "locationCoordinates": {
+   "latitude": 25.12899032873837,
+   "longitude": 55.31816661125282
+  },
+  "locationCoordinatesSource": "inferred",
+  "locationCoordinatesConfidence": 0.99,
+  "profileLocationPlatformId": null,
+  "profileLocationCompleteAddress": null,
+  "profileLocationLatitude": null,
+  "profileLocationLongitude": null,
+  "audioPlatformId": "7699425077305871124",
+  "audioTitle": "original sound - Misspopsasa",
+  "audioAuthor": "Misspopsasa",
+  "audioType": "original",
+  "audioCopyrighted": false,
+  "commentsGlobalSentimentPolarity": 0.32490840554237366,
+  "commentsGlobalSentimentPolarityConfidence": 0.2499999999999999,
+  "captionLanguage": "en",
+  "popularComments": [
+   {
+    "platformId": "7699481585121461010",
+    "profilePlatformId": "7281886761919120386",
+    "profileHandle": "axlfoley8",
+    "content": "how how? pass or not? 🤞",
+    "likesCount": 1,
+    "repliesCount": 1,
+    "sentimentPolarity": 0.32490840554237366,
+    "sentimentPolarityConfidence": 0.5890769958496094,
+    "publishedAt": "2026-10-22T13:21:09.000Z",
+    "createdAt": "2026-10-26T13:15:38.693Z",
+    "updatedAt": "2026-11-20T04:02:49.456Z"
+   }
+  ],
+  "createdAt": "2026-10-26T13:10:13.542Z",
+  "updatedAt": "2026-11-23T20:23:31.644Z"
+ }
+}

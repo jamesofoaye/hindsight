@@ -1,0 +1,1692 @@
+{
+ "source": "search",
+ "projection": "full",
+ "post": {
+  "id": "cnt_bab68a3527fe89c27a25ecd577d5",
+  "matchedQueries": [],
+  "platform": "tiktok",
+  "profileId": "prf_7c55b3513870b2d0de7470da3df0",
+  "profileHandle": "misspopsasa",
+  "profileDisplayName": "Misspopsasa",
+  "format": "video",
+  "platformType": "video",
+  "title": null,
+  "caption": "I CAN FINALLY DRIVE IN DUBAI! 🇦🇪✨ #dubai #drivingschool ",
+  "thumbnailMediaId": "med_8f8f43827dc3021fe4cec412ebf4",
+  "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7699497477061365012/thumbnail.webp",
+  "publishedAt": "2026-10-22T14:22:38.000Z",
+  "viewsCount": 11100,
+  "likesCount": 370,
+  "sharesCount": 2,
+  "commentsCount": 18,
+  "interactionsCount": 390,
+  "profileFollowersCount": 393838,
+  "mediaCount": 1,
+  "hashtags": [
+   "#dubai",
+   "#drivingschool"
+  ],
+  "mentions": [],
+  "platformId": "7699497477061365012",
+  "profilePlatformId": "6541659864103124994",
+  "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/misspopsasa/pfp.webp",
+  "media": [
+   {
+    "type": "video",
+    "duration": 22,
+    "caption": null,
+    "onScreenText": [
+     "EXCELLENCE DRIVING\nRTA approved licensed by RTA\nLicensed by RTA",
+     "Can't believe I'm saying this",
+     "Lic aHIsod by RrA",
+     "SED MY ROAD TEST!",
+     "Got interrupted",
+     "1 PASSED MY ROAD TES",
+     "k at least he smiled",
+     "So I had to share",
+     "my joy with the",
+     "driving school guy",
+     "Then got into my Uber",
+     "I couldn't hold back",
+     "my happiness!",
+     "MY ROAD TEST!",
+     "ASSED MY ROAD TEST!",
+     "PASSED MY ROAD TEST!",
+     "I PASSED MY ROAD TEST!",
+     "I PASSED MY ROAD TES",
+     "LOL  I'm so chaotic",
+     "LOL I'm so chaotic",
+     "So glad my driver",
+     "was a cool uncl",
+     "So glad my driver was a cool uncle!",
+     "was a cool uncle!",
+     "\"You are lucky\"",
+     "YES LUCKY INDEED!",
+     "Then he asked if I",
+     "wanted to drive his car",
+     "Then he asked if I wanted to drive his car 😂"
+    ],
+    "transcript": "I can't believe I'm saying this but I finally passed my RTA road test. Yeah! I'm just saying I passed my road test! Thank you. I passed my road test! Yeah! You are lucky. I'm so... I finally freedom! Now you drive. I don't want to! I don't know!",
+    "transcriptSentimentPolarity": 0.9051473140716553,
+    "transcriptSentimentPolarityConfidence": 0.9392770528793335,
+    "tags": [],
+    "transcriptLanguage": "en",
+    "transcriptChunks": [
+     {
+      "startSeconds": 0,
+      "endSeconds": 22.32,
+      "text": "I can't believe I'm saying this but I finally passed my RTA road test. Yeah! I'm just saying I passed my road test! Thank you. I passed my road test! Yeah! You are lucky. I'm so... I finally freedom! Now you drive. I don't want to! I don't know!"
+     }
+    ],
+    "frames": [
+     {
+      "id": "med_bc7a5a7040c7ff4ce260f5bce37e",
+      "position": 1,
+      "timestampSeconds": 1.63,
+      "onScreenTextRegions": [
+       {
+        "text": "EXCELLENCE DRIVING\nRTA approved licensed by RTA\nLicensed by RTA",
+        "polygon": [
+         {
+          "x": 0.1875,
+          "y": 0.060546875
+         },
+         {
+          "x": 0.9913194,
+          "y": 0.060546875
+         },
+         {
+          "x": 0.9913194,
+          "y": 0.36914062
+         },
+         {
+          "x": 0.1875,
+          "y": 0.36914062
+         }
+        ]
+       },
+       {
+        "text": "Can't believe I'm saying this",
+        "polygon": [
+         {
+          "x": 0.2673611,
+          "y": 0.7529297
+         },
+         {
+          "x": 0.7309028,
+          "y": 0.7529297
+         },
+         {
+          "x": 0.7309028,
+          "y": 0.7792969
+         },
+         {
+          "x": 0.2673611,
+          "y": 0.7792969
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7699497477061365012/1_1.63.9d580cd15f9d88674ce88a32b1aeccd4.3497448_3541215.webp"
+     },
+     {
+      "id": "med_d3687170146bcada81d7047a199a",
+      "position": 2,
+      "timestampSeconds": 6.2,
+      "onScreenTextRegions": [
+       {
+        "text": "Lic aHIsod by RrA",
+        "polygon": [
+         {
+          "x": 0.6388889,
+          "y": 0
+         },
+         {
+          "x": 1,
+          "y": 0.041015625
+         },
+         {
+          "x": 0.9809028,
+          "y": 0.091796875
+         },
+         {
+          "x": 0.6111111,
+          "y": 0.032226562
+         }
+        ]
+       },
+       {
+        "text": "SED MY ROAD TEST!",
+        "polygon": [
+         {
+          "x": 0.11111111,
+          "y": 0.27246094
+         },
+         {
+          "x": 0.6979167,
+          "y": 0.2548828
+         },
+         {
+          "x": 0.703125,
+          "y": 0.31640625
+         },
+         {
+          "x": 0.11805555,
+          "y": 0.33398438
+         }
+        ]
+       },
+       {
+        "text": "Got interrupted",
+        "polygon": [
+         {
+          "x": 0.3090278,
+          "y": 0.7421875
+         },
+         {
+          "x": 0.6232639,
+          "y": 0.7421875
+         },
+         {
+          "x": 0.6232639,
+          "y": 0.7753906
+         },
+         {
+          "x": 0.3090278,
+          "y": 0.7753906
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7699497477061365012/2_6.20.9d580cd15f9d88674ce88a32b1aeccd4.3541216_3565135.webp"
+     },
+     {
+      "id": "med_cf36cc4aba03c79081b8d0dca0ce",
+      "position": 3,
+      "timestampSeconds": 8.03,
+      "onScreenTextRegions": [
+       {
+        "text": "1 PASSED MY ROAD TES",
+        "polygon": [
+         {
+          "x": 0.22916667,
+          "y": 0.25585938
+         },
+         {
+          "x": 0.8819444,
+          "y": 0.25585938
+         },
+         {
+          "x": 0.8819444,
+          "y": 0.33007812
+         },
+         {
+          "x": 0.22916667,
+          "y": 0.33007812
+         }
+        ]
+       },
+       {
+        "text": "k at least he smiled",
+        "polygon": [
+         {
+          "x": 0.5225694,
+          "y": 0.6386719
+         },
+         {
+          "x": 0.8298611,
+          "y": 0.6386719
+         },
+         {
+          "x": 0.8298611,
+          "y": 0.65625
+         },
+         {
+          "x": 0.5225694,
+          "y": 0.65625
+         }
+        ]
+       },
+       {
+        "text": "So I had to share",
+        "polygon": [
+         {
+          "x": 0.375,
+          "y": 0.7138672
+         },
+         {
+          "x": 0.6145833,
+          "y": 0.7158203
+         },
+         {
+          "x": 0.6128472,
+          "y": 0.7373047
+         },
+         {
+          "x": 0.375,
+          "y": 0.7363281
+         }
+        ]
+       },
+       {
+        "text": "my joy with the",
+        "polygon": [
+         {
+          "x": 0.38368055,
+          "y": 0.7363281
+         },
+         {
+          "x": 0.6024306,
+          "y": 0.7363281
+         },
+         {
+          "x": 0.6024306,
+          "y": 0.7578125
+         },
+         {
+          "x": 0.38368055,
+          "y": 0.7578125
+         }
+        ]
+       },
+       {
+        "text": "driving school guy",
+        "polygon": [
+         {
+          "x": 0.36631945,
+          "y": 0.7529297
+         },
+         {
+          "x": 0.625,
+          "y": 0.75683594
+         },
+         {
+          "x": 0.625,
+          "y": 0.7783203
+         },
+         {
+          "x": 0.36631945,
+          "y": 0.77441406
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7699497477061365012/3_8.03.9d580cd15f9d88674ce88a32b1aeccd4.3565136_3596665.webp"
+     },
+     {
+      "id": "med_a7f3e79c9c0446afa7f08d41f2d6",
+      "position": 4,
+      "timestampSeconds": 8.4,
+      "onScreenTextRegions": [
+       {
+        "text": "k at least he smiled",
+        "polygon": [
+         {
+          "x": 0.5225694,
+          "y": 0.6386719
+         },
+         {
+          "x": 0.8298611,
+          "y": 0.6386719
+         },
+         {
+          "x": 0.8298611,
+          "y": 0.65625
+         },
+         {
+          "x": 0.5225694,
+          "y": 0.65625
+         }
+        ]
+       },
+       {
+        "text": "So I had to share",
+        "polygon": [
+         {
+          "x": 0.3732639,
+          "y": 0.7138672
+         },
+         {
+          "x": 0.6145833,
+          "y": 0.7158203
+         },
+         {
+          "x": 0.6128472,
+          "y": 0.7373047
+         },
+         {
+          "x": 0.3715278,
+          "y": 0.7363281
+         }
+        ]
+       },
+       {
+        "text": "my joy with the",
+        "polygon": [
+         {
+          "x": 0.38368055,
+          "y": 0.7363281
+         },
+         {
+          "x": 0.6059028,
+          "y": 0.7363281
+         },
+         {
+          "x": 0.6059028,
+          "y": 0.7578125
+         },
+         {
+          "x": 0.38368055,
+          "y": 0.7578125
+         }
+        ]
+       },
+       {
+        "text": "driving school guy",
+        "polygon": [
+         {
+          "x": 0.36631945,
+          "y": 0.7529297
+         },
+         {
+          "x": 0.6284722,
+          "y": 0.75683594
+         },
+         {
+          "x": 0.6267361,
+          "y": 0.78027344
+         },
+         {
+          "x": 0.36631945,
+          "y": 0.7763672
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7699497477061365012/4_8.40.9d580cd15f9d88674ce88a32b1aeccd4.3596666_3620711.webp"
+     },
+     {
+      "id": "med_b60b8660dfde5347653ae127e0ec",
+      "position": 5,
+      "timestampSeconds": 9.03,
+      "onScreenTextRegions": [
+       {
+        "text": "Then got into my Uber",
+        "polygon": [
+         {
+          "x": 0.19618055,
+          "y": 0.3203125
+         },
+         {
+          "x": 0.5173611,
+          "y": 0.3203125
+         },
+         {
+          "x": 0.5173611,
+          "y": 0.34179688
+         },
+         {
+          "x": 0.19618055,
+          "y": 0.34179688
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7699497477061365012/5_9.03.9d580cd15f9d88674ce88a32b1aeccd4.3620712_3633737.webp"
+     },
+     {
+      "id": "med_00e829711420aafaa34466693f2e",
+      "position": 6,
+      "timestampSeconds": 9.6,
+      "onScreenTextRegions": [
+       {
+        "text": "I couldn't hold back",
+        "polygon": [
+         {
+          "x": 0.30381945,
+          "y": 0.47851562
+         },
+         {
+          "x": 0.6336806,
+          "y": 0.47851562
+         },
+         {
+          "x": 0.6336806,
+          "y": 0.5
+         },
+         {
+          "x": 0.30381945,
+          "y": 0.5
+         }
+        ]
+       },
+       {
+        "text": "my happiness!",
+        "polygon": [
+         {
+          "x": 0.31770834,
+          "y": 0.5
+         },
+         {
+          "x": 0.6215278,
+          "y": 0.4951172
+         },
+         {
+          "x": 0.6232639,
+          "y": 0.5234375
+         },
+         {
+          "x": 0.31944445,
+          "y": 0.5283203
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7699497477061365012/6_9.60.9d580cd15f9d88674ce88a32b1aeccd4.3633738_3648389.webp"
+     },
+     {
+      "id": "med_f0943b9e7a93a0972a1c9ed49824",
+      "position": 7,
+      "timestampSeconds": 9.83,
+      "onScreenTextRegions": [
+       {
+        "text": "MY ROAD TEST!",
+        "polygon": [
+         {
+          "x": 0.104166664,
+          "y": 0.265625
+         },
+         {
+          "x": 0.5555556,
+          "y": 0.265625
+         },
+         {
+          "x": 0.5555556,
+          "y": 0.328125
+         },
+         {
+          "x": 0.104166664,
+          "y": 0.328125
+         }
+        ]
+       },
+       {
+        "text": "I couldn't hold back",
+        "polygon": [
+         {
+          "x": 0.2986111,
+          "y": 0.4716797
+         },
+         {
+          "x": 0.6388889,
+          "y": 0.47558594
+         },
+         {
+          "x": 0.6388889,
+          "y": 0.5019531
+         },
+         {
+          "x": 0.2986111,
+          "y": 0.49804688
+         }
+        ]
+       },
+       {
+        "text": "my happiness!",
+        "polygon": [
+         {
+          "x": 0.32118055,
+          "y": 0.49902344
+         },
+         {
+          "x": 0.6215278,
+          "y": 0.4951172
+         },
+         {
+          "x": 0.6232639,
+          "y": 0.5234375
+         },
+         {
+          "x": 0.32118055,
+          "y": 0.5263672
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7699497477061365012/7_9.83.9d580cd15f9d88674ce88a32b1aeccd4.3648390_3663167.webp"
+     },
+     {
+      "id": "med_4511667cc45a84976b23bff99431",
+      "position": 8,
+      "timestampSeconds": 10.4,
+      "onScreenTextRegions": [
+       {
+        "text": "ASSED MY ROAD TEST!",
+        "polygon": [
+         {
+          "x": 0.109375,
+          "y": 0.27539062
+         },
+         {
+          "x": 0.7517361,
+          "y": 0.2548828
+         },
+         {
+          "x": 0.7569444,
+          "y": 0.31152344
+         },
+         {
+          "x": 0.114583336,
+          "y": 0.33203125
+         }
+        ]
+       },
+       {
+        "text": "I couldn't hold back",
+        "polygon": [
+         {
+          "x": 0.30381945,
+          "y": 0.47460938
+         },
+         {
+          "x": 0.6371528,
+          "y": 0.47460938
+         },
+         {
+          "x": 0.6371528,
+          "y": 0.5019531
+         },
+         {
+          "x": 0.30381945,
+          "y": 0.5019531
+         }
+        ]
+       },
+       {
+        "text": "my happiness!",
+        "polygon": [
+         {
+          "x": 0.32118055,
+          "y": 0.49902344
+         },
+         {
+          "x": 0.5850694,
+          "y": 0.4951172
+         },
+         {
+          "x": 0.5850694,
+          "y": 0.5234375
+         },
+         {
+          "x": 0.32118055,
+          "y": 0.5263672
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7699497477061365012/8_10.40.9d580cd15f9d88674ce88a32b1aeccd4.3663168_3683301.webp"
+     },
+     {
+      "id": "med_20527052b8ae484a23449038f8c6",
+      "position": 9,
+      "timestampSeconds": 10.63,
+      "onScreenTextRegions": [
+       {
+        "text": "PASSED MY ROAD TEST!",
+        "polygon": [
+         {
+          "x": 0.104166664,
+          "y": 0.27148438
+         },
+         {
+          "x": 0.7916667,
+          "y": 0.25390625
+         },
+         {
+          "x": 0.796875,
+          "y": 0.31445312
+         },
+         {
+          "x": 0.109375,
+          "y": 0.33203125
+         }
+        ]
+       },
+       {
+        "text": "I couldn't hold back",
+        "polygon": [
+         {
+          "x": 0.3003472,
+          "y": 0.47460938
+         },
+         {
+          "x": 0.6371528,
+          "y": 0.47460938
+         },
+         {
+          "x": 0.6371528,
+          "y": 0.5019531
+         },
+         {
+          "x": 0.3003472,
+          "y": 0.5019531
+         }
+        ]
+       },
+       {
+        "text": "my happiness!",
+        "polygon": [
+         {
+          "x": 0.32118055,
+          "y": 0.49902344
+         },
+         {
+          "x": 0.6215278,
+          "y": 0.4951172
+         },
+         {
+          "x": 0.6232639,
+          "y": 0.5234375
+         },
+         {
+          "x": 0.32118055,
+          "y": 0.5263672
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7699497477061365012/9_10.63.9d580cd15f9d88674ce88a32b1aeccd4.3683302_3702183.webp"
+     },
+     {
+      "id": "med_447c18528c5cc8c0bcbdc12742e7",
+      "position": 10,
+      "timestampSeconds": 10.8,
+      "onScreenTextRegions": [
+       {
+        "text": "I PASSED MY ROAD TEST!",
+        "polygon": [
+         {
+          "x": 0.10069445,
+          "y": 0.27148438
+         },
+         {
+          "x": 0.8090278,
+          "y": 0.25195312
+         },
+         {
+          "x": 0.8142361,
+          "y": 0.31347656
+         },
+         {
+          "x": 0.105902776,
+          "y": 0.33203125
+         }
+        ]
+       },
+       {
+        "text": "I couldn't hold back",
+        "polygon": [
+         {
+          "x": 0.30381945,
+          "y": 0.47460938
+         },
+         {
+          "x": 0.6371528,
+          "y": 0.47460938
+         },
+         {
+          "x": 0.6371528,
+          "y": 0.5019531
+         },
+         {
+          "x": 0.30381945,
+          "y": 0.5019531
+         }
+        ]
+       },
+       {
+        "text": "my happiness!",
+        "polygon": [
+         {
+          "x": 0.32118055,
+          "y": 0.49902344
+         },
+         {
+          "x": 0.6215278,
+          "y": 0.4951172
+         },
+         {
+          "x": 0.6232639,
+          "y": 0.5234375
+         },
+         {
+          "x": 0.32118055,
+          "y": 0.5263672
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7699497477061365012/10_10.80.9d580cd15f9d88674ce88a32b1aeccd4.3702184_3725943.webp"
+     },
+     {
+      "id": "med_07c37af82463adeb3b4df52b4d51",
+      "position": 11,
+      "timestampSeconds": 11.03,
+      "onScreenTextRegions": [
+       {
+        "text": "I PASSED MY ROAD TEST!",
+        "polygon": [
+         {
+          "x": 0.1267361,
+          "y": 0.27246094
+         },
+         {
+          "x": 0.8315972,
+          "y": 0.25195312
+         },
+         {
+          "x": 0.8368056,
+          "y": 0.31347656
+         },
+         {
+          "x": 0.13194445,
+          "y": 0.33398438
+         }
+        ]
+       },
+       {
+        "text": "I couldn't hold back",
+        "polygon": [
+         {
+          "x": 0.3003472,
+          "y": 0.47460938
+         },
+         {
+          "x": 0.6388889,
+          "y": 0.47460938
+         },
+         {
+          "x": 0.6388889,
+          "y": 0.5019531
+         },
+         {
+          "x": 0.3003472,
+          "y": 0.5019531
+         }
+        ]
+       },
+       {
+        "text": "my happiness!",
+        "polygon": [
+         {
+          "x": 0.32118055,
+          "y": 0.49902344
+         },
+         {
+          "x": 0.6215278,
+          "y": 0.4951172
+         },
+         {
+          "x": 0.6232639,
+          "y": 0.5234375
+         },
+         {
+          "x": 0.32118055,
+          "y": 0.5263672
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7699497477061365012/11_11.03.9d580cd15f9d88674ce88a32b1aeccd4.3725944_3748315.webp"
+     },
+     {
+      "id": "med_4236371c61d3b593a1a6dee98e4e",
+      "position": 12,
+      "timestampSeconds": 11.4,
+      "onScreenTextRegions": [
+       {
+        "text": "I PASSED MY ROAD TEST!",
+        "polygon": [
+         {
+          "x": 0.1579861,
+          "y": 0.27441406
+         },
+         {
+          "x": 0.859375,
+          "y": 0.25195312
+         },
+         {
+          "x": 0.8663194,
+          "y": 0.31347656
+         },
+         {
+          "x": 0.16319445,
+          "y": 0.33496094
+         }
+        ]
+       },
+       {
+        "text": "I couldn't hold back",
+        "polygon": [
+         {
+          "x": 0.3003472,
+          "y": 0.47460938
+         },
+         {
+          "x": 0.6371528,
+          "y": 0.47460938
+         },
+         {
+          "x": 0.6371528,
+          "y": 0.5019531
+         },
+         {
+          "x": 0.3003472,
+          "y": 0.5019531
+         }
+        ]
+       },
+       {
+        "text": "my happiness!",
+        "polygon": [
+         {
+          "x": 0.32118055,
+          "y": 0.4970703
+         },
+         {
+          "x": 0.6215278,
+          "y": 0.4951172
+         },
+         {
+          "x": 0.6215278,
+          "y": 0.5253906
+         },
+         {
+          "x": 0.32118055,
+          "y": 0.5263672
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7699497477061365012/12_11.40.9d580cd15f9d88674ce88a32b1aeccd4.3748316_3767415.webp"
+     },
+     {
+      "id": "med_edc1f93d95228cf8d7bf04c350cb",
+      "position": 13,
+      "timestampSeconds": 11.6,
+      "onScreenTextRegions": [
+       {
+        "text": "I PASSED MY ROAD TEST!",
+        "polygon": [
+         {
+          "x": 0.18055555,
+          "y": 0.27246094
+         },
+         {
+          "x": 0.8767361,
+          "y": 0.25195312
+         },
+         {
+          "x": 0.8819444,
+          "y": 0.31347656
+         },
+         {
+          "x": 0.1857639,
+          "y": 0.33398438
+         }
+        ]
+       },
+       {
+        "text": "I couldn't hold back",
+        "polygon": [
+         {
+          "x": 0.3003472,
+          "y": 0.47460938
+         },
+         {
+          "x": 0.6371528,
+          "y": 0.47460938
+         },
+         {
+          "x": 0.6371528,
+          "y": 0.5019531
+         },
+         {
+          "x": 0.3003472,
+          "y": 0.5019531
+         }
+        ]
+       },
+       {
+        "text": "my happiness!",
+        "polygon": [
+         {
+          "x": 0.32118055,
+          "y": 0.49902344
+         },
+         {
+          "x": 0.6215278,
+          "y": 0.4951172
+         },
+         {
+          "x": 0.6232639,
+          "y": 0.5234375
+         },
+         {
+          "x": 0.32118055,
+          "y": 0.5263672
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7699497477061365012/13_11.60.9d580cd15f9d88674ce88a32b1aeccd4.3767416_3790121.webp"
+     },
+     {
+      "id": "med_24fb9775c2c038a5014969de1adb",
+      "position": 14,
+      "timestampSeconds": 12,
+      "onScreenTextRegions": [
+       {
+        "text": "I PASSED MY ROAD TES",
+        "polygon": [
+         {
+          "x": 0.22743055,
+          "y": 0.27246094
+         },
+         {
+          "x": 0.8767361,
+          "y": 0.25390625
+         },
+         {
+          "x": 0.8819444,
+          "y": 0.31640625
+         },
+         {
+          "x": 0.234375,
+          "y": 0.33496094
+         }
+        ]
+       },
+       {
+        "text": "LOL  I'm so chaotic",
+        "polygon": [
+         {
+          "x": 0.28993055,
+          "y": 0.48242188
+         },
+         {
+          "x": 0.65625,
+          "y": 0.48632812
+         },
+         {
+          "x": 0.65625,
+          "y": 0.51464844
+         },
+         {
+          "x": 0.28993055,
+          "y": 0.5107422
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7699497477061365012/14_12.00.9d580cd15f9d88674ce88a32b1aeccd4.3790122_3808075.webp"
+     },
+     {
+      "id": "med_62fcf0ebace68531b2c7b76676b5",
+      "position": 15,
+      "timestampSeconds": 12.6,
+      "onScreenTextRegions": [
+       {
+        "text": "LOL I'm so chaotic",
+        "polygon": [
+         {
+          "x": 0.2951389,
+          "y": 0.4892578
+         },
+         {
+          "x": 0.6527778,
+          "y": 0.4892578
+         },
+         {
+          "x": 0.6527778,
+          "y": 0.5107422
+         },
+         {
+          "x": 0.2951389,
+          "y": 0.5107422
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7699497477061365012/15_12.60.9d580cd15f9d88674ce88a32b1aeccd4.3808076_3828011.webp"
+     },
+     {
+      "id": "med_59184743dba4a77e771aea544272",
+      "position": 16,
+      "timestampSeconds": 12.83,
+      "onScreenTextRegions": [
+       {
+        "text": "LOL  I'm so chaotic",
+        "polygon": [
+         {
+          "x": 0.28993055,
+          "y": 0.484375
+         },
+         {
+          "x": 0.65625,
+          "y": 0.4873047
+         },
+         {
+          "x": 0.65625,
+          "y": 0.515625
+         },
+         {
+          "x": 0.28993055,
+          "y": 0.5126953
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7699497477061365012/16_12.83.9d580cd15f9d88674ce88a32b1aeccd4.3828012_3845957.webp"
+     },
+     {
+      "id": "med_f9f0cf085f6a8c5fda25d7969c86",
+      "position": 17,
+      "timestampSeconds": 13,
+      "onScreenTextRegions": [
+       {
+        "text": "LOL  I'm so chaotic",
+        "polygon": [
+         {
+          "x": 0.28819445,
+          "y": 0.48242188
+         },
+         {
+          "x": 0.65625,
+          "y": 0.48632812
+         },
+         {
+          "x": 0.65625,
+          "y": 0.51464844
+         },
+         {
+          "x": 0.28645834,
+          "y": 0.5107422
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7699497477061365012/17_13.00.9d580cd15f9d88674ce88a32b1aeccd4.3845958_3859821.webp"
+     },
+     {
+      "id": "med_0b0826a4868dcf149500e7450ab9",
+      "position": 18,
+      "timestampSeconds": 13.2,
+      "onScreenTextRegions": [
+       {
+        "text": "LOL  I'm so chaotic",
+        "polygon": [
+         {
+          "x": 0.2934028,
+          "y": 0.484375
+         },
+         {
+          "x": 0.65625,
+          "y": 0.484375
+         },
+         {
+          "x": 0.65625,
+          "y": 0.5107422
+         },
+         {
+          "x": 0.2934028,
+          "y": 0.5107422
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7699497477061365012/18_13.20.9d580cd15f9d88674ce88a32b1aeccd4.3859822_3871007.webp"
+     },
+     {
+      "id": "med_c2a0db53440219e086e5d36c44f2",
+      "position": 19,
+      "timestampSeconds": 13.83,
+      "onScreenTextRegions": [
+       {
+        "text": "So glad my driver",
+        "polygon": [
+         {
+          "x": 0.3159722,
+          "y": 0.4716797
+         },
+         {
+          "x": 0.6163194,
+          "y": 0.47558594
+         },
+         {
+          "x": 0.6163194,
+          "y": 0.5029297
+         },
+         {
+          "x": 0.3142361,
+          "y": 0.5
+         }
+        ]
+       },
+       {
+        "text": "was a cool uncl",
+        "polygon": [
+         {
+          "x": 0.32291666,
+          "y": 0.5019531
+         },
+         {
+          "x": 0.5954861,
+          "y": 0.49804688
+         },
+         {
+          "x": 0.5972222,
+          "y": 0.5214844
+         },
+         {
+          "x": 0.3246528,
+          "y": 0.5253906
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7699497477061365012/19_13.83.9d580cd15f9d88674ce88a32b1aeccd4.3871008_3882095.webp"
+     },
+     {
+      "id": "med_fc17cc9eb0fe8db498b08f072946",
+      "position": 20,
+      "timestampSeconds": 14.03,
+      "onScreenTextRegions": [
+       {
+        "text": "So glad my driver was a cool uncle!",
+        "polygon": [
+         {
+          "x": 0.32118055,
+          "y": 0.47460938
+         },
+         {
+          "x": 0.6215278,
+          "y": 0.47460938
+         },
+         {
+          "x": 0.6215278,
+          "y": 0.5234375
+         },
+         {
+          "x": 0.32118055,
+          "y": 0.5234375
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7699497477061365012/20_14.03.9d580cd15f9d88674ce88a32b1aeccd4.3882096_3895253.webp"
+     },
+     {
+      "id": "med_dd2505f55e4332a43f4e5cc750eb",
+      "position": 21,
+      "timestampSeconds": 14.6,
+      "onScreenTextRegions": [
+       {
+        "text": "So glad my driver",
+        "polygon": [
+         {
+          "x": 0.31944445,
+          "y": 0.4736328
+         },
+         {
+          "x": 0.6197917,
+          "y": 0.4765625
+         },
+         {
+          "x": 0.6180556,
+          "y": 0.5048828
+         },
+         {
+          "x": 0.31770834,
+          "y": 0.50097656
+         }
+        ]
+       },
+       {
+        "text": "was a cool uncle!",
+        "polygon": [
+         {
+          "x": 0.3246528,
+          "y": 0.49804688
+         },
+         {
+          "x": 0.6197917,
+          "y": 0.49804688
+         },
+         {
+          "x": 0.6197917,
+          "y": 0.5253906
+         },
+         {
+          "x": 0.3246528,
+          "y": 0.5253906
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7699497477061365012/21_14.60.9d580cd15f9d88674ce88a32b1aeccd4.3895254_3910045.webp"
+     },
+     {
+      "id": "med_b5a386fb58dfa03fbe576b9a2d3f",
+      "position": 22,
+      "timestampSeconds": 14.8,
+      "onScreenTextRegions": [
+       {
+        "text": "So glad my driver",
+        "polygon": [
+         {
+          "x": 0.31944445,
+          "y": 0.4716797
+         },
+         {
+          "x": 0.6197917,
+          "y": 0.47558594
+         },
+         {
+          "x": 0.6180556,
+          "y": 0.5029297
+         },
+         {
+          "x": 0.31770834,
+          "y": 0.5
+         }
+        ]
+       },
+       {
+        "text": "was a cool uncle!",
+        "polygon": [
+         {
+          "x": 0.3246528,
+          "y": 0.49804688
+         },
+         {
+          "x": 0.6215278,
+          "y": 0.49804688
+         },
+         {
+          "x": 0.6215278,
+          "y": 0.5253906
+         },
+         {
+          "x": 0.3246528,
+          "y": 0.5253906
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7699497477061365012/22_14.80.9d580cd15f9d88674ce88a32b1aeccd4.3910046_3924255.webp"
+     },
+     {
+      "id": "med_bf1c831455d116c92a573015c36b",
+      "position": 23,
+      "timestampSeconds": 15,
+      "onScreenTextRegions": [
+       {
+        "text": "So glad my driver",
+        "polygon": [
+         {
+          "x": 0.31770834,
+          "y": 0.47460938
+         },
+         {
+          "x": 0.6197917,
+          "y": 0.47460938
+         },
+         {
+          "x": 0.6197917,
+          "y": 0.5019531
+         },
+         {
+          "x": 0.31770834,
+          "y": 0.5019531
+         }
+        ]
+       },
+       {
+        "text": "was a cool uncle!",
+        "polygon": [
+         {
+          "x": 0.32291666,
+          "y": 0.5019531
+         },
+         {
+          "x": 0.6180556,
+          "y": 0.49804688
+         },
+         {
+          "x": 0.6197917,
+          "y": 0.5205078
+         },
+         {
+          "x": 0.3246528,
+          "y": 0.5234375
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7699497477061365012/23_15.00.9d580cd15f9d88674ce88a32b1aeccd4.3924256_3936525.webp"
+     },
+     {
+      "id": "med_821ea3f3dd10fa7cd68f980812a1",
+      "position": 24,
+      "timestampSeconds": 15.6,
+      "onScreenTextRegions": [
+       {
+        "text": "\"You are lucky\"",
+        "polygon": [
+         {
+          "x": 0.3298611,
+          "y": 0.19238281
+         },
+         {
+          "x": 0.6649306,
+          "y": 0.19238281
+         },
+         {
+          "x": 0.6649306,
+          "y": 0.22460938
+         },
+         {
+          "x": 0.3298611,
+          "y": 0.22460938
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7699497477061365012/24_15.60.9d580cd15f9d88674ce88a32b1aeccd4.3936526_3956145.webp"
+     },
+     {
+      "id": "med_1b09c17b5974ce198bbbeab4b53a",
+      "position": 25,
+      "timestampSeconds": 16.4,
+      "onScreenTextRegions": [
+       {
+        "text": "YES LUCKY INDEED!",
+        "polygon": [
+         {
+          "x": 0.27256945,
+          "y": 0.19335938
+         },
+         {
+          "x": 0.7222222,
+          "y": 0.19335938
+         },
+         {
+          "x": 0.7222222,
+          "y": 0.22070312
+         },
+         {
+          "x": 0.27256945,
+          "y": 0.22070312
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7699497477061365012/25_16.40.9d580cd15f9d88674ce88a32b1aeccd4.3956146_3978775.webp"
+     },
+     {
+      "id": "med_f52d831642fc67128464e4a5c8c7",
+      "position": 26,
+      "timestampSeconds": 20.8,
+      "onScreenTextRegions": [
+       {
+        "text": "Then he asked if I",
+        "polygon": [
+         {
+          "x": 0.3125,
+          "y": 0.16894531
+         },
+         {
+          "x": 0.6840278,
+          "y": 0.16894531
+         },
+         {
+          "x": 0.6840278,
+          "y": 0.1953125
+         },
+         {
+          "x": 0.3125,
+          "y": 0.1953125
+         }
+        ]
+       },
+       {
+        "text": "wanted to drive his car",
+        "polygon": [
+         {
+          "x": 0.22743055,
+          "y": 0.20019531
+         },
+         {
+          "x": 0.7048611,
+          "y": 0.20019531
+         },
+         {
+          "x": 0.7048611,
+          "y": 0.22167969
+         },
+         {
+          "x": 0.22743055,
+          "y": 0.22167969
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7699497477061365012/26_20.80.9d580cd15f9d88674ce88a32b1aeccd4.3978776_3999967.webp"
+     },
+     {
+      "id": "med_c9a233be65f07f03ed40376f10c2",
+      "position": 27,
+      "timestampSeconds": 21.8,
+      "onScreenTextRegions": [
+       {
+        "text": "Then he asked if I wanted to drive his car 😂",
+        "polygon": [
+         {
+          "x": 0.2326389,
+          "y": 0.16992188
+         },
+         {
+          "x": 0.7621528,
+          "y": 0.16992188
+         },
+         {
+          "x": 0.7621528,
+          "y": 0.22363281
+         },
+         {
+          "x": 0.2326389,
+          "y": 0.22363281
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7699497477061365012/27_21.80.9d580cd15f9d88674ce88a32b1aeccd4.3999968_4022687.webp"
+     },
+     {
+      "id": "med_368066f1e253d165b4070855de55",
+      "position": 28,
+      "timestampSeconds": 22.43,
+      "onScreenTextRegions": [
+       {
+        "text": "Then he asked if I",
+        "polygon": [
+         {
+          "x": 0.3125,
+          "y": 0.16992188
+         },
+         {
+          "x": 0.6875,
+          "y": 0.16992188
+         },
+         {
+          "x": 0.6875,
+          "y": 0.19726562
+         },
+         {
+          "x": 0.3125,
+          "y": 0.19726562
+         }
+        ]
+       },
+       {
+        "text": "wanted to drive his car",
+        "polygon": [
+         {
+          "x": 0.23090278,
+          "y": 0.20019531
+         },
+         {
+          "x": 0.7100694,
+          "y": 0.20019531
+         },
+         {
+          "x": 0.7100694,
+          "y": 0.2265625
+         },
+         {
+          "x": 0.23090278,
+          "y": 0.2265625
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7699497477061365012/28_22.43.9d580cd15f9d88674ce88a32b1aeccd4.4022688_4041761.webp"
+     }
+    ]
+   }
+  ],
+  "profileEmails": [
+   "misspopsasa@outlook.com"
+  ],
+  "engagementRatePerViews": 3.5135135135135136,
+  "engagementRatePerFollowers": 0.09875917953912382,
+  "viewsRatePerFollowers": 2.810838186882755,
+  "profileFollowingCount": 937,
+  "profilePostsCount": 1272,
+  "coAuthors": [],
+  "profileBio": "Malaysian mama living in Dubai 🇦🇪 \nmisspopsasa@outlook.com\nUAE permit: 1543205",
+  "profileVerified": false,
+  "locationPlatformId": null,
+  "locationName": null,
+  "locationAddress": null,
+  "locationCity": null,
+  "locationCitySource": null,
+  "locationCityConfidence": null,
+  "locationProvince": null,
+  "locationProvinceSource": null,
+  "locationProvinceConfidence": null,
+  "locationCountry": "United Arab Emirates",
+  "locationCountryCode": "AE",
+  "locationCountrySource": "platform",
+  "locationCountryConfidence": null,
+  "locationCompleteAddress": "United Arab Emirates",
+  "locationCoordinates": null,
+  "locationCoordinatesSource": null,
+  "locationCoordinatesConfidence": null,
+  "profileLocationPlatformId": null,
+  "profileLocationCompleteAddress": null,
+  "profileLocationLatitude": null,
+  "profileLocationLongitude": null,
+  "audioPlatformId": "7699497502627842837",
+  "audioTitle": "original sound - Misspopsasa",
+  "audioAuthor": "Misspopsasa",
+  "audioType": "original",
+  "audioCopyrighted": false,
+  "commentsGlobalSentimentPolarity": 0.8782052536530217,
+  "commentsGlobalSentimentPolarityConfidence": 0.6036554846220914,
+  "captionLanguage": "en",
+  "popularComments": [
+   {
+    "platformId": "7699512567126983432",
+    "profilePlatformId": "7346263544851088390",
+    "profileHandle": "happypositive8",
+    "content": "Well done! It’s not easy to pass in Dubai!",
+    "likesCount": 3,
+    "repliesCount": 5,
+    "sentimentPolarity": 0.770051896572113,
+    "sentimentPolarityConfidence": 0.8477173447608948,
+    "publishedAt": "2026-10-22T15:21:16.000Z",
+    "createdAt": "2026-10-26T13:16:49.831Z",
+    "updatedAt": "2026-11-19T21:11:54.655Z"
+   },
+   {
+    "platformId": "7700857767950730004",
+    "profilePlatformId": "6993576142419051546",
+    "profileHandle": "supremoamo",
+    "content": "Congratulations, i hope ill get mine today 😭",
+    "likesCount": 1,
+    "repliesCount": 1,
+    "sentimentPolarity": 0.9290636777877808,
+    "sentimentPolarityConfidence": 0.9499276876449585,
+    "publishedAt": "2026-10-26T06:21:24.000Z",
+    "createdAt": "2026-10-26T13:16:49.831Z",
+    "updatedAt": "2026-11-19T21:11:54.655Z"
+   },
+   {
+    "platformId": "7699774116480762632",
+    "profilePlatformId": "6870894968875418626",
+    "profileHandle": "kynaomj",
+    "content": "hebatnyaa mama!!!",
+    "likesCount": 1,
+    "repliesCount": 1,
+    "sentimentPolarity": 0.9432878494262695,
+    "sentimentPolarityConfidence": 0.9640111327171326,
+    "publishedAt": "2026-10-23T08:16:19.000Z",
+    "createdAt": "2026-10-26T13:16:49.831Z",
+    "updatedAt": "2026-11-19T21:11:54.655Z"
+   },
+   {
+    "platformId": "7699647531114365714",
+    "profilePlatformId": "6984991562124264449",
+    "profileHandle": "lyndadesiree",
+    "content": "",
+    "likesCount": 1,
+    "repliesCount": 1,
+    "sentimentPolarity": null,
+    "sentimentPolarityConfidence": null,
+    "publishedAt": "2026-10-23T00:05:16.000Z",
+    "createdAt": "2026-10-26T13:16:49.831Z",
+    "updatedAt": "2026-10-26T13:16:49.831Z"
+   },
+   {
+    "platformId": "7699539000431772424",
+    "profilePlatformId": "6795708277297710081",
+    "profileHandle": "gnanamfamily",
+    "content": "👏👏👏👏👏 congratulations",
+    "likesCount": 1,
+    "repliesCount": 1,
+    "sentimentPolarity": 0.9144036173820496,
+    "sentimentPolarityConfidence": 0.946834146976471,
+    "publishedAt": "2026-10-22T17:03:51.000Z",
+    "createdAt": "2026-10-26T13:16:49.831Z",
+    "updatedAt": "2026-11-19T21:11:54.655Z"
+   },
+   {
+    "platformId": "7699502439519585031",
+    "profilePlatformId": "6704075490608022530",
+    "profileHandle": "bbyima87",
+    "content": "yeayyyyy...congratulations[Mawar][Mawar][Mawar][Mawar][Mawar][Mawar]",
+    "likesCount": 1,
+    "repliesCount": 1,
+    "sentimentPolarity": 0.918480396270752,
+    "sentimentPolarityConfidence": 0.9445263743400574,
+    "publishedAt": "2026-10-22T14:41:58.000Z",
+    "createdAt": "2026-10-26T13:16:49.831Z",
+    "updatedAt": "2026-11-19T21:11:54.655Z"
+   }
+  ],
+  "createdAt": "2026-10-26T13:10:13.542Z",
+  "updatedAt": "2026-11-23T21:13:43.740Z"
+ }
+}

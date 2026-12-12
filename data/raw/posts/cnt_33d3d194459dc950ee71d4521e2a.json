@@ -1,0 +1,141 @@
+{
+ "source": "search",
+ "projection": "full",
+ "post": {
+  "id": "cnt_33d3d194459dc950ee71d4521e2a",
+  "matchedQueries": [],
+  "platform": "tiktok",
+  "profileId": "prf_79cc08e27a009b38de62d0acbc7d",
+  "profileHandle": "nuktadubai",
+  "profileDisplayName": "Nukta Dubai",
+  "format": "video",
+  "platformType": "video",
+  "title": null,
+  "caption": "Could you get a UAE driving licence without taking a test? If your driving licence was issued in one of 50+ approved countries, the answer could be yes. Dubai allows eligible residents to exchange their foreign licence without attending driving school or taking a road test. You’ll still need a valid licence, an eye test and, in some cases, embassy verification or translated documents before applying. Not on the approved list? The standard RTA driving process, including training and tests, still applies. Follow us for more UAE transport updates and Dubai expat guides. Video source: abdulla_dubai UAE driving licence | Dubai RTA | UAE expats | Driving licence exchange | Dubai roads",
+  "thumbnailMediaId": "med_42ba2ae2c9d9cab4f3a990ae5397",
+  "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7645587314986454279/thumbnail.webp",
+  "publishedAt": "2026-05-30T07:43:36.000Z",
+  "viewsCount": 2244,
+  "likesCount": 31,
+  "sharesCount": 1,
+  "commentsCount": 1,
+  "interactionsCount": 33,
+  "profileFollowersCount": 75520,
+  "mediaCount": 1,
+  "hashtags": [],
+  "mentions": [],
+  "platformId": "7645587314986454279",
+  "profilePlatformId": "7336940108421743618",
+  "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/nuktadubai/pfp.webp",
+  "media": [
+   {
+    "type": "video",
+    "duration": 10,
+    "caption": null,
+    "onScreenText": null,
+    "transcript": "प्यार हुआ हमें भे प्यार हुआ मुलाकात की है भड़ी और तो",
+    "transcriptSentimentPolarity": null,
+    "transcriptSentimentPolarityConfidence": null,
+    "tags": [],
+    "transcriptLanguage": "hi",
+    "transcriptChunks": [
+     {
+      "startSeconds": 0.023,
+      "endSeconds": 7.463,
+      "text": "प्यार हुआ हमें भे प्यार हुआ"
+     },
+     {
+      "startSeconds": 7.463,
+      "endSeconds": 10.783,
+      "text": "मुलाकात की है भड़ी और तो"
+     }
+    ],
+    "frames": [
+     {
+      "id": "med_93b3a65ad42f07bcf54aa806d240",
+      "position": 1,
+      "timestampSeconds": 0,
+      "onScreenTextRegions": null,
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7645587314986454279/1_0.00.b525aaf97e547f53a8ba4dbfab0bfd0e.2990462_3017671.webp"
+     },
+     {
+      "id": "med_1c1dd3fa286cd3effd4922361db3",
+      "position": 2,
+      "timestampSeconds": 3.32,
+      "onScreenTextRegions": null,
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7645587314986454279/2_3.32.b525aaf97e547f53a8ba4dbfab0bfd0e.3052658_3087643.webp"
+     },
+     {
+      "id": "med_6c749571effb27816f17312ddb2c",
+      "position": 3,
+      "timestampSeconds": 6.64,
+      "onScreenTextRegions": null,
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7645587314986454279/3_6.64.b525aaf97e547f53a8ba4dbfab0bfd0e.3124140_3160635.webp"
+     },
+     {
+      "id": "med_49f136625e32452f449192e8399f",
+      "position": 4,
+      "timestampSeconds": 9.96,
+      "onScreenTextRegions": null,
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7645587314986454279/4_9.96.b525aaf97e547f53a8ba4dbfab0bfd0e.3192560_3224483.webp"
+     }
+    ]
+   }
+  ],
+  "profileEmails": [],
+  "engagementRatePerViews": 1.4705882352941175,
+  "engagementRatePerFollowers": 0.04359313077939234,
+  "viewsRatePerFollowers": 2.9643328929986787,
+  "profileFollowingCount": 2,
+  "profilePostsCount": 2501,
+  "coAuthors": [],
+  "profileBio": "The Whole Story. Bite-sized and in one place.",
+  "profileVerified": false,
+  "locationPlatformId": null,
+  "locationName": null,
+  "locationAddress": null,
+  "locationCity": null,
+  "locationCitySource": null,
+  "locationCityConfidence": null,
+  "locationProvince": null,
+  "locationProvinceSource": null,
+  "locationProvinceConfidence": null,
+  "locationCountry": "Pakistan",
+  "locationCountryCode": "PK",
+  "locationCountrySource": "platform",
+  "locationCountryConfidence": null,
+  "locationCompleteAddress": "Pakistan",
+  "locationCoordinates": null,
+  "locationCoordinatesSource": null,
+  "locationCoordinatesConfidence": null,
+  "profileLocationPlatformId": null,
+  "profileLocationCompleteAddress": null,
+  "profileLocationLatitude": null,
+  "profileLocationLongitude": null,
+  "audioPlatformId": "7645587341486115592",
+  "audioTitle": "original sound",
+  "audioAuthor": "Nukta Dubai",
+  "audioType": "original",
+  "audioCopyrighted": false,
+  "commentsGlobalSentimentPolarity": null,
+  "commentsGlobalSentimentPolarityConfidence": null,
+  "captionLanguage": "en",
+  "popularComments": [
+   {
+    "platformId": "7645623679138120456",
+    "profilePlatformId": null,
+    "profileHandle": "hamsadxb",
+    "content": "I’m lucky",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": null,
+    "sentimentPolarityConfidence": null,
+    "publishedAt": "2026-05-30T10:04:53.000Z",
+    "createdAt": "2026-06-05T15:06:00.874Z",
+    "updatedAt": "2026-06-05T15:06:00.874Z"
+   }
+  ],
+  "createdAt": "2026-06-05T13:40:57.687Z",
+  "updatedAt": "2026-12-03T03:39:26.818Z"
+ }
+}

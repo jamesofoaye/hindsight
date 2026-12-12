@@ -1,0 +1,613 @@
+{
+ "source": "search",
+ "projection": "full",
+ "post": {
+  "id": "cnt_939c43f0c8e13c6198bb8f1c3dee",
+  "matchedQueries": [],
+  "platform": "tiktok",
+  "profileId": "prf_7c55b3513870b2d0de7470da3df0",
+  "profileHandle": "misspopsasa",
+  "profileDisplayName": "Misspopsasa",
+  "format": "video",
+  "platformType": "video",
+  "title": null,
+  "caption": "RTA PARKING ✅  #dubaidrivinglicense #rtadubai ",
+  "thumbnailMediaId": "med_716b5762cb42df4d5b76dc217b99",
+  "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7694595982767492373/thumbnail.webp",
+  "publishedAt": "2026-10-09T09:22:20.000Z",
+  "viewsCount": 6040,
+  "likesCount": 96,
+  "sharesCount": 0,
+  "commentsCount": 16,
+  "interactionsCount": 112,
+  "profileFollowersCount": 393838,
+  "mediaCount": 1,
+  "hashtags": [
+   "#dubaidrivinglicense",
+   "#rtadubai"
+  ],
+  "mentions": [],
+  "platformId": "7694595982767492373",
+  "profilePlatformId": "6541659864103124994",
+  "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/misspopsasa/pfp.webp",
+  "media": [
+   {
+    "type": "video",
+    "duration": 11,
+    "caption": null,
+    "onScreenText": [
+     "Dubai",
+     "BEFORE PASSING MY RTA PARKING TEST",
+     "tul l goihow",
+     "AFTER PASSING MY",
+     "RTA PARKING TEST",
+     "AT&T",
+     "Dubai\nAFTER PASSING MY\nRTA PARKING TEST",
+     "L",
+     "I",
+     "XLC",
+     "I can smell freedom!",
+     "We're so close now",
+     "If you're going through it too Don't give up, you got this k!"
+    ],
+    "transcript": "Guys, I paused my RTA parking test.",
+    "transcriptSentimentPolarity": -0.0005273781716823578,
+    "transcriptSentimentPolarityConfidence": 0.9931934475898743,
+    "tags": [],
+    "transcriptLanguage": "en",
+    "transcriptChunks": [
+     {
+      "startSeconds": 0,
+      "endSeconds": 4.5,
+      "text": "Guys, I paused my RTA parking test."
+     }
+    ],
+    "frames": [
+     {
+      "id": "med_41b291b560baae3b959df6035e71",
+      "position": 1,
+      "timestampSeconds": 0.8,
+      "onScreenTextRegions": [
+       {
+        "text": "Dubai",
+        "polygon": [
+         {
+          "x": 0.44618055,
+          "y": 0.6767578
+         },
+         {
+          "x": 0.6076389,
+          "y": 0.6767578
+         },
+         {
+          "x": 0.6076389,
+          "y": 0.7109375
+         },
+         {
+          "x": 0.44618055,
+          "y": 0.7109375
+         }
+        ]
+       },
+       {
+        "text": "BEFORE PASSING MY RTA PARKING TEST",
+        "polygon": [
+         {
+          "x": 0.22743055,
+          "y": 0.7470703
+         },
+         {
+          "x": 0.7760417,
+          "y": 0.7470703
+         },
+         {
+          "x": 0.7760417,
+          "y": 0.8095703
+         },
+         {
+          "x": 0.22743055,
+          "y": 0.8095703
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7694595982767492373/1_0.80.ee825d8b2a883ce82fc2f224be851c37.1065580_1101711.webp"
+     },
+     {
+      "id": "med_779f11f71dce0e71579a83a69719",
+      "position": 2,
+      "timestampSeconds": 4,
+      "onScreenTextRegions": [
+       {
+        "text": "Dubai",
+        "polygon": [
+         {
+          "x": 0.4496528,
+          "y": 0.6748047
+         },
+         {
+          "x": 0.6076389,
+          "y": 0.6748047
+         },
+         {
+          "x": 0.6076389,
+          "y": 0.7089844
+         },
+         {
+          "x": 0.4496528,
+          "y": 0.7089844
+         }
+        ]
+       },
+       {
+        "text": "tul l goihow",
+        "polygon": [
+         {
+          "x": 0.041666668,
+          "y": 0.74316406
+         },
+         {
+          "x": 0.14583333,
+          "y": 0.71484375
+         },
+         {
+          "x": 0.15972222,
+          "y": 0.73046875
+         },
+         {
+          "x": 0.055555556,
+          "y": 0.7578125
+         }
+        ]
+       },
+       {
+        "text": "AFTER PASSING MY",
+        "polygon": [
+         {
+          "x": 0.24479167,
+          "y": 0.7470703
+         },
+         {
+          "x": 0.75,
+          "y": 0.7470703
+         },
+         {
+          "x": 0.75,
+          "y": 0.7753906
+         },
+         {
+          "x": 0.24479167,
+          "y": 0.7753906
+         }
+        ]
+       },
+       {
+        "text": "RTA PARKING TEST",
+        "polygon": [
+         {
+          "x": 0.2534722,
+          "y": 0.78125
+         },
+         {
+          "x": 0.7465278,
+          "y": 0.78125
+         },
+         {
+          "x": 0.7465278,
+          "y": 0.8095703
+         },
+         {
+          "x": 0.2534722,
+          "y": 0.8095703
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7694595982767492373/2_4.00.ee825d8b2a883ce82fc2f224be851c37.1101712_1151977.webp"
+     },
+     {
+      "id": "med_d29573b5ba51fa9cab48ce94f71d",
+      "position": 3,
+      "timestampSeconds": 4.8,
+      "onScreenTextRegions": [
+       {
+        "text": "AT&T",
+        "polygon": [
+         {
+          "x": 0.5347222,
+          "y": 0
+         },
+         {
+          "x": 0.9149306,
+          "y": 0
+         },
+         {
+          "x": 0.9149306,
+          "y": 0.14550781
+         },
+         {
+          "x": 0.5347222,
+          "y": 0.14550781
+         }
+        ]
+       },
+       {
+        "text": "Dubai\nAFTER PASSING MY\nRTA PARKING TEST",
+        "polygon": [
+         {
+          "x": 0.24131945,
+          "y": 0.6748047
+         },
+         {
+          "x": 0.7552083,
+          "y": 0.6748047
+         },
+         {
+          "x": 0.7552083,
+          "y": 0.8095703
+         },
+         {
+          "x": 0.24131945,
+          "y": 0.8095703
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7694595982767492373/3_4.80.ee825d8b2a883ce82fc2f224be851c37.1151978_1198021.webp"
+     },
+     {
+      "id": "med_bbfc2e38bc9c11128353b385df36",
+      "position": 4,
+      "timestampSeconds": 6.6,
+      "onScreenTextRegions": [
+       {
+        "text": "Dubai",
+        "polygon": [
+         {
+          "x": 0.44270834,
+          "y": 0.6767578
+         },
+         {
+          "x": 0.6059028,
+          "y": 0.6767578
+         },
+         {
+          "x": 0.6059028,
+          "y": 0.7109375
+         },
+         {
+          "x": 0.44270834,
+          "y": 0.7109375
+         }
+        ]
+       },
+       {
+        "text": "AFTER PASSING MY",
+        "polygon": [
+         {
+          "x": 0.24652778,
+          "y": 0.7470703
+         },
+         {
+          "x": 0.75,
+          "y": 0.7470703
+         },
+         {
+          "x": 0.75,
+          "y": 0.7753906
+         },
+         {
+          "x": 0.24652778,
+          "y": 0.7753906
+         }
+        ]
+       },
+       {
+        "text": "RTA PARKING TEST",
+        "polygon": [
+         {
+          "x": 0.2534722,
+          "y": 0.7792969
+         },
+         {
+          "x": 0.7413194,
+          "y": 0.7792969
+         },
+         {
+          "x": 0.7413194,
+          "y": 0.8076172
+         },
+         {
+          "x": 0.2534722,
+          "y": 0.8076172
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7694595982767492373/4_6.60.ee825d8b2a883ce82fc2f224be851c37.1198022_1204711.webp"
+     },
+     {
+      "id": "med_3394a50b73e5cddee52db2528b53",
+      "position": 5,
+      "timestampSeconds": 8.4,
+      "onScreenTextRegions": [
+       {
+        "text": "L",
+        "polygon": [
+         {
+          "x": 0.012152778,
+          "y": 0.23339844
+         },
+         {
+          "x": 0.21180555,
+          "y": 0.24121094
+         },
+         {
+          "x": 0.20659722,
+          "y": 0.28320312
+         },
+         {
+          "x": 0.0069444445,
+          "y": 0.27539062
+         }
+        ]
+       },
+       {
+        "text": "I",
+        "polygon": [
+         {
+          "x": 0,
+          "y": 0.27539062
+         },
+         {
+          "x": 0.2361111,
+          "y": 0.28515625
+         },
+         {
+          "x": 0.22743055,
+          "y": 0.33984375
+         },
+         {
+          "x": 0,
+          "y": 0.33007812
+         }
+        ]
+       },
+       {
+        "text": "XLC",
+        "polygon": [
+         {
+          "x": 0.8697917,
+          "y": 0.2861328
+         },
+         {
+          "x": 1,
+          "y": 0.2861328
+         },
+         {
+          "x": 1,
+          "y": 0.38476562
+         },
+         {
+          "x": 0.8697917,
+          "y": 0.38476562
+         }
+        ]
+       },
+       {
+        "text": "I can smell freedom!",
+        "polygon": [
+         {
+          "x": 0.30381945,
+          "y": 0.7470703
+         },
+         {
+          "x": 0.6909722,
+          "y": 0.7470703
+         },
+         {
+          "x": 0.6909722,
+          "y": 0.7685547
+         },
+         {
+          "x": 0.30381945,
+          "y": 0.7685547
+         }
+        ]
+       },
+       {
+        "text": "We're so close now",
+        "polygon": [
+         {
+          "x": 0.28125,
+          "y": 0.7734375
+         },
+         {
+          "x": 0.6684028,
+          "y": 0.7763672
+         },
+         {
+          "x": 0.6666667,
+          "y": 0.7988281
+         },
+         {
+          "x": 0.28125,
+          "y": 0.7949219
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7694595982767492373/5_8.40.ee825d8b2a883ce82fc2f224be851c37.1204712_1260813.webp"
+     },
+     {
+      "id": "med_c5954b506bc0e006c4687ee2cba7",
+      "position": 6,
+      "timestampSeconds": 11,
+      "onScreenTextRegions": [
+       {
+        "text": "If you're going through it too Don't give up, you got this k!",
+        "polygon": [
+         {
+          "x": 0.2048611,
+          "y": 0.20117188
+         },
+         {
+          "x": 0.7864583,
+          "y": 0.20117188
+         },
+         {
+          "x": 0.7864583,
+          "y": 0.25585938
+         },
+         {
+          "x": 0.2048611,
+          "y": 0.25585938
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7694595982767492373/6_11.00.ee825d8b2a883ce82fc2f224be851c37.1260814_1310821.webp"
+     }
+    ]
+   }
+  ],
+  "profileEmails": [
+   "misspopsasa@outlook.com"
+  ],
+  "engagementRatePerViews": 1.8543046357615895,
+  "engagementRatePerFollowers": 0.028327967038386925,
+  "viewsRatePerFollowers": 1.5276867938558663,
+  "profileFollowingCount": 937,
+  "profilePostsCount": 1272,
+  "coAuthors": [],
+  "profileBio": "Malaysian mama living in Dubai 🇦🇪 \nmisspopsasa@outlook.com\nUAE permit: 1543205",
+  "profileVerified": false,
+  "locationPlatformId": "22535865202704635",
+  "locationName": "Dubai",
+  "locationAddress": "Emirates",
+  "locationCity": "Dubai",
+  "locationCitySource": "inferred",
+  "locationCityConfidence": 0.99,
+  "locationProvince": "Dubai",
+  "locationProvinceSource": "inferred",
+  "locationProvinceConfidence": 0.99,
+  "locationCountry": "United Arab Emirates",
+  "locationCountryCode": "AE",
+  "locationCountrySource": "inferred",
+  "locationCountryConfidence": 0.99,
+  "locationCompleteAddress": "Dubai, Emirates, United Arab Emirates",
+  "locationCoordinates": {
+   "latitude": 25.12899032873837,
+   "longitude": 55.31816661125282
+  },
+  "locationCoordinatesSource": "inferred",
+  "locationCoordinatesConfidence": 0.99,
+  "profileLocationPlatformId": null,
+  "profileLocationCompleteAddress": null,
+  "profileLocationLatitude": null,
+  "profileLocationLongitude": null,
+  "audioPlatformId": "7294615149762186030",
+  "audioTitle": "Yippe",
+  "audioAuthor": "Mexx",
+  "audioType": "original",
+  "audioCopyrighted": false,
+  "commentsGlobalSentimentPolarity": 0.6388259706502828,
+  "commentsGlobalSentimentPolarityConfidence": 0.36451260120515705,
+  "captionLanguage": "en",
+  "popularComments": [
+   {
+    "platformId": "7694660366224065288",
+    "profilePlatformId": "6795708277297710081",
+    "profileHandle": "gnanamfamily",
+    "content": "congratulations 👏👏👏",
+    "likesCount": 1,
+    "repliesCount": 1,
+    "sentimentPolarity": 0.935486376285553,
+    "sentimentPolarityConfidence": 0.9566842913627625,
+    "publishedAt": "2026-10-09T13:32:18.000Z",
+    "createdAt": "2026-10-13T17:15:01.308Z",
+    "updatedAt": "2026-11-19T18:17:20.811Z"
+   },
+   {
+    "platformId": "7694623542470083336",
+    "profilePlatformId": "7419108656518120454",
+    "profileHandle": "nurazianie79",
+    "content": "i thought u were in..the..states.",
+    "likesCount": 1,
+    "repliesCount": 3,
+    "sentimentPolarity": -0.05966414511203766,
+    "sentimentPolarityConfidence": 0.8328112363815308,
+    "publishedAt": "2026-10-09T11:12:19.000Z",
+    "createdAt": "2026-10-13T17:15:01.308Z",
+    "updatedAt": "2026-11-19T18:17:20.811Z"
+   },
+   {
+    "platformId": "7694596481424622357",
+    "profilePlatformId": "7452379423322031105",
+    "profileHandle": "vergil2781",
+    "content": "Heeheehee super happy for you 🤣😂",
+    "likesCount": 1,
+    "repliesCount": 1,
+    "sentimentPolarity": 0.9461016058921814,
+    "sentimentPolarityConfidence": 0.9694880843162537,
+    "publishedAt": "2026-10-09T09:24:24.000Z",
+    "createdAt": "2026-10-13T17:15:01.308Z",
+    "updatedAt": "2026-11-19T18:17:20.811Z"
+   },
+   {
+    "platformId": "7696080063372313351",
+    "profilePlatformId": "7427775902011245576",
+    "profileHandle": "sharil1418",
+    "content": "😍😍😍😍😍",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": 0.9561277031898499,
+    "sentimentPolarityConfidence": 0.9713752269744873,
+    "publishedAt": "2026-10-13T09:21:33.000Z",
+    "createdAt": "2026-10-13T17:15:01.308Z",
+    "updatedAt": "2026-11-19T18:17:20.811Z"
+   },
+   {
+    "platformId": "7695762072047026950",
+    "profilePlatformId": "7138301150629282818",
+    "profileHandle": "olivia_sanez",
+    "content": "congratulations 👏👏👏",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": 0.935486376285553,
+    "sentimentPolarityConfidence": 0.9566842913627625,
+    "publishedAt": "2026-10-12T12:47:44.000Z",
+    "createdAt": "2026-10-13T17:15:01.308Z",
+    "updatedAt": "2026-11-19T18:17:20.811Z"
+   },
+   {
+    "platformId": "7694677835860951815",
+    "profilePlatformId": "6704075490608022530",
+    "profileHandle": "bbyima87",
+    "content": "wahhhh[Mata hati][Mata hati][Mata hati]congratulation[Mawar][Mawar][Mawar][Mawar]",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": 0.9313310980796814,
+    "sentimentPolarityConfidence": 0.9541460871696472,
+    "publishedAt": "2026-10-09T14:40:07.000Z",
+    "createdAt": "2026-10-13T17:15:01.308Z",
+    "updatedAt": "2026-11-19T18:17:20.811Z"
+   },
+   {
+    "platformId": "7694662093349405447",
+    "profilePlatformId": "7281886761919120386",
+    "profileHandle": "axlfoley8",
+    "content": "well done! hard part outta the way. for on the road, most important is to exaggerate head movements when looking at mirrors and over the shoulder ya",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": 0.4211830496788025,
+    "sentimentPolarityConfidence": 0.5565846562385559,
+    "publishedAt": "2026-10-09T13:38:56.000Z",
+    "createdAt": "2026-10-13T17:15:01.308Z",
+    "updatedAt": "2026-11-19T18:17:20.811Z"
+   }
+  ],
+  "createdAt": "2026-10-12T02:30:34.616Z",
+  "updatedAt": "2026-11-23T20:02:25.910Z"
+ }
+}

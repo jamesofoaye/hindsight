@@ -1,0 +1,551 @@
+{
+ "name": "22_edc_bare",
+ "request": {
+  "operator": "or",
+  "queries": [
+   {
+    "name": "caption",
+    "operator": "and",
+    "filters": {
+     "caption": {
+      "includesExactly": {
+       "values": [
+        "edc"
+       ]
+      }
+     }
+    },
+    "queries": [
+     {
+      "operator": "or",
+      "filters": {
+       "caption": {
+        "includesExactly": {
+         "values": [
+          "abu dhabi",
+          "abudhabi",
+          "mussafah",
+          "al ain"
+         ]
+        }
+       },
+       "transcript": {
+        "includesExactly": {
+         "values": [
+          "abu dhabi",
+          "abudhabi",
+          "mussafah",
+          "al ain"
+         ]
+        }
+       },
+       "onScreenText": {
+        "includesExactly": {
+         "values": [
+          "abu dhabi",
+          "abudhabi",
+          "mussafah",
+          "al ain"
+         ]
+        }
+       },
+       "hashtags": {
+        "includesFuzzy": {
+         "values": [
+          "abudhabi"
+         ],
+         "operator": "or"
+        }
+       },
+       "locationCountryCode": {
+        "includes": [
+         "AE"
+        ]
+       }
+      }
+     },
+     {
+      "operator": "or",
+      "filters": {
+       "caption": {
+        "includesExactly": {
+         "values": [
+          "licence",
+          "license",
+          "driving school",
+          "driving test",
+          "driving class",
+          "driving classes",
+          "driving lessons",
+          "driving instructor",
+          "instructor",
+          "learner",
+          "rta",
+          "driving institute",
+          "driving academy",
+          "driving center",
+          "driving centre"
+         ]
+        }
+       },
+       "transcript": {
+        "includesExactly": {
+         "values": [
+          "licence",
+          "license",
+          "driving school",
+          "driving test",
+          "driving class",
+          "driving classes",
+          "driving lessons",
+          "driving instructor",
+          "instructor",
+          "learner",
+          "rta",
+          "driving institute",
+          "driving academy",
+          "driving center",
+          "driving centre"
+         ]
+        }
+       },
+       "onScreenText": {
+        "includesExactly": {
+         "values": [
+          "licence",
+          "license",
+          "driving school",
+          "driving test",
+          "driving class",
+          "driving classes",
+          "driving lessons",
+          "driving instructor",
+          "instructor",
+          "learner",
+          "rta",
+          "driving institute",
+          "driving academy",
+          "driving center",
+          "driving centre"
+         ]
+        }
+       }
+      }
+     }
+    ]
+   },
+   {
+    "name": "said",
+    "operator": "and",
+    "filters": {
+     "transcript": {
+      "includesExactly": {
+       "values": [
+        "edc"
+       ]
+      }
+     }
+    },
+    "queries": [
+     {
+      "operator": "or",
+      "filters": {
+       "caption": {
+        "includesExactly": {
+         "values": [
+          "abu dhabi",
+          "abudhabi",
+          "mussafah",
+          "al ain"
+         ]
+        }
+       },
+       "transcript": {
+        "includesExactly": {
+         "values": [
+          "abu dhabi",
+          "abudhabi",
+          "mussafah",
+          "al ain"
+         ]
+        }
+       },
+       "onScreenText": {
+        "includesExactly": {
+         "values": [
+          "abu dhabi",
+          "abudhabi",
+          "mussafah",
+          "al ain"
+         ]
+        }
+       },
+       "hashtags": {
+        "includesFuzzy": {
+         "values": [
+          "abudhabi"
+         ],
+         "operator": "or"
+        }
+       },
+       "locationCountryCode": {
+        "includes": [
+         "AE"
+        ]
+       }
+      }
+     },
+     {
+      "operator": "or",
+      "filters": {
+       "caption": {
+        "includesExactly": {
+         "values": [
+          "licence",
+          "license",
+          "driving school",
+          "driving test",
+          "driving class",
+          "driving classes",
+          "driving lessons",
+          "driving instructor",
+          "instructor",
+          "learner",
+          "rta",
+          "driving institute",
+          "driving academy",
+          "driving center",
+          "driving centre"
+         ]
+        }
+       },
+       "transcript": {
+        "includesExactly": {
+         "values": [
+          "licence",
+          "license",
+          "driving school",
+          "driving test",
+          "driving class",
+          "driving classes",
+          "driving lessons",
+          "driving instructor",
+          "instructor",
+          "learner",
+          "rta",
+          "driving institute",
+          "driving academy",
+          "driving center",
+          "driving centre"
+         ]
+        }
+       },
+       "onScreenText": {
+        "includesExactly": {
+         "values": [
+          "licence",
+          "license",
+          "driving school",
+          "driving test",
+          "driving class",
+          "driving classes",
+          "driving lessons",
+          "driving instructor",
+          "instructor",
+          "learner",
+          "rta",
+          "driving institute",
+          "driving academy",
+          "driving center",
+          "driving centre"
+         ]
+        }
+       }
+      }
+     }
+    ]
+   },
+   {
+    "name": "onscreen",
+    "operator": "and",
+    "filters": {
+     "onScreenText": {
+      "includesExactly": {
+       "values": [
+        "edc"
+       ]
+      }
+     }
+    },
+    "queries": [
+     {
+      "operator": "or",
+      "filters": {
+       "caption": {
+        "includesExactly": {
+         "values": [
+          "abu dhabi",
+          "abudhabi",
+          "mussafah",
+          "al ain"
+         ]
+        }
+       },
+       "transcript": {
+        "includesExactly": {
+         "values": [
+          "abu dhabi",
+          "abudhabi",
+          "mussafah",
+          "al ain"
+         ]
+        }
+       },
+       "onScreenText": {
+        "includesExactly": {
+         "values": [
+          "abu dhabi",
+          "abudhabi",
+          "mussafah",
+          "al ain"
+         ]
+        }
+       },
+       "hashtags": {
+        "includesFuzzy": {
+         "values": [
+          "abudhabi"
+         ],
+         "operator": "or"
+        }
+       },
+       "locationCountryCode": {
+        "includes": [
+         "AE"
+        ]
+       }
+      }
+     },
+     {
+      "operator": "or",
+      "filters": {
+       "caption": {
+        "includesExactly": {
+         "values": [
+          "licence",
+          "license",
+          "driving school",
+          "driving test",
+          "driving class",
+          "driving classes",
+          "driving lessons",
+          "driving instructor",
+          "instructor",
+          "learner",
+          "rta",
+          "driving institute",
+          "driving academy",
+          "driving center",
+          "driving centre"
+         ]
+        }
+       },
+       "transcript": {
+        "includesExactly": {
+         "values": [
+          "licence",
+          "license",
+          "driving school",
+          "driving test",
+          "driving class",
+          "driving classes",
+          "driving lessons",
+          "driving instructor",
+          "instructor",
+          "learner",
+          "rta",
+          "driving institute",
+          "driving academy",
+          "driving center",
+          "driving centre"
+         ]
+        }
+       },
+       "onScreenText": {
+        "includesExactly": {
+         "values": [
+          "licence",
+          "license",
+          "driving school",
+          "driving test",
+          "driving class",
+          "driving classes",
+          "driving lessons",
+          "driving instructor",
+          "instructor",
+          "learner",
+          "rta",
+          "driving institute",
+          "driving academy",
+          "driving center",
+          "driving centre"
+         ]
+        }
+       }
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "projection": "basic",
+ "sort": "viewsCount:desc",
+ "totalCount": 3,
+ "pulled": 3,
+ "creditsConsumed": 6,
+ "pages": [
+  {
+   "data": {
+    "aggregations": {
+     "totalViewsCount": 5695,
+     "averageViewsCount": 1898.3333333333333,
+     "totalInteractionsCount": 279,
+     "averageInteractionsCount": 93
+    },
+    "results": [
+     {
+      "id": "cnt_24abd9a81787bbe9e946fc0504f8",
+      "matchedQueries": [
+       "onscreen"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_a3df9f6cfe93914cf1a94300b6f0",
+      "profileHandle": "promosevensports",
+      "profileDisplayName": "Promoseven Sports Marketing",
+      "format": "video",
+      "platformType": "reel",
+      "title": null,
+      "caption": "The 8th Edition of the Plus500 City Half Marathon Dubai brought together runners, celebrated achievements and filled DIFC with amazing energy!\n\nA huge thank you to our runners, sponsors, partners, volunteers and everyone present on the day.\n\nEight successful editions and the journey continues. \n\nSee you at the 9th Edition 🫶🏻",
+      "thumbnailMediaId": "med_4ef89be53a625cebcf325ed9c02e",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DfjSqtOI2TN/thumbnail.webp",
+      "publishedAt": "2026-11-10T06:51:20.000Z",
+      "viewsCount": 2513,
+      "likesCount": 102,
+      "sharesCount": null,
+      "commentsCount": 2,
+      "interactionsCount": 104,
+      "profileFollowersCount": 7855,
+      "mediaCount": 1,
+      "hashtags": [],
+      "mentions": [],
+      "platformId": "DfjSqtOI2TN",
+      "profilePlatformId": "12591288653",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/promosevensports/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 58.36,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_335ce0d2035f60f447d3a7f22714",
+      "matchedQueries": [
+       "onscreen"
+      ],
+      "platform": "tiktok",
+      "profileId": "prf_1e28752166edfe9b8c819f40465a",
+      "profileHandle": "midsummer834",
+      "profileDisplayName": "midsummer",
+      "format": "video",
+      "platformType": "video",
+      "title": null,
+      "caption": "Kimi Antonelli CALLS OUT George Russell After Bahrain GP #sports #f1 #f1news #formula1",
+      "thumbnailMediaId": "med_7727c693e42de459eccca3ba1974",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7694230840577903894/thumbnail.webp",
+      "publishedAt": "2026-10-08T09:45:29.000Z",
+      "viewsCount": 2254,
+      "likesCount": 146,
+      "sharesCount": 0,
+      "commentsCount": 3,
+      "interactionsCount": 149,
+      "profileFollowersCount": 18232,
+      "mediaCount": 1,
+      "hashtags": [
+       "#sports",
+       "#f1",
+       "#f1news",
+       "#formula1"
+      ],
+      "mentions": [],
+      "platformId": "7694230840577903894",
+      "profilePlatformId": "7362826158532658209",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/midsummer834/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 509,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_9d8e062584c6ee6f623cc777e186",
+      "matchedQueries": [
+       "caption"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_ba41ad0f6212c8354bd081fcda70",
+      "profileHandle": "edcabudhabi",
+      "profileDisplayName": "Emirates Driving",
+      "format": "video",
+      "platformType": "reel",
+      "title": null,
+      "caption": "رخصة القيادة أقرب مما تتوقعون.​⁣\n⁣\nومع فروع الإمارات لتعليم القيادة المنتشرة في مختلف أنحاء أبوظبي، أصبح الوصول إلينا أسهل من أي وقت مضى.​⁣\n⁣\nزوروا الفرع الأقرب إليكم، وابدؤوا التدريب.​⁣\n​⁣\n#الإمارات_لتعليم_القيادة #رخصة_القيادة #أبوظبي ​⁣\n⁣\nYour driving license is closer than you think.​⁣\n⁣\nWith EDC branches conveniently located across Abu Dhabi, reaching us has never been easier.​⁣\n⁣\nVisit your nearest branch and start your driving journey today.​⁣\n​⁣\n#EDC #DrivingLicense #AbuDhabi​",
+      "thumbnailMediaId": "med_73ff6c3157753646d913f73f3c59",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/Dd-6U08jukn/thumbnail.webp",
+      "publishedAt": "2026-10-02T07:08:24.000Z",
+      "viewsCount": 928,
+      "likesCount": 26,
+      "sharesCount": 0,
+      "commentsCount": 0,
+      "interactionsCount": 26,
+      "profileFollowersCount": 39095,
+      "mediaCount": 1,
+      "hashtags": [
+       "#الإمارات_لتعليم_القيادة",
+       "#رخصة_القيادة",
+       "#أبوظبي",
+       "#edc",
+       "#drivinglicense",
+       "#abudhabi"
+      ],
+      "mentions": [],
+      "platformId": "Dd-6U08jukn",
+      "profilePlatformId": "1428459609",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/edcabudhabi/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 38.633,
+        "caption": null
+       }
+      ]
+     }
+    ]
+   },
+   "metadata": {
+    "requestId": "req_4GwZ1UVTtN7AGyNSZIsdAh2YvXqz",
+    "executionTime": 2256,
+    "timestamp": 1797061611646,
+    "creditsConsumed": 6,
+    "pagination": {
+     "offset": 0,
+     "limit": 100,
+     "totalCount": 3
+    }
+   }
+  }
+ ]
+}

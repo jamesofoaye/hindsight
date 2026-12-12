@@ -1,0 +1,1308 @@
+{
+ "source": "search",
+ "projection": "full",
+ "post": {
+  "id": "cnt_a47bb6370907db16c92e6c34b533",
+  "matchedQueries": [],
+  "platform": "instagram",
+  "profileId": "prf_5d80137a2e4f0a5c873be5fbcd30",
+  "profileHandle": "dubai.trekker",
+  "profileDisplayName": "ABDUL RAHMAN",
+  "format": "video",
+  "platformType": "reel",
+  "title": null,
+  "caption": "Tamil Support layaeh Dubai License Edukalaam✨\n\n📲+971 55 549 5147\nFayas (Tamil Support)\n\n#ecodrive #dubailicense #tamil #dubaitrekker #drivinglicense",
+  "thumbnailMediaId": "med_df8a5a47a22be3a9434bdbb78a1a",
+  "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DdDs6cSIUCy/thumbnail.webp",
+  "publishedAt": "2026-09-09T07:18:16.000Z",
+  "viewsCount": 85203,
+  "likesCount": 3701,
+  "sharesCount": 1668,
+  "commentsCount": 47,
+  "interactionsCount": 5416,
+  "profileFollowersCount": 169667,
+  "mediaCount": 1,
+  "hashtags": [
+   "#ecodrive",
+   "#dubailicense",
+   "#tamil",
+   "#dubaitrekker",
+   "#drivinglicense"
+  ],
+  "mentions": [
+   {
+    "id": "prf_d57d91749dab3450b569fa6f32fa",
+    "platformId": "48824067804",
+    "profileHandle": "ecodriveuae"
+   }
+  ],
+  "platformId": "DdDs6cSIUCy",
+  "profilePlatformId": "64045591753",
+  "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/dubai.trekker/pfp.webp",
+  "media": [
+   {
+    "type": "video",
+    "duration": 68.5,
+    "caption": null,
+    "onScreenText": [
+     "eco drive\nDRIVING INSTITUTE",
+     "دللمعاا قهعغ",
+     "بلمعاا تةع",
+     "ععلا بماا بيالا نيه",
+     "00",
+     "Icaop",
+     "0alv1e2 18",
+     "ععلا تماا نينالا نيه",
+     "00:8 00:",
+     "rnop",
+     "3",
+     "NO",
+     "SMOKING",
+     "NO SMOKING",
+     "Mock Test",
+     "الدختبار التجريبي",
+     "PLUFFINE",
+     "YOUR CAREER.",
+     "فحص المعرفة",
+     "Theory Test",
+     "eco drive",
+     "DRIVING INSTITUTE",
+     "LIE!B",
+     "صالة كبار الشخصيات",
+     "VIP Hall",
+     "ecodrive",
+     "3 free test attempts",
+     "9914",
+     "ecodrive\nCREATIVE MACHINE",
+     "注意",
+     "12",
+     "MILK"
+    ],
+    "transcript": "தமில் கைடன்ச் சொட துபைல் easy-ாக்கும் தெடுக்கலாம். பபமா! அதுக்காக நம்ம வந்திருக்கிறேன் நான் ECODRIVE DRIVING INSTITUTE நம்ம உள்ளப்போனதுமே தமில் போனதுமே தமில் போனதுமே கேட்டுத்திருக்கிறேன் உங்கள் கிட்டுத்திருக்கிறேன் ரும்பவே கிடியராா பிட்டுத்திருக்கிறேன் தெலிவா சொல்லிராங்க புள்ளுக்குள்ளையா யட்டிடுக்கிறேன் தேவியான் எல்லா விசிலிட்டிஸ் வைசிலிட்டிஸ் வைசிலிட்டிஸ் வைசிலிட்டிஸ் வைசிலிட்டிருக்கிறேன் மோக்டிஸ் பிடிஸ் பிடிஸ் பிடிஸ் வைசிலிட்டிருக்கிறேன் பிடிஸ் பிடிஸ் பிடிஸ் பிடி பிடிஸ் பிடிஸ் பிடிஸ் பிடி",
+    "transcriptSentimentPolarity": 0.4265429973602295,
+    "transcriptSentimentPolarityConfidence": 0.5179701447486877,
+    "tags": [],
+    "transcriptLanguage": "ta",
+    "transcriptChunks": [
+     {
+      "startSeconds": 0.003,
+      "endSeconds": 2.003,
+      "text": "தமில் கைடன்ச் சொட துபைல் easy-ாக்கும் தெடுக்கலாம்."
+     },
+     {
+      "startSeconds": 2.003,
+      "endSeconds": 3.003,
+      "text": "பபமா!"
+     },
+     {
+      "startSeconds": 3.003,
+      "endSeconds": 4.003,
+      "text": "அதுக்காக நம்ம வந்திருக்கிறேன் நான்"
+     },
+     {
+      "startSeconds": 4.003,
+      "endSeconds": 5.003,
+      "text": "ECODRIVE DRIVING INSTITUTE"
+     },
+     {
+      "startSeconds": 5.003,
+      "endSeconds": 6.003,
+      "text": "நம்ம உள்ளப்போனதுமே"
+     },
+     {
+      "startSeconds": 6.003,
+      "endSeconds": 7.003,
+      "text": "தமில் போனதுமே"
+     },
+     {
+      "startSeconds": 7.003,
+      "endSeconds": 8.003,
+      "text": "தமில் போனதுமே கேட்டுத்திருக்கிறேன்"
+     },
+     {
+      "startSeconds": 8.003,
+      "endSeconds": 10.003,
+      "text": "உங்கள் கிட்டுத்திருக்கிறேன்"
+     },
+     {
+      "startSeconds": 10.003,
+      "endSeconds": 11.003,
+      "text": "ரும்பவே கிடியராா"
+     },
+     {
+      "startSeconds": 11.003,
+      "endSeconds": 13.003,
+      "text": "பிட்டுத்திருக்கிறேன்"
+     },
+     {
+      "startSeconds": 13.003,
+      "endSeconds": 14.003,
+      "text": "தெலிவா சொல்லிராங்க"
+     },
+     {
+      "startSeconds": 14.003,
+      "endSeconds": 15.003,
+      "text": "புள்ளுக்குள்ளையா யட்டிடுக்கிறேன்"
+     },
+     {
+      "startSeconds": 15.003,
+      "endSeconds": 17.003,
+      "text": "தேவியான் எல்லா விசிலிட்டிஸ் வைசிலிட்டிஸ் வைசிலிட்டிஸ் வைசிலிட்டிஸ் வைசிலிட்டிருக்கிறேன்"
+     },
+     {
+      "startSeconds": 17.003,
+      "endSeconds": 20.003,
+      "text": "மோக்டிஸ் பிடிஸ் பிடிஸ் பிடிஸ் வைசிலிட்டிருக்கிறேன்"
+     },
+     {
+      "startSeconds": 20.003,
+      "endSeconds": 50.003,
+      "text": "பிடிஸ் பிடிஸ் பிடிஸ் பிடி"
+     },
+     {
+      "startSeconds": 50.003,
+      "endSeconds": 68.363,
+      "text": "பிடிஸ் பிடிஸ் பிடிஸ் பிடி"
+     }
+    ],
+    "frames": [
+     {
+      "id": "med_d5d72edaf0ae973df653656262bc",
+      "position": 1,
+      "timestampSeconds": 1.97,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdDs6cSIUCy/1_1.97.webp"
+     },
+     {
+      "id": "med_b0ad768fc272f09141474041324c",
+      "position": 2,
+      "timestampSeconds": 3.1,
+      "onScreenTextRegions": [
+       {
+        "text": "eco drive\nDRIVING INSTITUTE",
+        "polygon": [
+         {
+          "x": 0.06111111,
+          "y": 0.22890624
+         },
+         {
+          "x": 0.8055556,
+          "y": 0.22890624
+         },
+         {
+          "x": 0.8055556,
+          "y": 0.5625
+         },
+         {
+          "x": 0.06111111,
+          "y": 0.5625
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdDs6cSIUCy/2_3.10.webp"
+     },
+     {
+      "id": "med_13affd9fd94d5371c00fc3007f19",
+      "position": 3,
+      "timestampSeconds": 4.33,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdDs6cSIUCy/3_4.33.webp"
+     },
+     {
+      "id": "med_67077362777b0424ee9b32e721bc",
+      "position": 4,
+      "timestampSeconds": 4.37,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdDs6cSIUCy/4_4.37.webp"
+     },
+     {
+      "id": "med_d0ab2f68df1b01ce8c4b958a54ec",
+      "position": 5,
+      "timestampSeconds": 5.63,
+      "onScreenTextRegions": [
+       {
+        "text": "دللمعاا قهعغ",
+        "polygon": [
+         {
+          "x": 0.07083333,
+          "y": 0.5015625
+         },
+         {
+          "x": 0.23055555,
+          "y": 0.5015625
+         },
+         {
+          "x": 0.23055555,
+          "y": 0.51875
+         },
+         {
+          "x": 0.07083333,
+          "y": 0.51875
+         }
+        ]
+       },
+       {
+        "text": "بلمعاا تةع",
+        "polygon": [
+         {
+          "x": 0.08194444,
+          "y": 0.528125
+         },
+         {
+          "x": 0.22638889,
+          "y": 0.525
+         },
+         {
+          "x": 0.22777778,
+          "y": 0.55
+         },
+         {
+          "x": 0.083333336,
+          "y": 0.553125
+         }
+        ]
+       },
+       {
+        "text": "ععلا بماا بيالا نيه",
+        "polygon": [
+         {
+          "x": 0.058333334,
+          "y": 0.5625
+         },
+         {
+          "x": 0.24861111,
+          "y": 0.5578125
+         },
+         {
+          "x": 0.25138888,
+          "y": 0.5796875
+         },
+         {
+          "x": 0.06111111,
+          "y": 0.584375
+         }
+        ]
+       },
+       {
+        "text": "00",
+        "polygon": [
+         {
+          "x": 0,
+          "y": 0.5914062
+         },
+         {
+          "x": 0.30833334,
+          "y": 0.57890624
+         },
+         {
+          "x": 0.31111112,
+          "y": 0.60078126
+         },
+         {
+          "x": 0,
+          "y": 0.61328125
+         }
+        ]
+       },
+       {
+        "text": "Icaop",
+        "polygon": [
+         {
+          "x": 0.19583334,
+          "y": 0.6140625
+         },
+         {
+          "x": 0.25555557,
+          "y": 0.6140625
+         },
+         {
+          "x": 0.25555557,
+          "y": 0.6265625
+         },
+         {
+          "x": 0.19583334,
+          "y": 0.6265625
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdDs6cSIUCy/5_5.63.webp"
+     },
+     {
+      "id": "med_15b2107fb4846777079f65878e31",
+      "position": 6,
+      "timestampSeconds": 5.67,
+      "onScreenTextRegions": [
+       {
+        "text": "دللمعاا قهعغ",
+        "polygon": [
+         {
+          "x": 0.06527778,
+          "y": 0.5015625
+         },
+         {
+          "x": 0.225,
+          "y": 0.5015625
+         },
+         {
+          "x": 0.225,
+          "y": 0.51875
+         },
+         {
+          "x": 0.06527778,
+          "y": 0.51875
+         }
+        ]
+       },
+       {
+        "text": "0alv1e2 18",
+        "polygon": [
+         {
+          "x": 0.9,
+          "y": 0.5078125
+         },
+         {
+          "x": 0.99444443,
+          "y": 0.5078125
+         },
+         {
+          "x": 0.99444443,
+          "y": 0.51875
+         },
+         {
+          "x": 0.9,
+          "y": 0.51875
+         }
+        ]
+       },
+       {
+        "text": "بلمعاا تةع",
+        "polygon": [
+         {
+          "x": 0.079166666,
+          "y": 0.5296875
+         },
+         {
+          "x": 0.225,
+          "y": 0.5296875
+         },
+         {
+          "x": 0.225,
+          "y": 0.553125
+         },
+         {
+          "x": 0.079166666,
+          "y": 0.553125
+         }
+        ]
+       },
+       {
+        "text": "ععلا تماا نينالا نيه",
+        "polygon": [
+         {
+          "x": 0.05277778,
+          "y": 0.5640625
+         },
+         {
+          "x": 0.2375,
+          "y": 0.559375
+         },
+         {
+          "x": 0.23888889,
+          "y": 0.58125
+         },
+         {
+          "x": 0.055555556,
+          "y": 0.5859375
+         }
+        ]
+       },
+       {
+        "text": "00:8 00:",
+        "polygon": [
+         {
+          "x": 0,
+          "y": 0.5914062
+         },
+         {
+          "x": 0.29722223,
+          "y": 0.5804688
+         },
+         {
+          "x": 0.2986111,
+          "y": 0.60234374
+         },
+         {
+          "x": 0,
+          "y": 0.61328125
+         }
+        ]
+       },
+       {
+        "text": "rnop",
+        "polygon": [
+         {
+          "x": 0.19583334,
+          "y": 0.615625
+         },
+         {
+          "x": 0.24444444,
+          "y": 0.615625
+         },
+         {
+          "x": 0.24444444,
+          "y": 0.6265625
+         },
+         {
+          "x": 0.19583334,
+          "y": 0.6265625
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdDs6cSIUCy/6_5.67.webp"
+     },
+     {
+      "id": "med_1a37656ca938099b2a2eb67ef49c",
+      "position": 7,
+      "timestampSeconds": 10,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdDs6cSIUCy/7_10.00.webp"
+     },
+     {
+      "id": "med_14a7b046196ebe0c6381a4d574aa",
+      "position": 8,
+      "timestampSeconds": 10.03,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdDs6cSIUCy/8_10.03.webp"
+     },
+     {
+      "id": "med_1e4896df5e86a0aa94196bdb0151",
+      "position": 9,
+      "timestampSeconds": 14.03,
+      "onScreenTextRegions": [
+       {
+        "text": "3",
+        "polygon": [
+         {
+          "x": 0.20972222,
+          "y": 0.2453125
+         },
+         {
+          "x": 0.25,
+          "y": 0.234375
+         },
+         {
+          "x": 0.28194445,
+          "y": 0.26796874
+         },
+         {
+          "x": 0.24305555,
+          "y": 0.2796875
+         }
+        ]
+       },
+       {
+        "text": "NO",
+        "polygon": [
+         {
+          "x": 0.2125,
+          "y": 0.29375
+         },
+         {
+          "x": 0.25,
+          "y": 0.29375
+         },
+         {
+          "x": 0.25,
+          "y": 0.30625
+         },
+         {
+          "x": 0.2125,
+          "y": 0.30625
+         }
+        ]
+       },
+       {
+        "text": "SMOKING",
+        "polygon": [
+         {
+          "x": 0.1736111,
+          "y": 0.3046875
+         },
+         {
+          "x": 0.29305556,
+          "y": 0.3046875
+         },
+         {
+          "x": 0.29305556,
+          "y": 0.3203125
+         },
+         {
+          "x": 0.1736111,
+          "y": 0.3203125
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdDs6cSIUCy/9_14.03.webp"
+     },
+     {
+      "id": "med_7600c15a82d2204046eb892ca28a",
+      "position": 10,
+      "timestampSeconds": 15.33,
+      "onScreenTextRegions": [
+       {
+        "text": "NO SMOKING",
+        "polygon": [
+         {
+          "x": 0.57222223,
+          "y": 0.28125
+         },
+         {
+          "x": 0.6263889,
+          "y": 0.28125
+         },
+         {
+          "x": 0.6263889,
+          "y": 0.35234374
+         },
+         {
+          "x": 0.57222223,
+          "y": 0.35234374
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdDs6cSIUCy/10_15.33.webp"
+     },
+     {
+      "id": "med_67263e7a18ef64c9fdb00e8f12df",
+      "position": 11,
+      "timestampSeconds": 17.1,
+      "onScreenTextRegions": [
+       {
+        "text": "Mock Test",
+        "polygon": [
+         {
+          "x": 0.094444446,
+          "y": 0.4703125
+         },
+         {
+          "x": 0.1875,
+          "y": 0.4703125
+         },
+         {
+          "x": 0.1875,
+          "y": 0.4828125
+         },
+         {
+          "x": 0.094444446,
+          "y": 0.4828125
+         }
+        ]
+       },
+       {
+        "text": "الدختبار التجريبي",
+        "polygon": [
+         {
+          "x": 0.079166666,
+          "y": 0.49140626
+         },
+         {
+          "x": 0.19722222,
+          "y": 0.48515624
+         },
+         {
+          "x": 0.2,
+          "y": 0.5023438
+         },
+         {
+          "x": 0.08194444,
+          "y": 0.50859374
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdDs6cSIUCy/11_17.10.webp"
+     },
+     {
+      "id": "med_4d6f008ea643d244092575e92dbe",
+      "position": 12,
+      "timestampSeconds": 18.43,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdDs6cSIUCy/12_18.43.webp"
+     },
+     {
+      "id": "med_c5bdebecd05d7e84c6af3f904497",
+      "position": 13,
+      "timestampSeconds": 18.47,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdDs6cSIUCy/13_18.47.webp"
+     },
+     {
+      "id": "med_8dce11eda1233aaeea0b25f9fe9d",
+      "position": 14,
+      "timestampSeconds": 22.37,
+      "onScreenTextRegions": [
+       {
+        "text": "PLUFFINE",
+        "polygon": [
+         {
+          "x": 0.3,
+          "y": 0.06171875
+         },
+         {
+          "x": 0.4138889,
+          "y": 0.05390625
+         },
+         {
+          "x": 0.41944444,
+          "y": 0.07890625
+         },
+         {
+          "x": 0.30555555,
+          "y": 0.08671875
+         }
+        ]
+       },
+       {
+        "text": "YOUR CAREER.",
+        "polygon": [
+         {
+          "x": 0.25694445,
+          "y": 0.08828125
+         },
+         {
+          "x": 0.45972222,
+          "y": 0.07265625
+         },
+         {
+          "x": 0.4652778,
+          "y": 0.09453125
+         },
+         {
+          "x": 0.2625,
+          "y": 0.11015625
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdDs6cSIUCy/14_22.37.webp"
+     },
+     {
+      "id": "med_9581c4b2adb56cbcb3d04fb4a95b",
+      "position": 15,
+      "timestampSeconds": 23.33,
+      "onScreenTextRegions": [
+       {
+        "text": "فحص المعرفة",
+        "polygon": [
+         {
+          "x": 0.42083332,
+          "y": 0.33828124
+         },
+         {
+          "x": 0.5888889,
+          "y": 0.38203126
+         },
+         {
+          "x": 0.5638889,
+          "y": 0.4109375
+         },
+         {
+          "x": 0.39583334,
+          "y": 0.36796874
+         }
+        ]
+       },
+       {
+        "text": "Theory Test",
+        "polygon": [
+         {
+          "x": 0.41805556,
+          "y": 0.37265626
+         },
+         {
+          "x": 0.59444445,
+          "y": 0.409375
+         },
+         {
+          "x": 0.57361114,
+          "y": 0.43984374
+         },
+         {
+          "x": 0.39722222,
+          "y": 0.403125
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdDs6cSIUCy/15_23.33.webp"
+     },
+     {
+      "id": "med_fa2be5dcec95c54e61d8cced96a7",
+      "position": 16,
+      "timestampSeconds": 25.47,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdDs6cSIUCy/16_25.47.webp"
+     },
+     {
+      "id": "med_726511ade7d1c0cf1d99baecda3e",
+      "position": 17,
+      "timestampSeconds": 29.17,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdDs6cSIUCy/17_29.17.webp"
+     },
+     {
+      "id": "med_0486f5bb0abfd0ffe0a18fda7d14",
+      "position": 18,
+      "timestampSeconds": 31.13,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdDs6cSIUCy/18_31.13.webp"
+     },
+     {
+      "id": "med_1143116326cc415f2797b1b16da9",
+      "position": 19,
+      "timestampSeconds": 31.17,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdDs6cSIUCy/19_31.17.webp"
+     },
+     {
+      "id": "med_e1d0cbfc2bcd68081e3b2b488329",
+      "position": 20,
+      "timestampSeconds": 31.2,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdDs6cSIUCy/20_31.20.webp"
+     },
+     {
+      "id": "med_7e5f8a049ae672c044ed87d19df8",
+      "position": 21,
+      "timestampSeconds": 33.9,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdDs6cSIUCy/21_33.90.webp"
+     },
+     {
+      "id": "med_13d89b1ca851f315ba9d9cc9befd",
+      "position": 22,
+      "timestampSeconds": 33.93,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdDs6cSIUCy/22_33.93.webp"
+     },
+     {
+      "id": "med_30ae7a4911ba1ef922d2e42aaea2",
+      "position": 23,
+      "timestampSeconds": 33.97,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdDs6cSIUCy/23_33.97.webp"
+     },
+     {
+      "id": "med_20f8cbc3642346b15d5b921da2cb",
+      "position": 24,
+      "timestampSeconds": 34.9,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdDs6cSIUCy/24_34.90.webp"
+     },
+     {
+      "id": "med_7c760313ce2bcf6cbb711bebcdc5",
+      "position": 25,
+      "timestampSeconds": 34.97,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdDs6cSIUCy/25_34.97.webp"
+     },
+     {
+      "id": "med_1b41f511b42c9e0725c7d42336a1",
+      "position": 26,
+      "timestampSeconds": 36.87,
+      "onScreenTextRegions": [
+       {
+        "text": "eco drive",
+        "polygon": [
+         {
+          "x": 0.022222223,
+          "y": 0.8648437
+         },
+         {
+          "x": 0.3625,
+          "y": 0.709375
+         },
+         {
+          "x": 0.43194443,
+          "y": 0.7554687
+         },
+         {
+          "x": 0.093055554,
+          "y": 0.9109375
+         }
+        ]
+       },
+       {
+        "text": "DRIVING INSTITUTE",
+        "polygon": [
+         {
+          "x": 0.125,
+          "y": 0.9015625
+         },
+         {
+          "x": 0.35,
+          "y": 0.78125
+         },
+         {
+          "x": 0.38055557,
+          "y": 0.7984375
+         },
+         {
+          "x": 0.15555556,
+          "y": 0.91875
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdDs6cSIUCy/26_36.87.webp"
+     },
+     {
+      "id": "med_951c34eee9e0b9f33c2e2eb8ed96",
+      "position": 27,
+      "timestampSeconds": 38.73,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdDs6cSIUCy/27_38.73.webp"
+     },
+     {
+      "id": "med_712c652508561a0d9de7aedac521",
+      "position": 28,
+      "timestampSeconds": 39.87,
+      "onScreenTextRegions": [
+       {
+        "text": "LIE!B",
+        "polygon": [
+         {
+          "x": 0.49583334,
+          "y": 0.4625
+         },
+         {
+          "x": 0.62222224,
+          "y": 0.45859376
+         },
+         {
+          "x": 0.6263889,
+          "y": 0.490625
+         },
+         {
+          "x": 0.5,
+          "y": 0.49453124
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdDs6cSIUCy/28_39.87.webp"
+     },
+     {
+      "id": "med_a9fa02a90bd45a600b9dadc33141",
+      "position": 29,
+      "timestampSeconds": 41.67,
+      "onScreenTextRegions": [
+       {
+        "text": "صالة كبار الشخصيات",
+        "polygon": [
+         {
+          "x": 0.34305555,
+          "y": 0.08671875
+         },
+         {
+          "x": 0.7708333,
+          "y": 0.07421875
+         },
+         {
+          "x": 0.7736111,
+          "y": 0.10703125
+         },
+         {
+          "x": 0.34583333,
+          "y": 0.11953125
+         }
+        ]
+       },
+       {
+        "text": "VIP Hall",
+        "polygon": [
+         {
+          "x": 0.45972222,
+          "y": 0.11875
+         },
+         {
+          "x": 0.6611111,
+          "y": 0.115625
+         },
+         {
+          "x": 0.6625,
+          "y": 0.14375
+         },
+         {
+          "x": 0.4611111,
+          "y": 0.146875
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdDs6cSIUCy/29_41.67.webp"
+     },
+     {
+      "id": "med_28a966681df94a549967dac8522a",
+      "position": 30,
+      "timestampSeconds": 44.43,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdDs6cSIUCy/30_44.43.webp"
+     },
+     {
+      "id": "med_7cc28ceb684f8a211a8b1ad63d68",
+      "position": 31,
+      "timestampSeconds": 44.47,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdDs6cSIUCy/31_44.47.webp"
+     },
+     {
+      "id": "med_236be286ec377766a6e19561825b",
+      "position": 32,
+      "timestampSeconds": 46.73,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdDs6cSIUCy/32_46.73.webp"
+     },
+     {
+      "id": "med_a9743b0e59ae66e9b2f4e42fe52f",
+      "position": 33,
+      "timestampSeconds": 46.77,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdDs6cSIUCy/33_46.77.webp"
+     },
+     {
+      "id": "med_79cb937976a248d395f4916712e3",
+      "position": 34,
+      "timestampSeconds": 48,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdDs6cSIUCy/34_48.00.webp"
+     },
+     {
+      "id": "med_f2bec0415a8dbfb152b8723e30bd",
+      "position": 35,
+      "timestampSeconds": 51.4,
+      "onScreenTextRegions": [
+       {
+        "text": "ecodrive",
+        "polygon": [
+         {
+          "x": 0.12777779,
+          "y": 0.40546876
+         },
+         {
+          "x": 0.625,
+          "y": 0.2234375
+         },
+         {
+          "x": 0.71805555,
+          "y": 0.29921874
+         },
+         {
+          "x": 0.21944444,
+          "y": 0.48125
+         }
+        ]
+       },
+       {
+        "text": "DRIVING INSTITUTE",
+        "polygon": [
+         {
+          "x": 0.20555556,
+          "y": 0.48671874
+         },
+         {
+          "x": 0.5763889,
+          "y": 0.3671875
+         },
+         {
+          "x": 0.61388886,
+          "y": 0.40234375
+         },
+         {
+          "x": 0.24166666,
+          "y": 0.521875
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdDs6cSIUCy/35_51.40.webp"
+     },
+     {
+      "id": "med_34a023fbef39091242eb324290c4",
+      "position": 36,
+      "timestampSeconds": 52.4,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdDs6cSIUCy/36_52.40.webp"
+     },
+     {
+      "id": "med_bf6e3894e904f617e3b8152893ab",
+      "position": 37,
+      "timestampSeconds": 54.23,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdDs6cSIUCy/37_54.23.webp"
+     },
+     {
+      "id": "med_dc7d6d268bbef7ca0b1e4b19122a",
+      "position": 38,
+      "timestampSeconds": 54.27,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdDs6cSIUCy/38_54.27.webp"
+     },
+     {
+      "id": "med_8745697c404e8d6b560e9e5e8e3d",
+      "position": 39,
+      "timestampSeconds": 56.17,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdDs6cSIUCy/39_56.17.webp"
+     },
+     {
+      "id": "med_66ed2622a6d6e8b9ac16fbb1a545",
+      "position": 40,
+      "timestampSeconds": 57.6,
+      "onScreenTextRegions": [
+       {
+        "text": "3 free test attempts",
+        "polygon": [
+         {
+          "x": 0.10277778,
+          "y": 0.228125
+         },
+         {
+          "x": 0.85833335,
+          "y": 0.2328125
+         },
+         {
+          "x": 0.85694444,
+          "y": 0.2765625
+         },
+         {
+          "x": 0.10138889,
+          "y": 0.271875
+         }
+        ]
+       },
+       {
+        "text": "9914",
+        "polygon": [
+         {
+          "x": 0.5486111,
+          "y": 0.5882813
+         },
+         {
+          "x": 0.60833335,
+          "y": 0.59296876
+         },
+         {
+          "x": 0.6041667,
+          "y": 0.6117188
+         },
+         {
+          "x": 0.54444444,
+          "y": 0.6070312
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdDs6cSIUCy/40_57.60.webp"
+     },
+     {
+      "id": "med_cb4b89fc98083aa947148ff44340",
+      "position": 41,
+      "timestampSeconds": 58.87,
+      "onScreenTextRegions": [
+       {
+        "text": "ecodrive\nCREATIVE MACHINE",
+        "polygon": [
+         {
+          "x": 0.4027778,
+          "y": 0.4328125
+         },
+         {
+          "x": 0.52916664,
+          "y": 0.4328125
+         },
+         {
+          "x": 0.52916664,
+          "y": 0.48671874
+         },
+         {
+          "x": 0.4027778,
+          "y": 0.48671874
+         }
+        ]
+       },
+       {
+        "text": "注意",
+        "polygon": [
+         {
+          "x": 0.93194443,
+          "y": 0.553125
+         },
+         {
+          "x": 0.9597222,
+          "y": 0.553125
+         },
+         {
+          "x": 0.9597222,
+          "y": 0.5703125
+         },
+         {
+          "x": 0.93194443,
+          "y": 0.5703125
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdDs6cSIUCy/41_58.87.webp"
+     },
+     {
+      "id": "med_848c3d61581e20f57f4a257c6df2",
+      "position": 42,
+      "timestampSeconds": 59.87,
+      "onScreenTextRegions": [
+       {
+        "text": "12",
+        "polygon": [
+         {
+          "x": 0.21527778,
+          "y": 0.1625
+         },
+         {
+          "x": 0.26666668,
+          "y": 0.1625
+         },
+         {
+          "x": 0.26666668,
+          "y": 0.1921875
+         },
+         {
+          "x": 0.21527778,
+          "y": 0.1921875
+         }
+        ]
+       },
+       {
+        "text": "MILK",
+        "polygon": [
+         {
+          "x": 0.13611111,
+          "y": 0.4125
+         },
+         {
+          "x": 0.1736111,
+          "y": 0.4125
+         },
+         {
+          "x": 0.1736111,
+          "y": 0.4390625
+         },
+         {
+          "x": 0.13611111,
+          "y": 0.4390625
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdDs6cSIUCy/42_59.87.webp"
+     },
+     {
+      "id": "med_a717e5ba3335c44eaee3b19f71c2",
+      "position": 43,
+      "timestampSeconds": 61.87,
+      "onScreenTextRegions": [
+       {
+        "text": "eco drive",
+        "polygon": [
+         {
+          "x": 0.55277777,
+          "y": 0.36484376
+         },
+         {
+          "x": 0.71944445,
+          "y": 0.35859376
+         },
+         {
+          "x": 0.7222222,
+          "y": 0.38203126
+         },
+         {
+          "x": 0.5555556,
+          "y": 0.38828126
+         }
+        ]
+       },
+       {
+        "text": "DRIVING INSTITUTE",
+        "polygon": [
+         {
+          "x": 0.57361114,
+          "y": 0.3859375
+         },
+         {
+          "x": 0.7013889,
+          "y": 0.384375
+         },
+         {
+          "x": 0.7013889,
+          "y": 0.396875
+         },
+         {
+          "x": 0.57361114,
+          "y": 0.3984375
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdDs6cSIUCy/43_61.87.webp"
+     }
+    ]
+   }
+  ],
+  "profileEmails": [],
+  "engagementRatePerViews": 6.35658368836778,
+  "engagementRatePerFollowers": 3.143610043764438,
+  "viewsRatePerFollowers": 49.45439559801725,
+  "profileFollowingCount": 406,
+  "profilePostsCount": 148,
+  "coAuthors": [],
+  "profileBio": "✨Shaping Dreams In Arabian Sands 🏝️\n📍Dubai \n🇦🇪 UAE Licensed Influencer",
+  "profileVerified": true,
+  "locationPlatformId": null,
+  "locationName": null,
+  "locationAddress": null,
+  "locationCity": null,
+  "locationCitySource": null,
+  "locationCityConfidence": null,
+  "locationProvince": null,
+  "locationProvinceSource": null,
+  "locationProvinceConfidence": null,
+  "locationCountry": null,
+  "locationCountryCode": null,
+  "locationCountrySource": null,
+  "locationCountryConfidence": null,
+  "locationCompleteAddress": null,
+  "locationCoordinates": null,
+  "locationCoordinatesSource": null,
+  "locationCoordinatesConfidence": null,
+  "profileLocationPlatformId": null,
+  "profileLocationCompleteAddress": null,
+  "profileLocationLatitude": null,
+  "profileLocationLongitude": null,
+  "audioPlatformId": "18490481335101579",
+  "audioTitle": "Original audio",
+  "audioAuthor": "dubai.trekker",
+  "audioType": "original",
+  "audioCopyrighted": false,
+  "commentsGlobalSentimentPolarity": 0,
+  "commentsGlobalSentimentPolarityConfidence": 0,
+  "captionLanguage": null,
+  "popularComments": [],
+  "createdAt": "2026-10-02T07:30:50.214Z",
+  "updatedAt": "2026-11-24T05:19:07.102Z"
+ }
+}

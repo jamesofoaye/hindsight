@@ -1,0 +1,695 @@
+{
+ "name": "25_female_instructor",
+ "request": {
+  "operator": "or",
+  "queries": [
+   {
+    "name": "caption",
+    "operator": "and",
+    "filters": {
+     "caption": {
+      "includesExactly": {
+       "values": [
+        "female instructor",
+        "female driving instructor",
+        "lady instructor",
+        "lady driving instructor",
+        "women driving instructor",
+        "female trainer",
+        "lady trainer",
+        "lady driver",
+        "female driving"
+       ]
+      }
+     }
+    },
+    "queries": [
+     {
+      "operator": "or",
+      "filters": {
+       "caption": {
+        "includesExactly": {
+         "values": [
+          "uae",
+          "u.a.e",
+          "dubai",
+          "abu dhabi",
+          "abudhabi",
+          "sharjah",
+          "ajman",
+          "al ain",
+          "ras al khaimah",
+          "fujairah",
+          "mussafah",
+          "emirates driving"
+         ]
+        }
+       },
+       "transcript": {
+        "includesExactly": {
+         "values": [
+          "uae",
+          "u.a.e",
+          "dubai",
+          "abu dhabi",
+          "abudhabi",
+          "sharjah",
+          "ajman",
+          "al ain",
+          "ras al khaimah",
+          "fujairah",
+          "mussafah",
+          "emirates driving"
+         ]
+        }
+       },
+       "onScreenText": {
+        "includesExactly": {
+         "values": [
+          "uae",
+          "u.a.e",
+          "dubai",
+          "abu dhabi",
+          "abudhabi",
+          "sharjah",
+          "ajman",
+          "al ain",
+          "ras al khaimah",
+          "fujairah",
+          "mussafah",
+          "emirates driving"
+         ]
+        }
+       },
+       "hashtags": {
+        "includesFuzzy": {
+         "values": [
+          "uae",
+          "dubai",
+          "abudhabi",
+          "sharjah"
+         ],
+         "operator": "or"
+        }
+       },
+       "locationCountryCode": {
+        "includes": [
+         "AE"
+        ]
+       }
+      }
+     },
+     {
+      "operator": "or",
+      "filters": {
+       "caption": {
+        "includesExactly": {
+         "values": [
+          "licence",
+          "license",
+          "driving school",
+          "driving test",
+          "driving class",
+          "driving classes",
+          "driving lessons",
+          "driving instructor",
+          "instructor",
+          "learner",
+          "rta",
+          "driving institute",
+          "driving academy",
+          "driving center",
+          "driving centre"
+         ]
+        }
+       },
+       "transcript": {
+        "includesExactly": {
+         "values": [
+          "licence",
+          "license",
+          "driving school",
+          "driving test",
+          "driving class",
+          "driving classes",
+          "driving lessons",
+          "driving instructor",
+          "instructor",
+          "learner",
+          "rta",
+          "driving institute",
+          "driving academy",
+          "driving center",
+          "driving centre"
+         ]
+        }
+       },
+       "onScreenText": {
+        "includesExactly": {
+         "values": [
+          "licence",
+          "license",
+          "driving school",
+          "driving test",
+          "driving class",
+          "driving classes",
+          "driving lessons",
+          "driving instructor",
+          "instructor",
+          "learner",
+          "rta",
+          "driving institute",
+          "driving academy",
+          "driving center",
+          "driving centre"
+         ]
+        }
+       }
+      }
+     }
+    ]
+   },
+   {
+    "name": "said",
+    "operator": "and",
+    "filters": {
+     "transcript": {
+      "includesExactly": {
+       "values": [
+        "female instructor",
+        "female driving instructor",
+        "lady instructor",
+        "lady driving instructor",
+        "women driving instructor",
+        "female trainer",
+        "lady trainer",
+        "lady driver",
+        "female driving"
+       ]
+      }
+     }
+    },
+    "queries": [
+     {
+      "operator": "or",
+      "filters": {
+       "caption": {
+        "includesExactly": {
+         "values": [
+          "uae",
+          "u.a.e",
+          "dubai",
+          "abu dhabi",
+          "abudhabi",
+          "sharjah",
+          "ajman",
+          "al ain",
+          "ras al khaimah",
+          "fujairah",
+          "mussafah",
+          "emirates driving"
+         ]
+        }
+       },
+       "transcript": {
+        "includesExactly": {
+         "values": [
+          "uae",
+          "u.a.e",
+          "dubai",
+          "abu dhabi",
+          "abudhabi",
+          "sharjah",
+          "ajman",
+          "al ain",
+          "ras al khaimah",
+          "fujairah",
+          "mussafah",
+          "emirates driving"
+         ]
+        }
+       },
+       "onScreenText": {
+        "includesExactly": {
+         "values": [
+          "uae",
+          "u.a.e",
+          "dubai",
+          "abu dhabi",
+          "abudhabi",
+          "sharjah",
+          "ajman",
+          "al ain",
+          "ras al khaimah",
+          "fujairah",
+          "mussafah",
+          "emirates driving"
+         ]
+        }
+       },
+       "hashtags": {
+        "includesFuzzy": {
+         "values": [
+          "uae",
+          "dubai",
+          "abudhabi",
+          "sharjah"
+         ],
+         "operator": "or"
+        }
+       },
+       "locationCountryCode": {
+        "includes": [
+         "AE"
+        ]
+       }
+      }
+     },
+     {
+      "operator": "or",
+      "filters": {
+       "caption": {
+        "includesExactly": {
+         "values": [
+          "licence",
+          "license",
+          "driving school",
+          "driving test",
+          "driving class",
+          "driving classes",
+          "driving lessons",
+          "driving instructor",
+          "instructor",
+          "learner",
+          "rta",
+          "driving institute",
+          "driving academy",
+          "driving center",
+          "driving centre"
+         ]
+        }
+       },
+       "transcript": {
+        "includesExactly": {
+         "values": [
+          "licence",
+          "license",
+          "driving school",
+          "driving test",
+          "driving class",
+          "driving classes",
+          "driving lessons",
+          "driving instructor",
+          "instructor",
+          "learner",
+          "rta",
+          "driving institute",
+          "driving academy",
+          "driving center",
+          "driving centre"
+         ]
+        }
+       },
+       "onScreenText": {
+        "includesExactly": {
+         "values": [
+          "licence",
+          "license",
+          "driving school",
+          "driving test",
+          "driving class",
+          "driving classes",
+          "driving lessons",
+          "driving instructor",
+          "instructor",
+          "learner",
+          "rta",
+          "driving institute",
+          "driving academy",
+          "driving center",
+          "driving centre"
+         ]
+        }
+       }
+      }
+     }
+    ]
+   },
+   {
+    "name": "onscreen",
+    "operator": "and",
+    "filters": {
+     "onScreenText": {
+      "includesExactly": {
+       "values": [
+        "female instructor",
+        "female driving instructor",
+        "lady instructor",
+        "lady driving instructor",
+        "women driving instructor",
+        "female trainer",
+        "lady trainer",
+        "lady driver",
+        "female driving"
+       ]
+      }
+     }
+    },
+    "queries": [
+     {
+      "operator": "or",
+      "filters": {
+       "caption": {
+        "includesExactly": {
+         "values": [
+          "uae",
+          "u.a.e",
+          "dubai",
+          "abu dhabi",
+          "abudhabi",
+          "sharjah",
+          "ajman",
+          "al ain",
+          "ras al khaimah",
+          "fujairah",
+          "mussafah",
+          "emirates driving"
+         ]
+        }
+       },
+       "transcript": {
+        "includesExactly": {
+         "values": [
+          "uae",
+          "u.a.e",
+          "dubai",
+          "abu dhabi",
+          "abudhabi",
+          "sharjah",
+          "ajman",
+          "al ain",
+          "ras al khaimah",
+          "fujairah",
+          "mussafah",
+          "emirates driving"
+         ]
+        }
+       },
+       "onScreenText": {
+        "includesExactly": {
+         "values": [
+          "uae",
+          "u.a.e",
+          "dubai",
+          "abu dhabi",
+          "abudhabi",
+          "sharjah",
+          "ajman",
+          "al ain",
+          "ras al khaimah",
+          "fujairah",
+          "mussafah",
+          "emirates driving"
+         ]
+        }
+       },
+       "hashtags": {
+        "includesFuzzy": {
+         "values": [
+          "uae",
+          "dubai",
+          "abudhabi",
+          "sharjah"
+         ],
+         "operator": "or"
+        }
+       },
+       "locationCountryCode": {
+        "includes": [
+         "AE"
+        ]
+       }
+      }
+     },
+     {
+      "operator": "or",
+      "filters": {
+       "caption": {
+        "includesExactly": {
+         "values": [
+          "licence",
+          "license",
+          "driving school",
+          "driving test",
+          "driving class",
+          "driving classes",
+          "driving lessons",
+          "driving instructor",
+          "instructor",
+          "learner",
+          "rta",
+          "driving institute",
+          "driving academy",
+          "driving center",
+          "driving centre"
+         ]
+        }
+       },
+       "transcript": {
+        "includesExactly": {
+         "values": [
+          "licence",
+          "license",
+          "driving school",
+          "driving test",
+          "driving class",
+          "driving classes",
+          "driving lessons",
+          "driving instructor",
+          "instructor",
+          "learner",
+          "rta",
+          "driving institute",
+          "driving academy",
+          "driving center",
+          "driving centre"
+         ]
+        }
+       },
+       "onScreenText": {
+        "includesExactly": {
+         "values": [
+          "licence",
+          "license",
+          "driving school",
+          "driving test",
+          "driving class",
+          "driving classes",
+          "driving lessons",
+          "driving instructor",
+          "instructor",
+          "learner",
+          "rta",
+          "driving institute",
+          "driving academy",
+          "driving center",
+          "driving centre"
+         ]
+        }
+       }
+      }
+     }
+    ]
+   },
+   {
+    "name": "hashtag",
+    "operator": "and",
+    "filters": {
+     "hashtags": {
+      "includesFuzzy": {
+       "values": [
+        "femaleinstructor",
+        "ladyinstructor"
+       ],
+       "operator": "or"
+      }
+     }
+    },
+    "queries": [
+     {
+      "operator": "or",
+      "filters": {
+       "caption": {
+        "includesExactly": {
+         "values": [
+          "uae",
+          "u.a.e",
+          "dubai",
+          "abu dhabi",
+          "abudhabi",
+          "sharjah",
+          "ajman",
+          "al ain",
+          "ras al khaimah",
+          "fujairah",
+          "mussafah",
+          "emirates driving"
+         ]
+        }
+       },
+       "transcript": {
+        "includesExactly": {
+         "values": [
+          "uae",
+          "u.a.e",
+          "dubai",
+          "abu dhabi",
+          "abudhabi",
+          "sharjah",
+          "ajman",
+          "al ain",
+          "ras al khaimah",
+          "fujairah",
+          "mussafah",
+          "emirates driving"
+         ]
+        }
+       },
+       "onScreenText": {
+        "includesExactly": {
+         "values": [
+          "uae",
+          "u.a.e",
+          "dubai",
+          "abu dhabi",
+          "abudhabi",
+          "sharjah",
+          "ajman",
+          "al ain",
+          "ras al khaimah",
+          "fujairah",
+          "mussafah",
+          "emirates driving"
+         ]
+        }
+       },
+       "hashtags": {
+        "includesFuzzy": {
+         "values": [
+          "uae",
+          "dubai",
+          "abudhabi",
+          "sharjah"
+         ],
+         "operator": "or"
+        }
+       },
+       "locationCountryCode": {
+        "includes": [
+         "AE"
+        ]
+       }
+      }
+     },
+     {
+      "operator": "or",
+      "filters": {
+       "caption": {
+        "includesExactly": {
+         "values": [
+          "licence",
+          "license",
+          "driving school",
+          "driving test",
+          "driving class",
+          "driving classes",
+          "driving lessons",
+          "driving instructor",
+          "instructor",
+          "learner",
+          "rta",
+          "driving institute",
+          "driving academy",
+          "driving center",
+          "driving centre"
+         ]
+        }
+       },
+       "transcript": {
+        "includesExactly": {
+         "values": [
+          "licence",
+          "license",
+          "driving school",
+          "driving test",
+          "driving class",
+          "driving classes",
+          "driving lessons",
+          "driving instructor",
+          "instructor",
+          "learner",
+          "rta",
+          "driving institute",
+          "driving academy",
+          "driving center",
+          "driving centre"
+         ]
+        }
+       },
+       "onScreenText": {
+        "includesExactly": {
+         "values": [
+          "licence",
+          "license",
+          "driving school",
+          "driving test",
+          "driving class",
+          "driving classes",
+          "driving lessons",
+          "driving instructor",
+          "instructor",
+          "learner",
+          "rta",
+          "driving institute",
+          "driving academy",
+          "driving center",
+          "driving centre"
+         ]
+        }
+       }
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "projection": "basic",
+ "sort": "viewsCount:desc",
+ "totalCount": 0,
+ "pulled": 0,
+ "creditsConsumed": 0,
+ "pages": [
+  {
+   "data": {
+    "aggregations": {
+     "totalViewsCount": null,
+     "averageViewsCount": null,
+     "totalInteractionsCount": null,
+     "averageInteractionsCount": null
+    },
+    "results": []
+   },
+   "metadata": {
+    "requestId": "req_MvZIpZdZ77jVIgo8tRi4TBX0zZlp",
+    "executionTime": 1005,
+    "timestamp": 1797061617839,
+    "creditsConsumed": 0,
+    "pagination": {
+     "offset": 0,
+     "limit": 100,
+     "totalCount": 0
+    }
+   }
+  }
+ ]
+}

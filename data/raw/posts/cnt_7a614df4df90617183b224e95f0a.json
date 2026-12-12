@@ -1,0 +1,1795 @@
+{
+ "source": "search",
+ "projection": "full",
+ "post": {
+  "id": "cnt_7a614df4df90617183b224e95f0a",
+  "matchedQueries": [],
+  "platform": "instagram",
+  "profileId": "prf_70168590ce0b02193d18211d8999",
+  "profileHandle": "ahmad.alteneiji",
+  "profileDisplayName": "Ahmad Al Teneiji\nأحمد بن هاشل الطنيجي",
+  "format": "video",
+  "platformType": "reel",
+  "title": null,
+  "caption": "Moving from the UK to Dubai?\n\nFrom exchanging your driving license to building your network, finding a rugby club, and planning your next night out, here’s your quick guide to settling in. \n\nSave this for your move and comment UK to get all the links you need!\n\n#DubaiLife #MovingToDubai #BritishInDubai #DubaiGuide #LifeInDubai",
+  "thumbnailMediaId": "med_c7fbea08d58864444ee979540801",
+  "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/De7FjP7uE9m/thumbnail.webp",
+  "publishedAt": "2026-10-25T16:01:08.000Z",
+  "viewsCount": 3482,
+  "likesCount": 113,
+  "sharesCount": 4,
+  "commentsCount": 14,
+  "interactionsCount": 131,
+  "profileFollowersCount": 26348,
+  "mediaCount": 1,
+  "hashtags": [
+   "#dubailife",
+   "#movingtodubai",
+   "#britishindubai",
+   "#dubaiguide",
+   "#lifeindubai"
+  ],
+  "mentions": [],
+  "platformId": "De7FjP7uE9m",
+  "profilePlatformId": "52755842941",
+  "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/ahmad.alteneiji/pfp.webp",
+  "media": [
+   {
+    "type": "video",
+    "duration": 55.082,
+    "caption": null,
+    "onScreenText": [
+     "you're moving to Dubai,",
+     "DRIVER LICENCE",
+     "UNITED ARAB EMIRATES",
+     "UAE",
+     "Your license.",
+     "license swaps straight",
+     "The British Chamber",
+     "öjl i Jl ä àj ė",
+     "BRITISH CHAMBER",
+     "ä ilh JJ",
+     "OF COMMERCE",
+     "ABU DHABI",
+     "pick one and register.",
+     "View more",
+     "BCCD BUSINESS BRIEFING",
+     "BCCD Business Briefing: Building Human Capital",
+     "for Business Growth, Sponsored by Kaplan",
+     "Wed, 28th Oct 2026\nMarasi Dr - Business Bay - Dubai",
+     "People are fundamental to any business performance, but the skills organisations need and the expectations of their workforce",
+     "skills organisations need and the expectations of their workforce continue to evolve. Businesses today must also consider how they develop their people, keep them engaged and create meaningful",
+     "develop their people, keep them engaged and create meaningful experiences for the for individual long-term growth that will naturally impact the business.",
+     "has been here",
+     "DUBAI EXILES RU",
+     "XV",
+     "check out their website",
+     "EXILES",
+     "ALDAR",
+     "BECOME A MEMBER",
+     "VIEW TRAINING TIMES",
+     "60",
+     "22",
+     "YEARS RUNNING",
+     "TEAMS FIELDED",
+     "600+",
+     "1966",
+     "EST. IN DUBAI",
+     "ACTIVE PLAYERS",
+     "SINCE 1088",
+     "THE HOME OF",
+     "GULF SPORT",
+     "The 2026-27 season marks 60 years of Dubai Exiles RFC - the UAE's oldest",
+     "rugby club and a cornerstone of the game across the Gulf region.",
+     "From the original expats who pitched up on a sand field to today's thriving",
+     "rugby and netball community, the Exiles have always stood for the same thing:",
+     "play hard, look after each other, and welcome anyone who fancies a go.",
+     "for training times",
+     "I EXILES",
+     "rugby club and a comnerstone of the game across the Gulf region.",
+     "OUR STORY →",
+     "any sessions.",
+     "UBA",
+     "MEN'S & WOMEN'S RUGBY Competitive league rugby for men and women at The Sevens.",
+     "The",
+     "MINIS & YOUTH\nFrom age 4 upward - one of the largest junior rugby sections in the region.\nJOIN NOW →",
+     "BLUE\n25TH ANNIVERSARY TOUR\n25 October Jubilee Park Expo City Dubai",
+     "LIVENATION.ME\nter\nLIVE NATION",
+     "82",
+     "Live at Expo"
+    ],
+    "transcript": null,
+    "transcriptSentimentPolarity": null,
+    "transcriptSentimentPolarityConfidence": null,
+    "tags": [],
+    "transcriptLanguage": null,
+    "transcriptChunks": null,
+    "frames": [
+     {
+      "id": "med_4666a974519ab9f5bc908fd07b49",
+      "position": 1,
+      "timestampSeconds": 1.6,
+      "onScreenTextRegions": [
+       {
+        "text": "you're moving to Dubai,",
+        "polygon": [
+         {
+          "x": 0.15,
+          "y": 0.54375
+         },
+         {
+          "x": 0.9097222,
+          "y": 0.54375
+         },
+         {
+          "x": 0.9097222,
+          "y": 0.5875
+         },
+         {
+          "x": 0.15,
+          "y": 0.5875
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/De7FjP7uE9m/1_1.60.0a1e2c5964678bb12478a8e7049f979f.3148042_3180819.webp"
+     },
+     {
+      "id": "med_29d9a4b4f6342ec8e996f7e0d093",
+      "position": 2,
+      "timestampSeconds": 6.2,
+      "onScreenTextRegions": [
+       {
+        "text": "DRIVER LICENCE",
+        "polygon": [
+         {
+          "x": 0.3013889,
+          "y": 0.3125
+         },
+         {
+          "x": 0.5402778,
+          "y": 0.3125
+         },
+         {
+          "x": 0.5402778,
+          "y": 0.328125
+         },
+         {
+          "x": 0.3013889,
+          "y": 0.328125
+         }
+        ]
+       },
+       {
+        "text": "UNITED ARAB EMIRATES",
+        "polygon": [
+         {
+          "x": 0.3013889,
+          "y": 0.3265625
+         },
+         {
+          "x": 0.51666665,
+          "y": 0.3265625
+         },
+         {
+          "x": 0.51666665,
+          "y": 0.3421875
+         },
+         {
+          "x": 0.3013889,
+          "y": 0.3421875
+         }
+        ]
+       },
+       {
+        "text": "UAE",
+        "polygon": [
+         {
+          "x": 0.35833332,
+          "y": 0.590625
+         },
+         {
+          "x": 0.4,
+          "y": 0.590625
+         },
+         {
+          "x": 0.4,
+          "y": 0.603125
+         },
+         {
+          "x": 0.35833332,
+          "y": 0.603125
+         }
+        ]
+       },
+       {
+        "text": "Your license.",
+        "polygon": [
+         {
+          "x": 0.31805557,
+          "y": 0.7078125
+         },
+         {
+          "x": 0.67638886,
+          "y": 0.7078125
+         },
+         {
+          "x": 0.67638886,
+          "y": 0.746875
+         },
+         {
+          "x": 0.31805557,
+          "y": 0.746875
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/De7FjP7uE9m/2_6.20.0a1e2c5964678bb12478a8e7049f979f.3180820_3201339.webp"
+     },
+     {
+      "id": "med_5e3c4b166ca04e500b8441d8560f",
+      "position": 3,
+      "timestampSeconds": 9,
+      "onScreenTextRegions": [
+       {
+        "text": "license swaps straight",
+        "polygon": [
+         {
+          "x": 0.17638889,
+          "y": 0.54375
+         },
+         {
+          "x": 0.82361114,
+          "y": 0.54375
+         },
+         {
+          "x": 0.82361114,
+          "y": 0.5875
+         },
+         {
+          "x": 0.17638889,
+          "y": 0.5875
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/De7FjP7uE9m/3_9.00.0a1e2c5964678bb12478a8e7049f979f.3201340_3235819.webp"
+     },
+     {
+      "id": "med_e15223444066da9dfd1ad9d1d825",
+      "position": 4,
+      "timestampSeconds": 18.4,
+      "onScreenTextRegions": [
+       {
+        "text": "The British Chamber",
+        "polygon": [
+         {
+          "x": 0.19305556,
+          "y": 0.5421875
+         },
+         {
+          "x": 0.7986111,
+          "y": 0.5421875
+         },
+         {
+          "x": 0.7986111,
+          "y": 0.5796875
+         },
+         {
+          "x": 0.19305556,
+          "y": 0.5796875
+         }
+        ]
+       },
+       {
+        "text": "öjl i Jl ä àj ė",
+        "polygon": [
+         {
+          "x": 0.26666668,
+          "y": 0.7546875
+         },
+         {
+          "x": 0.45972222,
+          "y": 0.7546875
+         },
+         {
+          "x": 0.45972222,
+          "y": 0.771875
+         },
+         {
+          "x": 0.26666668,
+          "y": 0.771875
+         }
+        ]
+       },
+       {
+        "text": "BRITISH CHAMBER",
+        "polygon": [
+         {
+          "x": 0.5541667,
+          "y": 0.7546875
+         },
+         {
+          "x": 0.75555557,
+          "y": 0.7546875
+         },
+         {
+          "x": 0.75555557,
+          "y": 0.771875
+         },
+         {
+          "x": 0.5541667,
+          "y": 0.771875
+         }
+        ]
+       },
+       {
+        "text": "ä ilh JJ",
+        "polygon": [
+         {
+          "x": 0.28055555,
+          "y": 0.76875
+         },
+         {
+          "x": 0.4625,
+          "y": 0.765625
+         },
+         {
+          "x": 0.46388888,
+          "y": 0.7875
+         },
+         {
+          "x": 0.28194445,
+          "y": 0.790625
+         }
+        ]
+       },
+       {
+        "text": "OF COMMERCE",
+        "polygon": [
+         {
+          "x": 0.5541667,
+          "y": 0.76875
+         },
+         {
+          "x": 0.7152778,
+          "y": 0.76875
+         },
+         {
+          "x": 0.7152778,
+          "y": 0.7859375
+         },
+         {
+          "x": 0.5541667,
+          "y": 0.7859375
+         }
+        ]
+       },
+       {
+        "text": "ABU DHABI",
+        "polygon": [
+         {
+          "x": 0.55138886,
+          "y": 0.7828125
+         },
+         {
+          "x": 0.64166665,
+          "y": 0.7828125
+         },
+         {
+          "x": 0.64166665,
+          "y": 0.8
+         },
+         {
+          "x": 0.55138886,
+          "y": 0.8
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/De7FjP7uE9m/4_18.40.0a1e2c5964678bb12478a8e7049f979f.3235820_3272775.webp"
+     },
+     {
+      "id": "med_f157ad3efb4bf5949e2374c56f9b",
+      "position": 5,
+      "timestampSeconds": 26.4,
+      "onScreenTextRegions": [
+       {
+        "text": "pick one and register.",
+        "polygon": [
+         {
+          "x": 0.2013889,
+          "y": 0.196875
+         },
+         {
+          "x": 0.7902778,
+          "y": 0.196875
+         },
+         {
+          "x": 0.7902778,
+          "y": 0.2359375
+         },
+         {
+          "x": 0.2013889,
+          "y": 0.2359375
+         }
+        ]
+       },
+       {
+        "text": "View more",
+        "polygon": [
+         {
+          "x": 0.44583333,
+          "y": 0.2734375
+         },
+         {
+          "x": 0.55972224,
+          "y": 0.2734375
+         },
+         {
+          "x": 0.55972224,
+          "y": 0.2890625
+         },
+         {
+          "x": 0.44583333,
+          "y": 0.2890625
+         }
+        ]
+       },
+       {
+        "text": "BCCD BUSINESS BRIEFING",
+        "polygon": [
+         {
+          "x": 0.4,
+          "y": 0.425
+         },
+         {
+          "x": 0.7416667,
+          "y": 0.425
+         },
+         {
+          "x": 0.7416667,
+          "y": 0.440625
+         },
+         {
+          "x": 0.4,
+          "y": 0.440625
+         }
+        ]
+       },
+       {
+        "text": "BCCD Business Briefing: Building Human Capital",
+        "polygon": [
+         {
+          "x": 0.25,
+          "y": 0.465625
+         },
+         {
+          "x": 0.725,
+          "y": 0.465625
+         },
+         {
+          "x": 0.725,
+          "y": 0.4765625
+         },
+         {
+          "x": 0.25,
+          "y": 0.4765625
+         }
+        ]
+       },
+       {
+        "text": "for Business Growth, Sponsored by Kaplan",
+        "polygon": [
+         {
+          "x": 0.25,
+          "y": 0.4796875
+         },
+         {
+          "x": 0.6652778,
+          "y": 0.4796875
+         },
+         {
+          "x": 0.6652778,
+          "y": 0.490625
+         },
+         {
+          "x": 0.25,
+          "y": 0.490625
+         }
+        ]
+       },
+       {
+        "text": "Wed, 28th Oct 2026\nMarasi Dr - Business Bay - Dubai",
+        "polygon": [
+         {
+          "x": 0.25,
+          "y": 0.5015625
+         },
+         {
+          "x": 0.51666665,
+          "y": 0.5015625
+         },
+         {
+          "x": 0.51666665,
+          "y": 0.5265625
+         },
+         {
+          "x": 0.25,
+          "y": 0.5265625
+         }
+        ]
+       },
+       {
+        "text": "People are fundamental to any business performance, but the skills organisations need and the expectations of their workforce",
+        "polygon": [
+         {
+          "x": 0.24722221,
+          "y": 0.5390625
+         },
+         {
+          "x": 0.7416667,
+          "y": 0.5390625
+         },
+         {
+          "x": 0.7416667,
+          "y": 0.5640625
+         },
+         {
+          "x": 0.24722221,
+          "y": 0.5640625
+         }
+        ]
+       },
+       {
+        "text": "skills organisations need and the expectations of their workforce continue to evolve. Businesses today must also consider how they develop their people, keep them engaged and create meaningful",
+        "polygon": [
+         {
+          "x": 0.24444444,
+          "y": 0.5640625
+         },
+         {
+          "x": 0.75555557,
+          "y": 0.5640625
+         },
+         {
+          "x": 0.75555557,
+          "y": 0.5921875
+         },
+         {
+          "x": 0.24444444,
+          "y": 0.5921875
+         }
+        ]
+       },
+       {
+        "text": "develop their people, keep them engaged and create meaningful experiences for the for individual long-term growth that will naturally impact the business.",
+        "polygon": [
+         {
+          "x": 0.24722221,
+          "y": 0.5953125
+         },
+         {
+          "x": 0.70694447,
+          "y": 0.5953125
+         },
+         {
+          "x": 0.70694447,
+          "y": 0.6203125
+         },
+         {
+          "x": 0.24722221,
+          "y": 0.6203125
+         }
+        ]
+       },
+       {
+        "text": "View more",
+        "polygon": [
+         {
+          "x": 0.44444445,
+          "y": 0.6390625
+         },
+         {
+          "x": 0.55972224,
+          "y": 0.6421875
+         },
+         {
+          "x": 0.55833334,
+          "y": 0.659375
+         },
+         {
+          "x": 0.44305557,
+          "y": 0.65625
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/De7FjP7uE9m/5_26.40.0a1e2c5964678bb12478a8e7049f979f.3272776_3309955.webp"
+     },
+     {
+      "id": "med_c41a0ab20f2ba2795b43f96acd2e",
+      "position": 6,
+      "timestampSeconds": 33.4,
+      "onScreenTextRegions": [
+       {
+        "text": "has been here",
+        "polygon": [
+         {
+          "x": 0.29027778,
+          "y": 0.54375
+         },
+         {
+          "x": 0.7097222,
+          "y": 0.54375
+         },
+         {
+          "x": 0.7097222,
+          "y": 0.58125
+         },
+         {
+          "x": 0.29027778,
+          "y": 0.58125
+         }
+        ]
+       },
+       {
+        "text": "DUBAI EXILES RU",
+        "polygon": [
+         {
+          "x": 0.37222221,
+          "y": 0.765625
+         },
+         {
+          "x": 0.49166667,
+          "y": 0.83125
+         },
+         {
+          "x": 0.4625,
+          "y": 0.846875
+         },
+         {
+          "x": 0.34444445,
+          "y": 0.78125
+         }
+        ]
+       },
+       {
+        "text": "XV",
+        "polygon": [
+         {
+          "x": 0.45972222,
+          "y": 0.76875
+         },
+         {
+          "x": 0.54583335,
+          "y": 0.76875
+         },
+         {
+          "x": 0.54583335,
+          "y": 0.7953125
+         },
+         {
+          "x": 0.45972222,
+          "y": 0.7953125
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/De7FjP7uE9m/6_33.40.0a1e2c5964678bb12478a8e7049f979f.3309956_3352809.webp"
+     },
+     {
+      "id": "med_7232933f7f29e2136a093f1ab5ed",
+      "position": 7,
+      "timestampSeconds": 35.8,
+      "onScreenTextRegions": [
+       {
+        "text": "check out their website",
+        "polygon": [
+         {
+          "x": 0.1736111,
+          "y": 0.1953125
+         },
+         {
+          "x": 0.8208333,
+          "y": 0.1953125
+         },
+         {
+          "x": 0.8208333,
+          "y": 0.228125
+         },
+         {
+          "x": 0.1736111,
+          "y": 0.228125
+         }
+        ]
+       },
+       {
+        "text": "EXILES",
+        "polygon": [
+         {
+          "x": 0.3472222,
+          "y": 0.278125
+         },
+         {
+          "x": 0.4097222,
+          "y": 0.278125
+         },
+         {
+          "x": 0.4097222,
+          "y": 0.290625
+         },
+         {
+          "x": 0.3472222,
+          "y": 0.290625
+         }
+        ]
+       },
+       {
+        "text": "ALDAR",
+        "polygon": [
+         {
+          "x": 0.5083333,
+          "y": 0.2796875
+         },
+         {
+          "x": 0.5763889,
+          "y": 0.2796875
+         },
+         {
+          "x": 0.5763889,
+          "y": 0.296875
+         },
+         {
+          "x": 0.5083333,
+          "y": 0.296875
+         }
+        ]
+       },
+       {
+        "text": "BECOME A MEMBER",
+        "polygon": [
+         {
+          "x": 0.25,
+          "y": 0.3390625
+         },
+         {
+          "x": 0.38333333,
+          "y": 0.3390625
+         },
+         {
+          "x": 0.38333333,
+          "y": 0.3546875
+         },
+         {
+          "x": 0.25,
+          "y": 0.3546875
+         }
+        ]
+       },
+       {
+        "text": "VIEW TRAINING TIMES",
+        "polygon": [
+         {
+          "x": 0.45416668,
+          "y": 0.3390625
+         },
+         {
+          "x": 0.60833335,
+          "y": 0.3390625
+         },
+         {
+          "x": 0.60833335,
+          "y": 0.3546875
+         },
+         {
+          "x": 0.45416668,
+          "y": 0.3546875
+         }
+        ]
+       },
+       {
+        "text": "60",
+        "polygon": [
+         {
+          "x": 0.3263889,
+          "y": 0.4484375
+         },
+         {
+          "x": 0.37222221,
+          "y": 0.4484375
+         },
+         {
+          "x": 0.37222221,
+          "y": 0.4703125
+         },
+         {
+          "x": 0.3263889,
+          "y": 0.4703125
+         }
+        ]
+       },
+       {
+        "text": "22",
+        "polygon": [
+         {
+          "x": 0.62777776,
+          "y": 0.4484375
+         },
+         {
+          "x": 0.6736111,
+          "y": 0.4484375
+         },
+         {
+          "x": 0.6736111,
+          "y": 0.4703125
+         },
+         {
+          "x": 0.62777776,
+          "y": 0.4703125
+         }
+        ]
+       },
+       {
+        "text": "YEARS RUNNING",
+        "polygon": [
+         {
+          "x": 0.29583332,
+          "y": 0.471875
+         },
+         {
+          "x": 0.40138888,
+          "y": 0.4734375
+         },
+         {
+          "x": 0.4,
+          "y": 0.4859375
+         },
+         {
+          "x": 0.29583332,
+          "y": 0.484375
+         }
+        ]
+       },
+       {
+        "text": "TEAMS FIELDED",
+        "polygon": [
+         {
+          "x": 0.6,
+          "y": 0.4734375
+         },
+         {
+          "x": 0.7013889,
+          "y": 0.4734375
+         },
+         {
+          "x": 0.7013889,
+          "y": 0.4859375
+         },
+         {
+          "x": 0.6,
+          "y": 0.4859375
+         }
+        ]
+       },
+       {
+        "text": "600+",
+        "polygon": [
+         {
+          "x": 0.30416667,
+          "y": 0.5296875
+         },
+         {
+          "x": 0.39166668,
+          "y": 0.5296875
+         },
+         {
+          "x": 0.39166668,
+          "y": 0.5546875
+         },
+         {
+          "x": 0.30416667,
+          "y": 0.5546875
+         }
+        ]
+       },
+       {
+        "text": "1966",
+        "polygon": [
+         {
+          "x": 0.60833335,
+          "y": 0.5296875
+         },
+         {
+          "x": 0.69305557,
+          "y": 0.5296875
+         },
+         {
+          "x": 0.69305557,
+          "y": 0.5546875
+         },
+         {
+          "x": 0.60833335,
+          "y": 0.5546875
+         }
+        ]
+       },
+       {
+        "text": "EST. IN DUBAI",
+        "polygon": [
+         {
+          "x": 0.60555553,
+          "y": 0.55625
+         },
+         {
+          "x": 0.6958333,
+          "y": 0.55625
+         },
+         {
+          "x": 0.6958333,
+          "y": 0.56875
+         },
+         {
+          "x": 0.60555553,
+          "y": 0.56875
+         }
+        ]
+       },
+       {
+        "text": "ACTIVE PLAYERS",
+        "polygon": [
+         {
+          "x": 0.29583332,
+          "y": 0.5578125
+         },
+         {
+          "x": 0.4027778,
+          "y": 0.5578125
+         },
+         {
+          "x": 0.4027778,
+          "y": 0.56875
+         },
+         {
+          "x": 0.29583332,
+          "y": 0.56875
+         }
+        ]
+       },
+       {
+        "text": "SINCE 1088",
+        "polygon": [
+         {
+          "x": 0.2611111,
+          "y": 0.6296875
+         },
+         {
+          "x": 0.3375,
+          "y": 0.6296875
+         },
+         {
+          "x": 0.3375,
+          "y": 0.640625
+         },
+         {
+          "x": 0.2611111,
+          "y": 0.640625
+         }
+        ]
+       },
+       {
+        "text": "THE HOME OF",
+        "polygon": [
+         {
+          "x": 0.22222222,
+          "y": 0.6484375
+         },
+         {
+          "x": 0.40555555,
+          "y": 0.6484375
+         },
+         {
+          "x": 0.40555555,
+          "y": 0.6703125
+         },
+         {
+          "x": 0.22222222,
+          "y": 0.6703125
+         }
+        ]
+       },
+       {
+        "text": "GULF SPORT",
+        "polygon": [
+         {
+          "x": 0.21944444,
+          "y": 0.6703125
+         },
+         {
+          "x": 0.39444444,
+          "y": 0.6703125
+         },
+         {
+          "x": 0.39444444,
+          "y": 0.6921875
+         },
+         {
+          "x": 0.21944444,
+          "y": 0.6921875
+         }
+        ]
+       },
+       {
+        "text": "The 2026-27 season marks 60 years of Dubai Exiles RFC - the UAE's oldest",
+        "polygon": [
+         {
+          "x": 0.22222222,
+          "y": 0.703125
+         },
+         {
+          "x": 0.7583333,
+          "y": 0.703125
+         },
+         {
+          "x": 0.7583333,
+          "y": 0.7140625
+         },
+         {
+          "x": 0.22222222,
+          "y": 0.7140625
+         }
+        ]
+       },
+       {
+        "text": "rugby club and a cornerstone of the game across the Gulf region.",
+        "polygon": [
+         {
+          "x": 0.22222222,
+          "y": 0.715625
+         },
+         {
+          "x": 0.66805553,
+          "y": 0.715625
+         },
+         {
+          "x": 0.66805553,
+          "y": 0.7265625
+         },
+         {
+          "x": 0.22222222,
+          "y": 0.7265625
+         }
+        ]
+       },
+       {
+        "text": "From the original expats who pitched up on a sand field to today's thriving",
+        "polygon": [
+         {
+          "x": 0.22222222,
+          "y": 0.7359375
+         },
+         {
+          "x": 0.7361111,
+          "y": 0.7359375
+         },
+         {
+          "x": 0.7361111,
+          "y": 0.746875
+         },
+         {
+          "x": 0.22222222,
+          "y": 0.746875
+         }
+        ]
+       },
+       {
+        "text": "rugby and netball community, the Exiles have always stood for the same thing:",
+        "polygon": [
+         {
+          "x": 0.21944444,
+          "y": 0.7453125
+         },
+         {
+          "x": 0.76666665,
+          "y": 0.7453125
+         },
+         {
+          "x": 0.76666665,
+          "y": 0.7609375
+         },
+         {
+          "x": 0.21944444,
+          "y": 0.7609375
+         }
+        ]
+       },
+       {
+        "text": "play hard, look after each other, and welcome anyone who fancies a go.",
+        "polygon": [
+         {
+          "x": 0.22222222,
+          "y": 0.759375
+         },
+         {
+          "x": 0.7125,
+          "y": 0.759375
+         },
+         {
+          "x": 0.7125,
+          "y": 0.7703125
+         },
+         {
+          "x": 0.22222222,
+          "y": 0.7703125
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/De7FjP7uE9m/7_35.80.0a1e2c5964678bb12478a8e7049f979f.3352810_3382903.webp"
+     },
+     {
+      "id": "med_48e8c20679c84e322d4878508055",
+      "position": 8,
+      "timestampSeconds": 36.8,
+      "onScreenTextRegions": [
+       {
+        "text": "for training times",
+        "polygon": [
+         {
+          "x": 0.2625,
+          "y": 0.1890625
+         },
+         {
+          "x": 0.73055553,
+          "y": 0.1921875
+         },
+         {
+          "x": 0.7291667,
+          "y": 0.2359375
+         },
+         {
+          "x": 0.2611111,
+          "y": 0.2328125
+         }
+        ]
+       },
+       {
+        "text": "I EXILES",
+        "polygon": [
+         {
+          "x": 0.3375,
+          "y": 0.2671875
+         },
+         {
+          "x": 0.4125,
+          "y": 0.2671875
+         },
+         {
+          "x": 0.4125,
+          "y": 0.2796875
+         },
+         {
+          "x": 0.3375,
+          "y": 0.2796875
+         }
+        ]
+       },
+       {
+        "text": "The 2026-27 season marks 60 years of Dubai Exiles RFC - the UAE's oldest",
+        "polygon": [
+         {
+          "x": 0.21944444,
+          "y": 0.3
+         },
+         {
+          "x": 0.76111114,
+          "y": 0.3
+         },
+         {
+          "x": 0.76111114,
+          "y": 0.315625
+         },
+         {
+          "x": 0.21944444,
+          "y": 0.315625
+         }
+        ]
+       },
+       {
+        "text": "rugby club and a comnerstone of the game across the Gulf region.",
+        "polygon": [
+         {
+          "x": 0.21944444,
+          "y": 0.3125
+         },
+         {
+          "x": 0.67083335,
+          "y": 0.3125
+         },
+         {
+          "x": 0.67083335,
+          "y": 0.328125
+         },
+         {
+          "x": 0.21944444,
+          "y": 0.328125
+         }
+        ]
+       },
+       {
+        "text": "From the original expats who pitched up on a sand field to today's thriving",
+        "polygon": [
+         {
+          "x": 0.21944444,
+          "y": 0.3328125
+         },
+         {
+          "x": 0.7416667,
+          "y": 0.3328125
+         },
+         {
+          "x": 0.7416667,
+          "y": 0.3484375
+         },
+         {
+          "x": 0.21944444,
+          "y": 0.3484375
+         }
+        ]
+       },
+       {
+        "text": "rugby and netball community, the Exiles have always stood for the same thing:",
+        "polygon": [
+         {
+          "x": 0.21944444,
+          "y": 0.34375
+         },
+         {
+          "x": 0.76666665,
+          "y": 0.34375
+         },
+         {
+          "x": 0.76666665,
+          "y": 0.359375
+         },
+         {
+          "x": 0.21944444,
+          "y": 0.359375
+         }
+        ]
+       },
+       {
+        "text": "play hard, look after each other, and welcome anyone who fancies a go.",
+        "polygon": [
+         {
+          "x": 0.22222222,
+          "y": 0.3578125
+         },
+         {
+          "x": 0.7125,
+          "y": 0.3578125
+         },
+         {
+          "x": 0.7125,
+          "y": 0.36875
+         },
+         {
+          "x": 0.22222222,
+          "y": 0.36875
+         }
+        ]
+       },
+       {
+        "text": "OUR STORY →",
+        "polygon": [
+         {
+          "x": 0.25277779,
+          "y": 0.3953125
+         },
+         {
+          "x": 0.35,
+          "y": 0.3953125
+         },
+         {
+          "x": 0.35,
+          "y": 0.4078125
+         },
+         {
+          "x": 0.25277779,
+          "y": 0.4078125
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/De7FjP7uE9m/8_36.80.0a1e2c5964678bb12478a8e7049f979f.3382904_3409085.webp"
+     },
+     {
+      "id": "med_895a75c02b59be2003e10b6a54ff",
+      "position": 9,
+      "timestampSeconds": 37.2,
+      "onScreenTextRegions": [
+       {
+        "text": "for training times",
+        "polygon": [
+         {
+          "x": 0.25972223,
+          "y": 0.1890625
+         },
+         {
+          "x": 0.7361111,
+          "y": 0.1921875
+         },
+         {
+          "x": 0.7347222,
+          "y": 0.2359375
+         },
+         {
+          "x": 0.25833333,
+          "y": 0.2328125
+         }
+        ]
+       },
+       {
+        "text": "EXILES",
+        "polygon": [
+         {
+          "x": 0.3402778,
+          "y": 0.265625
+         },
+         {
+          "x": 0.4097222,
+          "y": 0.265625
+         },
+         {
+          "x": 0.4097222,
+          "y": 0.278125
+         },
+         {
+          "x": 0.3402778,
+          "y": 0.278125
+         }
+        ]
+       },
+       {
+        "text": "ALDAR",
+        "polygon": [
+         {
+          "x": 0.50555557,
+          "y": 0.2671875
+         },
+         {
+          "x": 0.57916665,
+          "y": 0.2671875
+         },
+         {
+          "x": 0.57916665,
+          "y": 0.284375
+         },
+         {
+          "x": 0.50555557,
+          "y": 0.284375
+         }
+        ]
+       },
+       {
+        "text": "OUR STORY →",
+        "polygon": [
+         {
+          "x": 0.225,
+          "y": 0.69375
+         },
+         {
+          "x": 0.3375,
+          "y": 0.69375
+         },
+         {
+          "x": 0.3375,
+          "y": 0.709375
+         },
+         {
+          "x": 0.225,
+          "y": 0.709375
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/De7FjP7uE9m/9_37.20.0a1e2c5964678bb12478a8e7049f979f.3409086_3426339.webp"
+     },
+     {
+      "id": "med_85efa0aff1988dc10fa74022e2da",
+      "position": 10,
+      "timestampSeconds": 38.6,
+      "onScreenTextRegions": [
+       {
+        "text": "any sessions.",
+        "polygon": [
+         {
+          "x": 0.30416667,
+          "y": 0.1953125
+         },
+         {
+          "x": 0.6875,
+          "y": 0.1953125
+         },
+         {
+          "x": 0.6875,
+          "y": 0.234375
+         },
+         {
+          "x": 0.30416667,
+          "y": 0.234375
+         }
+        ]
+       },
+       {
+        "text": "UBA",
+        "polygon": [
+         {
+          "x": 0.3013889,
+          "y": 0.2671875
+         },
+         {
+          "x": 0.33472222,
+          "y": 0.2671875
+         },
+         {
+          "x": 0.33472222,
+          "y": 0.278125
+         },
+         {
+          "x": 0.3013889,
+          "y": 0.278125
+         }
+        ]
+       },
+       {
+        "text": "EXILES",
+        "polygon": [
+         {
+          "x": 0.34444445,
+          "y": 0.265625
+         },
+         {
+          "x": 0.4097222,
+          "y": 0.265625
+         },
+         {
+          "x": 0.4097222,
+          "y": 0.278125
+         },
+         {
+          "x": 0.34444445,
+          "y": 0.278125
+         }
+        ]
+       },
+       {
+        "text": "ALDAR",
+        "polygon": [
+         {
+          "x": 0.50555557,
+          "y": 0.2671875
+         },
+         {
+          "x": 0.57916665,
+          "y": 0.2671875
+         },
+         {
+          "x": 0.57916665,
+          "y": 0.284375
+         },
+         {
+          "x": 0.50555557,
+          "y": 0.284375
+         }
+        ]
+       },
+       {
+        "text": "MEN'S & WOMEN'S RUGBY Competitive league rugby for men and women at The Sevens.",
+        "polygon": [
+         {
+          "x": 0.24722221,
+          "y": 0.371875
+         },
+         {
+          "x": 0.6388889,
+          "y": 0.371875
+         },
+         {
+          "x": 0.6388889,
+          "y": 0.4046875
+         },
+         {
+          "x": 0.24722221,
+          "y": 0.4046875
+         }
+        ]
+       },
+       {
+        "text": "The",
+        "polygon": [
+         {
+          "x": 0.35555556,
+          "y": 0.4625
+         },
+         {
+          "x": 0.4375,
+          "y": 0.4625
+         },
+         {
+          "x": 0.4375,
+          "y": 0.496875
+         },
+         {
+          "x": 0.35555556,
+          "y": 0.496875
+         }
+        ]
+       },
+       {
+        "text": "MINIS & YOUTH\nFrom age 4 upward - one of the largest junior rugby sections in the region.\nJOIN NOW →",
+        "polygon": [
+         {
+          "x": 0.25,
+          "y": 0.56875
+         },
+         {
+          "x": 0.7125,
+          "y": 0.56875
+         },
+         {
+          "x": 0.7125,
+          "y": 0.61875
+         },
+         {
+          "x": 0.25,
+          "y": 0.61875
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/De7FjP7uE9m/10_38.60.0a1e2c5964678bb12478a8e7049f979f.3426340_3464663.webp"
+     },
+     {
+      "id": "med_e9ce91b6d1a7ed57c73a82c4a933",
+      "position": 11,
+      "timestampSeconds": 44.4,
+      "onScreenTextRegions": [
+       {
+        "text": "BLUE\n25TH ANNIVERSARY TOUR\n25 October Jubilee Park Expo City Dubai",
+        "polygon": [
+         {
+          "x": 0.2986111,
+          "y": 0.271875
+         },
+         {
+          "x": 0.7013889,
+          "y": 0.271875
+         },
+         {
+          "x": 0.7013889,
+          "y": 0.3828125
+         },
+         {
+          "x": 0.2986111,
+          "y": 0.3828125
+         }
+        ]
+       },
+       {
+        "text": "LIVENATION.ME\nter\nLIVE NATION",
+        "polygon": [
+         {
+          "x": 0.4027778,
+          "y": 0.5921875
+         },
+         {
+          "x": 0.59444445,
+          "y": 0.5921875
+         },
+         {
+          "x": 0.59444445,
+          "y": 0.6390625
+         },
+         {
+          "x": 0.4027778,
+          "y": 0.6390625
+         }
+        ]
+       },
+       {
+        "text": "82",
+        "polygon": [
+         {
+          "x": 0.59444445,
+          "y": 0.6234375
+         },
+         {
+          "x": 0.62222224,
+          "y": 0.6234375
+         },
+         {
+          "x": 0.62222224,
+          "y": 0.640625
+         },
+         {
+          "x": 0.59444445,
+          "y": 0.640625
+         }
+        ]
+       },
+       {
+        "text": "Live at Expo",
+        "polygon": [
+         {
+          "x": 0.31805557,
+          "y": 0.7078125
+         },
+         {
+          "x": 0.6791667,
+          "y": 0.7078125
+         },
+         {
+          "x": 0.6791667,
+          "y": 0.7515625
+         },
+         {
+          "x": 0.31805557,
+          "y": 0.7515625
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/De7FjP7uE9m/11_44.40.0a1e2c5964678bb12478a8e7049f979f.3464664_3486323.webp"
+     }
+    ]
+   }
+  ],
+  "profileEmails": [],
+  "engagementRatePerViews": 3.7622056289488803,
+  "engagementRatePerFollowers": 0.625417740857443,
+  "viewsRatePerFollowers": 16.623699035615388,
+  "profileFollowingCount": 267,
+  "profilePostsCount": 331,
+  "coAuthors": [],
+  "profileBio": "Emirati Presenter & Content Creator\nCulture, Current Affairs & Conversations \nHosting · Collaborations · Brand Partnerships",
+  "profileVerified": true,
+  "locationPlatformId": null,
+  "locationName": null,
+  "locationAddress": null,
+  "locationCity": null,
+  "locationCitySource": null,
+  "locationCityConfidence": null,
+  "locationProvince": null,
+  "locationProvinceSource": null,
+  "locationProvinceConfidence": null,
+  "locationCountry": null,
+  "locationCountryCode": null,
+  "locationCountrySource": null,
+  "locationCountryConfidence": null,
+  "locationCompleteAddress": null,
+  "locationCoordinates": null,
+  "locationCoordinatesSource": null,
+  "locationCoordinatesConfidence": null,
+  "profileLocationPlatformId": null,
+  "profileLocationCompleteAddress": null,
+  "profileLocationLatitude": null,
+  "profileLocationLongitude": null,
+  "audioPlatformId": "29184694207821680",
+  "audioTitle": "Original audio",
+  "audioAuthor": "ahmad.alteneiji",
+  "audioType": "original",
+  "audioCopyrighted": false,
+  "commentsGlobalSentimentPolarity": 0.41495114802442,
+  "commentsGlobalSentimentPolarityConfidence": 0.523642601726174,
+  "captionLanguage": "en",
+  "popularComments": [
+   {
+    "platformId": "18094820501271694",
+    "profilePlatformId": "301651633",
+    "profileHandle": "khouloud.zaki",
+    "content": "UK",
+    "likesCount": 1,
+    "repliesCount": 0,
+    "sentimentPolarity": 0.012652486562728882,
+    "sentimentPolarityConfidence": 0.9812341332435608,
+    "publishedAt": "2026-10-26T13:39:23.000Z",
+    "createdAt": "2026-10-27T07:53:25.714Z",
+    "updatedAt": "2026-11-21T07:36:35.805Z"
+   },
+   {
+    "platformId": "18230781061334374",
+    "profilePlatformId": "23853051932",
+    "profileHandle": "suhail.khan.dubai",
+    "content": "Good list. I would add one: rent first and learn a couple of neighbourhoods before buying anything. Daily life here teaches you things a viewing never will.",
+    "likesCount": 1,
+    "repliesCount": 0,
+    "sentimentPolarity": 0.7027766108512878,
+    "sentimentPolarityConfidence": 0.7371528744697571,
+    "publishedAt": "2026-10-26T03:26:51.000Z",
+    "createdAt": "2026-10-27T07:53:25.714Z",
+    "updatedAt": "2026-11-21T07:36:35.805Z"
+   },
+   {
+    "platformId": "17920004835265249",
+    "profilePlatformId": "4458830907",
+    "profileHandle": "chantzg23",
+    "content": "And other countries?",
+    "likesCount": 1,
+    "repliesCount": 0,
+    "sentimentPolarity": -0.006637507118284702,
+    "sentimentPolarityConfidence": 0.9770246744155884,
+    "publishedAt": "2026-10-25T18:40:20.000Z",
+    "createdAt": "2026-10-27T07:53:25.714Z",
+    "updatedAt": "2026-11-21T07:36:35.805Z"
+   },
+   {
+    "platformId": "18221488528353567",
+    "profilePlatformId": "2045410912",
+    "profileHandle": "starlightedman",
+    "content": "Uk",
+    "likesCount": 1,
+    "repliesCount": 0,
+    "sentimentPolarity": 0.05243263393640518,
+    "sentimentPolarityConfidence": 0.9226227402687073,
+    "publishedAt": "2026-10-25T16:46:26.000Z",
+    "createdAt": "2026-10-27T07:53:25.714Z",
+    "updatedAt": "2026-11-21T07:36:35.805Z"
+   },
+   {
+    "platformId": "17947621092359612",
+    "profilePlatformId": "297005957",
+    "profileHandle": "3ad_",
+    "content": "👏",
+    "likesCount": 1,
+    "repliesCount": 0,
+    "sentimentPolarity": 0.9107841849327087,
+    "sentimentPolarityConfidence": 0.9367550015449524,
+    "publishedAt": "2026-10-25T16:02:41.000Z",
+    "createdAt": "2026-10-27T07:53:25.714Z",
+    "updatedAt": "2026-11-21T07:36:35.805Z"
+   },
+   {
+    "platformId": "18370784074245587",
+    "profilePlatformId": "297005957",
+    "profileHandle": "3ad_",
+    "content": "👏",
+    "likesCount": 1,
+    "repliesCount": 0,
+    "sentimentPolarity": 0.9107841849327087,
+    "sentimentPolarityConfidence": 0.9367550015449524,
+    "publishedAt": "2026-10-25T16:02:40.000Z",
+    "createdAt": "2026-10-27T07:53:25.714Z",
+    "updatedAt": "2026-11-21T07:36:35.805Z"
+   },
+   {
+    "platformId": "18122780707938731",
+    "profilePlatformId": "340308633",
+    "profileHandle": "yosra__abdulla",
+    "content": "Can we have the same for people moving to Dubai from the gulf!🙏🏼",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": 0.05583244562149048,
+    "sentimentPolarityConfidence": 0.9241878390312195,
+    "publishedAt": "2026-10-25T17:19:41.000Z",
+    "createdAt": "2026-10-27T07:53:25.714Z",
+    "updatedAt": "2026-11-21T07:36:35.805Z"
+   },
+   {
+    "platformId": "18289028098293321",
+    "profilePlatformId": "297005957",
+    "profileHandle": "3ad_",
+    "content": "👏",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": 0.9107841849327087,
+    "sentimentPolarityConfidence": 0.9367550015449524,
+    "publishedAt": "2026-10-25T16:02:39.000Z",
+    "createdAt": "2026-10-27T07:53:25.714Z",
+    "updatedAt": "2026-11-21T07:36:35.805Z"
+   }
+  ],
+  "createdAt": "2026-10-27T07:30:34.694Z",
+  "updatedAt": "2026-11-24T03:42:33.385Z"
+ }
+}

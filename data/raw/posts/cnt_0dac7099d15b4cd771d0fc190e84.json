@@ -1,0 +1,595 @@
+{
+ "source": "acquire",
+ "projection": "full",
+ "post": {
+  "id": "cnt_0dac7099d15b4cd771d0fc190e84",
+  "matchedQueries": [],
+  "platform": "youtube",
+  "profileId": "prf_d37cd5b59d9df4188db400b7d70a",
+  "profileHandle": "aymangasm1153",
+  "profileDisplayName": "Ayman Gasm",
+  "format": "video",
+  "platformType": "video",
+  "title": "إجتياز فحص القيادة من أول محاولة مع  ( الفرصة الذهبية )",
+  "caption": "إجتياز فحص القيادة من أول محاولة مع \n  ( الفرصة الذهبية )",
+  "thumbnailMediaId": "med_f27b7456d26789ffc56465850830",
+  "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/youtube/cmINH75YmDo/thumbnail.webp",
+  "publishedAt": "2022-12-23T17:01:15.000Z",
+  "viewsCount": 1568,
+  "likesCount": 9,
+  "sharesCount": null,
+  "commentsCount": 3,
+  "interactionsCount": 12,
+  "profileFollowersCount": 26,
+  "mediaCount": 1,
+  "hashtags": [],
+  "mentions": [],
+  "platformId": "cmINH75YmDo",
+  "profilePlatformId": "UCGxqu1GRMWNZTOOMgql6ACQ",
+  "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/youtube/aymangasm1153/pfp.webp",
+  "media": [
+   {
+    "type": "video",
+    "duration": 67,
+    "caption": null,
+    "onScreenText": [
+     "إجتياز فحص القيادة",
+     "من أول مرة الفرصة",
+     "الذهبية",
+     "TikTok\n@aymangasm",
+     "قالبص نيً",
+     "إجتياز فحص القياده",
+     "TikTOK",
+     "@aymangasm",
+     "TikTok",
+     "Driving Instructor A..."
+    ],
+    "transcript": "السلام عليكم ورحمه الله معكم المدرب ايمن عبد الله منطقه الظفره مدينه قياسي اليوم معي اخوي خالد والحمد لله رب العالمين توفت وطلع الرخصه من اول تراي كان عنده فرصه الذهبيه والحمد لله يتوفى سلام عليكم اخونا خالد وعليكم السلام ورحمه الله وبركاته من هو المحاوله كان معه الفرصه الذهبيه من الفضل كله طبعا يا ربنا ثم ايمن راجل محترم بصراحه ما اثرش معنا وشغله كويس جدا ولحد اخر يعني قبل الامتحان بنص ساعه موجود معنا الحمد لله وبيدربنا وبصراحه ممتاز ويستاهل كل خير ربنا يكرمه ان شاء الله والحمد لله لسن طلعت همم من اول محاوله الحمد لله اخوي خالد جزاك الله خير يا خلود الله يسلمك",
+    "transcriptSentimentPolarity": 0.9713064432144165,
+    "transcriptSentimentPolarityConfidence": 0.9814692735671997,
+    "tags": [],
+    "transcriptLanguage": "ar",
+    "transcriptChunks": [
+     {
+      "startSeconds": 0.06,
+      "endSeconds": 10.26,
+      "text": "السلام عليكم ورحمه الله معكم المدرب ايمن عبد الله منطقه الظفره مدينه قياسي اليوم معي اخوي خالد والحمد"
+     },
+     {
+      "startSeconds": 10.26,
+      "endSeconds": 20.6,
+      "text": "لله رب العالمين توفت وطلع الرخصه من اول تراي كان عنده فرصه الذهبيه والحمد لله يتوفى سلام عليكم اخونا خالد وعليكم السلام ورحمه الله وبركاته"
+     },
+     {
+      "startSeconds": 23.96,
+      "endSeconds": 34.34,
+      "text": "من هو المحاوله كان معه الفرصه الذهبيه من الفضل كله طبعا يا ربنا ثم ايمن راجل محترم بصراحه ما اثرش معنا وشغله كويس جدا"
+     },
+     {
+      "startSeconds": 34.34,
+      "endSeconds": 44.64,
+      "text": "ولحد اخر يعني قبل الامتحان بنص ساعه موجود معنا الحمد لله وبيدربنا وبصراحه ممتاز ويستاهل كل خير ربنا يكرمه"
+     },
+     {
+      "startSeconds": 44.64,
+      "endSeconds": 55.32,
+      "text": "ان شاء الله والحمد لله لسن طلعت همم من اول محاوله الحمد لله اخوي خالد جزاك"
+     },
+     {
+      "startSeconds": 55.32,
+      "endSeconds": 59.059,
+      "text": "الله خير يا خلود الله يسلمك"
+     }
+    ],
+    "frames": [
+     {
+      "id": "med_008730faeccc33ef26b4571ef34d",
+      "position": 1,
+      "timestampSeconds": 1.8,
+      "onScreenTextRegions": [
+       {
+        "text": "إجتياز فحص القيادة",
+        "polygon": [
+         {
+          "x": 0.20833333,
+          "y": 0.0796875
+         },
+         {
+          "x": 0.8194444,
+          "y": 0.0828125
+         },
+         {
+          "x": 0.81666666,
+          "y": 0.1328125
+         },
+         {
+          "x": 0.20833333,
+          "y": 0.1296875
+         }
+        ]
+       },
+       {
+        "text": "من أول مرة الفرصة",
+        "polygon": [
+         {
+          "x": 0.21388888,
+          "y": 0.1453125
+         },
+         {
+          "x": 0.8111111,
+          "y": 0.1453125
+         },
+         {
+          "x": 0.8111111,
+          "y": 0.2
+         },
+         {
+          "x": 0.21388888,
+          "y": 0.2
+         }
+        ]
+       },
+       {
+        "text": "الذهبية",
+        "polygon": [
+         {
+          "x": 0.35555556,
+          "y": 0.2125
+         },
+         {
+          "x": 0.6333333,
+          "y": 0.2078125
+         },
+         {
+          "x": 0.63611114,
+          "y": 0.2625
+         },
+         {
+          "x": 0.3611111,
+          "y": 0.2671875
+         }
+        ]
+       },
+       {
+        "text": "TikTok\n@aymangasm",
+        "polygon": [
+         {
+          "x": 0.008333334,
+          "y": 0.4984375
+         },
+         {
+          "x": 0.21111111,
+          "y": 0.4984375
+         },
+         {
+          "x": 0.21111111,
+          "y": 0.540625
+         },
+         {
+          "x": 0.008333334,
+          "y": 0.540625
+         }
+        ]
+       },
+       {
+        "text": "قالبص نيً",
+        "polygon": [
+         {
+          "x": 0.775,
+          "y": 0.7359375
+         },
+         {
+          "x": 1,
+          "y": 0.759375
+         },
+         {
+          "x": 0.99722224,
+          "y": 0.8328125
+         },
+         {
+          "x": 0.75277776,
+          "y": 0.809375
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/cmINH75YmDo/1_1.80.da797eab25b7424f8033ee039b55716c.0_18135.webp"
+     },
+     {
+      "id": "med_540a99c8b21762eed31e27835c8e",
+      "position": 2,
+      "timestampSeconds": 18.25,
+      "onScreenTextRegions": [
+       {
+        "text": "إجتياز فحص القياده",
+        "polygon": [
+         {
+          "x": 0.21111111,
+          "y": 0.078125
+         },
+         {
+          "x": 0.8194444,
+          "y": 0.0828125
+         },
+         {
+          "x": 0.81666666,
+          "y": 0.134375
+         },
+         {
+          "x": 0.21111111,
+          "y": 0.1296875
+         }
+        ]
+       },
+       {
+        "text": "من أول مرة الفرصة",
+        "polygon": [
+         {
+          "x": 0.21388888,
+          "y": 0.1453125
+         },
+         {
+          "x": 0.81666666,
+          "y": 0.1453125
+         },
+         {
+          "x": 0.81666666,
+          "y": 0.2015625
+         },
+         {
+          "x": 0.21388888,
+          "y": 0.2015625
+         }
+        ]
+       },
+       {
+        "text": "الذهبية",
+        "polygon": [
+         {
+          "x": 0.35555556,
+          "y": 0.2109375
+         },
+         {
+          "x": 0.63611114,
+          "y": 0.2078125
+         },
+         {
+          "x": 0.6388889,
+          "y": 0.265625
+         },
+         {
+          "x": 0.35833332,
+          "y": 0.26875
+         }
+        ]
+       },
+       {
+        "text": "TikTok\n@aymangasm",
+        "polygon": [
+         {
+          "x": 0.008333334,
+          "y": 0.4984375
+         },
+         {
+          "x": 0.21388888,
+          "y": 0.4984375
+         },
+         {
+          "x": 0.21388888,
+          "y": 0.54375
+         },
+         {
+          "x": 0.008333334,
+          "y": 0.54375
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/cmINH75YmDo/2_18.25.da797eab25b7424f8033ee039b55716c.18136_34413.webp"
+     },
+     {
+      "id": "med_2c46d1d9ece014a4041966f3f5a2",
+      "position": 3,
+      "timestampSeconds": 51.22,
+      "onScreenTextRegions": [
+       {
+        "text": "إجتياز فحص القيادة",
+        "polygon": [
+         {
+          "x": 0.20833333,
+          "y": 0.0796875
+         },
+         {
+          "x": 0.8194444,
+          "y": 0.0828125
+         },
+         {
+          "x": 0.81666666,
+          "y": 0.1328125
+         },
+         {
+          "x": 0.20833333,
+          "y": 0.1296875
+         }
+        ]
+       },
+       {
+        "text": "من أول مرة الفرصة",
+        "polygon": [
+         {
+          "x": 0.21388888,
+          "y": 0.1453125
+         },
+         {
+          "x": 0.8111111,
+          "y": 0.1453125
+         },
+         {
+          "x": 0.8111111,
+          "y": 0.2
+         },
+         {
+          "x": 0.21388888,
+          "y": 0.2
+         }
+        ]
+       },
+       {
+        "text": "الذهبية",
+        "polygon": [
+         {
+          "x": 0.35555556,
+          "y": 0.2109375
+         },
+         {
+          "x": 0.6388889,
+          "y": 0.2078125
+         },
+         {
+          "x": 0.64166665,
+          "y": 0.265625
+         },
+         {
+          "x": 0.35833332,
+          "y": 0.26875
+         }
+        ]
+       },
+       {
+        "text": "TikTOK",
+        "polygon": [
+         {
+          "x": 0.8666667,
+          "y": 0.8015625
+         },
+         {
+          "x": 0.9861111,
+          "y": 0.8015625
+         },
+         {
+          "x": 0.9861111,
+          "y": 0.8234375
+         },
+         {
+          "x": 0.8666667,
+          "y": 0.8234375
+         }
+        ]
+       },
+       {
+        "text": "@aymangasm",
+        "polygon": [
+         {
+          "x": 0.8,
+          "y": 0.8265625
+         },
+         {
+          "x": 0.98055553,
+          "y": 0.8265625
+         },
+         {
+          "x": 0.98055553,
+          "y": 0.84375
+         },
+         {
+          "x": 0.8,
+          "y": 0.84375
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/cmINH75YmDo/3_51.22.da797eab25b7424f8033ee039b55716c.34414_52059.webp"
+     },
+     {
+      "id": "med_a3049711f46e4f1adb093c512541",
+      "position": 4,
+      "timestampSeconds": 63.63,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/cmINH75YmDo/4_63.63.da797eab25b7424f8033ee039b55716c.52060_52585.webp"
+     },
+     {
+      "id": "med_67301099af0ba5c01f880f560a30",
+      "position": 5,
+      "timestampSeconds": 64.03,
+      "onScreenTextRegions": [
+       {
+        "text": "TikTok",
+        "polygon": [
+         {
+          "x": 0.35555556,
+          "y": 0.703125
+         },
+         {
+          "x": 0.6472222,
+          "y": 0.703125
+         },
+         {
+          "x": 0.6472222,
+          "y": 0.75
+         },
+         {
+          "x": 0.35555556,
+          "y": 0.75
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/cmINH75YmDo/5_64.03.da797eab25b7424f8033ee039b55716c.52586_54471.webp"
+     },
+     {
+      "id": "med_dfdf7202792521d0684345584aec",
+      "position": 6,
+      "timestampSeconds": 65.87,
+      "onScreenTextRegions": [
+       {
+        "text": "Driving Instructor A...",
+        "polygon": [
+         {
+          "x": 0.2638889,
+          "y": 0.428125
+         },
+         {
+          "x": 0.73333335,
+          "y": 0.428125
+         },
+         {
+          "x": 0.73333335,
+          "y": 0.4546875
+         },
+         {
+          "x": 0.2638889,
+          "y": 0.4546875
+         }
+        ]
+       },
+       {
+        "text": "@aymangasm",
+        "polygon": [
+         {
+          "x": 0.37222221,
+          "y": 0.5
+         },
+         {
+          "x": 0.62222224,
+          "y": 0.503125
+         },
+         {
+          "x": 0.62222224,
+          "y": 0.5265625
+         },
+         {
+          "x": 0.37222221,
+          "y": 0.5234375
+         }
+        ]
+       },
+       {
+        "text": "TikTok",
+        "polygon": [
+         {
+          "x": 0.35,
+          "y": 0.7015625
+         },
+         {
+          "x": 0.64444447,
+          "y": 0.7046875
+         },
+         {
+          "x": 0.64444447,
+          "y": 0.75
+         },
+         {
+          "x": 0.35,
+          "y": 0.746875
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/cmINH75YmDo/6_65.87.da797eab25b7424f8033ee039b55716c.54472_59021.webp"
+     }
+    ]
+   }
+  ],
+  "profileEmails": [],
+  "engagementRatePerViews": 0.7653061224489796,
+  "engagementRatePerFollowers": 46.15384615384615,
+  "viewsRatePerFollowers": 6030.7692307692305,
+  "profileFollowingCount": null,
+  "profilePostsCount": 3,
+  "coAuthors": [],
+  "profileBio": null,
+  "profileVerified": false,
+  "locationPlatformId": "ChIJ_ZZYqudJXT4R-S0FQNcrAmc",
+  "locationName": "غياثي",
+  "locationAddress": null,
+  "locationCity": null,
+  "locationCitySource": null,
+  "locationCityConfidence": null,
+  "locationProvince": null,
+  "locationProvinceSource": null,
+  "locationProvinceConfidence": null,
+  "locationCountry": null,
+  "locationCountryCode": null,
+  "locationCountrySource": null,
+  "locationCountryConfidence": null,
+  "locationCompleteAddress": "غياثي",
+  "locationCoordinates": null,
+  "locationCoordinatesSource": null,
+  "locationCoordinatesConfidence": null,
+  "profileLocationPlatformId": null,
+  "profileLocationCompleteAddress": null,
+  "profileLocationLatitude": null,
+  "profileLocationLongitude": null,
+  "audioPlatformId": null,
+  "audioTitle": null,
+  "audioAuthor": null,
+  "audioType": null,
+  "audioCopyrighted": null,
+  "commentsGlobalSentimentPolarity": 0.8943837285041809,
+  "commentsGlobalSentimentPolarityConfidence": 0.2499999999999999,
+  "captionLanguage": "ar",
+  "popularComments": [
+   {
+    "platformId": "Ugy2BuqVG3t6FehyTC94AaABAg",
+    "profilePlatformId": "UCzP9Vym11ff5J-8d7CAzycQ",
+    "profileHandle": "mohamedisam6188",
+    "content": "ماشاء ألله تبارك ربنا يوفقك ايمن اخوي",
+    "likesCount": 1,
+    "repliesCount": 0,
+    "sentimentPolarity": 0.8943837285041809,
+    "sentimentPolarityConfidence": 0.9236423969268799,
+    "publishedAt": "2023-12-13T07:57:58.055Z",
+    "createdAt": "2026-12-12T07:58:14.657Z",
+    "updatedAt": "2026-12-12T07:58:15.421Z"
+   },
+   {
+    "platformId": "Ugx88ssXACKoA7O7JB54AaABAg",
+    "profilePlatformId": "UCFc8BLAgHDr5XBiqnxU0IeA",
+    "profileHandle": "inspiration.stati6",
+    "content": "اتواصل كيف معاك",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": -0.0056466832756996155,
+    "sentimentPolarityConfidence": 0.9142136573791504,
+    "publishedAt": "2024-12-12T07:57:58.055Z",
+    "createdAt": "2026-12-12T07:58:14.657Z",
+    "updatedAt": "2026-12-12T07:58:15.421Z"
+   },
+   {
+    "platformId": "Ugz__Jhv1o5YqIgPptJ4AaABAg",
+    "profilePlatformId": "UCkBwY_4eAvMjCrFmWVV20vA",
+    "profileHandle": "blackhoney6",
+    "content": "مبارك لك وعقبالي يارب من اول تراي❤",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": 0.94630366563797,
+    "sentimentPolarityConfidence": 0.9619123935699463,
+    "publishedAt": "2024-12-12T07:57:58.055Z",
+    "createdAt": "2026-12-12T07:58:14.657Z",
+    "updatedAt": "2026-12-12T07:58:15.421Z"
+   }
+  ],
+  "createdAt": "2026-12-12T07:56:00.190Z",
+  "updatedAt": "2026-12-12T07:58:26.152Z"
+ }
+}

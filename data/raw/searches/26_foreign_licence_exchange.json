@@ -1,0 +1,1403 @@
+{
+ "name": "26_foreign_licence_exchange",
+ "request": {
+  "operator": "or",
+  "queries": [
+   {
+    "name": "caption",
+    "operator": "and",
+    "filters": {
+     "caption": {
+      "includesExactly": {
+       "values": [
+        "license exchange",
+        "licence exchange",
+        "exchange your license",
+        "exchange your licence",
+        "exchange my license",
+        "exchange my licence",
+        "convert your license",
+        "convert your licence",
+        "license conversion",
+        "licence conversion",
+        "convert my license",
+        "convert my licence",
+        "transfer your license",
+        "transfer your licence",
+        "license transfer",
+        "foreign license",
+        "foreign licence",
+        "international license",
+        "international licence",
+        "home country license",
+        "exchanging your"
+       ]
+      }
+     }
+    },
+    "queries": [
+     {
+      "operator": "or",
+      "filters": {
+       "caption": {
+        "includesExactly": {
+         "values": [
+          "uae",
+          "u.a.e",
+          "dubai",
+          "abu dhabi",
+          "abudhabi",
+          "sharjah",
+          "ajman",
+          "al ain",
+          "ras al khaimah",
+          "fujairah",
+          "mussafah",
+          "emirates driving"
+         ]
+        }
+       },
+       "transcript": {
+        "includesExactly": {
+         "values": [
+          "uae",
+          "u.a.e",
+          "dubai",
+          "abu dhabi",
+          "abudhabi",
+          "sharjah",
+          "ajman",
+          "al ain",
+          "ras al khaimah",
+          "fujairah",
+          "mussafah",
+          "emirates driving"
+         ]
+        }
+       },
+       "onScreenText": {
+        "includesExactly": {
+         "values": [
+          "uae",
+          "u.a.e",
+          "dubai",
+          "abu dhabi",
+          "abudhabi",
+          "sharjah",
+          "ajman",
+          "al ain",
+          "ras al khaimah",
+          "fujairah",
+          "mussafah",
+          "emirates driving"
+         ]
+        }
+       },
+       "hashtags": {
+        "includesFuzzy": {
+         "values": [
+          "uae",
+          "dubai",
+          "abudhabi",
+          "sharjah"
+         ],
+         "operator": "or"
+        }
+       },
+       "locationCountryCode": {
+        "includes": [
+         "AE"
+        ]
+       }
+      }
+     },
+     {
+      "operator": "or",
+      "filters": {
+       "caption": {
+        "includesExactly": {
+         "values": [
+          "licence",
+          "license",
+          "driving school",
+          "driving test",
+          "driving class",
+          "driving classes",
+          "driving lessons",
+          "driving instructor",
+          "instructor",
+          "learner",
+          "rta",
+          "driving institute",
+          "driving academy",
+          "driving center",
+          "driving centre"
+         ]
+        }
+       },
+       "transcript": {
+        "includesExactly": {
+         "values": [
+          "licence",
+          "license",
+          "driving school",
+          "driving test",
+          "driving class",
+          "driving classes",
+          "driving lessons",
+          "driving instructor",
+          "instructor",
+          "learner",
+          "rta",
+          "driving institute",
+          "driving academy",
+          "driving center",
+          "driving centre"
+         ]
+        }
+       },
+       "onScreenText": {
+        "includesExactly": {
+         "values": [
+          "licence",
+          "license",
+          "driving school",
+          "driving test",
+          "driving class",
+          "driving classes",
+          "driving lessons",
+          "driving instructor",
+          "instructor",
+          "learner",
+          "rta",
+          "driving institute",
+          "driving academy",
+          "driving center",
+          "driving centre"
+         ]
+        }
+       }
+      }
+     }
+    ]
+   },
+   {
+    "name": "said",
+    "operator": "and",
+    "filters": {
+     "transcript": {
+      "includesExactly": {
+       "values": [
+        "license exchange",
+        "licence exchange",
+        "exchange your license",
+        "exchange your licence",
+        "exchange my license",
+        "exchange my licence",
+        "convert your license",
+        "convert your licence",
+        "license conversion",
+        "licence conversion",
+        "convert my license",
+        "convert my licence",
+        "transfer your license",
+        "transfer your licence",
+        "license transfer",
+        "foreign license",
+        "foreign licence",
+        "international license",
+        "international licence",
+        "home country license",
+        "exchanging your"
+       ]
+      }
+     }
+    },
+    "queries": [
+     {
+      "operator": "or",
+      "filters": {
+       "caption": {
+        "includesExactly": {
+         "values": [
+          "uae",
+          "u.a.e",
+          "dubai",
+          "abu dhabi",
+          "abudhabi",
+          "sharjah",
+          "ajman",
+          "al ain",
+          "ras al khaimah",
+          "fujairah",
+          "mussafah",
+          "emirates driving"
+         ]
+        }
+       },
+       "transcript": {
+        "includesExactly": {
+         "values": [
+          "uae",
+          "u.a.e",
+          "dubai",
+          "abu dhabi",
+          "abudhabi",
+          "sharjah",
+          "ajman",
+          "al ain",
+          "ras al khaimah",
+          "fujairah",
+          "mussafah",
+          "emirates driving"
+         ]
+        }
+       },
+       "onScreenText": {
+        "includesExactly": {
+         "values": [
+          "uae",
+          "u.a.e",
+          "dubai",
+          "abu dhabi",
+          "abudhabi",
+          "sharjah",
+          "ajman",
+          "al ain",
+          "ras al khaimah",
+          "fujairah",
+          "mussafah",
+          "emirates driving"
+         ]
+        }
+       },
+       "hashtags": {
+        "includesFuzzy": {
+         "values": [
+          "uae",
+          "dubai",
+          "abudhabi",
+          "sharjah"
+         ],
+         "operator": "or"
+        }
+       },
+       "locationCountryCode": {
+        "includes": [
+         "AE"
+        ]
+       }
+      }
+     },
+     {
+      "operator": "or",
+      "filters": {
+       "caption": {
+        "includesExactly": {
+         "values": [
+          "licence",
+          "license",
+          "driving school",
+          "driving test",
+          "driving class",
+          "driving classes",
+          "driving lessons",
+          "driving instructor",
+          "instructor",
+          "learner",
+          "rta",
+          "driving institute",
+          "driving academy",
+          "driving center",
+          "driving centre"
+         ]
+        }
+       },
+       "transcript": {
+        "includesExactly": {
+         "values": [
+          "licence",
+          "license",
+          "driving school",
+          "driving test",
+          "driving class",
+          "driving classes",
+          "driving lessons",
+          "driving instructor",
+          "instructor",
+          "learner",
+          "rta",
+          "driving institute",
+          "driving academy",
+          "driving center",
+          "driving centre"
+         ]
+        }
+       },
+       "onScreenText": {
+        "includesExactly": {
+         "values": [
+          "licence",
+          "license",
+          "driving school",
+          "driving test",
+          "driving class",
+          "driving classes",
+          "driving lessons",
+          "driving instructor",
+          "instructor",
+          "learner",
+          "rta",
+          "driving institute",
+          "driving academy",
+          "driving center",
+          "driving centre"
+         ]
+        }
+       }
+      }
+     }
+    ]
+   },
+   {
+    "name": "onscreen",
+    "operator": "and",
+    "filters": {
+     "onScreenText": {
+      "includesExactly": {
+       "values": [
+        "license exchange",
+        "licence exchange",
+        "exchange your license",
+        "exchange your licence",
+        "exchange my license",
+        "exchange my licence",
+        "convert your license",
+        "convert your licence",
+        "license conversion",
+        "licence conversion",
+        "convert my license",
+        "convert my licence",
+        "transfer your license",
+        "transfer your licence",
+        "license transfer",
+        "foreign license",
+        "foreign licence",
+        "international license",
+        "international licence",
+        "home country license",
+        "exchanging your"
+       ]
+      }
+     }
+    },
+    "queries": [
+     {
+      "operator": "or",
+      "filters": {
+       "caption": {
+        "includesExactly": {
+         "values": [
+          "uae",
+          "u.a.e",
+          "dubai",
+          "abu dhabi",
+          "abudhabi",
+          "sharjah",
+          "ajman",
+          "al ain",
+          "ras al khaimah",
+          "fujairah",
+          "mussafah",
+          "emirates driving"
+         ]
+        }
+       },
+       "transcript": {
+        "includesExactly": {
+         "values": [
+          "uae",
+          "u.a.e",
+          "dubai",
+          "abu dhabi",
+          "abudhabi",
+          "sharjah",
+          "ajman",
+          "al ain",
+          "ras al khaimah",
+          "fujairah",
+          "mussafah",
+          "emirates driving"
+         ]
+        }
+       },
+       "onScreenText": {
+        "includesExactly": {
+         "values": [
+          "uae",
+          "u.a.e",
+          "dubai",
+          "abu dhabi",
+          "abudhabi",
+          "sharjah",
+          "ajman",
+          "al ain",
+          "ras al khaimah",
+          "fujairah",
+          "mussafah",
+          "emirates driving"
+         ]
+        }
+       },
+       "hashtags": {
+        "includesFuzzy": {
+         "values": [
+          "uae",
+          "dubai",
+          "abudhabi",
+          "sharjah"
+         ],
+         "operator": "or"
+        }
+       },
+       "locationCountryCode": {
+        "includes": [
+         "AE"
+        ]
+       }
+      }
+     },
+     {
+      "operator": "or",
+      "filters": {
+       "caption": {
+        "includesExactly": {
+         "values": [
+          "licence",
+          "license",
+          "driving school",
+          "driving test",
+          "driving class",
+          "driving classes",
+          "driving lessons",
+          "driving instructor",
+          "instructor",
+          "learner",
+          "rta",
+          "driving institute",
+          "driving academy",
+          "driving center",
+          "driving centre"
+         ]
+        }
+       },
+       "transcript": {
+        "includesExactly": {
+         "values": [
+          "licence",
+          "license",
+          "driving school",
+          "driving test",
+          "driving class",
+          "driving classes",
+          "driving lessons",
+          "driving instructor",
+          "instructor",
+          "learner",
+          "rta",
+          "driving institute",
+          "driving academy",
+          "driving center",
+          "driving centre"
+         ]
+        }
+       },
+       "onScreenText": {
+        "includesExactly": {
+         "values": [
+          "licence",
+          "license",
+          "driving school",
+          "driving test",
+          "driving class",
+          "driving classes",
+          "driving lessons",
+          "driving instructor",
+          "instructor",
+          "learner",
+          "rta",
+          "driving institute",
+          "driving academy",
+          "driving center",
+          "driving centre"
+         ]
+        }
+       }
+      }
+     }
+    ]
+   },
+   {
+    "name": "hashtag",
+    "operator": "and",
+    "filters": {
+     "hashtags": {
+      "includesFuzzy": {
+       "values": [
+        "licenseexchange",
+        "licenceexchange"
+       ],
+       "operator": "or"
+      }
+     }
+    },
+    "queries": [
+     {
+      "operator": "or",
+      "filters": {
+       "caption": {
+        "includesExactly": {
+         "values": [
+          "uae",
+          "u.a.e",
+          "dubai",
+          "abu dhabi",
+          "abudhabi",
+          "sharjah",
+          "ajman",
+          "al ain",
+          "ras al khaimah",
+          "fujairah",
+          "mussafah",
+          "emirates driving"
+         ]
+        }
+       },
+       "transcript": {
+        "includesExactly": {
+         "values": [
+          "uae",
+          "u.a.e",
+          "dubai",
+          "abu dhabi",
+          "abudhabi",
+          "sharjah",
+          "ajman",
+          "al ain",
+          "ras al khaimah",
+          "fujairah",
+          "mussafah",
+          "emirates driving"
+         ]
+        }
+       },
+       "onScreenText": {
+        "includesExactly": {
+         "values": [
+          "uae",
+          "u.a.e",
+          "dubai",
+          "abu dhabi",
+          "abudhabi",
+          "sharjah",
+          "ajman",
+          "al ain",
+          "ras al khaimah",
+          "fujairah",
+          "mussafah",
+          "emirates driving"
+         ]
+        }
+       },
+       "hashtags": {
+        "includesFuzzy": {
+         "values": [
+          "uae",
+          "dubai",
+          "abudhabi",
+          "sharjah"
+         ],
+         "operator": "or"
+        }
+       },
+       "locationCountryCode": {
+        "includes": [
+         "AE"
+        ]
+       }
+      }
+     },
+     {
+      "operator": "or",
+      "filters": {
+       "caption": {
+        "includesExactly": {
+         "values": [
+          "licence",
+          "license",
+          "driving school",
+          "driving test",
+          "driving class",
+          "driving classes",
+          "driving lessons",
+          "driving instructor",
+          "instructor",
+          "learner",
+          "rta",
+          "driving institute",
+          "driving academy",
+          "driving center",
+          "driving centre"
+         ]
+        }
+       },
+       "transcript": {
+        "includesExactly": {
+         "values": [
+          "licence",
+          "license",
+          "driving school",
+          "driving test",
+          "driving class",
+          "driving classes",
+          "driving lessons",
+          "driving instructor",
+          "instructor",
+          "learner",
+          "rta",
+          "driving institute",
+          "driving academy",
+          "driving center",
+          "driving centre"
+         ]
+        }
+       },
+       "onScreenText": {
+        "includesExactly": {
+         "values": [
+          "licence",
+          "license",
+          "driving school",
+          "driving test",
+          "driving class",
+          "driving classes",
+          "driving lessons",
+          "driving instructor",
+          "instructor",
+          "learner",
+          "rta",
+          "driving institute",
+          "driving academy",
+          "driving center",
+          "driving centre"
+         ]
+        }
+       }
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "projection": "basic",
+ "sort": "viewsCount:desc",
+ "totalCount": 16,
+ "pulled": 16,
+ "creditsConsumed": 32,
+ "pages": [
+  {
+   "data": {
+    "aggregations": {
+     "totalViewsCount": 4577095,
+     "averageViewsCount": 286068.4375,
+     "totalInteractionsCount": 258649,
+     "averageInteractionsCount": 16165.5625
+    },
+    "results": [
+     {
+      "id": "cnt_00b4079ca7591e4f467ea5dbb4ea",
+      "matchedQueries": [
+       "onscreen"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_f40ad52ba82abf8e5dfa2f9e87e1",
+      "profileHandle": "slayypoint",
+      "profileDisplayName": "Slayy Point",
+      "format": "video",
+      "platformType": "reel",
+      "title": null,
+      "caption": "#Collaboration , Zunaidd se leke Abu Dhabi tak 🥀 sab Galaxy S25 Ultra ke peeche pade hai kyu ki yeh apko great indian festival sale ke offer pe mil raha hai sirf 84,999 ka jiska price 95,899 hai \n\n#GalaxyS25Ultra\n#GalaxyS25UltraAt84999\n#GalaxyS25UltraOnAmazon\n#GalaxyAI\n\n@samsungindia",
+      "thumbnailMediaId": "med_da1c98a5ab1241ee8c37343251ed",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DeHRU2fM39x/thumbnail.webp",
+      "publishedAt": "2026-10-05T13:05:48.000Z",
+      "viewsCount": 3049346,
+      "likesCount": 196695,
+      "sharesCount": 0,
+      "commentsCount": 321,
+      "interactionsCount": 197016,
+      "profileFollowersCount": 2478872,
+      "mediaCount": 1,
+      "hashtags": [
+       "#collaboration",
+       "#galaxys25ultra",
+       "#galaxys25ultraat84999",
+       "#galaxys25ultraonamazon",
+       "#galaxyai"
+      ],
+      "mentions": [
+       {
+        "id": "prf_4ebd001693ab9dc09f3f4762d4dd",
+        "platformId": "2025659251",
+        "profileHandle": "samsungindia"
+       }
+      ],
+      "platformId": "DeHRU2fM39x",
+      "profilePlatformId": "4545826585",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/slayypoint/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 69.833,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_ce7ad116e72c9955f56d532f638b",
+      "matchedQueries": [
+       "onscreen",
+       "said"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_18fa7943aea7c24404c6f52349ba",
+      "profileHandle": "aniqasardar",
+      "profileDisplayName": "Aniqa Arsalan",
+      "format": "video",
+      "platformType": "reel",
+      "title": null,
+      "caption": "𝗚𝗲𝘁 𝘆𝗼𝘂𝗿 𝗗𝘂𝗯𝗮𝗶 𝗗𝗿𝗶𝘃𝗶𝗻𝗴 𝗟𝗶𝗰𝗲𝗻𝘀𝗲 𝗳𝗿𝗼𝗺 𝗷𝘂𝘀𝘁 𝗔𝗘𝗗 𝟲𝟵𝟴 𝗮𝘁 @ecodriveuae !\n\n✨𝗣𝗿𝗲𝗺𝗶𝘂𝗺 & 𝗺𝗼𝗱𝗲𝗿𝗻 𝗶𝗻𝘀𝘁𝗶𝘁𝘂𝘁𝗲 𝗶𝗻 𝘁𝗵𝗲 𝗵𝗲𝗮𝗿𝘁 𝗼𝗳 𝗗𝘂𝗯𝗮𝗶 𝘄𝗶𝘁𝗵 𝗩𝗜𝗣 𝗟𝗼𝘂𝗻𝗴𝗲, 𝗖𝗮𝗳𝗲, 𝗞𝗶𝗱𝘀 𝗣𝗹𝗮𝘆 𝗔𝗿𝗲𝗮 & 𝗙𝗥𝗘𝗘 𝗘𝘆𝗲 𝗧𝗲𝘀𝘁.\n\n✨𝗘𝗮𝘀𝘆 𝗽𝗮𝘆𝗺𝗲𝗻𝘁 𝗽𝗹𝗮𝗻𝘀, 𝗺𝗼𝗯𝗶𝗹𝗲 𝗮𝗽𝗽 𝘁𝗿𝗮𝗰𝗸𝗶𝗻𝗴 & 𝗲𝘅𝗽𝗲𝗿𝘁 𝗶𝗻𝘀𝘁𝗿𝘂𝗰𝘁𝗼𝗿𝘀.\n\n✨𝗛𝗼𝗺𝗲 𝗰𝗼𝘂𝗻𝘁𝗿𝘆 𝗹𝗶𝗰𝗲𝗻𝘀𝗲 𝗵𝗼𝗹𝗱𝗲𝗿𝘀 𝗳𝗿𝗼𝗺 𝗔𝗘𝗗 𝟭𝟴𝟵𝟬 𝗼𝗻𝗹𝘆.\n\n𝗟𝗶𝗺𝗶𝘁𝗲𝗱 𝘁𝗶𝗺𝗲 𝗼𝗳𝗳𝗲𝗿 - 𝗕𝗼𝗼𝗸 𝗻𝗼𝘄 0542495586",
+      "thumbnailMediaId": "med_d11d1f68fc4f10dd7c0709dec59a",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DeUNvcaNKCu/thumbnail.webp",
+      "publishedAt": "2026-10-10T13:45:16.000Z",
+      "viewsCount": 553150,
+      "likesCount": 19046,
+      "sharesCount": 0,
+      "commentsCount": 428,
+      "interactionsCount": 19474,
+      "profileFollowersCount": 872843,
+      "mediaCount": 1,
+      "hashtags": [],
+      "mentions": [
+       {
+        "id": "prf_d57d91749dab3450b569fa6f32fa",
+        "platformId": "48824067804",
+        "profileHandle": "ecodriveuae"
+       }
+      ],
+      "platformId": "DeUNvcaNKCu",
+      "profilePlatformId": "353545576",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/aniqasardar/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 73.512,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_fb80c12c9eb1573545958be45a65",
+      "matchedQueries": [
+       "said"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_a1f3e508df02afd1f86012955a55",
+      "profileHandle": "rani_rafees",
+      "profileDisplayName": "Rukhsana Rani Rafees",
+      "format": "video",
+      "platformType": "reel",
+      "title": null,
+      "caption": "Your driving licence journey starts here! 🚗✨ Amazing packages, fast-track classes, easy payments and a chance to win AED 5,000 every week! Don’t miss out! 🎉\n\n#DrivingSchoolDubai #DubaiDriving #DrivingLicence #UAEOffers",
+      "thumbnailMediaId": "med_128f3a6a8966c7604b777d8ac57e",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DfIHZ3dKvrT/thumbnail.webp",
+      "publishedAt": "2026-10-30T17:27:59.000Z",
+      "viewsCount": 481752,
+      "likesCount": 20199,
+      "sharesCount": 0,
+      "commentsCount": 103,
+      "interactionsCount": 20302,
+      "profileFollowersCount": 1304851,
+      "mediaCount": 1,
+      "hashtags": [
+       "#drivingschooldubai",
+       "#dubaidriving",
+       "#drivinglicence",
+       "#uaeoffers"
+      ],
+      "mentions": [],
+      "platformId": "DfIHZ3dKvrT",
+      "profilePlatformId": "1970768932",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/rani_rafees/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 60.09,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_fc686ee55e71195b7d2efedc035b",
+      "matchedQueries": [
+       "onscreen"
+      ],
+      "platform": "tiktok",
+      "profileId": "prf_5893a4c43ed40741e9e818479041",
+      "profileHandle": "hackingtutorialsdaily",
+      "profileDisplayName": "Hacking Tutorial Daily",
+      "format": "video",
+      "platformType": "video",
+      "title": null,
+      "caption": "What Life Is Like At Every Level Of Crypto Hacking #cryptohackers ",
+      "thumbnailMediaId": "med_9c5cd4e85a8852812f530ebd3580",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7697701098966011158/thumbnail.webp",
+      "publishedAt": "2026-10-17T18:11:47.000Z",
+      "viewsCount": 176200,
+      "likesCount": 14700,
+      "sharesCount": 1334,
+      "commentsCount": 133,
+      "interactionsCount": 16167,
+      "profileFollowersCount": 302002,
+      "mediaCount": 1,
+      "hashtags": [
+       "#cryptohackers"
+      ],
+      "mentions": [],
+      "platformId": "7697701098966011158",
+      "profilePlatformId": "7490498928762258454",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/hackingtutorialsdaily/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 452,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_674fa99c1cfd3927cca21edcc838",
+      "matchedQueries": [
+       "caption"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_c0db0ea073b954e871d2d1e943a8",
+      "profileHandle": "lovinmalta",
+      "profileDisplayName": "Lovin Malta",
+      "format": "video",
+      "platformType": "reel",
+      "title": null,
+      "caption": "Prime Minister Robert Abela has defended the introduction of a new €83 monthly driving licence fee for certain non-EU residents following Budget 2027.\n\nSpeaking during a press conference after the Budget, Abela was questioned by Lovin Malta about why residents from countries such as the UK, Australia and the UAE are exempt from the fee, while other third-country nationals could face an additional €996 annually.\n\nAbela explained that the exemptions are linked to existing agreements, including those concerning the recognition of driving licences.\n\nHe also clarified that third-country nationals employed specifically as drivers will not be subject to the new charge.\n\nThe Prime Minister said the government also intends to close a loophole that allowed foreign licence holders to restart their 12-month driving period by briefly leaving Malta and returning.\n\nUnder the new rules, the 12-month period will only apply once.\n\nAbela acknowledged that not everyone would agree with the measures but maintained that the government needed to establish a clearer policy direction.\n\nHe stressed that the fee is intended to apply to those using vehicles for purposes unrelated to their employment, rather than affecting people whose job involves driving.\n\nWhat do you think of the new driving licence fee and its exemptions?",
+      "thumbnailMediaId": "med_c26ae7d9e48f23d6afa6d65270f6",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/De-PVvTgS2x/thumbnail.webp",
+      "publishedAt": "2026-10-26T21:24:37.000Z",
+      "viewsCount": 97091,
+      "likesCount": 853,
+      "sharesCount": 503,
+      "commentsCount": 236,
+      "interactionsCount": 1592,
+      "profileFollowersCount": 291678,
+      "mediaCount": 1,
+      "hashtags": [],
+      "mentions": [],
+      "platformId": "De-PVvTgS2x",
+      "profilePlatformId": "2222699350",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/lovinmalta/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 124.288,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_c340c555669d4c9fad0444f053c0",
+      "matchedQueries": [
+       "onscreen"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_efe87189a8408a2050f868ce09cc",
+      "profileHandle": "rem999199",
+      "profileDisplayName": "Abu Khalifa بوخليفه rem9991999",
+      "format": "video",
+      "platformType": "reel",
+      "title": null,
+      "caption": "🔥 خصم 50% بمناسبة افتتاح فرعنا الجديد 🎉\n🎁 واستلم هديتك بقيمة الخدمة مجاناً!\n\nيسرّنا استقبالكم في فرعنا الجديد بعجمان بجانب جمعية عجمان التعاونية ❤️\n\n📍 فروعنا:\n• الفرع الجديد: بجانب جمعية عجمان التعاونية\n• الفرع الثاني: الجرف الصناعية – مركز سبيد\n• الفرع الثالث: مركز فاست بالجرف بجانب المرور والتراخيص\n• الفرع الرابع: أبراج الياسمين مقابل عجمان سيتي سنتر\n• الفرع الرئيسي: الجرف بجانب مركز دلتا للتخفيضات\n\n📞 للتواصل اتصال وواتساب:\n0524699997\n0501493388\n0501493355\n\n✨ نسعد بخدمتكم ونورتونا في جميع فروعنا",
+      "thumbnailMediaId": "med_55b3e4692879b8b23f3f528e750d",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/Dft9EjGRff3/thumbnail.webp",
+      "publishedAt": "2026-11-14T10:10:34.000Z",
+      "viewsCount": 78507,
+      "likesCount": 343,
+      "sharesCount": null,
+      "commentsCount": 10,
+      "interactionsCount": 353,
+      "profileFollowersCount": 236856,
+      "mediaCount": 1,
+      "hashtags": [],
+      "mentions": [],
+      "platformId": "Dft9EjGRff3",
+      "profilePlatformId": "8030737769",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/rem999199/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 151.365,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_8feb96c1ea1fba8b4b3c9adbdad8",
+      "matchedQueries": [
+       "caption"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_c9bdeb9480a6f45e46578662e360",
+      "profileHandle": "nichus.vlogz",
+      "profileDisplayName": "Nizamuddin pulliyil musthafa",
+      "format": "video",
+      "platformType": "reel",
+      "title": null,
+      "caption": "698 AED first instalment-il UAE driving license journey start cheyyam! 🚗🔥 Njan license edutha Eco Drive-il ippo friend-inneyum join cheyyikkunnu. No waiting for classes, latest technology, mobile app, fast-track classes & excellent customer service! Home country license ullavarkku AED 1,890 golden offer! Limited-time offer — details ellam vlog-il! 💯\n#EcoDrive #UAEDrivingLicense #DubaiMalayali #DrivingLicenseUAE #UAEOffers",
+      "thumbnailMediaId": "med_4631c1c89dd42a82649af0adf7a1",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DeRWS8hx0lr/thumbnail.webp",
+      "publishedAt": "2026-10-09T11:02:14.000Z",
+      "viewsCount": 67582,
+      "likesCount": 501,
+      "sharesCount": 223,
+      "commentsCount": 39,
+      "interactionsCount": 763,
+      "profileFollowersCount": 170452,
+      "mediaCount": 1,
+      "hashtags": [
+       "#ecodrive",
+       "#uaedrivinglicense",
+       "#dubaimalayali",
+       "#drivinglicenseuae",
+       "#uaeoffers"
+      ],
+      "mentions": [],
+      "platformId": "DeRWS8hx0lr",
+      "profilePlatformId": "62126221712",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/nichus.vlogz/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 53.733,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_20215e3d797ab1e26895843a361f",
+      "matchedQueries": [
+       "said",
+       "onscreen"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_70168590ce0b02193d18211d8999",
+      "profileHandle": "ahmad.alteneiji",
+      "profileDisplayName": "Ahmad Al Teneiji\nأحمد بن هاشل الطنيجي",
+      "format": "video",
+      "platformType": "reel",
+      "title": null,
+      "caption": "Think you know everything about living in Dubai?\n\nSome common beliefs about the UAE are true, while others are completely outdated! \n\nFrom weekends and transport to Salik charges and driving licences, knowing the facts makes settling in much easier. \n\nHave more questions about life in Dubai? Drop them in the comments!\n\n#DubaiFacts #DubaiLife #LivingInDubai #UAETips #DubaiGuide",
+      "thumbnailMediaId": "med_29adcb2336848ee58083537a1024",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DffItVmBS5u/thumbnail.webp",
+      "publishedAt": "2026-11-08T16:01:23.000Z",
+      "viewsCount": 17945,
+      "likesCount": 486,
+      "sharesCount": null,
+      "commentsCount": 10,
+      "interactionsCount": 496,
+      "profileFollowersCount": 25116,
+      "mediaCount": 1,
+      "hashtags": [
+       "#dubaifacts",
+       "#dubailife",
+       "#livingindubai",
+       "#uaetips",
+       "#dubaiguide"
+      ],
+      "mentions": [],
+      "platformId": "DffItVmBS5u",
+      "profilePlatformId": "52755842941",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/ahmad.alteneiji/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 39.658,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_f76701854930072966f1d00f598d",
+      "matchedQueries": [
+       "said"
+      ],
+      "platform": "tiktok",
+      "profileId": "prf_4d0cb0407d56605323cb930fdd88",
+      "profileHandle": "easyridetourism",
+      "profileDisplayName": "Easy Ride Tourism",
+      "format": "video",
+      "platformType": "video",
+      "title": null,
+      "caption": "If You’re a Traveller 🌍✈️, You Must Get This for Just 180 AED! Travel globally? 🌍✈️ Discover how you can get this for around 180 AED for one year, and learn how it can be useful for international travellers. Watch the full video for details! 🔥 #Travel #TravelTips #InternationalTravel #travelhacks #easyridetourism ",
+      "thumbnailMediaId": "med_b1df5cfcfbbf4d4a44e444e457f5",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7684669382361926934/thumbnail.webp",
+      "publishedAt": "2026-09-12T15:22:06.000Z",
+      "viewsCount": 16600,
+      "likesCount": 923,
+      "sharesCount": 110,
+      "commentsCount": 41,
+      "interactionsCount": 1074,
+      "profileFollowersCount": 122577,
+      "mediaCount": 1,
+      "hashtags": [
+       "#travel",
+       "#traveltips",
+       "#internationaltravel",
+       "#travelhacks",
+       "#easyridetourism"
+      ],
+      "mentions": [],
+      "platformId": "7684669382361926934",
+      "profilePlatformId": "7475074259649528854",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/easyridetourism/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 139,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_a01ba7146bcbfaca259dae34cb62",
+      "matchedQueries": [
+       "caption"
+      ],
+      "platform": "tiktok",
+      "profileId": "prf_c5fe33c07263aaeef85fc0a941c8",
+      "profileHandle": "mfraza78",
+      "profileDisplayName": "Faisal",
+      "format": "video",
+      "platformType": "video",
+      "title": null,
+      "caption": "Part # 42 || UK vs Europe vs Middle East: HGV Licence & CPC Exchange Explained! 🇬🇧🇪🇺 Can you exchange your UK C+E licence and Driver CPC if you permanently move to Germany, Italy, Spain or Portugal? And what if you already hold an HGV licence from Dubai, Saudi Arabia or Qatar? Can you exchange it for a British HGV licence? In this video, I explain: ✅ C+E licence exchange ✅ UK Driver CPC vs European Code 95 ✅ Moving permanently from the UK to Europe ✅ UAE, Saudi and Qatar HGV licence rules ✅ Why licence exchange and CPC recognition are two different things Remember, exchanging a driving licence does not automatically mean your professional driver qualification is recognised. Always check the official rules for your destination country before making the move. 💬 Which country are you planning to move to? Comment below. #cpc #drivermuda #eu #truck #trucktok ",
+      "thumbnailMediaId": "med_e83fe6180b074bf4f04203ccd12e",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7710415795095981334/thumbnail.webp",
+      "publishedAt": "2026-11-21T00:31:21.000Z",
+      "viewsCount": 9175,
+      "likesCount": 318,
+      "sharesCount": 23,
+      "commentsCount": 28,
+      "interactionsCount": 369,
+      "profileFollowersCount": 19983,
+      "mediaCount": 1,
+      "hashtags": [
+       "#cpc",
+       "#drivermuda",
+       "#eu",
+       "#truck",
+       "#trucktok"
+      ],
+      "mentions": [],
+      "platformId": "7710415795095981334",
+      "profilePlatformId": "7211065722508182534",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/mfraza78/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 220,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_b483ff296162e9e282c19ff92029",
+      "matchedQueries": [
+       "said"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_f5acfacd8bfa0bd7d1f6a83c71b3",
+      "profileHandle": "farzaanseyad_",
+      "profileDisplayName": "Farzi",
+      "format": "video",
+      "platformType": "reel",
+      "title": null,
+      "caption": "✈️ Travelling soon? Don't forget you can get your International Driving Permit (IDP) in just 5 minutes right at Dubai Airport Terminal 3! 🚗💨Located at the 24/7 Customer Happiness Centre ,and is valid for 1 year. Just make sure your UAE license is valid!Tag a friend who is always planning their next road trip! 👇#dubaiairport #dxb #TravelHacks #dubailife #internationaldrivinglicense",
+      "thumbnailMediaId": "med_3ddc961df5c5136480277da89902",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DdTZ3CjteER/thumbnail.webp",
+      "publishedAt": "2026-09-15T09:39:21.000Z",
+      "viewsCount": 7790,
+      "likesCount": 326,
+      "sharesCount": 55,
+      "commentsCount": 17,
+      "interactionsCount": 398,
+      "profileFollowersCount": 46524,
+      "mediaCount": 1,
+      "hashtags": [
+       "#dubaiairport",
+       "#dxb",
+       "#travelhacks",
+       "#dubailife",
+       "#internationaldrivinglicense"
+      ],
+      "mentions": [
+       {
+        "id": "prf_8c538199913e4c25106beecc324b",
+        "platformId": "2031017144",
+        "profileHandle": "lovindubai"
+       },
+       {
+        "id": "prf_238333b272e2d064cfb4b846813f",
+        "platformId": "2049417200",
+        "profileHandle": "lovinabudhabi"
+       },
+       {
+        "id": "prf_242c3a6acc4ae96c9fec7c45ed1a",
+        "platformId": "39027166408",
+        "profileHandle": "lovinsharjah"
+       }
+      ],
+      "platformId": "DdTZ3CjteER",
+      "profilePlatformId": "17848303160",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/farzaanseyad_/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 53.866,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_863b41cda7483e88b2d55901a4c1",
+      "matchedQueries": [
+       "said"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_0c691721d5ebbac3a2249993eeaa",
+      "profileHandle": "legallyyoursdubai",
+      "profileDisplayName": "Chinar Jethwani",
+      "format": "video",
+      "platformType": "reel",
+      "title": null,
+      "caption": "Driving license process in Dubai | How to obtain a driving license in Dubai 🚘\n\n#dubai #legal #uae #dubailife #mydubai \n\n[UAE, Dubai, MOHRE, Sick Leave, DHA, medical certificate, Termination, Maternity Leave, Resignation, Redundancy, Employees, Employer, Employment, Expats, Indians, Asians, Legal, Rules, Labour Law, Legally Yours Dubai, India, Company, Law, Ramadan, Holy Month, Ramadan in Dubai, Muslims, Non-Muslims, Islamic Country, Islam, ILOE, Insurance, Job Loss Insurance, Middle East Crisis, Dubai situation, War, Iran, US, economy]",
+      "thumbnailMediaId": "med_bf4b0c5497dcbd8d491bf425bd41",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DfCKt-UB8P8/thumbnail.webp",
+      "publishedAt": "2026-10-28T10:00:06.000Z",
+      "viewsCount": 7736,
+      "likesCount": 108,
+      "sharesCount": null,
+      "commentsCount": 17,
+      "interactionsCount": 125,
+      "profileFollowersCount": 10698,
+      "mediaCount": 1,
+      "hashtags": [
+       "#dubai",
+       "#legal",
+       "#uae",
+       "#dubailife",
+       "#mydubai"
+      ],
+      "mentions": [],
+      "platformId": "DfCKt-UB8P8",
+      "profilePlatformId": "33497567839",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/legallyyoursdubai/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 105.486,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_78fc7aa7525593b356c9300d9dfc",
+      "matchedQueries": [
+       "caption"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_6e07e783fcf0b49b8e425c01ff19",
+      "profileHandle": "dubaicatch",
+      "profileDisplayName": "Hamid Al Ali | Dubai Relocation & Real Estate",
+      "format": "video",
+      "platformType": "reel",
+      "title": null,
+      "caption": "4 Golden Visa Benefits Beyond Residency\n\nDriving licence conversion, no employer sponsor, household staff sponsorship, and emergency travel documents.\n\nComment \"GOLD\" for the full video guide on getting your Golden Visa through investment.\n\n#GoldenVisaUAE #DubaiResidency #UAEInvestment",
+      "thumbnailMediaId": "med_ef5d8f04ae79cc80c3beebad3f9e",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/Det_4HNtrr9/thumbnail.webp",
+      "publishedAt": "2026-10-20T14:00:05.000Z",
+      "viewsCount": 6240,
+      "likesCount": 237,
+      "sharesCount": 57,
+      "commentsCount": 34,
+      "interactionsCount": 328,
+      "profileFollowersCount": 213719,
+      "mediaCount": 1,
+      "hashtags": [
+       "#goldenvisauae",
+       "#dubairesidency",
+       "#uaeinvestment"
+      ],
+      "mentions": [],
+      "platformId": "Det_4HNtrr9",
+      "profilePlatformId": "52854018533",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/dubaicatch/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 80.938,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_7a614df4df90617183b224e95f0a",
+      "matchedQueries": [
+       "caption"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_70168590ce0b02193d18211d8999",
+      "profileHandle": "ahmad.alteneiji",
+      "profileDisplayName": "Ahmad Al Teneiji\nأحمد بن هاشل الطنيجي",
+      "format": "video",
+      "platformType": "reel",
+      "title": null,
+      "caption": "Moving from the UK to Dubai?\n\nFrom exchanging your driving license to building your network, finding a rugby club, and planning your next night out, here’s your quick guide to settling in. \n\nSave this for your move and comment UK to get all the links you need!\n\n#DubaiLife #MovingToDubai #BritishInDubai #DubaiGuide #LifeInDubai",
+      "thumbnailMediaId": "med_c7fbea08d58864444ee979540801",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/De7FjP7uE9m/thumbnail.webp",
+      "publishedAt": "2026-10-25T16:01:08.000Z",
+      "viewsCount": 3482,
+      "likesCount": 113,
+      "sharesCount": 4,
+      "commentsCount": 14,
+      "interactionsCount": 131,
+      "profileFollowersCount": 26348,
+      "mediaCount": 1,
+      "hashtags": [
+       "#dubailife",
+       "#movingtodubai",
+       "#britishindubai",
+       "#dubaiguide",
+       "#lifeindubai"
+      ],
+      "mentions": [],
+      "platformId": "De7FjP7uE9m",
+      "profilePlatformId": "52755842941",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/ahmad.alteneiji/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 55.082,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_12b8f67fcaca72a392a679956fcf",
+      "matchedQueries": [
+       "caption"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_6bc02094481df6fa437cc9a49aeb",
+      "profileHandle": "excellence.driving",
+      "profileDisplayName": "Excellence Driving",
+      "format": "video",
+      "platformType": "reel",
+      "title": null,
+      "caption": "Already have driving experience? Your UAE license journey might be shorter than you think. 👀\n \nIf you hold an eligible home-country license, you may be able to skip part of the training process and take a faster route towards getting licensed.\n \nWant to check your eligibility? Call 600 515154.\n \n#ExcellenceDriving #DubaiDrivingLicense #LearnToDrive #DrivingSchoolDubai #Dubai",
+      "thumbnailMediaId": "med_4953f6d97fbcc94ae2174d219077",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DgM_gS5IssM/thumbnail.webp",
+      "publishedAt": "2026-11-26T11:25:38.000Z",
+      "viewsCount": 2255,
+      "likesCount": 25,
+      "sharesCount": null,
+      "commentsCount": 3,
+      "interactionsCount": 28,
+      "profileFollowersCount": 25585,
+      "mediaCount": 1,
+      "hashtags": [
+       "#excellencedriving",
+       "#dubaidrivinglicense",
+       "#learntodrive",
+       "#drivingschooldubai",
+       "#dubai"
+      ],
+      "mentions": [],
+      "platformId": "DgM_gS5IssM",
+      "profilePlatformId": "24805278189",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/excellence.driving/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 52.638,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_33d3d194459dc950ee71d4521e2a",
+      "matchedQueries": [
+       "caption"
+      ],
+      "platform": "tiktok",
+      "profileId": "prf_79cc08e27a009b38de62d0acbc7d",
+      "profileHandle": "nuktadubai",
+      "profileDisplayName": "Nukta Dubai",
+      "format": "video",
+      "platformType": "video",
+      "title": null,
+      "caption": "Could you get a UAE driving licence without taking a test? If your driving licence was issued in one of 50+ approved countries, the answer could be yes. Dubai allows eligible residents to exchange their foreign licence without attending driving school or taking a road test. You’ll still need a valid licence, an eye test and, in some cases, embassy verification or translated documents before applying. Not on the approved list? The standard RTA driving process, including training and tests, still applies. Follow us for more UAE transport updates and Dubai expat guides. Video source: abdulla_dubai UAE driving licence | Dubai RTA | UAE expats | Driving licence exchange | Dubai roads",
+      "thumbnailMediaId": "med_42ba2ae2c9d9cab4f3a990ae5397",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7645587314986454279/thumbnail.webp",
+      "publishedAt": "2026-05-30T07:43:36.000Z",
+      "viewsCount": 2244,
+      "likesCount": 31,
+      "sharesCount": 1,
+      "commentsCount": 1,
+      "interactionsCount": 33,
+      "profileFollowersCount": 75520,
+      "mediaCount": 1,
+      "hashtags": [],
+      "mentions": [],
+      "platformId": "7645587314986454279",
+      "profilePlatformId": "7336940108421743618",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/nuktadubai/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 10,
+        "caption": null
+       }
+      ]
+     }
+    ]
+   },
+   "metadata": {
+    "requestId": "req_vQkabPEllQCTN8pEvju03yXJlaPh",
+    "executionTime": 1920,
+    "timestamp": 1797061620036,
+    "creditsConsumed": 32,
+    "pagination": {
+     "offset": 0,
+     "limit": 100,
+     "totalCount": 16
+    }
+   }
+  }
+ ]
+}

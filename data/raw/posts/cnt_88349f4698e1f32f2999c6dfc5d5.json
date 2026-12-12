@@ -1,0 +1,267 @@
+{
+ "source": "search",
+ "projection": "full",
+ "post": {
+  "id": "cnt_88349f4698e1f32f2999c6dfc5d5",
+  "matchedQueries": [],
+  "platform": "instagram",
+  "profileId": "prf_70168590ce0b02193d18211d8999",
+  "profileHandle": "ahmad.alteneiji",
+  "profileDisplayName": "Ahmad Al Teneiji\nأحمد بن هاشل الطنيجي",
+  "format": "carousel",
+  "platformType": "carousel_album",
+  "title": null,
+  "caption": "Check this before you book driving lessons 🚗\n\nIf your license is from one of 57 countries, you might not need lessons or a test at all. Last year Dubai's RTA swapped 58,082 foreign licenses straight for a UAE one: an eye test, a few taps on the RTA app, and you're done.\n\nNot on the list? Start early and open your file the week your Emirates ID comes out.\n\nComment \"LICENCE\" and I'll send you the full country list.\n\nSend this to the friend who's still taking taxis everywhere.\n\n#DubaiLife #UAEDrivingLicence #MovingToDubai #RTA #ExpatsInUAE",
+  "thumbnailMediaId": "med_b030e3155c9221cc092d62898282",
+  "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/Df7de3_IYZo/thumbnail.webp",
+  "publishedAt": "2026-11-19T16:01:48.000Z",
+  "viewsCount": null,
+  "likesCount": 56,
+  "sharesCount": null,
+  "commentsCount": 6,
+  "interactionsCount": 62,
+  "profileFollowersCount": 26025,
+  "mediaCount": 7,
+  "hashtags": [
+   "#dubailife",
+   "#uaedrivinglicence",
+   "#movingtodubai",
+   "#rta",
+   "#expatsinuae"
+  ],
+  "mentions": [],
+  "platformId": "Df7de3_IYZo",
+  "profilePlatformId": "52755842941",
+  "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/ahmad.alteneiji/pfp.webp",
+  "media": [
+   {
+    "type": "image",
+    "duration": null,
+    "caption": null,
+    "onScreenText": null,
+    "transcript": null,
+    "transcriptSentimentPolarity": null,
+    "transcriptSentimentPolarityConfidence": null,
+    "tags": [],
+    "transcriptLanguage": null,
+    "transcriptChunks": null,
+    "frames": [
+     {
+      "id": "med_606180edc3e632a109711fb6c6db",
+      "position": 1,
+      "timestampSeconds": 0,
+      "onScreenTextRegions": null,
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Df7de3_IYZo/0/1_0.00.webp"
+     }
+    ]
+   },
+   {
+    "type": "image",
+    "duration": null,
+    "caption": null,
+    "onScreenText": null,
+    "transcript": null,
+    "transcriptSentimentPolarity": null,
+    "transcriptSentimentPolarityConfidence": null,
+    "tags": [],
+    "transcriptLanguage": null,
+    "transcriptChunks": null,
+    "frames": [
+     {
+      "id": "med_84081f53cff5e6406dc07a0fdaf5",
+      "position": 2,
+      "timestampSeconds": 0,
+      "onScreenTextRegions": null,
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Df7de3_IYZo/1/1_0.00.webp"
+     }
+    ]
+   },
+   {
+    "type": "image",
+    "duration": null,
+    "caption": null,
+    "onScreenText": null,
+    "transcript": null,
+    "transcriptSentimentPolarity": null,
+    "transcriptSentimentPolarityConfidence": null,
+    "tags": [],
+    "transcriptLanguage": null,
+    "transcriptChunks": null,
+    "frames": [
+     {
+      "id": "med_1a336cfcb9c8f747ada3f1ca46a1",
+      "position": 3,
+      "timestampSeconds": 0,
+      "onScreenTextRegions": null,
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Df7de3_IYZo/2/1_0.00.webp"
+     }
+    ]
+   },
+   {
+    "type": "image",
+    "duration": null,
+    "caption": null,
+    "onScreenText": null,
+    "transcript": null,
+    "transcriptSentimentPolarity": null,
+    "transcriptSentimentPolarityConfidence": null,
+    "tags": [],
+    "transcriptLanguage": null,
+    "transcriptChunks": null,
+    "frames": [
+     {
+      "id": "med_8a2d0caf3510fef4cc54c3d72515",
+      "position": 4,
+      "timestampSeconds": 0,
+      "onScreenTextRegions": null,
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Df7de3_IYZo/3/1_0.00.webp"
+     }
+    ]
+   },
+   {
+    "type": "image",
+    "duration": null,
+    "caption": null,
+    "onScreenText": null,
+    "transcript": null,
+    "transcriptSentimentPolarity": null,
+    "transcriptSentimentPolarityConfidence": null,
+    "tags": [],
+    "transcriptLanguage": null,
+    "transcriptChunks": null,
+    "frames": [
+     {
+      "id": "med_ba8592052ff32766dc7829ef7e6d",
+      "position": 5,
+      "timestampSeconds": 0,
+      "onScreenTextRegions": null,
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Df7de3_IYZo/4/1_0.00.webp"
+     }
+    ]
+   },
+   {
+    "type": "image",
+    "duration": null,
+    "caption": null,
+    "onScreenText": null,
+    "transcript": null,
+    "transcriptSentimentPolarity": null,
+    "transcriptSentimentPolarityConfidence": null,
+    "tags": [],
+    "transcriptLanguage": null,
+    "transcriptChunks": null,
+    "frames": [
+     {
+      "id": "med_117424f81f2603da49a85209b12d",
+      "position": 6,
+      "timestampSeconds": 0,
+      "onScreenTextRegions": null,
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Df7de3_IYZo/5/1_0.00.webp"
+     }
+    ]
+   },
+   {
+    "type": "image",
+    "duration": null,
+    "caption": null,
+    "onScreenText": null,
+    "transcript": null,
+    "transcriptSentimentPolarity": null,
+    "transcriptSentimentPolarityConfidence": null,
+    "tags": [],
+    "transcriptLanguage": null,
+    "transcriptChunks": null,
+    "frames": [
+     {
+      "id": "med_187190f208e3b221a4ea4ac66c15",
+      "position": 7,
+      "timestampSeconds": 0,
+      "onScreenTextRegions": null,
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Df7de3_IYZo/6/1_0.00.webp"
+     }
+    ]
+   }
+  ],
+  "profileEmails": [],
+  "engagementRatePerViews": null,
+  "engagementRatePerFollowers": 0.23823246878001922,
+  "viewsRatePerFollowers": null,
+  "profileFollowingCount": 265,
+  "profilePostsCount": 331,
+  "coAuthors": [],
+  "profileBio": "Emirati Presenter & Content Creator\nCulture, Current Affairs & Conversations \nHosting · Collaborations · Brand Partnerships",
+  "profileVerified": true,
+  "locationPlatformId": null,
+  "locationName": null,
+  "locationAddress": null,
+  "locationCity": null,
+  "locationCitySource": null,
+  "locationCityConfidence": null,
+  "locationProvince": null,
+  "locationProvinceSource": null,
+  "locationProvinceConfidence": null,
+  "locationCountry": null,
+  "locationCountryCode": null,
+  "locationCountrySource": null,
+  "locationCountryConfidence": null,
+  "locationCompleteAddress": null,
+  "locationCoordinates": null,
+  "locationCoordinatesSource": null,
+  "locationCoordinatesConfidence": null,
+  "profileLocationPlatformId": null,
+  "profileLocationCompleteAddress": null,
+  "profileLocationLatitude": null,
+  "profileLocationLongitude": null,
+  "audioPlatformId": null,
+  "audioTitle": null,
+  "audioAuthor": null,
+  "audioType": null,
+  "audioCopyrighted": null,
+  "commentsGlobalSentimentPolarity": 0,
+  "commentsGlobalSentimentPolarityConfidence": 0,
+  "captionLanguage": "en",
+  "popularComments": [
+   {
+    "platformId": "18125211364938410",
+    "profilePlatformId": "1505534913",
+    "profileHandle": "philippe22x",
+    "content": "LICENCE",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": 0.11336542665958405,
+    "sentimentPolarityConfidence": 0.8462813496589661,
+    "publishedAt": "2026-11-23T01:55:25.000Z",
+    "createdAt": "2026-11-25T04:15:50.653Z",
+    "updatedAt": "2026-11-27T01:18:13.290Z"
+   },
+   {
+    "platformId": "18082351640762748",
+    "profilePlatformId": "39032054575",
+    "profileHandle": "juned63040",
+    "content": "😂😂😂😂😂",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": 0.9269278645515442,
+    "sentimentPolarityConfidence": 0.9470694661140442,
+    "publishedAt": "2026-11-20T16:44:56.000Z",
+    "createdAt": "2026-11-25T04:15:50.653Z",
+    "updatedAt": "2026-11-27T01:18:13.290Z"
+   },
+   {
+    "platformId": "17927720559440914",
+    "profilePlatformId": "61614285714",
+    "profileHandle": "impressifix_",
+    "content": "Thank you for sharing this❤️",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": 0.9791402220726013,
+    "sentimentPolarityConfidence": 0.9852619767189026,
+    "publishedAt": "2026-11-20T10:35:45.000Z",
+    "createdAt": "2026-11-25T04:15:50.653Z",
+    "updatedAt": "2026-11-27T01:18:13.290Z"
+   }
+  ],
+  "createdAt": "2026-11-25T04:15:32.803Z",
+  "updatedAt": "2026-12-09T14:35:53.221Z"
+ }
+}

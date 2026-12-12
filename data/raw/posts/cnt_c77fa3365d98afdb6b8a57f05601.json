@@ -1,0 +1,386 @@
+{
+ "source": "search",
+ "projection": "full",
+ "post": {
+  "id": "cnt_c77fa3365d98afdb6b8a57f05601",
+  "matchedQueries": [],
+  "platform": "tiktok",
+  "profileId": "prf_18ce8b1f300e8ebe8c5ddac11ff4",
+  "profileHandle": "bigkamiofficial",
+  "profileDisplayName": "💓big kami💓",
+  "format": "video",
+  "platformType": "video",
+  "title": null,
+  "caption": "#bigkami #uaedrivinglicense #africansinuae #uae🇦🇪 #driving ",
+  "thumbnailMediaId": "med_812366f19da6d9dee4ee1232e50f",
+  "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7655745117449424148/thumbnail.webp",
+  "publishedAt": "2026-06-26T16:41:09.000Z",
+  "viewsCount": 29200,
+  "likesCount": 1400,
+  "sharesCount": 56,
+  "commentsCount": 190,
+  "interactionsCount": 1646,
+  "profileFollowersCount": 143286,
+  "mediaCount": 1,
+  "hashtags": [
+   "#bigkami",
+   "#uaedrivinglicense",
+   "#africansinuae",
+   "#uae🇦🇪",
+   "#driving"
+  ],
+  "mentions": [],
+  "platformId": "7655745117449424148",
+  "profilePlatformId": "6921680450772829190",
+  "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/bigkamiofficial/pfp.webp",
+  "media": [
+   {
+    "type": "video",
+    "duration": 49,
+    "caption": null,
+    "onScreenText": null,
+    "transcript": "Africans in UAE, you must invest in driver's license. You all must invest in driver's license. Aren't you all tired of scooter, bicycle, scooter, bicycle, scooter, bicycle, taxi, taxi, go and get your driver's license. Yes. Now I'm someone that is very, very scared of driving. I have phobia of road, but currently now I've decided to give my life to Christ. And I've decided to take a bull step and do the license. I'm tired of scooter. So Africans in UAE, you all should invest in driver's license. Go get a license today and trust me, you will take me tomorrow because I'm actually helping you because you're going to see the need of getting a driver's license in the UAE. Go get it though. Go and get that license by fire, by force.",
+    "transcriptSentimentPolarity": null,
+    "transcriptSentimentPolarityConfidence": null,
+    "tags": [],
+    "transcriptLanguage": "en",
+    "transcriptChunks": [
+     {
+      "startSeconds": 0.01,
+      "endSeconds": 4.01,
+      "text": "Africans in UAE, you must invest in driver's license."
+     },
+     {
+      "startSeconds": 4.01,
+      "endSeconds": 7.01,
+      "text": "You all must invest in driver's license."
+     },
+     {
+      "startSeconds": 7.01,
+      "endSeconds": 12.01,
+      "text": "Aren't you all tired of scooter, bicycle, scooter, bicycle, scooter, bicycle,"
+     },
+     {
+      "startSeconds": 12.01,
+      "endSeconds": 17.01,
+      "text": "taxi, taxi, go and get your driver's license."
+     },
+     {
+      "startSeconds": 17.01,
+      "endSeconds": 20.01,
+      "text": "Yes. Now I'm someone that is very, very scared of driving."
+     },
+     {
+      "startSeconds": 20.01,
+      "endSeconds": 26.01,
+      "text": "I have phobia of road, but currently now I've decided to give my life to Christ."
+     },
+     {
+      "startSeconds": 26.01,
+      "endSeconds": 29.01,
+      "text": "And I've decided to take a bull step and do the license."
+     },
+     {
+      "startSeconds": 29.01,
+      "endSeconds": 30.01,
+      "text": "I'm tired of scooter."
+     },
+     {
+      "startSeconds": 30.01,
+      "endSeconds": 34.01,
+      "text": "So Africans in UAE, you all should invest in driver's license."
+     },
+     {
+      "startSeconds": 34.01,
+      "endSeconds": 39.01,
+      "text": "Go get a license today and trust me, you will take me tomorrow because I'm actually helping you"
+     },
+     {
+      "startSeconds": 39.01,
+      "endSeconds": 44.01,
+      "text": "because you're going to see the need of getting a driver's license in the UAE."
+     },
+     {
+      "startSeconds": 44.01,
+      "endSeconds": 45.01,
+      "text": "Go get it though."
+     },
+     {
+      "startSeconds": 45.01,
+      "endSeconds": 48.01,
+      "text": "Go and get that license by fire, by force."
+     }
+    ],
+    "frames": [
+     {
+      "id": "med_6851956f2bdb86d91c223288f626",
+      "position": 1,
+      "timestampSeconds": 0,
+      "onScreenTextRegions": null,
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7655745117449424148/1_0.00.83eef74d581c900ce5f9d4e9d9e070c6.3933888_3978419.webp"
+     },
+     {
+      "id": "med_24ba9ca5d7f70c825b17867d2b65",
+      "position": 2,
+      "timestampSeconds": 16.32,
+      "onScreenTextRegions": null,
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7655745117449424148/2_16.32.83eef74d581c900ce5f9d4e9d9e070c6.4130828_4181143.webp"
+     },
+     {
+      "id": "med_4ec7b224087ee86dc9c2cc424b96",
+      "position": 3,
+      "timestampSeconds": 32.64,
+      "onScreenTextRegions": null,
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7655745117449424148/3_32.64.7e413bee9e72adb5b5a1581686824502.0_52469.webp"
+     },
+     {
+      "id": "med_2ea8baa2c9f68a8e6ef4bde9df01",
+      "position": 4,
+      "timestampSeconds": 48.96,
+      "onScreenTextRegions": null,
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7655745117449424148/4_48.96.7e413bee9e72adb5b5a1581686824502.52470_102091.webp"
+     }
+    ]
+   }
+  ],
+  "profileEmails": [
+   "kaminatahmed@gmail.com"
+  ],
+  "engagementRatePerViews": 5.6369863013698644,
+  "engagementRatePerFollowers": 1.2819314641744548,
+  "viewsRatePerFollowers": 22.741433021806852,
+  "profileFollowingCount": 434,
+  "profilePostsCount": 570,
+  "coAuthors": [],
+  "profileBio": "Licensed influencer, 🇦🇪 \nSocial media advertiser uae 🇦🇪 \nBrand ambassador based in🇦🇪\nInformative content 💯\nEmail: Kaminatahmed@gmail.com",
+  "profileVerified": false,
+  "locationPlatformId": null,
+  "locationName": null,
+  "locationAddress": null,
+  "locationCity": null,
+  "locationCitySource": null,
+  "locationCityConfidence": null,
+  "locationProvince": null,
+  "locationProvinceSource": null,
+  "locationProvinceConfidence": null,
+  "locationCountry": "United Arab Emirates",
+  "locationCountryCode": "AE",
+  "locationCountrySource": "platform",
+  "locationCountryConfidence": null,
+  "locationCompleteAddress": "United Arab Emirates",
+  "locationCoordinates": null,
+  "locationCoordinatesSource": null,
+  "locationCoordinatesConfidence": null,
+  "profileLocationPlatformId": null,
+  "profileLocationCompleteAddress": null,
+  "profileLocationLatitude": null,
+  "profileLocationLongitude": null,
+  "audioPlatformId": "7655745150685235988",
+  "audioTitle": "original sound",
+  "audioAuthor": "💓big kami💓",
+  "audioType": "original",
+  "audioCopyrighted": false,
+  "commentsGlobalSentimentPolarity": null,
+  "commentsGlobalSentimentPolarityConfidence": null,
+  "captionLanguage": null,
+  "popularComments": [
+   {
+    "platformId": "7656528949229224705",
+    "profilePlatformId": null,
+    "profileHandle": "elegantpro2",
+    "content": "my advice for you guys\nif you don't know how to drive\nnever go invest in driving licence\nnot easy take you 1year 2month 😭💔",
+    "likesCount": 3,
+    "repliesCount": 7,
+    "sentimentPolarity": null,
+    "sentimentPolarityConfidence": null,
+    "publishedAt": "2026-06-28T19:22:52.000Z",
+    "createdAt": "2026-07-01T19:08:42.303Z",
+    "updatedAt": "2026-07-01T19:08:42.303Z"
+   },
+   {
+    "platformId": "7657217636996432660",
+    "profilePlatformId": null,
+    "profileHandle": "aloboodeisaac",
+    "content": "driving license is not by force my sister therefore you can't force us to get the licence",
+    "likesCount": 2,
+    "repliesCount": 0,
+    "sentimentPolarity": null,
+    "sentimentPolarityConfidence": null,
+    "publishedAt": "2026-06-30T15:58:46.000Z",
+    "createdAt": "2026-07-01T19:08:42.303Z",
+    "updatedAt": "2026-07-01T19:08:42.303Z"
+   },
+   {
+    "platformId": "7656269710321255186",
+    "profilePlatformId": null,
+    "profileHandle": "collinsdxb",
+    "content": "I have my UAE driving license....But it is not easy to get UAE driving license...",
+    "likesCount": 2,
+    "repliesCount": 3,
+    "sentimentPolarity": null,
+    "sentimentPolarityConfidence": null,
+    "publishedAt": "2026-06-28T02:36:57.000Z",
+    "createdAt": "2026-07-01T19:08:42.303Z",
+    "updatedAt": "2026-07-01T19:08:42.303Z"
+   },
+   {
+    "platformId": "7656013213092676360",
+    "profilePlatformId": null,
+    "profileHandle": "nelsonelume",
+    "content": "It’s not only expensive but it’s time consuming too",
+    "likesCount": 2,
+    "repliesCount": 1,
+    "sentimentPolarity": null,
+    "sentimentPolarityConfidence": null,
+    "publishedAt": "2026-06-27T10:01:41.000Z",
+    "createdAt": "2026-07-01T19:08:42.303Z",
+    "updatedAt": "2026-07-01T19:08:42.303Z"
+   },
+   {
+    "platformId": "7655937632778388231",
+    "profilePlatformId": null,
+    "profileHandle": "emmaco.ltd0",
+    "content": "Is not must what you like is not what I like",
+    "likesCount": 2,
+    "repliesCount": 1,
+    "sentimentPolarity": null,
+    "sentimentPolarityConfidence": null,
+    "publishedAt": "2026-06-27T05:08:19.000Z",
+    "createdAt": "2026-07-01T19:08:42.303Z",
+    "updatedAt": "2026-07-01T19:08:42.303Z"
+   },
+   {
+    "platformId": "7655904676257219336",
+    "profilePlatformId": null,
+    "profileHandle": "ebenezer.teye951",
+    "content": "I have mine will you buy me a car ???",
+    "likesCount": 2,
+    "repliesCount": 1,
+    "sentimentPolarity": null,
+    "sentimentPolarityConfidence": null,
+    "publishedAt": "2026-06-27T03:00:28.000Z",
+    "createdAt": "2026-07-01T19:08:42.303Z",
+    "updatedAt": "2026-07-01T19:08:42.303Z"
+   },
+   {
+    "platformId": "7655749779317981959",
+    "profilePlatformId": null,
+    "profileHandle": "giftdiary1",
+    "content": "[Sticker] On my way",
+    "likesCount": 2,
+    "repliesCount": 0,
+    "sentimentPolarity": null,
+    "sentimentPolarityConfidence": null,
+    "publishedAt": "2026-06-26T16:59:15.000Z",
+    "createdAt": "2026-07-01T19:08:42.303Z",
+    "updatedAt": "2026-07-01T19:08:42.303Z"
+   },
+   {
+    "platformId": "7655747700890485521",
+    "profilePlatformId": null,
+    "profileHandle": "felixchinonsosamu",
+    "content": "Very good",
+    "likesCount": 2,
+    "repliesCount": 1,
+    "sentimentPolarity": null,
+    "sentimentPolarityConfidence": null,
+    "publishedAt": "2026-06-26T16:51:17.000Z",
+    "createdAt": "2026-07-01T19:08:42.303Z",
+    "updatedAt": "2026-07-01T19:08:42.303Z"
+   },
+   {
+    "platformId": "7657191396665213703",
+    "profilePlatformId": null,
+    "profileHandle": "princerealtor2002",
+    "content": "I got the license since 2020 now not even using it",
+    "likesCount": 1,
+    "repliesCount": 3,
+    "sentimentPolarity": null,
+    "sentimentPolarityConfidence": null,
+    "publishedAt": "2026-06-30T14:13:33.000Z",
+    "createdAt": "2026-07-01T19:08:42.303Z",
+    "updatedAt": "2026-07-01T19:08:42.303Z"
+   },
+   {
+    "platformId": "7657156116062683911",
+    "profilePlatformId": null,
+    "profileHandle": "oilmoney335",
+    "content": "please my sister I sent you a message on your DM",
+    "likesCount": 1,
+    "repliesCount": 0,
+    "sentimentPolarity": null,
+    "sentimentPolarityConfidence": null,
+    "publishedAt": "2026-06-30T11:56:39.000Z",
+    "createdAt": "2026-07-01T19:08:42.303Z",
+    "updatedAt": "2026-07-01T19:08:42.303Z"
+   },
+   {
+    "platformId": "7656420439678305042",
+    "profilePlatformId": null,
+    "profileHandle": "redlemon8",
+    "content": "I have but parking position is problem",
+    "likesCount": 1,
+    "repliesCount": 1,
+    "sentimentPolarity": null,
+    "sentimentPolarityConfidence": null,
+    "publishedAt": "2026-06-28T12:21:52.000Z",
+    "createdAt": "2026-07-01T19:08:42.303Z",
+    "updatedAt": "2026-07-01T19:08:42.303Z"
+   },
+   {
+    "platformId": "7656022000876749588",
+    "profilePlatformId": null,
+    "profileHandle": "kecy.king",
+    "content": "Is anyone here got his license in Abu Dhabi ? Please I need recommendations 🙏",
+    "likesCount": 1,
+    "repliesCount": 1,
+    "sentimentPolarity": null,
+    "sentimentPolarityConfidence": null,
+    "publishedAt": "2026-06-27T10:35:55.000Z",
+    "createdAt": "2026-07-01T19:08:42.303Z",
+    "updatedAt": "2026-07-01T19:08:42.303Z"
+   },
+   {
+    "platformId": "7656007909327553288",
+    "profilePlatformId": null,
+    "profileHandle": "positivevybz7",
+    "content": "[Sticker] I decided to buy new helmet for my new construction job",
+    "likesCount": 1,
+    "repliesCount": 4,
+    "sentimentPolarity": null,
+    "sentimentPolarityConfidence": null,
+    "publishedAt": "2026-06-27T09:41:00.000Z",
+    "createdAt": "2026-07-01T19:08:42.303Z",
+    "updatedAt": "2026-07-01T19:08:42.303Z"
+   },
+   {
+    "platformId": "7656002248531526421",
+    "profilePlatformId": null,
+    "profileHandle": "batibotik4",
+    "content": "I get main a week ago 🥰🥰",
+    "likesCount": 1,
+    "repliesCount": 1,
+    "sentimentPolarity": null,
+    "sentimentPolarityConfidence": null,
+    "publishedAt": "2026-06-27T09:19:04.000Z",
+    "createdAt": "2026-07-01T19:08:42.303Z",
+    "updatedAt": "2026-07-01T19:08:42.303Z"
+   },
+   {
+    "platformId": "7655976194843804434",
+    "profilePlatformId": null,
+    "profileHandle": "alexngwangjr",
+    "content": "I got mine this May 🥰🥰🥰",
+    "likesCount": 1,
+    "repliesCount": 1,
+    "sentimentPolarity": null,
+    "sentimentPolarityConfidence": null,
+    "publishedAt": "2026-06-27T07:37:54.000Z",
+    "createdAt": "2026-07-01T19:08:42.303Z",
+    "updatedAt": "2026-07-01T19:08:42.303Z"
+   }
+  ],
+  "createdAt": "2026-07-01T17:51:14.727Z",
+  "updatedAt": "2026-12-02T16:07:29.276Z"
+ }
+}

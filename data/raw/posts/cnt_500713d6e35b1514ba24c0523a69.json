@@ -1,0 +1,596 @@
+{
+ "source": "search",
+ "projection": "full",
+ "post": {
+  "id": "cnt_500713d6e35b1514ba24c0523a69",
+  "matchedQueries": [],
+  "platform": "instagram",
+  "profileId": "prf_70168590ce0b02193d18211d8999",
+  "profileHandle": "ahmad.alteneiji",
+  "profileDisplayName": "Ahmad Al Teneiji\nأحمد بن هاشل الطنيجي",
+  "format": "video",
+  "platformType": "reel",
+  "title": null,
+  "caption": "Moving from Pakistan to Dubai comes with a few things you should prepare for before making the move.\n\nFrom getting your UAE driving licence to renewing your NICOP and finding your Pakistani community, a little preparation makes settling in much easier. \n\nSave this guide and share it with anyone planning to move to Dubai! \n\nComment “Pakistan” and I will send you the link. \n\n#PakistanisInDubai #MovingToDubai #DubaiLife #PakistaniExpats #DubaiGuide",
+  "thumbnailMediaId": "med_40ac3a7cdc8cf918675ad83c1ace",
+  "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DfXaiUFhp4o/thumbnail.webp",
+  "publishedAt": "2026-11-05T16:03:17.000Z",
+  "viewsCount": 230544,
+  "likesCount": 7473,
+  "sharesCount": null,
+  "commentsCount": 1078,
+  "interactionsCount": 8551,
+  "profileFollowersCount": 25116,
+  "mediaCount": 1,
+  "hashtags": [
+   "#pakistanisindubai",
+   "#movingtodubai",
+   "#dubailife",
+   "#pakistaniexpats",
+   "#dubaiguide"
+  ],
+  "mentions": [],
+  "platformId": "DfXaiUFhp4o",
+  "profilePlatformId": "52755842941",
+  "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/ahmad.alteneiji/pfp.webp",
+  "media": [
+   {
+    "type": "video",
+    "duration": 56.853,
+    "caption": null,
+    "onScreenText": [
+     "If you're Pakistani and",
+     "UAE LIFE | PAKISTAN\nPAKISTAN? MOVING TO DUBAI?",
+     "3 THINGS NOBODY TELLS YOU",
+     "A Pakistani license can't",
+     "ONE. YOUR LICENCE",
+     "CAN'T BE",
+     "SWAPPED DIRECTLY",
+     "YOU'LL NEED A",
+     "UAE LICENCE",
+     "LESSONS + A TEST AT AN",
+     "RTA-APPROVED DRIVING SCHOOL",
+     "You'll need to get"
+    ],
+    "transcript": "If you're Pakistani and you're moving to Dubai, here are three things nobody tells you and I'll tell you exactly how to sort them. One, your license. A Pakistani license can't be swapped directly. You'll need to get a UAE one. That means lessons and a test at the RTA approved driving school. I explained the full process in my Q&A video. It's on my page. Two, your NICOP. You do not need to fly home to renew it. Let me tell you how to do this. Download Nadra's pack ID app and create an account. Choose an ICO peer renewal. Fill in your details, take your photo and pay by card. If they need your fingerprints, they'll ask you to visit a registration center. But most of it is done from your phone. Three, your community. Start with Pakistan Association Dubai in Ood Meitha. How can you do this? Well, you can just walk in or follow their page for upcoming events, cultural nights, family days and help when you need it. If you like this video, comment Pakistan and I'll send you every link to everything I mentioned.",
+    "transcriptSentimentPolarity": 0.001796433120034635,
+    "transcriptSentimentPolarityConfidence": 0.9952915906906128,
+    "tags": [],
+    "transcriptLanguage": "en",
+    "transcriptChunks": [
+     {
+      "startSeconds": 0,
+      "endSeconds": 4.44,
+      "text": "If you're Pakistani and you're moving to Dubai, here are three things nobody tells you and I'll"
+     },
+     {
+      "startSeconds": 4.44,
+      "endSeconds": 9.36,
+      "text": "tell you exactly how to sort them. One, your license. A Pakistani license can't be swapped"
+     },
+     {
+      "startSeconds": 9.36,
+      "endSeconds": 15.28,
+      "text": "directly. You'll need to get a UAE one. That means lessons and a test at the RTA approved"
+     },
+     {
+      "startSeconds": 15.28,
+      "endSeconds": 21.2,
+      "text": "driving school. I explained the full process in my Q&A video. It's on my page. Two, your NICOP."
+     },
+     {
+      "startSeconds": 21.44,
+      "endSeconds": 26.44,
+      "text": "You do not need to fly home to renew it. Let me tell you how to do this. Download Nadra's"
+     },
+     {
+      "startSeconds": 26.44,
+      "endSeconds": 32.56,
+      "text": "pack ID app and create an account. Choose an ICO peer renewal. Fill in your details, take your photo"
+     },
+     {
+      "startSeconds": 32.56,
+      "endSeconds": 37.52,
+      "text": "and pay by card. If they need your fingerprints, they'll ask you to visit a registration center."
+     },
+     {
+      "startSeconds": 37.68,
+      "endSeconds": 43,
+      "text": "But most of it is done from your phone. Three, your community. Start with Pakistan Association"
+     },
+     {
+      "startSeconds": 43,
+      "endSeconds": 48.2,
+      "text": "Dubai in Ood Meitha. How can you do this? Well, you can just walk in or follow their page for"
+     },
+     {
+      "startSeconds": 48.2,
+      "endSeconds": 53.18,
+      "text": "upcoming events, cultural nights, family days and help when you need it. If you like this video,"
+     },
+     {
+      "startSeconds": 53.18,
+      "endSeconds": 56.48,
+      "text": "comment Pakistan and I'll send you every link to everything I mentioned."
+     }
+    ],
+    "frames": [
+     {
+      "id": "med_da0deeed6c0aa653d65ba6cabae9",
+      "position": 1,
+      "timestampSeconds": 0.64,
+      "onScreenTextRegions": [
+       {
+        "text": "If you're Pakistani and",
+        "polygon": [
+         {
+          "x": 0.19166666,
+          "y": 0.46574074
+         },
+         {
+          "x": 0.80972224,
+          "y": 0.46574074
+         },
+         {
+          "x": 0.80972224,
+          "y": 0.5138889
+         },
+         {
+          "x": 0.19166666,
+          "y": 0.5138889
+         }
+        ]
+       },
+       {
+        "text": "UAE LIFE | PAKISTAN\nPAKISTAN? MOVING TO DUBAI?",
+        "polygon": [
+         {
+          "x": 0.37222221,
+          "y": 0.5842593
+         },
+         {
+          "x": 0.59166664,
+          "y": 0.5842593
+         },
+         {
+          "x": 0.59166664,
+          "y": 0.7074074
+         },
+         {
+          "x": 0.37222221,
+          "y": 0.7074074
+         }
+        ]
+       },
+       {
+        "text": "3 THINGS NOBODY TELLS YOU",
+        "polygon": [
+         {
+          "x": 0.38472223,
+          "y": 0.7175926
+         },
+         {
+          "x": 0.6319444,
+          "y": 0.7175926
+         },
+         {
+          "x": 0.6319444,
+          "y": 0.73425925
+         },
+         {
+          "x": 0.38472223,
+          "y": 0.73425925
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DfXaiUFhp4o/1_0.64.webp"
+     },
+     {
+      "id": "med_28fa6d33cd3ba890f54878742ee0",
+      "position": 2,
+      "timestampSeconds": 8.04,
+      "onScreenTextRegions": [
+       {
+        "text": "A Pakistani license can't",
+        "polygon": [
+         {
+          "x": 0.17083333,
+          "y": 0.043518517
+         },
+         {
+          "x": 0.8263889,
+          "y": 0.04537037
+         },
+         {
+          "x": 0.8263889,
+          "y": 0.08425926
+         },
+         {
+          "x": 0.17083333,
+          "y": 0.08240741
+         }
+        ]
+       },
+       {
+        "text": "ONE. YOUR LICENCE",
+        "polygon": [
+         {
+          "x": 0.29583332,
+          "y": 0.25
+         },
+         {
+          "x": 0.4763889,
+          "y": 0.25
+         },
+         {
+          "x": 0.4763889,
+          "y": 0.26759258
+         },
+         {
+          "x": 0.29583332,
+          "y": 0.26759258
+         }
+        ]
+       },
+       {
+        "text": "CAN'T BE",
+        "polygon": [
+         {
+          "x": 0.27916667,
+          "y": 0.2777778
+         },
+         {
+          "x": 0.50416666,
+          "y": 0.2777778
+         },
+         {
+          "x": 0.50416666,
+          "y": 0.325
+         },
+         {
+          "x": 0.27916667,
+          "y": 0.325
+         }
+        ]
+       },
+       {
+        "text": "SWAPPED DIRECTLY",
+        "polygon": [
+         {
+          "x": 0.27916667,
+          "y": 0.32222223
+         },
+         {
+          "x": 0.75277776,
+          "y": 0.32222223
+         },
+         {
+          "x": 0.75277776,
+          "y": 0.36574075
+         },
+         {
+          "x": 0.27916667,
+          "y": 0.36574075
+         }
+        ]
+       },
+       {
+        "text": "YOU'LL NEED A",
+        "polygon": [
+         {
+          "x": 0.31527779,
+          "y": 0.44351852
+         },
+         {
+          "x": 0.5138889,
+          "y": 0.44351852
+         },
+         {
+          "x": 0.5138889,
+          "y": 0.4675926
+         },
+         {
+          "x": 0.31527779,
+          "y": 0.4675926
+         }
+        ]
+       },
+       {
+        "text": "UAE LICENCE",
+        "polygon": [
+         {
+          "x": 0.31527779,
+          "y": 0.47685185
+         },
+         {
+          "x": 0.49583334,
+          "y": 0.47685185
+         },
+         {
+          "x": 0.49583334,
+          "y": 0.5
+         },
+         {
+          "x": 0.31527779,
+          "y": 0.5
+         }
+        ]
+       },
+       {
+        "text": "LESSONS + A TEST AT AN",
+        "polygon": [
+         {
+          "x": 0.31527779,
+          "y": 0.5564815
+         },
+         {
+          "x": 0.6111111,
+          "y": 0.5564815
+         },
+         {
+          "x": 0.6111111,
+          "y": 0.5777778
+         },
+         {
+          "x": 0.31527779,
+          "y": 0.5777778
+         }
+        ]
+       },
+       {
+        "text": "RTA-APPROVED DRIVING SCHOOL",
+        "polygon": [
+         {
+          "x": 0.31527779,
+          "y": 0.5842593
+         },
+         {
+          "x": 0.72083336,
+          "y": 0.5842593
+         },
+         {
+          "x": 0.72083336,
+          "y": 0.6064815
+         },
+         {
+          "x": 0.31527779,
+          "y": 0.6064815
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DfXaiUFhp4o/2_8.04.webp"
+     },
+     {
+      "id": "med_38b8094283b844619169cbd7341b",
+      "position": 3,
+      "timestampSeconds": 10.64,
+      "onScreenTextRegions": [
+       {
+        "text": "You'll need to get",
+        "polygon": [
+         {
+          "x": 0.25555557,
+          "y": 0.46203703
+         },
+         {
+          "x": 0.74583334,
+          "y": 0.46574074
+         },
+         {
+          "x": 0.74444443,
+          "y": 0.51574075
+         },
+         {
+          "x": 0.25416666,
+          "y": 0.51203704
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DfXaiUFhp4o/3_10.64.webp"
+     }
+    ]
+   }
+  ],
+  "profileEmails": [],
+  "engagementRatePerViews": 3.7090533694218895,
+  "engagementRatePerFollowers": 34.99918140144073,
+  "viewsRatePerFollowers": 943.6149312377211,
+  "profileFollowingCount": 264,
+  "profilePostsCount": 331,
+  "coAuthors": [],
+  "profileBio": "Emirati Presenter & Content Creator\nCulture, Current Affairs & Conversations \nHosting · Collaborations · Brand Partnerships",
+  "profileVerified": true,
+  "locationPlatformId": null,
+  "locationName": null,
+  "locationAddress": null,
+  "locationCity": null,
+  "locationCitySource": null,
+  "locationCityConfidence": null,
+  "locationProvince": null,
+  "locationProvinceSource": null,
+  "locationProvinceConfidence": null,
+  "locationCountry": null,
+  "locationCountryCode": null,
+  "locationCountrySource": null,
+  "locationCountryConfidence": null,
+  "locationCompleteAddress": null,
+  "locationCoordinates": null,
+  "locationCoordinatesSource": null,
+  "locationCoordinatesConfidence": null,
+  "profileLocationPlatformId": null,
+  "profileLocationCompleteAddress": null,
+  "profileLocationLatitude": null,
+  "profileLocationLongitude": null,
+  "audioPlatformId": "29764331926502374",
+  "audioTitle": "Original audio",
+  "audioAuthor": "ahmad.alteneiji",
+  "audioType": "original",
+  "audioCopyrighted": false,
+  "commentsGlobalSentimentPolarity": 0,
+  "commentsGlobalSentimentPolarityConfidence": 0,
+  "captionLanguage": "en",
+  "popularComments": [
+   {
+    "platformId": "18646496008061523",
+    "profilePlatformId": "52756519754",
+    "profileHandle": "khalifa__a_s_",
+    "content": "Thank you sir ❤️ Pakistan",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": 0.9317261576652527,
+    "sentimentPolarityConfidence": 0.9452489614486694,
+    "publishedAt": "2026-11-12T02:15:30.000Z",
+    "createdAt": "2026-11-12T02:20:52.054Z",
+    "updatedAt": "2026-11-19T14:53:54.860Z"
+   },
+   {
+    "platformId": "18135070060790057",
+    "profilePlatformId": "69807501339",
+    "profileHandle": "mrmalikawan99999",
+    "content": "Pakistan",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": 0.012343239039182663,
+    "sentimentPolarityConfidence": 0.9679977893829346,
+    "publishedAt": "2026-11-11T23:49:19.000Z",
+    "createdAt": "2026-11-12T02:20:52.054Z",
+    "updatedAt": "2026-11-19T14:53:54.860Z"
+   },
+   {
+    "platformId": "18645360088019198",
+    "profilePlatformId": "29345645530",
+    "profileHandle": "samiullah_044",
+    "content": "Pakistan",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": 0.012343239039182663,
+    "sentimentPolarityConfidence": 0.9679977893829346,
+    "publishedAt": "2026-11-11T23:21:09.000Z",
+    "createdAt": "2026-11-12T02:20:52.054Z",
+    "updatedAt": "2026-11-19T14:53:54.860Z"
+   },
+   {
+    "platformId": "18137573890773580",
+    "profilePlatformId": "10382667681",
+    "profileHandle": "irfantaili76",
+    "content": "Pakistan",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": 0.012343239039182663,
+    "sentimentPolarityConfidence": 0.9679977893829346,
+    "publishedAt": "2026-11-11T22:49:18.000Z",
+    "createdAt": "2026-11-12T02:20:52.054Z",
+    "updatedAt": "2026-11-19T14:53:54.860Z"
+   },
+   {
+    "platformId": "17974234122192530",
+    "profilePlatformId": "8495782556",
+    "profileHandle": "mr_baba_khan3",
+    "content": "Pakistan 🇵🇰",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": 0.006753946654498577,
+    "sentimentPolarityConfidence": 0.9728806614875793,
+    "publishedAt": "2026-11-11T19:26:07.000Z",
+    "createdAt": "2026-11-12T02:20:52.054Z",
+    "updatedAt": "2026-11-19T14:53:54.860Z"
+   },
+   {
+    "platformId": "18089532323305547",
+    "profilePlatformId": "45413546642",
+    "profileHandle": "rajarizwanali333",
+    "content": "Lol",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": 0.93631911277771,
+    "sentimentPolarityConfidence": 0.958556056022644,
+    "publishedAt": "2026-11-11T18:36:31.000Z",
+    "createdAt": "2026-11-12T02:20:52.054Z",
+    "updatedAt": "2026-11-19T14:53:54.860Z"
+   },
+   {
+    "platformId": "18022326653937055",
+    "profilePlatformId": "5847529336",
+    "profileHandle": "iamrj_95",
+    "content": "Thank you brother for information but i m here already 😍",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": 0.8856298923492432,
+    "sentimentPolarityConfidence": 0.9219588041305542,
+    "publishedAt": "2026-11-11T17:49:03.000Z",
+    "createdAt": "2026-11-12T02:20:52.054Z",
+    "updatedAt": "2026-11-19T14:53:54.860Z"
+   },
+   {
+    "platformId": "18118818749278501",
+    "profilePlatformId": "50941781508",
+    "profileHandle": "_faizan.au",
+    "content": "❤️",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": 0.9266325831413269,
+    "sentimentPolarityConfidence": 0.9385044574737549,
+    "publishedAt": "2026-11-11T16:42:50.000Z",
+    "createdAt": "2026-11-12T02:20:52.054Z",
+    "updatedAt": "2026-11-19T14:53:54.860Z"
+   },
+   {
+    "platformId": "17991609300095216",
+    "profilePlatformId": "40754034512",
+    "profileHandle": "mona_chaudhryy7",
+    "content": "I just want to say that I love the United Arab Emirates 🇦🇪❤️",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": 0.9808337688446045,
+    "sentimentPolarityConfidence": 0.9861260056495667,
+    "publishedAt": "2026-11-11T16:32:22.000Z",
+    "createdAt": "2026-11-12T02:20:52.054Z",
+    "updatedAt": "2026-11-19T14:53:54.860Z"
+   },
+   {
+    "platformId": "17941052739408721",
+    "profilePlatformId": "73306600999",
+    "profileHandle": "ibneeissa",
+    "content": "Pakistan",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": 0.012343239039182663,
+    "sentimentPolarityConfidence": 0.9679977893829346,
+    "publishedAt": "2026-11-11T15:52:44.000Z",
+    "createdAt": "2026-11-12T02:20:52.054Z",
+    "updatedAt": "2026-11-19T14:53:54.860Z"
+   },
+   {
+    "platformId": "18017398397992246",
+    "profilePlatformId": "1584444010",
+    "profileHandle": "nabeelkh9",
+    "content": "Pakistan",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": 0.012343239039182663,
+    "sentimentPolarityConfidence": 0.9679977893829346,
+    "publishedAt": "2026-11-11T15:29:22.000Z",
+    "createdAt": "2026-11-12T02:20:52.054Z",
+    "updatedAt": "2026-11-19T14:53:54.860Z"
+   },
+   {
+    "platformId": "18650833720061061",
+    "profilePlatformId": "57712382918",
+    "profileHandle": "zamiyousaf",
+    "content": "Pakistan",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": 0.012343239039182663,
+    "sentimentPolarityConfidence": 0.9679977893829346,
+    "publishedAt": "2026-11-11T15:24:17.000Z",
+    "createdAt": "2026-11-12T02:20:52.054Z",
+    "updatedAt": "2026-11-19T14:53:54.860Z"
+   }
+  ],
+  "createdAt": "2026-11-11T17:12:11.730Z",
+  "updatedAt": "2026-12-03T15:07:28.987Z"
+ }
+}

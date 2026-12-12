@@ -1,0 +1,608 @@
+{
+ "source": "search",
+ "projection": "full",
+ "post": {
+  "id": "cnt_305b4e1bc58f4f9a7226fec1e00c",
+  "matchedQueries": [],
+  "platform": "instagram",
+  "profileId": "prf_70168590ce0b02193d18211d8999",
+  "profileHandle": "ahmad.alteneiji",
+  "profileDisplayName": "Ahmad Al Teneiji\nأحمد بن هاشل الطنيجي",
+  "format": "video",
+  "platformType": "reel",
+  "title": null,
+  "caption": "Moving from India to Dubai? \n\nA little preparation can make settling in much easier! \n\nFrom getting your UAE driving license to using UPI for payments and finding your Indian community, these tips will help you feel more at home. \n\nComment \"INDIA\" and I will send you a link to everything I mentioned.\n\n#IndiansInDubai #MovingToDubai #DubaiLife #UAEExpats #DubaiGuide",
+  "thumbnailMediaId": "med_a08a1dbce18ac8188a2d36e5b254",
+  "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/Dfcj_g5R-sQ/thumbnail.webp",
+  "publishedAt": "2026-11-07T16:01:41.000Z",
+  "viewsCount": 319569,
+  "likesCount": 14894,
+  "sharesCount": null,
+  "commentsCount": 3004,
+  "interactionsCount": 17898,
+  "profileFollowersCount": 25116,
+  "mediaCount": 1,
+  "hashtags": [
+   "#indiansindubai",
+   "#movingtodubai",
+   "#dubailife",
+   "#uaeexpats",
+   "#dubaiguide"
+  ],
+  "mentions": [],
+  "platformId": "Dfcj_g5R-sQ",
+  "profilePlatformId": "52755842941",
+  "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/ahmad.alteneiji/pfp.webp",
+  "media": [
+   {
+    "type": "video",
+    "duration": 47.936,
+    "caption": null,
+    "onScreenText": [
+     "here are three things",
+     "INDIAN?",
+     "MOVING TO DUBAI?",
+     "3 THINGS TO KNOW",
+     "be swapped directly here.",
+     "which means lessons and",
+     "ONE. YOUR LICENCE",
+     "CAN'T BE",
+     "SWAPPED DIRECTLY",
+     "YOU'LL NEED A",
+     "UAE LICENCE",
+     "LESSONS + A TEST AT AN",
+     "RTA-APPROVED DRIVING SCHOOL"
+    ],
+    "transcript": "If you're Indian and you're moving to Dubai, here are three things you'll want to know and this is exactly how to do them. One, your license. An Indian license can't be swapped directly here. You'll need to get a UAE one, which means lessons and a test at RTA-approved driving schools. I explained the full process in my Q&A video, so go check that out. Two, good news, your UPI works here. How? Open GPay, Phone PE, or PayTM. Go to settings and turn on UPI International. Then look for the UPI logo at the counter, scan and pay for your Indian account. Your bank adds a small conversion chart. Not every shop has it yet, so keep a card on YouTube. 3. Your people. India club in Ood Meitha. You just walk in and ask about family membership, sports, events, and a community that's been there for years. Comment India and I'll send you a link to everything I just mentioned.",
+    "transcriptSentimentPolarity": 0.0007187323062680662,
+    "transcriptSentimentPolarityConfidence": 0.9989494681358337,
+    "tags": [],
+    "transcriptLanguage": "en",
+    "transcriptChunks": [
+     {
+      "startSeconds": 0,
+      "endSeconds": 4.1,
+      "text": "If you're Indian and you're moving to Dubai, here are three things you'll want to know and this is"
+     },
+     {
+      "startSeconds": 4.1,
+      "endSeconds": 9.56,
+      "text": "exactly how to do them. One, your license. An Indian license can't be swapped directly here."
+     },
+     {
+      "startSeconds": 9.68,
+      "endSeconds": 14.94,
+      "text": "You'll need to get a UAE one, which means lessons and a test at RTA-approved driving schools. I"
+     },
+     {
+      "startSeconds": 14.94,
+      "endSeconds": 20.08,
+      "text": "explained the full process in my Q&A video, so go check that out. Two, good news, your UPI works"
+     },
+     {
+      "startSeconds": 20.08,
+      "endSeconds": 26.72,
+      "text": "here. How? Open GPay, Phone PE, or PayTM. Go to settings and turn on UPI International. Then look"
+     },
+     {
+      "startSeconds": 26.72,
+      "endSeconds": 32.12,
+      "text": "for the UPI logo at the counter, scan and pay for your Indian account. Your bank adds a small"
+     },
+     {
+      "startSeconds": 32.12,
+      "endSeconds": 37.98,
+      "text": "conversion chart. Not every shop has it yet, so keep a card on YouTube. 3. Your people. India club"
+     },
+     {
+      "startSeconds": 37.98,
+      "endSeconds": 43.08,
+      "text": "in Ood Meitha. You just walk in and ask about family membership, sports, events, and a community"
+     },
+     {
+      "startSeconds": 43.08,
+      "endSeconds": 47.76,
+      "text": "that's been there for years. Comment India and I'll send you a link to everything I just mentioned."
+     }
+    ],
+    "frames": [
+     {
+      "id": "med_4d370951167963ed3bf81a41dfef",
+      "position": 1,
+      "timestampSeconds": 2.64,
+      "onScreenTextRegions": [
+       {
+        "text": "here are three things",
+        "polygon": [
+         {
+          "x": 0.20694445,
+          "y": 0.46388888
+         },
+         {
+          "x": 0.7861111,
+          "y": 0.4675926
+         },
+         {
+          "x": 0.7861111,
+          "y": 0.51574075
+         },
+         {
+          "x": 0.20694445,
+          "y": 0.51203704
+         }
+        ]
+       },
+       {
+        "text": "INDIAN?",
+        "polygon": [
+         {
+          "x": 0.41805556,
+          "y": 0.5703704
+         },
+         {
+          "x": 0.57916665,
+          "y": 0.5703704
+         },
+         {
+          "x": 0.57916665,
+          "y": 0.6111111
+         },
+         {
+          "x": 0.41805556,
+          "y": 0.6111111
+         }
+        ]
+       },
+       {
+        "text": "MOVING TO DUBAI?",
+        "polygon": [
+         {
+          "x": 0.40833333,
+          "y": 0.74351853
+         },
+         {
+          "x": 0.5888889,
+          "y": 0.74351853
+         },
+         {
+          "x": 0.5888889,
+          "y": 0.76111114
+         },
+         {
+          "x": 0.40833333,
+          "y": 0.76111114
+         }
+        ]
+       },
+       {
+        "text": "3 THINGS TO KNOW",
+        "polygon": [
+         {
+          "x": 0.40555555,
+          "y": 0.77037036
+         },
+         {
+          "x": 0.5888889,
+          "y": 0.77037036
+         },
+         {
+          "x": 0.5888889,
+          "y": 0.787037
+         },
+         {
+          "x": 0.40555555,
+          "y": 0.787037
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dfcj_g5R-sQ/1_2.64.webp"
+     },
+     {
+      "id": "med_da828e4c3ed0521f4d7772f47ebb",
+      "position": 2,
+      "timestampSeconds": 8.84,
+      "onScreenTextRegions": [
+       {
+        "text": "be swapped directly here.",
+        "polygon": [
+         {
+          "x": 0.13472222,
+          "y": 0.46574074
+         },
+         {
+          "x": 0.85555553,
+          "y": 0.46574074
+         },
+         {
+          "x": 0.85555553,
+          "y": 0.51574075
+         },
+         {
+          "x": 0.13472222,
+          "y": 0.51574075
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dfcj_g5R-sQ/2_8.84.webp"
+     },
+     {
+      "id": "med_507d7a368855afbda9cef5d789d4",
+      "position": 3,
+      "timestampSeconds": 11.84,
+      "onScreenTextRegions": [
+       {
+        "text": "which means lessons and",
+        "polygon": [
+         {
+          "x": 0.14166667,
+          "y": 0.047222223
+         },
+         {
+          "x": 0.85555553,
+          "y": 0.047222223
+         },
+         {
+          "x": 0.85555553,
+          "y": 0.08425926
+         },
+         {
+          "x": 0.14166667,
+          "y": 0.08425926
+         }
+        ]
+       },
+       {
+        "text": "ONE. YOUR LICENCE",
+        "polygon": [
+         {
+          "x": 0.19166666,
+          "y": 0.24722221
+         },
+         {
+          "x": 0.37916666,
+          "y": 0.24722221
+         },
+         {
+          "x": 0.37916666,
+          "y": 0.2638889
+         },
+         {
+          "x": 0.19166666,
+          "y": 0.2638889
+         }
+        ]
+       },
+       {
+        "text": "CAN'T BE",
+        "polygon": [
+         {
+          "x": 0.1736111,
+          "y": 0.27685186
+         },
+         {
+          "x": 0.42777777,
+          "y": 0.27685186
+         },
+         {
+          "x": 0.42777777,
+          "y": 0.32777777
+         },
+         {
+          "x": 0.1736111,
+          "y": 0.32777777
+         }
+        ]
+       },
+       {
+        "text": "SWAPPED DIRECTLY",
+        "polygon": [
+         {
+          "x": 0.1736111,
+          "y": 0.32314816
+         },
+         {
+          "x": 0.7097222,
+          "y": 0.32314816
+         },
+         {
+          "x": 0.7097222,
+          "y": 0.37314814
+         },
+         {
+          "x": 0.1736111,
+          "y": 0.37314814
+         }
+        ]
+       },
+       {
+        "text": "YOU'LL NEED A",
+        "polygon": [
+         {
+          "x": 0.30555555,
+          "y": 0.44814816
+         },
+         {
+          "x": 0.51944447,
+          "y": 0.44814816
+         },
+         {
+          "x": 0.51944447,
+          "y": 0.475
+         },
+         {
+          "x": 0.30555555,
+          "y": 0.475
+         }
+        ]
+       },
+       {
+        "text": "UAE LICENCE",
+        "polygon": [
+         {
+          "x": 0.30555555,
+          "y": 0.48425925
+         },
+         {
+          "x": 0.49305555,
+          "y": 0.48425925
+         },
+         {
+          "x": 0.49305555,
+          "y": 0.5074074
+         },
+         {
+          "x": 0.30555555,
+          "y": 0.5074074
+         }
+        ]
+       },
+       {
+        "text": "LESSONS + A TEST AT AN",
+        "polygon": [
+         {
+          "x": 0.30555555,
+          "y": 0.56574076
+         },
+         {
+          "x": 0.6180556,
+          "y": 0.56574076
+         },
+         {
+          "x": 0.6180556,
+          "y": 0.587037
+         },
+         {
+          "x": 0.30555555,
+          "y": 0.587037
+         }
+        ]
+       },
+       {
+        "text": "RTA-APPROVED DRIVING SCHOOL",
+        "polygon": [
+         {
+          "x": 0.30555555,
+          "y": 0.5972222
+         },
+         {
+          "x": 0.73333335,
+          "y": 0.5972222
+         },
+         {
+          "x": 0.73333335,
+          "y": 0.61851853
+         },
+         {
+          "x": 0.30555555,
+          "y": 0.61851853
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dfcj_g5R-sQ/3_11.84.webp"
+     }
+    ]
+   }
+  ],
+  "profileEmails": [],
+  "engagementRatePerViews": 5.600668400251589,
+  "engagementRatePerFollowers": 71.84489402697494,
+  "viewsRatePerFollowers": 1282.7914258188825,
+  "profileFollowingCount": 264,
+  "profilePostsCount": 331,
+  "coAuthors": [],
+  "profileBio": "Emirati Presenter & Content Creator\nCulture, Current Affairs & Conversations \nHosting · Collaborations · Brand Partnerships",
+  "profileVerified": true,
+  "locationPlatformId": null,
+  "locationName": null,
+  "locationAddress": null,
+  "locationCity": null,
+  "locationCitySource": null,
+  "locationCityConfidence": null,
+  "locationProvince": null,
+  "locationProvinceSource": null,
+  "locationProvinceConfidence": null,
+  "locationCountry": null,
+  "locationCountryCode": null,
+  "locationCountrySource": null,
+  "locationCountryConfidence": null,
+  "locationCompleteAddress": null,
+  "locationCoordinates": null,
+  "locationCoordinatesSource": null,
+  "locationCoordinatesConfidence": null,
+  "profileLocationPlatformId": null,
+  "profileLocationCompleteAddress": null,
+  "profileLocationLatitude": null,
+  "profileLocationLongitude": null,
+  "audioPlatformId": "40337340122545841",
+  "audioTitle": "Original audio",
+  "audioAuthor": "ahmad.alteneiji",
+  "audioType": "original",
+  "audioCopyrighted": false,
+  "commentsGlobalSentimentPolarity": 0,
+  "commentsGlobalSentimentPolarityConfidence": 0,
+  "captionLanguage": "en",
+  "popularComments": [
+   {
+    "platformId": "17915909052501130",
+    "profilePlatformId": "44604092999",
+    "profileHandle": "maninder09official",
+    "content": "INDIA",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": 0.0557098463177681,
+    "sentimentPolarityConfidence": 0.9161937832832336,
+    "publishedAt": "2026-11-12T01:54:42.000Z",
+    "createdAt": "2026-11-12T02:20:06.075Z",
+    "updatedAt": "2026-11-19T14:08:35.564Z"
+   },
+   {
+    "platformId": "18182298106448723",
+    "profilePlatformId": "4457636087",
+    "profileHandle": "anzar_appu",
+    "content": "India",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": 0.042942240834236145,
+    "sentimentPolarityConfidence": 0.9351135492324829,
+    "publishedAt": "2026-11-11T23:31:42.000Z",
+    "createdAt": "2026-11-12T02:20:06.075Z",
+    "updatedAt": "2026-11-19T14:08:35.564Z"
+   },
+   {
+    "platformId": "18115752308033025",
+    "profilePlatformId": "15294394170",
+    "profileHandle": "rubydew_12",
+    "content": "India",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": 0.042942240834236145,
+    "sentimentPolarityConfidence": 0.9351135492324829,
+    "publishedAt": "2026-11-11T22:05:52.000Z",
+    "createdAt": "2026-11-12T02:20:06.075Z",
+    "updatedAt": "2026-11-19T14:08:35.564Z"
+   },
+   {
+    "platformId": "18004165838798683",
+    "profilePlatformId": "8945869955",
+    "profileHandle": "asolanki_2605",
+    "content": "India",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": 0.042942240834236145,
+    "sentimentPolarityConfidence": 0.9351135492324829,
+    "publishedAt": "2026-11-11T20:23:21.000Z",
+    "createdAt": "2026-11-12T02:20:06.075Z",
+    "updatedAt": "2026-11-19T14:08:35.564Z"
+   },
+   {
+    "platformId": "17977883835149574",
+    "profilePlatformId": "38936081540",
+    "profileHandle": "anur1497",
+    "content": "India",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": 0.042942240834236145,
+    "sentimentPolarityConfidence": 0.9351135492324829,
+    "publishedAt": "2026-11-11T18:40:15.000Z",
+    "createdAt": "2026-11-12T02:20:06.075Z",
+    "updatedAt": "2026-11-19T14:08:35.564Z"
+   },
+   {
+    "platformId": "18004578696008842",
+    "profilePlatformId": "68361726678",
+    "profileHandle": "thepranalie",
+    "content": "India",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": 0.042942240834236145,
+    "sentimentPolarityConfidence": 0.9351135492324829,
+    "publishedAt": "2026-11-11T18:21:35.000Z",
+    "createdAt": "2026-11-12T02:20:06.075Z",
+    "updatedAt": "2026-11-19T14:08:35.564Z"
+   },
+   {
+    "platformId": "18359826277216545",
+    "profilePlatformId": "46697068401",
+    "profileHandle": "__sh_u_xib_",
+    "content": "India",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": 0.042942240834236145,
+    "sentimentPolarityConfidence": 0.9351135492324829,
+    "publishedAt": "2026-11-11T18:06:30.000Z",
+    "createdAt": "2026-11-12T02:20:06.075Z",
+    "updatedAt": "2026-11-19T14:08:35.564Z"
+   },
+   {
+    "platformId": "18179855227448708",
+    "profilePlatformId": "7683799434",
+    "profileHandle": "puttashankaraiah",
+    "content": "India",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": 0.042942240834236145,
+    "sentimentPolarityConfidence": 0.9351135492324829,
+    "publishedAt": "2026-11-11T18:03:26.000Z",
+    "createdAt": "2026-11-12T02:20:06.075Z",
+    "updatedAt": "2026-11-19T14:08:35.564Z"
+   },
+   {
+    "platformId": "17930934888183006",
+    "profilePlatformId": "32458965696",
+    "profileHandle": "namasteji_main_pankaj",
+    "content": "India",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": 0.042942240834236145,
+    "sentimentPolarityConfidence": 0.9351135492324829,
+    "publishedAt": "2026-11-11T17:40:55.000Z",
+    "createdAt": "2026-11-12T02:20:06.075Z",
+    "updatedAt": "2026-11-19T14:08:35.564Z"
+   },
+   {
+    "platformId": "17991559476085749",
+    "profilePlatformId": "32458965696",
+    "profileHandle": "namasteji_main_pankaj",
+    "content": "Indis",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": 0.1913626492023468,
+    "sentimentPolarityConfidence": 0.7015008926391602,
+    "publishedAt": "2026-11-11T17:40:49.000Z",
+    "createdAt": "2026-11-12T02:20:06.075Z",
+    "updatedAt": "2026-11-19T14:08:35.564Z"
+   },
+   {
+    "platformId": "18017981618752760",
+    "profilePlatformId": "8512244737",
+    "profileHandle": "mrstanzeem",
+    "content": "India",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": 0.042942240834236145,
+    "sentimentPolarityConfidence": 0.9351135492324829,
+    "publishedAt": "2026-11-11T17:23:38.000Z",
+    "createdAt": "2026-11-12T02:20:06.075Z",
+    "updatedAt": "2026-11-19T14:08:35.564Z"
+   },
+   {
+    "platformId": "17922240621462318",
+    "profilePlatformId": "39665085004",
+    "profileHandle": "geetha_lnair",
+    "content": "India",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": 0.042942240834236145,
+    "sentimentPolarityConfidence": 0.9351135492324829,
+    "publishedAt": "2026-11-11T17:01:17.000Z",
+    "createdAt": "2026-11-12T02:20:06.075Z",
+    "updatedAt": "2026-11-19T14:08:35.564Z"
+   }
+  ],
+  "createdAt": "2026-11-11T17:12:11.730Z",
+  "updatedAt": "2026-12-05T13:06:09.468Z"
+ }
+}

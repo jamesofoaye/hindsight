@@ -1,0 +1,4253 @@
+{
+ "source": "search",
+ "projection": "full",
+ "post": {
+  "id": "cnt_a9214a81b6b18f1470a5829ef6a0",
+  "matchedQueries": [],
+  "platform": "instagram",
+  "profileId": "prf_165abda09271768311d7c8edddc0",
+  "profileHandle": "city1016",
+  "profileDisplayName": "City1016",
+  "format": "video",
+  "platformType": "reel",
+  "title": null,
+  "caption": "Failed your driving test? The head of operations at Excellence Driving School says the problem usually isn’t the instructor. 🚗\n\nWe sat down with Mr. Khalid Javed, Head of Operations at @excellence.driving , to ask why so many learners blame their instructors after failing the final test. His answer might sting a little 😅\n\nWatch till the end for what actually separates the people who pass from the people who retake.\n\nBe honest: did you blame your instructor after a fail? 👇",
+  "thumbnailMediaId": "med_9f7d756ade337c35fbdd1e12f091",
+  "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/Dd1PkN2v7Qc/thumbnail.webp",
+  "publishedAt": "2026-09-28T13:00:05.000Z",
+  "viewsCount": 24316,
+  "likesCount": 1497,
+  "sharesCount": 90,
+  "commentsCount": 22,
+  "interactionsCount": 1609,
+  "profileFollowersCount": 150692,
+  "mediaCount": 1,
+  "hashtags": [],
+  "mentions": [
+   {
+    "id": null,
+    "platformId": null,
+    "profileHandle": "excellence.driving"
+   }
+  ],
+  "platformId": "Dd1PkN2v7Qc",
+  "profilePlatformId": "582762430",
+  "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/city1016/pfp.webp",
+  "media": [
+   {
+    "type": "video",
+    "duration": 79.735,
+    "caption": null,
+    "onScreenText": [
+     "18",
+     "can see",
+     "Passing in first attempt",
+     "because",
+     "Examiner",
+     "He is not looking",
+     "He's just focusing on",
+     "As I said",
+     "GEDI",
+     "MAARO",
+     "✨",
+     "1",
+     "GEDI\nMAARO",
+     "#",
+     "Kai log hote hai",
+     "元8",
+     "Jab wo fail ho jate hai",
+     "RTC",
+     "DRIVING TEST",
+     "CENTER",
+     "FAILED",
+     "they say ke",
+     "Inspector",
+     "He is not",
+     "cit",
+     "Maybe that is",
+     "Is that",
+     "19.9",
+     "actually a fact?",
+     "10g",
+     "It is a common concept",
+     "STOP",
+     "600515154",
+     "10343",
+     "www.excellencedriving.com",
+     "from the learner's",
+     "and point of view,",
+     "So basically,",
+     "if you drive",
+     "EXICELLENC",
+     "C",
+     "10",
+     "and you take",
+     "the right action",
+     "on the road",
+     "as per the",
+     "WE CARE",
+     "you deserve to",
+     "If you are making",
+     "definitely",
+     "Of course,",
+     "I can see many people",
+     "can see many people",
+     "in the first attempt.",
+     "ay",
+     "So why do they pass?",
+     "Because.",
+     "山y",
+     "is just focusing",
+     "As I said,",
+     "your car control",
+     "600315154",
+     "0600515154",
+     "9999",
+     "B600515104",
+     "EXCELLENCE ONE JPG",
+     "your vehicle control",
+     "your hand control",
+     "00221\n10343",
+     "your foot control",
+     "250",
+     "600515154\nEL ENGCE DRIVING",
+     "on the road?",
+     "002810\n10",
+     "VING",
+     "Do you anticipate",
+     "what other might do",
+     "and what is the right",
+     "you should",
+     "You are responsible",
+     "for other road users",
+     "that, okay",
+     "you are capable",
+     "Definitely passing",
+     "Catch the full",
+     "episode on Youtube",
+     "ARN",
+     "10.6",
+     "1016",
+     "ARD",
+     "1015",
+     "city\n1916"
+    ],
+    "transcript": "I can see many people pass in the first attempt. Because examiner, he is not looking your entire driving. He is just focusing on few most important things. As I said... Many people, when they fail, they say that it's the fault of the instructor. The inspector, who was there, is not in a good mood. Maybe that is the reason. Is that actually a fact? It is a common concept from the learner's perspective and point of view, but it is not fact. Basically, if you drive with confidence, you drive responsibly, and you take the right action on the road, as per the driving situation in your surroundings, you deserve to pass the test. If you are making any mistake and you are not meeting the required criteria of the standard, definitely you will fail. Of course. I can see many people pass in the first attempt. So why do they pass? Because examiner, he is not looking your entire driving. He is just focusing on few most important things. As I said, your car control, your vehicle control, your hand control, your foot control. How do you observe the traffic on the road? How do you anticipate what others might do? And what is the right action you should take? You are responsible for yourself. You are responsible for the other road users. If the examiners determine or identify that, okay, you are capable to drive alone on the road independently, you will definitely pass in the test. City. City. 1016.",
+    "transcriptSentimentPolarity": 0.06323529779911041,
+    "transcriptSentimentPolarityConfidence": 0.8697137832641602,
+    "tags": [],
+    "transcriptLanguage": "en",
+    "transcriptChunks": [
+     {
+      "startSeconds": 0.123,
+      "endSeconds": 2.123,
+      "text": "I can see many people pass in the first attempt."
+     },
+     {
+      "startSeconds": 2.123,
+      "endSeconds": 5.723,
+      "text": "Because examiner, he is not looking your entire driving."
+     },
+     {
+      "startSeconds": 5.723,
+      "endSeconds": 8.123,
+      "text": "He is just focusing on few most important things."
+     },
+     {
+      "startSeconds": 8.123,
+      "endSeconds": 9.123,
+      "text": "As I said..."
+     },
+     {
+      "startSeconds": 14.123,
+      "endSeconds": 18.123,
+      "text": "Many people, when they fail, they say that it's the fault of the instructor."
+     },
+     {
+      "startSeconds": 18.123,
+      "endSeconds": 21.123,
+      "text": "The inspector, who was there, is not in a good mood."
+     },
+     {
+      "startSeconds": 21.123,
+      "endSeconds": 22.123,
+      "text": "Maybe that is the reason."
+     },
+     {
+      "startSeconds": 22.123,
+      "endSeconds": 24.123,
+      "text": "Is that actually a fact?"
+     },
+     {
+      "startSeconds": 24.123,
+      "endSeconds": 29.123,
+      "text": "It is a common concept from the learner's perspective and point of view, but it is not fact."
+     },
+     {
+      "startSeconds": 29.123,
+      "endSeconds": 35.123,
+      "text": "Basically, if you drive with confidence, you drive responsibly, and you take the right action on the road,"
+     },
+     {
+      "startSeconds": 35.123,
+      "endSeconds": 38.123,
+      "text": "as per the driving situation in your surroundings, you deserve to pass the test."
+     },
+     {
+      "startSeconds": 38.123,
+      "endSeconds": 44.123,
+      "text": "If you are making any mistake and you are not meeting the required criteria of the standard, definitely you will fail."
+     },
+     {
+      "startSeconds": 44.123,
+      "endSeconds": 45.123,
+      "text": "Of course."
+     },
+     {
+      "startSeconds": 45.123,
+      "endSeconds": 47.123,
+      "text": "I can see many people pass in the first attempt."
+     },
+     {
+      "startSeconds": 47.123,
+      "endSeconds": 48.123,
+      "text": "So why do they pass?"
+     },
+     {
+      "startSeconds": 48.123,
+      "endSeconds": 51.123,
+      "text": "Because examiner, he is not looking your entire driving."
+     },
+     {
+      "startSeconds": 51.123,
+      "endSeconds": 54.123,
+      "text": "He is just focusing on few most important things."
+     },
+     {
+      "startSeconds": 54.123,
+      "endSeconds": 59.123,
+      "text": "As I said, your car control, your vehicle control, your hand control, your foot control."
+     },
+     {
+      "startSeconds": 59.123,
+      "endSeconds": 61.123,
+      "text": "How do you observe the traffic on the road?"
+     },
+     {
+      "startSeconds": 61.123,
+      "endSeconds": 63.123,
+      "text": "How do you anticipate what others might do?"
+     },
+     {
+      "startSeconds": 63.123,
+      "endSeconds": 65.123,
+      "text": "And what is the right action you should take?"
+     },
+     {
+      "startSeconds": 65.123,
+      "endSeconds": 66.123,
+      "text": "You are responsible for yourself."
+     },
+     {
+      "startSeconds": 66.123,
+      "endSeconds": 68.123,
+      "text": "You are responsible for the other road users."
+     },
+     {
+      "startSeconds": 68.123,
+      "endSeconds": 74.123,
+      "text": "If the examiners determine or identify that, okay, you are capable to drive alone on the road independently,"
+     },
+     {
+      "startSeconds": 74.123,
+      "endSeconds": 76.123,
+      "text": "you will definitely pass in the test."
+     },
+     {
+      "startSeconds": 76.123,
+      "endSeconds": 77.123,
+      "text": "City."
+     },
+     {
+      "startSeconds": 77.123,
+      "endSeconds": 78.123,
+      "text": "City."
+     },
+     {
+      "startSeconds": 78.123,
+      "endSeconds": 79.123,
+      "text": "1016."
+     }
+    ],
+    "frames": [
+     {
+      "id": "med_7bea7ab9d77ad1c1c29adeedc2e8",
+      "position": 1,
+      "timestampSeconds": 0.03,
+      "onScreenTextRegions": [
+       {
+        "text": "18",
+        "polygon": [
+         {
+          "x": 0.79583335,
+          "y": 0.48125
+         },
+         {
+          "x": 0.85,
+          "y": 0.48125
+         },
+         {
+          "x": 0.85,
+          "y": 0.515625
+         },
+         {
+          "x": 0.79583335,
+          "y": 0.515625
+         }
+        ]
+       },
+       {
+        "text": "can see",
+        "polygon": [
+         {
+          "x": 0.42083332,
+          "y": 0.6890625
+         },
+         {
+          "x": 0.6027778,
+          "y": 0.6890625
+         },
+         {
+          "x": 0.6027778,
+          "y": 0.7109375
+         },
+         {
+          "x": 0.42083332,
+          "y": 0.7109375
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/1_0.03.6f20b0e6db359e0f80a4ebac667d43e7.3534258_3578051.webp"
+     },
+     {
+      "id": "med_ae9ec65eea00376636eb83689d7f",
+      "position": 2,
+      "timestampSeconds": 1.1,
+      "onScreenTextRegions": [
+       {
+        "text": "Passing in first attempt",
+        "polygon": [
+         {
+          "x": 0.22777778,
+          "y": 0.684375
+         },
+         {
+          "x": 0.76944447,
+          "y": 0.6859375
+         },
+         {
+          "x": 0.76944447,
+          "y": 0.7140625
+         },
+         {
+          "x": 0.22777778,
+          "y": 0.7125
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/2_1.10.6f20b0e6db359e0f80a4ebac667d43e7.3578052_3622013.webp"
+     },
+     {
+      "id": "med_4d4b5d6106212920b94bfce3ddcb",
+      "position": 3,
+      "timestampSeconds": 2.17,
+      "onScreenTextRegions": [
+       {
+        "text": "because",
+        "polygon": [
+         {
+          "x": 0.39444444,
+          "y": 0.6890625
+         },
+         {
+          "x": 0.5902778,
+          "y": 0.6890625
+         },
+         {
+          "x": 0.5902778,
+          "y": 0.7109375
+         },
+         {
+          "x": 0.39444444,
+          "y": 0.7109375
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/3_2.17.6f20b0e6db359e0f80a4ebac667d43e7.3622014_3669199.webp"
+     },
+     {
+      "id": "med_cc3755701adb9fb5afd43d4400af",
+      "position": 4,
+      "timestampSeconds": 3.1,
+      "onScreenTextRegions": [
+       {
+        "text": "Examiner",
+        "polygon": [
+         {
+          "x": 0.3888889,
+          "y": 0.6875
+         },
+         {
+          "x": 0.61388886,
+          "y": 0.6875
+         },
+         {
+          "x": 0.61388886,
+          "y": 0.7109375
+         },
+         {
+          "x": 0.3888889,
+          "y": 0.7109375
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/4_3.10.6f20b0e6db359e0f80a4ebac667d43e7.3669200_3704917.webp"
+     },
+     {
+      "id": "med_adf8db7952357487e1b04339a86a",
+      "position": 5,
+      "timestampSeconds": 3.13,
+      "onScreenTextRegions": [
+       {
+        "text": "Examiner",
+        "polygon": [
+         {
+          "x": 0.3888889,
+          "y": 0.6875
+         },
+         {
+          "x": 0.61388886,
+          "y": 0.6875
+         },
+         {
+          "x": 0.61388886,
+          "y": 0.7109375
+         },
+         {
+          "x": 0.3888889,
+          "y": 0.7109375
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/5_3.13.6f20b0e6db359e0f80a4ebac667d43e7.3704918_3744961.webp"
+     },
+     {
+      "id": "med_8b19b28017c78e4e3232ea03bbea",
+      "position": 6,
+      "timestampSeconds": 3.17,
+      "onScreenTextRegions": [
+       {
+        "text": "Examiner",
+        "polygon": [
+         {
+          "x": 0.3888889,
+          "y": 0.6875
+         },
+         {
+          "x": 0.61388886,
+          "y": 0.6875
+         },
+         {
+          "x": 0.61388886,
+          "y": 0.7109375
+         },
+         {
+          "x": 0.3888889,
+          "y": 0.7109375
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/6_3.17.6f20b0e6db359e0f80a4ebac667d43e7.3744962_3777617.webp"
+     },
+     {
+      "id": "med_d87d89f849d993cc179d47a38338",
+      "position": 7,
+      "timestampSeconds": 3.23,
+      "onScreenTextRegions": [
+       {
+        "text": "He is not looking",
+        "polygon": [
+         {
+          "x": 0.30416667,
+          "y": 0.6859375
+         },
+         {
+          "x": 0.69027776,
+          "y": 0.6859375
+         },
+         {
+          "x": 0.69027776,
+          "y": 0.7140625
+         },
+         {
+          "x": 0.30416667,
+          "y": 0.7140625
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/7_3.23.6f20b0e6db359e0f80a4ebac667d43e7.3777618_3799373.webp"
+     },
+     {
+      "id": "med_47c69ff7f48757e4d5cce0892668",
+      "position": 8,
+      "timestampSeconds": 3.33,
+      "onScreenTextRegions": [
+       {
+        "text": "He is not looking",
+        "polygon": [
+         {
+          "x": 0.30416667,
+          "y": 0.6859375
+         },
+         {
+          "x": 0.69305557,
+          "y": 0.6859375
+         },
+         {
+          "x": 0.69305557,
+          "y": 0.7140625
+         },
+         {
+          "x": 0.30416667,
+          "y": 0.7140625
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/8_3.33.6f20b0e6db359e0f80a4ebac667d43e7.3799374_3833907.webp"
+     },
+     {
+      "id": "med_bf37e2e49724373470f217733ab5",
+      "position": 9,
+      "timestampSeconds": 5.8,
+      "onScreenTextRegions": [
+       {
+        "text": "He's just focusing on",
+        "polygon": [
+         {
+          "x": 0.25833333,
+          "y": 0.6859375
+         },
+         {
+          "x": 0.7361111,
+          "y": 0.6875
+         },
+         {
+          "x": 0.7361111,
+          "y": 0.715625
+         },
+         {
+          "x": 0.25833333,
+          "y": 0.7140625
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/9_5.80.6f20b0e6db359e0f80a4ebac667d43e7.3833908_3877247.webp"
+     },
+     {
+      "id": "med_5e67747350f571d03cdbc10a9193",
+      "position": 10,
+      "timestampSeconds": 8.63,
+      "onScreenTextRegions": [
+       {
+        "text": "As I said",
+        "polygon": [
+         {
+          "x": 0.4027778,
+          "y": 0.6859375
+         },
+         {
+          "x": 0.6,
+          "y": 0.6859375
+         },
+         {
+          "x": 0.6,
+          "y": 0.7140625
+         },
+         {
+          "x": 0.4027778,
+          "y": 0.7140625
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/10_8.63.6f20b0e6db359e0f80a4ebac667d43e7.3877248_3907939.webp"
+     },
+     {
+      "id": "med_f329f51a273c4a04bcf1e99a9b71",
+      "position": 11,
+      "timestampSeconds": 8.67,
+      "onScreenTextRegions": [
+       {
+        "text": "As I said",
+        "polygon": [
+         {
+          "x": 0.4,
+          "y": 0.684375
+         },
+         {
+          "x": 0.5972222,
+          "y": 0.684375
+         },
+         {
+          "x": 0.5972222,
+          "y": 0.7140625
+         },
+         {
+          "x": 0.4,
+          "y": 0.7140625
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/11_8.67.6f20b0e6db359e0f80a4ebac667d43e7.3907940_3930665.webp"
+     },
+     {
+      "id": "med_25b21ba47f6492b5bea4b12e86ae",
+      "position": 12,
+      "timestampSeconds": 8.73,
+      "onScreenTextRegions": [
+       {
+        "text": "GEDI",
+        "polygon": [
+         {
+          "x": 0.33194444,
+          "y": 0.4328125
+         },
+         {
+          "x": 0.625,
+          "y": 0.4171875
+         },
+         {
+          "x": 0.63611114,
+          "y": 0.4828125
+         },
+         {
+          "x": 0.34305555,
+          "y": 0.4984375
+         }
+        ]
+       },
+       {
+        "text": "MAARO",
+        "polygon": [
+         {
+          "x": 0.27222222,
+          "y": 0.478125
+         },
+         {
+          "x": 0.76944447,
+          "y": 0.4609375
+         },
+         {
+          "x": 0.78194445,
+          "y": 0.56875
+         },
+         {
+          "x": 0.2847222,
+          "y": 0.5859375
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/12_8.73.6f20b0e6db359e0f80a4ebac667d43e7.3930666_3951327.webp"
+     },
+     {
+      "id": "med_e80490857701d8cf22c7d3b3c23f",
+      "position": 13,
+      "timestampSeconds": 8.77,
+      "onScreenTextRegions": [
+       {
+        "text": "GEDI",
+        "polygon": [
+         {
+          "x": 0.33472222,
+          "y": 0.43125
+         },
+         {
+          "x": 0.625,
+          "y": 0.4171875
+         },
+         {
+          "x": 0.63611114,
+          "y": 0.48359376
+         },
+         {
+          "x": 0.34583333,
+          "y": 0.496875
+         }
+        ]
+       },
+       {
+        "text": "MAARO",
+        "polygon": [
+         {
+          "x": 0.26666668,
+          "y": 0.4765625
+         },
+         {
+          "x": 0.7722222,
+          "y": 0.4609375
+         },
+         {
+          "x": 0.7847222,
+          "y": 0.5734375
+         },
+         {
+          "x": 0.27916667,
+          "y": 0.5890625
+         }
+        ]
+       },
+       {
+        "text": "✨",
+        "polygon": [
+         {
+          "x": 0.94027776,
+          "y": 0.6203125
+         },
+         {
+          "x": 0.975,
+          "y": 0.6203125
+         },
+         {
+          "x": 0.975,
+          "y": 0.6390625
+         },
+         {
+          "x": 0.94027776,
+          "y": 0.6390625
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/13_8.77.6f20b0e6db359e0f80a4ebac667d43e7.3951328_3971731.webp"
+     },
+     {
+      "id": "med_9cc6da01576419e84fd0999ba0dc",
+      "position": 14,
+      "timestampSeconds": 8.8,
+      "onScreenTextRegions": [
+       {
+        "text": "GEDI",
+        "polygon": [
+         {
+          "x": 0.3375,
+          "y": 0.4328125
+         },
+         {
+          "x": 0.625,
+          "y": 0.41875
+         },
+         {
+          "x": 0.63611114,
+          "y": 0.484375
+         },
+         {
+          "x": 0.34861112,
+          "y": 0.4984375
+         }
+        ]
+       },
+       {
+        "text": "MAARO",
+        "polygon": [
+         {
+          "x": 0.28055555,
+          "y": 0.4765625
+         },
+         {
+          "x": 0.775,
+          "y": 0.4609375
+         },
+         {
+          "x": 0.7875,
+          "y": 0.5734375
+         },
+         {
+          "x": 0.29305556,
+          "y": 0.5890625
+         }
+        ]
+       },
+       {
+        "text": "1",
+        "polygon": [
+         {
+          "x": 0.93472224,
+          "y": 0.6296875
+         },
+         {
+          "x": 0.9583333,
+          "y": 0.61640626
+         },
+         {
+          "x": 0.98194444,
+          "y": 0.62890625
+         },
+         {
+          "x": 0.95694447,
+          "y": 0.6421875
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/14_8.80.6f20b0e6db359e0f80a4ebac667d43e7.3971732_4000533.webp"
+     },
+     {
+      "id": "med_7fa22b669d297631866d7ef29609",
+      "position": 15,
+      "timestampSeconds": 11.27,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/15_11.27.6f20b0e6db359e0f80a4ebac667d43e7.4000534_4032167.webp"
+     },
+     {
+      "id": "med_7b2bc4d29722f3675942ab4bcfeb",
+      "position": 16,
+      "timestampSeconds": 11.43,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/16_11.43.6f20b0e6db359e0f80a4ebac667d43e7.4032168_4063485.webp"
+     },
+     {
+      "id": "med_b00839a82eb46ab93ee4d1676df1",
+      "position": 17,
+      "timestampSeconds": 11.6,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/17_11.60.6f20b0e6db359e0f80a4ebac667d43e7.4063486_4097005.webp"
+     },
+     {
+      "id": "med_2f743af2472a3a415708a93d4208",
+      "position": 18,
+      "timestampSeconds": 13.1,
+      "onScreenTextRegions": [
+       {
+        "text": "GEDI\nMAARO",
+        "polygon": [
+         {
+          "x": 0,
+          "y": 0.4171875
+         },
+         {
+          "x": 0.7625,
+          "y": 0.4171875
+         },
+         {
+          "x": 0.7625,
+          "y": 0.5671875
+         },
+         {
+          "x": 0,
+          "y": 0.5671875
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/18_13.10.6f20b0e6db359e0f80a4ebac667d43e7.4097006_4131039.webp"
+     },
+     {
+      "id": "med_e68221e70c49f1c9039e78db962b",
+      "position": 19,
+      "timestampSeconds": 13.7,
+      "onScreenTextRegions": [
+       {
+        "text": "GEDI",
+        "polygon": [
+         {
+          "x": 0.33333334,
+          "y": 0.42890626
+         },
+         {
+          "x": 0.625,
+          "y": 0.4171875
+         },
+         {
+          "x": 0.63472223,
+          "y": 0.48515624
+         },
+         {
+          "x": 0.34166667,
+          "y": 0.496875
+         }
+        ]
+       },
+       {
+        "text": "MAARO",
+        "polygon": [
+         {
+          "x": 0.275,
+          "y": 0.4640625
+         },
+         {
+          "x": 0.7875,
+          "y": 0.4640625
+         },
+         {
+          "x": 0.7875,
+          "y": 0.5828125
+         },
+         {
+          "x": 0.275,
+          "y": 0.5828125
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/19_13.70.6f20b0e6db359e0f80a4ebac667d43e7.4131040_4149755.webp"
+     },
+     {
+      "id": "med_948fa6863d46b4829ff740267851",
+      "position": 20,
+      "timestampSeconds": 13.73,
+      "onScreenTextRegions": [
+       {
+        "text": "GEDI",
+        "polygon": [
+         {
+          "x": 0.32916668,
+          "y": 0.42890626
+         },
+         {
+          "x": 0.6236111,
+          "y": 0.415625
+         },
+         {
+          "x": 0.6333333,
+          "y": 0.48359376
+         },
+         {
+          "x": 0.3402778,
+          "y": 0.496875
+         }
+        ]
+       },
+       {
+        "text": "MAARO",
+        "polygon": [
+         {
+          "x": 0.275,
+          "y": 0.465625
+         },
+         {
+          "x": 0.7902778,
+          "y": 0.465625
+         },
+         {
+          "x": 0.7902778,
+          "y": 0.584375
+         },
+         {
+          "x": 0.275,
+          "y": 0.584375
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/20_13.73.6f20b0e6db359e0f80a4ebac667d43e7.4149756_4166429.webp"
+     },
+     {
+      "id": "med_afac0f2ba591cd4e6ad43a5cb22f",
+      "position": 21,
+      "timestampSeconds": 13.77,
+      "onScreenTextRegions": [
+       {
+        "text": "#",
+        "polygon": [
+         {
+          "x": 0,
+          "y": 0.2296875
+         },
+         {
+          "x": 1,
+          "y": 0.2296875
+         },
+         {
+          "x": 1,
+          "y": 1
+         },
+         {
+          "x": 0,
+          "y": 1
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/21_13.77.6f20b0e6db359e0f80a4ebac667d43e7.4166430_4173865.webp"
+     },
+     {
+      "id": "med_90ca5d65a36b6a2df078b059e5e7",
+      "position": 22,
+      "timestampSeconds": 13.8,
+      "onScreenTextRegions": [
+       {
+        "text": "Kai log hote hai",
+        "polygon": [
+         {
+          "x": 0.31805557,
+          "y": 0.684375
+         },
+         {
+          "x": 0.68194443,
+          "y": 0.684375
+         },
+         {
+          "x": 0.68194443,
+          "y": 0.7125
+         },
+         {
+          "x": 0.31805557,
+          "y": 0.7125
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/22_13.80.673b5a329ff66c92e2eece11ae7031b1.0_33059.webp"
+     },
+     {
+      "id": "med_ebddf223b3de5d01a6b68e05a459",
+      "position": 23,
+      "timestampSeconds": 13.83,
+      "onScreenTextRegions": [
+       {
+        "text": "Kai log hote hai",
+        "polygon": [
+         {
+          "x": 0.31805557,
+          "y": 0.6859375
+         },
+         {
+          "x": 0.68194443,
+          "y": 0.6859375
+         },
+         {
+          "x": 0.68194443,
+          "y": 0.7140625
+         },
+         {
+          "x": 0.31805557,
+          "y": 0.7140625
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/23_13.83.673b5a329ff66c92e2eece11ae7031b1.33060_63843.webp"
+     },
+     {
+      "id": "med_67dec5f1ed61b726ff13c2862c48",
+      "position": 24,
+      "timestampSeconds": 13.87,
+      "onScreenTextRegions": [
+       {
+        "text": "元8",
+        "polygon": [
+         {
+          "x": 0.7986111,
+          "y": 0.5734375
+         },
+         {
+          "x": 0.8347222,
+          "y": 0.5734375
+         },
+         {
+          "x": 0.8347222,
+          "y": 0.6
+         },
+         {
+          "x": 0.7986111,
+          "y": 0.6
+         }
+        ]
+       },
+       {
+        "text": "Kai log hote hai",
+        "polygon": [
+         {
+          "x": 0.32083333,
+          "y": 0.6859375
+         },
+         {
+          "x": 0.67638886,
+          "y": 0.6859375
+         },
+         {
+          "x": 0.67638886,
+          "y": 0.7140625
+         },
+         {
+          "x": 0.32083333,
+          "y": 0.7140625
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/24_13.87.673b5a329ff66c92e2eece11ae7031b1.63844_104867.webp"
+     },
+     {
+      "id": "med_89cfc136a5fc48642bec07c82afd",
+      "position": 25,
+      "timestampSeconds": 14.73,
+      "onScreenTextRegions": [
+       {
+        "text": "Jab wo fail ho jate hai",
+        "polygon": [
+         {
+          "x": 0.24722221,
+          "y": 0.6859375
+         },
+         {
+          "x": 0.7416667,
+          "y": 0.6859375
+         },
+         {
+          "x": 0.7416667,
+          "y": 0.7125
+         },
+         {
+          "x": 0.24722221,
+          "y": 0.7125
+         }
+        ]
+       },
+       {
+        "text": "RTC",
+        "polygon": [
+         {
+          "x": 0.14444445,
+          "y": 0.7
+         },
+         {
+          "x": 0.25833333,
+          "y": 0.7
+         },
+         {
+          "x": 0.25833333,
+          "y": 0.73125
+         },
+         {
+          "x": 0.14444445,
+          "y": 0.73125
+         }
+        ]
+       },
+       {
+        "text": "DRIVING TEST",
+        "polygon": [
+         {
+          "x": 0.054166667,
+          "y": 0.73125
+         },
+         {
+          "x": 0.34583333,
+          "y": 0.728125
+         },
+         {
+          "x": 0.3472222,
+          "y": 0.75625
+         },
+         {
+          "x": 0.054166667,
+          "y": 0.759375
+         }
+        ]
+       },
+       {
+        "text": "CENTER",
+        "polygon": [
+         {
+          "x": 0.12222222,
+          "y": 0.7578125
+         },
+         {
+          "x": 0.29305556,
+          "y": 0.7578125
+         },
+         {
+          "x": 0.29305556,
+          "y": 0.7859375
+         },
+         {
+          "x": 0.12222222,
+          "y": 0.7859375
+         }
+        ]
+       },
+       {
+        "text": "FAILED",
+        "polygon": [
+         {
+          "x": 0.3375,
+          "y": 0.9429687
+         },
+         {
+          "x": 0.50555557,
+          "y": 0.90703124
+         },
+         {
+          "x": 0.525,
+          "y": 0.9359375
+         },
+         {
+          "x": 0.35833332,
+          "y": 0.971875
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/25_14.73.673b5a329ff66c92e2eece11ae7031b1.104868_162895.webp"
+     },
+     {
+      "id": "med_4c043bdcc85a0b815b3738d2e42f",
+      "position": 26,
+      "timestampSeconds": 15.83,
+      "onScreenTextRegions": [
+       {
+        "text": "they say ke",
+        "polygon": [
+         {
+          "x": 0.36666667,
+          "y": 0.6859375
+         },
+         {
+          "x": 0.63055557,
+          "y": 0.6859375
+         },
+         {
+          "x": 0.63055557,
+          "y": 0.7140625
+         },
+         {
+          "x": 0.36666667,
+          "y": 0.7140625
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/26_15.83.673b5a329ff66c92e2eece11ae7031b1.162896_207391.webp"
+     },
+     {
+      "id": "med_a202165e93b38843ab9bf1377f09",
+      "position": 27,
+      "timestampSeconds": 18.53,
+      "onScreenTextRegions": [
+       {
+        "text": "Inspector",
+        "polygon": [
+         {
+          "x": 0.3888889,
+          "y": 0.6890625
+         },
+         {
+          "x": 0.6111111,
+          "y": 0.6890625
+         },
+         {
+          "x": 0.6111111,
+          "y": 0.7125
+         },
+         {
+          "x": 0.3888889,
+          "y": 0.7125
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/27_18.53.673b5a329ff66c92e2eece11ae7031b1.207392_246947.webp"
+     },
+     {
+      "id": "med_bc057f43831a0ede0f8e3b9e219e",
+      "position": 28,
+      "timestampSeconds": 19.7,
+      "onScreenTextRegions": [
+       {
+        "text": "He is not",
+        "polygon": [
+         {
+          "x": 0.39166668,
+          "y": 0.6875
+         },
+         {
+          "x": 0.60555553,
+          "y": 0.6875
+         },
+         {
+          "x": 0.60555553,
+          "y": 0.7109375
+         },
+         {
+          "x": 0.39166668,
+          "y": 0.7109375
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/28_19.70.673b5a329ff66c92e2eece11ae7031b1.246948_300021.webp"
+     },
+     {
+      "id": "med_2e74d277b2d3bc744e421b4b04a4",
+      "position": 29,
+      "timestampSeconds": 21.2,
+      "onScreenTextRegions": [
+       {
+        "text": "cit",
+        "polygon": [
+         {
+          "x": 0.7986111,
+          "y": 0.5734375
+         },
+         {
+          "x": 0.8347222,
+          "y": 0.5734375
+         },
+         {
+          "x": 0.8347222,
+          "y": 0.5953125
+         },
+         {
+          "x": 0.7986111,
+          "y": 0.5953125
+         }
+        ]
+       },
+       {
+        "text": "Maybe that is",
+        "polygon": [
+         {
+          "x": 0.3402778,
+          "y": 0.6859375
+         },
+         {
+          "x": 0.6527778,
+          "y": 0.6859375
+         },
+         {
+          "x": 0.6527778,
+          "y": 0.7140625
+         },
+         {
+          "x": 0.3402778,
+          "y": 0.7140625
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/29_21.20.673b5a329ff66c92e2eece11ae7031b1.300022_342585.webp"
+     },
+     {
+      "id": "med_a167041cb4ff37d18a12421429b0",
+      "position": 30,
+      "timestampSeconds": 22.47,
+      "onScreenTextRegions": [
+       {
+        "text": "Is that",
+        "polygon": [
+         {
+          "x": 0.4236111,
+          "y": 0.6859375
+         },
+         {
+          "x": 0.57916665,
+          "y": 0.6859375
+         },
+         {
+          "x": 0.57916665,
+          "y": 0.7140625
+         },
+         {
+          "x": 0.4236111,
+          "y": 0.7140625
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/30_22.47.673b5a329ff66c92e2eece11ae7031b1.342586_382661.webp"
+     },
+     {
+      "id": "med_4faccbf13f31be13ebd38fc6ba22",
+      "position": 31,
+      "timestampSeconds": 23.5,
+      "onScreenTextRegions": [
+       {
+        "text": "19.9",
+        "polygon": [
+         {
+          "x": 0.7986111,
+          "y": 0.5734375
+         },
+         {
+          "x": 0.8375,
+          "y": 0.5734375
+         },
+         {
+          "x": 0.8375,
+          "y": 0.6
+         },
+         {
+          "x": 0.7986111,
+          "y": 0.6
+         }
+        ]
+       },
+       {
+        "text": "actually a fact?",
+        "polygon": [
+         {
+          "x": 0.31805557,
+          "y": 0.684375
+         },
+         {
+          "x": 0.6722222,
+          "y": 0.68125
+         },
+         {
+          "x": 0.6736111,
+          "y": 0.7140625
+         },
+         {
+          "x": 0.31944445,
+          "y": 0.7171875
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/31_23.50.673b5a329ff66c92e2eece11ae7031b1.382662_423137.webp"
+     },
+     {
+      "id": "med_7ee41ba6dda838bfb32a9a3ae6e4",
+      "position": 32,
+      "timestampSeconds": 23.8,
+      "onScreenTextRegions": [
+       {
+        "text": "10g",
+        "polygon": [
+         {
+          "x": 0.7986111,
+          "y": 0.5734375
+         },
+         {
+          "x": 0.8347222,
+          "y": 0.5734375
+         },
+         {
+          "x": 0.8347222,
+          "y": 0.5984375
+         },
+         {
+          "x": 0.7986111,
+          "y": 0.5984375
+         }
+        ]
+       },
+       {
+        "text": "actually a fact?",
+        "polygon": [
+         {
+          "x": 0.3236111,
+          "y": 0.6859375
+         },
+         {
+          "x": 0.6736111,
+          "y": 0.6859375
+         },
+         {
+          "x": 0.6736111,
+          "y": 0.7140625
+         },
+         {
+          "x": 0.3236111,
+          "y": 0.7140625
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/32_23.80.673b5a329ff66c92e2eece11ae7031b1.423138_458047.webp"
+     },
+     {
+      "id": "med_a2faf4bc5dd3e19ef5d6d38e707f",
+      "position": 33,
+      "timestampSeconds": 23.83,
+      "onScreenTextRegions": [
+       {
+        "text": "actually a fact?",
+        "polygon": [
+         {
+          "x": 0.31805557,
+          "y": 0.684375
+         },
+         {
+          "x": 0.675,
+          "y": 0.68125
+         },
+         {
+          "x": 0.67638886,
+          "y": 0.715625
+         },
+         {
+          "x": 0.31944445,
+          "y": 0.71875
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/33_23.83.673b5a329ff66c92e2eece11ae7031b1.458048_465085.webp"
+     },
+     {
+      "id": "med_f3779eac1747e747376af3e888a3",
+      "position": 34,
+      "timestampSeconds": 24.07,
+      "onScreenTextRegions": [
+       {
+        "text": "It is a common concept",
+        "polygon": [
+         {
+          "x": 0.22222222,
+          "y": 0.684375
+         },
+         {
+          "x": 0.775,
+          "y": 0.6859375
+         },
+         {
+          "x": 0.775,
+          "y": 0.7140625
+         },
+         {
+          "x": 0.22083333,
+          "y": 0.7125
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/34_24.07.673b5a329ff66c92e2eece11ae7031b1.465086_479111.webp"
+     },
+     {
+      "id": "med_738e4fc29ce49ab1d8768007b9e1",
+      "position": 35,
+      "timestampSeconds": 24.1,
+      "onScreenTextRegions": [
+       {
+        "text": "It is a common concept",
+        "polygon": [
+         {
+          "x": 0.22777778,
+          "y": 0.6859375
+         },
+         {
+          "x": 0.76944447,
+          "y": 0.6859375
+         },
+         {
+          "x": 0.76944447,
+          "y": 0.7125
+         },
+         {
+          "x": 0.22777778,
+          "y": 0.7125
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/35_24.10.673b5a329ff66c92e2eece11ae7031b1.479112_507847.webp"
+     },
+     {
+      "id": "med_52897c337f3762741226b02a05d4",
+      "position": 36,
+      "timestampSeconds": 24.13,
+      "onScreenTextRegions": [
+       {
+        "text": "It is a common concept",
+        "polygon": [
+         {
+          "x": 0.225,
+          "y": 0.684375
+         },
+         {
+          "x": 0.76666665,
+          "y": 0.6875
+         },
+         {
+          "x": 0.76666665,
+          "y": 0.7140625
+         },
+         {
+          "x": 0.22361112,
+          "y": 0.7109375
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/36_24.13.673b5a329ff66c92e2eece11ae7031b1.507848_537881.webp"
+     },
+     {
+      "id": "med_09e2727a71471d322d3943cc93ed",
+      "position": 37,
+      "timestampSeconds": 25.8,
+      "onScreenTextRegions": [
+       {
+        "text": "STOP",
+        "polygon": [
+         {
+          "x": 0.8972222,
+          "y": 0.2828125
+         },
+         {
+          "x": 0.9916667,
+          "y": 0.2828125
+         },
+         {
+          "x": 0.9916667,
+          "y": 0.3015625
+         },
+         {
+          "x": 0.8972222,
+          "y": 0.3015625
+         }
+        ]
+       },
+       {
+        "text": "600515154",
+        "polygon": [
+         {
+          "x": 0.61388886,
+          "y": 0.4640625
+         },
+         {
+          "x": 0.84166664,
+          "y": 0.465625
+         },
+         {
+          "x": 0.8402778,
+          "y": 0.4875
+         },
+         {
+          "x": 0.61388886,
+          "y": 0.4859375
+         }
+        ]
+       },
+       {
+        "text": "10343",
+        "polygon": [
+         {
+          "x": 0.69027776,
+          "y": 0.5234375
+         },
+         {
+          "x": 0.7777778,
+          "y": 0.5234375
+         },
+         {
+          "x": 0.7777778,
+          "y": 0.546875
+         },
+         {
+          "x": 0.69027776,
+          "y": 0.546875
+         }
+        ]
+       },
+       {
+        "text": "www.excellencedriving.com",
+        "polygon": [
+         {
+          "x": 0.5138889,
+          "y": 0.5859375
+         },
+         {
+          "x": 0.92638886,
+          "y": 0.5859375
+         },
+         {
+          "x": 0.92638886,
+          "y": 0.603125
+         },
+         {
+          "x": 0.5138889,
+          "y": 0.603125
+         }
+        ]
+       },
+       {
+        "text": "from the learner's",
+        "polygon": [
+         {
+          "x": 0.2875,
+          "y": 0.6859375
+         },
+         {
+          "x": 0.70416665,
+          "y": 0.6859375
+         },
+         {
+          "x": 0.70416665,
+          "y": 0.7125
+         },
+         {
+          "x": 0.2875,
+          "y": 0.7125
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/37_25.80.673b5a329ff66c92e2eece11ae7031b1.537882_568633.webp"
+     },
+     {
+      "id": "med_cc3a68534a47783ad32b5474c501",
+      "position": 38,
+      "timestampSeconds": 26.73,
+      "onScreenTextRegions": [
+       {
+        "text": "and point of view,",
+        "polygon": [
+         {
+          "x": 0.29305556,
+          "y": 0.6828125
+         },
+         {
+          "x": 0.70416665,
+          "y": 0.6859375
+         },
+         {
+          "x": 0.70416665,
+          "y": 0.715625
+         },
+         {
+          "x": 0.29305556,
+          "y": 0.7125
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/38_26.73.673b5a329ff66c92e2eece11ae7031b1.568634_611671.webp"
+     },
+     {
+      "id": "med_82b3a2614480226f9300fc6d5707",
+      "position": 39,
+      "timestampSeconds": 29.3,
+      "onScreenTextRegions": [
+       {
+        "text": "So basically,",
+        "polygon": [
+         {
+          "x": 0.35555556,
+          "y": 0.684375
+         },
+         {
+          "x": 0.64166665,
+          "y": 0.684375
+         },
+         {
+          "x": 0.64166665,
+          "y": 0.7171875
+         },
+         {
+          "x": 0.35555556,
+          "y": 0.7171875
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/39_29.30.673b5a329ff66c92e2eece11ae7031b1.611672_647151.webp"
+     },
+     {
+      "id": "med_4973d44db85c394d297aff0f81ae",
+      "position": 40,
+      "timestampSeconds": 29.33,
+      "onScreenTextRegions": [
+       {
+        "text": "So basically,",
+        "polygon": [
+         {
+          "x": 0.35833332,
+          "y": 0.684375
+         },
+         {
+          "x": 0.64166665,
+          "y": 0.684375
+         },
+         {
+          "x": 0.64166665,
+          "y": 0.7171875
+         },
+         {
+          "x": 0.35833332,
+          "y": 0.7171875
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/40_29.33.673b5a329ff66c92e2eece11ae7031b1.647152_687479.webp"
+     },
+     {
+      "id": "med_9386a734b65a23648d9c5e1ca3d7",
+      "position": 41,
+      "timestampSeconds": 29.37,
+      "onScreenTextRegions": [
+       {
+        "text": "So basically,",
+        "polygon": [
+         {
+          "x": 0.35555556,
+          "y": 0.684375
+         },
+         {
+          "x": 0.64166665,
+          "y": 0.684375
+         },
+         {
+          "x": 0.64166665,
+          "y": 0.7171875
+         },
+         {
+          "x": 0.35555556,
+          "y": 0.7171875
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/41_29.37.673b5a329ff66c92e2eece11ae7031b1.687480_721961.webp"
+     },
+     {
+      "id": "med_3cd5b97590cd00379bd49333215f",
+      "position": 42,
+      "timestampSeconds": 29.43,
+      "onScreenTextRegions": [
+       {
+        "text": "if you drive",
+        "polygon": [
+         {
+          "x": 0.3638889,
+          "y": 0.6828125
+         },
+         {
+          "x": 0.63055557,
+          "y": 0.6828125
+         },
+         {
+          "x": 0.63055557,
+          "y": 0.715625
+         },
+         {
+          "x": 0.3638889,
+          "y": 0.715625
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/42_29.43.673b5a329ff66c92e2eece11ae7031b1.721962_739043.webp"
+     },
+     {
+      "id": "med_8e8e7de9540b94d8c0af4c0f535a",
+      "position": 43,
+      "timestampSeconds": 29.47,
+      "onScreenTextRegions": [
+       {
+        "text": "if you drive",
+        "polygon": [
+         {
+          "x": 0.3638889,
+          "y": 0.68125
+         },
+         {
+          "x": 0.6333333,
+          "y": 0.68125
+         },
+         {
+          "x": 0.6333333,
+          "y": 0.715625
+         },
+         {
+          "x": 0.3638889,
+          "y": 0.715625
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/43_29.47.673b5a329ff66c92e2eece11ae7031b1.739044_751775.webp"
+     },
+     {
+      "id": "med_ae110b5b1f2bfd660544de8903a7",
+      "position": 44,
+      "timestampSeconds": 29.53,
+      "onScreenTextRegions": [
+       {
+        "text": "600515154",
+        "polygon": [
+         {
+          "x": 0.48472223,
+          "y": 0.46015626
+         },
+         {
+          "x": 0.7277778,
+          "y": 0.46015626
+         },
+         {
+          "x": 0.7277778,
+          "y": 0.49296874
+         },
+         {
+          "x": 0.48472223,
+          "y": 0.49296874
+         }
+        ]
+       },
+       {
+        "text": "EXICELLENC",
+        "polygon": [
+         {
+          "x": 0.875,
+          "y": 0.5265625
+         },
+         {
+          "x": 0.9986111,
+          "y": 0.5234375
+         },
+         {
+          "x": 1,
+          "y": 0.540625
+         },
+         {
+          "x": 0.8763889,
+          "y": 0.54375
+         }
+        ]
+       },
+       {
+        "text": "if you drive",
+        "polygon": [
+         {
+          "x": 0.36666667,
+          "y": 0.6828125
+         },
+         {
+          "x": 0.63055557,
+          "y": 0.6828125
+         },
+         {
+          "x": 0.63055557,
+          "y": 0.715625
+         },
+         {
+          "x": 0.36666667,
+          "y": 0.715625
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/44_29.53.673b5a329ff66c92e2eece11ae7031b1.751776_776927.webp"
+     },
+     {
+      "id": "med_016de766dd8093d884aedda27676",
+      "position": 45,
+      "timestampSeconds": 32.93,
+      "onScreenTextRegions": [
+       {
+        "text": "C",
+        "polygon": [
+         {
+          "x": 0.93472224,
+          "y": 0.5359375
+         },
+         {
+          "x": 1,
+          "y": 0.5359375
+         },
+         {
+          "x": 1,
+          "y": 0.5890625
+         },
+         {
+          "x": 0.93472224,
+          "y": 0.5890625
+         }
+        ]
+       },
+       {
+        "text": "10",
+        "polygon": [
+         {
+          "x": 0.9375,
+          "y": 0.5765625
+         },
+         {
+          "x": 1,
+          "y": 0.5765625
+         },
+         {
+          "x": 1,
+          "y": 0.6171875
+         },
+         {
+          "x": 0.9375,
+          "y": 0.6171875
+         }
+        ]
+       },
+       {
+        "text": "and you take",
+        "polygon": [
+         {
+          "x": 0.34305555,
+          "y": 0.6859375
+         },
+         {
+          "x": 0.6527778,
+          "y": 0.684375
+         },
+         {
+          "x": 0.65416664,
+          "y": 0.7140625
+         },
+         {
+          "x": 0.34444445,
+          "y": 0.715625
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/45_32.93.673b5a329ff66c92e2eece11ae7031b1.776928_824941.webp"
+     },
+     {
+      "id": "med_976933f15b9f48a21e681ea7e883",
+      "position": 46,
+      "timestampSeconds": 33.8,
+      "onScreenTextRegions": [
+       {
+        "text": "the right action",
+        "polygon": [
+         {
+          "x": 0.31805557,
+          "y": 0.6859375
+         },
+         {
+          "x": 0.68194443,
+          "y": 0.6859375
+         },
+         {
+          "x": 0.68194443,
+          "y": 0.7140625
+         },
+         {
+          "x": 0.31805557,
+          "y": 0.7140625
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/46_33.80.673b5a329ff66c92e2eece11ae7031b1.824942_869077.webp"
+     },
+     {
+      "id": "med_fe1a72f5c21a5fafb0e2cdf48a3f",
+      "position": 47,
+      "timestampSeconds": 34.77,
+      "onScreenTextRegions": [
+       {
+        "text": "on the road",
+        "polygon": [
+         {
+          "x": 0.3638889,
+          "y": 0.6859375
+         },
+         {
+          "x": 0.6388889,
+          "y": 0.6859375
+         },
+         {
+          "x": 0.6388889,
+          "y": 0.7125
+         },
+         {
+          "x": 0.3638889,
+          "y": 0.7125
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/47_34.77.673b5a329ff66c92e2eece11ae7031b1.869078_905957.webp"
+     },
+     {
+      "id": "med_d9ac93cccf1db90e0c48dfb407a6",
+      "position": 48,
+      "timestampSeconds": 34.8,
+      "onScreenTextRegions": [
+       {
+        "text": "on the road",
+        "polygon": [
+         {
+          "x": 0.35555556,
+          "y": 0.6828125
+         },
+         {
+          "x": 0.64444447,
+          "y": 0.6828125
+         },
+         {
+          "x": 0.64444447,
+          "y": 0.715625
+         },
+         {
+          "x": 0.35555556,
+          "y": 0.715625
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/48_34.80.673b5a329ff66c92e2eece11ae7031b1.905958_912361.webp"
+     },
+     {
+      "id": "med_4cc7fe5a825805efa157f4076508",
+      "position": 49,
+      "timestampSeconds": 35.03,
+      "onScreenTextRegions": [
+       {
+        "text": "as per the",
+        "polygon": [
+         {
+          "x": 0.375,
+          "y": 0.684375
+         },
+         {
+          "x": 0.62222224,
+          "y": 0.684375
+         },
+         {
+          "x": 0.62222224,
+          "y": 0.7171875
+         },
+         {
+          "x": 0.375,
+          "y": 0.7171875
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/49_35.03.673b5a329ff66c92e2eece11ae7031b1.912362_922043.webp"
+     },
+     {
+      "id": "med_c94054fb055de929c0427dd16277",
+      "position": 50,
+      "timestampSeconds": 35.07,
+      "onScreenTextRegions": [
+       {
+        "text": "WE CARE",
+        "polygon": [
+         {
+          "x": 0.73888886,
+          "y": 0.0765625
+         },
+         {
+          "x": 0.94305557,
+          "y": 0.0765625
+         },
+         {
+          "x": 0.94305557,
+          "y": 0.0984375
+         },
+         {
+          "x": 0.73888886,
+          "y": 0.0984375
+         }
+        ]
+       },
+       {
+        "text": "as per the",
+        "polygon": [
+         {
+          "x": 0.375,
+          "y": 0.684375
+         },
+         {
+          "x": 0.62222224,
+          "y": 0.684375
+         },
+         {
+          "x": 0.62222224,
+          "y": 0.7171875
+         },
+         {
+          "x": 0.375,
+          "y": 0.7171875
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/50_35.07.673b5a329ff66c92e2eece11ae7031b1.922044_942715.webp"
+     },
+     {
+      "id": "med_1a5fadd373885bb5257dd5dc3064",
+      "position": 51,
+      "timestampSeconds": 35.1,
+      "onScreenTextRegions": [
+       {
+        "text": "WE CARE",
+        "polygon": [
+         {
+          "x": 0.73888886,
+          "y": 0.0765625
+         },
+         {
+          "x": 0.94861114,
+          "y": 0.0765625
+         },
+         {
+          "x": 0.94861114,
+          "y": 0.0984375
+         },
+         {
+          "x": 0.73888886,
+          "y": 0.0984375
+         }
+        ]
+       },
+       {
+        "text": "as per the",
+        "polygon": [
+         {
+          "x": 0.375,
+          "y": 0.684375
+         },
+         {
+          "x": 0.61944443,
+          "y": 0.684375
+         },
+         {
+          "x": 0.61944443,
+          "y": 0.7171875
+         },
+         {
+          "x": 0.375,
+          "y": 0.7171875
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/51_35.10.673b5a329ff66c92e2eece11ae7031b1.942716_967795.webp"
+     },
+     {
+      "id": "med_6c27cd14ae72f25cb56e5f851163",
+      "position": 52,
+      "timestampSeconds": 37.23,
+      "onScreenTextRegions": [
+       {
+        "text": "WE CARE",
+        "polygon": [
+         {
+          "x": 0.73888886,
+          "y": 0.0765625
+         },
+         {
+          "x": 0.9458333,
+          "y": 0.0765625
+         },
+         {
+          "x": 0.9458333,
+          "y": 0.0984375
+         },
+         {
+          "x": 0.73888886,
+          "y": 0.0984375
+         }
+        ]
+       },
+       {
+        "text": "you deserve to",
+        "polygon": [
+         {
+          "x": 0.3236111,
+          "y": 0.6875
+         },
+         {
+          "x": 0.66805553,
+          "y": 0.6875
+         },
+         {
+          "x": 0.66805553,
+          "y": 0.715625
+         },
+         {
+          "x": 0.3236111,
+          "y": 0.715625
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/52_37.23.673b5a329ff66c92e2eece11ae7031b1.967796_1015197.webp"
+     },
+     {
+      "id": "med_7c6a47ca862c5bb45ba5d9c1c7f3",
+      "position": 53,
+      "timestampSeconds": 38.4,
+      "onScreenTextRegions": [
+       {
+        "text": "If you are making",
+        "polygon": [
+         {
+          "x": 0.29305556,
+          "y": 0.6828125
+         },
+         {
+          "x": 0.7013889,
+          "y": 0.6859375
+         },
+         {
+          "x": 0.7013889,
+          "y": 0.71875
+         },
+         {
+          "x": 0.29166666,
+          "y": 0.715625
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/53_38.40.673b5a329ff66c92e2eece11ae7031b1.1015198_1057973.webp"
+     },
+     {
+      "id": "med_d4504fa692bf7234308b5fef4c62",
+      "position": 54,
+      "timestampSeconds": 42.97,
+      "onScreenTextRegions": [
+       {
+        "text": "definitely",
+        "polygon": [
+         {
+          "x": 0.3861111,
+          "y": 0.6828125
+         },
+         {
+          "x": 0.6111111,
+          "y": 0.6828125
+         },
+         {
+          "x": 0.6111111,
+          "y": 0.715625
+         },
+         {
+          "x": 0.3861111,
+          "y": 0.715625
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/54_42.97.673b5a329ff66c92e2eece11ae7031b1.1057974_1115029.webp"
+     },
+     {
+      "id": "med_99f4026aa1fc5f0c7de90029d5ce",
+      "position": 55,
+      "timestampSeconds": 44.17,
+      "onScreenTextRegions": [
+       {
+        "text": "Of course,",
+        "polygon": [
+         {
+          "x": 0.37916666,
+          "y": 0.684375
+         },
+         {
+          "x": 0.6111111,
+          "y": 0.6875
+         },
+         {
+          "x": 0.6097222,
+          "y": 0.7140625
+         },
+         {
+          "x": 0.37777779,
+          "y": 0.7109375
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/55_44.17.673b5a329ff66c92e2eece11ae7031b1.1115030_1158339.webp"
+     },
+     {
+      "id": "med_ba4be08ecb5f53d4cdcca6dbaad2",
+      "position": 56,
+      "timestampSeconds": 44.7,
+      "onScreenTextRegions": [
+       {
+        "text": "I can see many people",
+        "polygon": [
+         {
+          "x": 0.24444444,
+          "y": 0.6875
+         },
+         {
+          "x": 0.75555557,
+          "y": 0.6875
+         },
+         {
+          "x": 0.75555557,
+          "y": 0.715625
+         },
+         {
+          "x": 0.24444444,
+          "y": 0.715625
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/56_44.70.673b5a329ff66c92e2eece11ae7031b1.1158340_1201951.webp"
+     },
+     {
+      "id": "med_73c79da132af7f6c7e92569c5b32",
+      "position": 57,
+      "timestampSeconds": 44.83,
+      "onScreenTextRegions": [
+       {
+        "text": "can see many people",
+        "polygon": [
+         {
+          "x": 0.2638889,
+          "y": 0.6875
+         },
+         {
+          "x": 0.75555557,
+          "y": 0.6875
+         },
+         {
+          "x": 0.75555557,
+          "y": 0.7140625
+         },
+         {
+          "x": 0.2638889,
+          "y": 0.7140625
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/57_44.83.673b5a329ff66c92e2eece11ae7031b1.1201952_1247893.webp"
+     },
+     {
+      "id": "med_7c6b6efb82119584d42504243969",
+      "position": 58,
+      "timestampSeconds": 45.93,
+      "onScreenTextRegions": [
+       {
+        "text": "in the first attempt.",
+        "polygon": [
+         {
+          "x": 0.2736111,
+          "y": 0.684375
+         },
+         {
+          "x": 0.7222222,
+          "y": 0.6859375
+         },
+         {
+          "x": 0.72083336,
+          "y": 0.7140625
+         },
+         {
+          "x": 0.27222222,
+          "y": 0.7125
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/58_45.93.673b5a329ff66c92e2eece11ae7031b1.1247894_1289871.webp"
+     },
+     {
+      "id": "med_dc1c55698a5edbc0e61e0184fa44",
+      "position": 59,
+      "timestampSeconds": 47,
+      "onScreenTextRegions": [
+       {
+        "text": "ay",
+        "polygon": [
+         {
+          "x": 0.74444443,
+          "y": 0.484375
+         },
+         {
+          "x": 0.79583335,
+          "y": 0.484375
+         },
+         {
+          "x": 0.79583335,
+          "y": 0.515625
+         },
+         {
+          "x": 0.74444443,
+          "y": 0.515625
+         }
+        ]
+       },
+       {
+        "text": "So why do they pass?",
+        "polygon": [
+         {
+          "x": 0.25,
+          "y": 0.6859375
+         },
+         {
+          "x": 0.73888886,
+          "y": 0.6859375
+         },
+         {
+          "x": 0.73888886,
+          "y": 0.7140625
+         },
+         {
+          "x": 0.25,
+          "y": 0.7140625
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/59_47.00.673b5a329ff66c92e2eece11ae7031b1.1289872_1337921.webp"
+     },
+     {
+      "id": "med_e99f252920a169d1788892b4bbff",
+      "position": 60,
+      "timestampSeconds": 48.4,
+      "onScreenTextRegions": [
+       {
+        "text": "Because.",
+        "polygon": [
+         {
+          "x": 0.39722222,
+          "y": 0.6875
+         },
+         {
+          "x": 0.5972222,
+          "y": 0.6875
+         },
+         {
+          "x": 0.5972222,
+          "y": 0.7109375
+         },
+         {
+          "x": 0.39722222,
+          "y": 0.7109375
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/60_48.40.673b5a329ff66c92e2eece11ae7031b1.1337922_1375199.webp"
+     },
+     {
+      "id": "med_5703411c3c6a94804f21c5ced70e",
+      "position": 61,
+      "timestampSeconds": 48.43,
+      "onScreenTextRegions": [
+       {
+        "text": "山y",
+        "polygon": [
+         {
+          "x": 0.74444443,
+          "y": 0.484375
+         },
+         {
+          "x": 0.79583335,
+          "y": 0.484375
+         },
+         {
+          "x": 0.79583335,
+          "y": 0.5171875
+         },
+         {
+          "x": 0.74444443,
+          "y": 0.5171875
+         }
+        ]
+       },
+       {
+        "text": "Because.",
+        "polygon": [
+         {
+          "x": 0.39444444,
+          "y": 0.6875
+         },
+         {
+          "x": 0.5972222,
+          "y": 0.6875
+         },
+         {
+          "x": 0.5972222,
+          "y": 0.7109375
+         },
+         {
+          "x": 0.39444444,
+          "y": 0.7109375
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/61_48.43.673b5a329ff66c92e2eece11ae7031b1.1375200_1416401.webp"
+     },
+     {
+      "id": "med_1876034d61900d7e1f886a27b47b",
+      "position": 62,
+      "timestampSeconds": 48.47,
+      "onScreenTextRegions": [
+       {
+        "text": "Because.",
+        "polygon": [
+         {
+          "x": 0.39444444,
+          "y": 0.6875
+         },
+         {
+          "x": 0.5972222,
+          "y": 0.6875
+         },
+         {
+          "x": 0.5972222,
+          "y": 0.7109375
+         },
+         {
+          "x": 0.39444444,
+          "y": 0.7109375
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/62_48.47.673b5a329ff66c92e2eece11ae7031b1.1416402_1449965.webp"
+     },
+     {
+      "id": "med_31f97f98afb923ce856c57990aeb",
+      "position": 63,
+      "timestampSeconds": 48.53,
+      "onScreenTextRegions": [
+       {
+        "text": "Examiner",
+        "polygon": [
+         {
+          "x": 0.3888889,
+          "y": 0.6875
+         },
+         {
+          "x": 0.61388886,
+          "y": 0.6875
+         },
+         {
+          "x": 0.61388886,
+          "y": 0.7109375
+         },
+         {
+          "x": 0.3888889,
+          "y": 0.7109375
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/63_48.53.673b5a329ff66c92e2eece11ae7031b1.1449966_1478325.webp"
+     },
+     {
+      "id": "med_36b009d9d253e456d92237c6e94c",
+      "position": 64,
+      "timestampSeconds": 48.63,
+      "onScreenTextRegions": [
+       {
+        "text": "Examiner",
+        "polygon": [
+         {
+          "x": 0.39166668,
+          "y": 0.6875
+         },
+         {
+          "x": 0.6111111,
+          "y": 0.6875
+         },
+         {
+          "x": 0.6111111,
+          "y": 0.7109375
+         },
+         {
+          "x": 0.39166668,
+          "y": 0.7109375
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/64_48.63.673b5a329ff66c92e2eece11ae7031b1.1478326_1517971.webp"
+     },
+     {
+      "id": "med_079ae28d067f586dbeec2acfa0c4",
+      "position": 65,
+      "timestampSeconds": 51.83,
+      "onScreenTextRegions": [
+       {
+        "text": "is just focusing",
+        "polygon": [
+         {
+          "x": 0.32222223,
+          "y": 0.6828125
+         },
+         {
+          "x": 0.67638886,
+          "y": 0.6859375
+         },
+         {
+          "x": 0.675,
+          "y": 0.71875
+         },
+         {
+          "x": 0.32083333,
+          "y": 0.715625
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/65_51.83.673b5a329ff66c92e2eece11ae7031b1.1517972_1565213.webp"
+     },
+     {
+      "id": "med_e0f84201ce8f3a8ffe3e2da91bd8",
+      "position": 66,
+      "timestampSeconds": 54.93,
+      "onScreenTextRegions": [
+       {
+        "text": "As I said,",
+        "polygon": [
+         {
+          "x": 0.39722222,
+          "y": 0.6859375
+         },
+         {
+          "x": 0.6,
+          "y": 0.6859375
+         },
+         {
+          "x": 0.6,
+          "y": 0.7140625
+         },
+         {
+          "x": 0.39722222,
+          "y": 0.7140625
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/66_54.93.673b5a329ff66c92e2eece11ae7031b1.1565214_1604371.webp"
+     },
+     {
+      "id": "med_aeae8ae699eb48eb3728a1e41452",
+      "position": 67,
+      "timestampSeconds": 54.97,
+      "onScreenTextRegions": [
+       {
+        "text": "As I said,",
+        "polygon": [
+         {
+          "x": 0.3888889,
+          "y": 0.6828125
+         },
+         {
+          "x": 0.60555553,
+          "y": 0.6828125
+         },
+         {
+          "x": 0.60555553,
+          "y": 0.7171875
+         },
+         {
+          "x": 0.3888889,
+          "y": 0.7171875
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/67_54.97.673b5a329ff66c92e2eece11ae7031b1.1604372_1610335.webp"
+     },
+     {
+      "id": "med_d8c63c16b9ade73aee93ee7ddde8",
+      "position": 68,
+      "timestampSeconds": 55.2,
+      "onScreenTextRegions": [
+       {
+        "text": "your car control",
+        "polygon": [
+         {
+          "x": 0.30972221,
+          "y": 0.6875
+         },
+         {
+          "x": 0.6722222,
+          "y": 0.684375
+         },
+         {
+          "x": 0.6736111,
+          "y": 0.7125
+         },
+         {
+          "x": 0.30972221,
+          "y": 0.715625
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/68_55.20.673b5a329ff66c92e2eece11ae7031b1.1610336_1623581.webp"
+     },
+     {
+      "id": "med_39524c386203dbaffa8d1c198e14",
+      "position": 69,
+      "timestampSeconds": 55.23,
+      "onScreenTextRegions": [
+       {
+        "text": "600315154",
+        "polygon": [
+         {
+          "x": 0.047222223,
+          "y": 0.4703125
+         },
+         {
+          "x": 0.1875,
+          "y": 0.4703125
+         },
+         {
+          "x": 0.1875,
+          "y": 0.490625
+         },
+         {
+          "x": 0.047222223,
+          "y": 0.490625
+         }
+        ]
+       },
+       {
+        "text": "0600515154",
+        "polygon": [
+         {
+          "x": 0.64305556,
+          "y": 0.5101563
+         },
+         {
+          "x": 0.7430556,
+          "y": 0.49921876
+         },
+         {
+          "x": 0.7486111,
+          "y": 0.51640624
+         },
+         {
+          "x": 0.65,
+          "y": 0.52734375
+         }
+        ]
+       },
+       {
+        "text": "9999",
+        "polygon": [
+         {
+          "x": 0.26944444,
+          "y": 0.6046875
+         },
+         {
+          "x": 0.32916668,
+          "y": 0.6046875
+         },
+         {
+          "x": 0.32916668,
+          "y": 0.625
+         },
+         {
+          "x": 0.26944444,
+          "y": 0.625
+         }
+        ]
+       },
+       {
+        "text": "your car control",
+        "polygon": [
+         {
+          "x": 0.30972221,
+          "y": 0.6875
+         },
+         {
+          "x": 0.6805556,
+          "y": 0.684375
+         },
+         {
+          "x": 0.68194443,
+          "y": 0.7125
+         },
+         {
+          "x": 0.30972221,
+          "y": 0.715625
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/69_55.23.673b5a329ff66c92e2eece11ae7031b1.1623582_1652959.webp"
+     },
+     {
+      "id": "med_25206f5b69ab6242d274fb14b337",
+      "position": 70,
+      "timestampSeconds": 55.27,
+      "onScreenTextRegions": [
+       {
+        "text": "600515154",
+        "polygon": [
+         {
+          "x": 0.047222223,
+          "y": 0.4734375
+         },
+         {
+          "x": 0.18611111,
+          "y": 0.4703125
+         },
+         {
+          "x": 0.1875,
+          "y": 0.4875
+         },
+         {
+          "x": 0.048611112,
+          "y": 0.490625
+         }
+        ]
+       },
+       {
+        "text": "B600515104",
+        "polygon": [
+         {
+          "x": 0.6402778,
+          "y": 0.49921876
+         },
+         {
+          "x": 0.75,
+          "y": 0.49921876
+         },
+         {
+          "x": 0.75,
+          "y": 0.52734375
+         },
+         {
+          "x": 0.6402778,
+          "y": 0.52734375
+         }
+        ]
+       },
+       {
+        "text": "EXCELLENCE ONE JPG",
+        "polygon": [
+         {
+          "x": 0.7888889,
+          "y": 0.52421874
+         },
+         {
+          "x": 0.90416664,
+          "y": 0.52421874
+         },
+         {
+          "x": 0.90416664,
+          "y": 0.553125
+         },
+         {
+          "x": 0.7888889,
+          "y": 0.553125
+         }
+        ]
+       },
+       {
+        "text": "9999",
+        "polygon": [
+         {
+          "x": 0.26666668,
+          "y": 0.60625
+         },
+         {
+          "x": 0.32916668,
+          "y": 0.60625
+         },
+         {
+          "x": 0.32916668,
+          "y": 0.6265625
+         },
+         {
+          "x": 0.26666668,
+          "y": 0.6265625
+         }
+        ]
+       },
+       {
+        "text": "your car control",
+        "polygon": [
+         {
+          "x": 0.30972221,
+          "y": 0.6875
+         },
+         {
+          "x": 0.6805556,
+          "y": 0.684375
+         },
+         {
+          "x": 0.68194443,
+          "y": 0.7125
+         },
+         {
+          "x": 0.30972221,
+          "y": 0.715625
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/70_55.27.673b5a329ff66c92e2eece11ae7031b1.1652960_1686361.webp"
+     },
+     {
+      "id": "med_a4289967180f1ad89a27e9f05487",
+      "position": 71,
+      "timestampSeconds": 56.87,
+      "onScreenTextRegions": [
+       {
+        "text": "600515154",
+        "polygon": [
+         {
+          "x": 0.8472222,
+          "y": 0.48125
+         },
+         {
+          "x": 0.92638886,
+          "y": 0.48125
+         },
+         {
+          "x": 0.92638886,
+          "y": 0.4921875
+         },
+         {
+          "x": 0.8472222,
+          "y": 0.4921875
+         }
+        ]
+       },
+       {
+        "text": "9999",
+        "polygon": [
+         {
+          "x": 0.15,
+          "y": 0.6609375
+         },
+         {
+          "x": 0.22777778,
+          "y": 0.6609375
+         },
+         {
+          "x": 0.22777778,
+          "y": 0.6859375
+         },
+         {
+          "x": 0.15,
+          "y": 0.6859375
+         }
+        ]
+       },
+       {
+        "text": "your vehicle control",
+        "polygon": [
+         {
+          "x": 0.26666668,
+          "y": 0.6875
+         },
+         {
+          "x": 0.72083336,
+          "y": 0.684375
+         },
+         {
+          "x": 0.7222222,
+          "y": 0.7125
+         },
+         {
+          "x": 0.26805556,
+          "y": 0.715625
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/71_56.87.673b5a329ff66c92e2eece11ae7031b1.1686362_1723637.webp"
+     },
+     {
+      "id": "med_7e4153aa8e360ca6b6f60770fbc6",
+      "position": 72,
+      "timestampSeconds": 57.13,
+      "onScreenTextRegions": [
+       {
+        "text": "your hand control",
+        "polygon": [
+         {
+          "x": 0.28333333,
+          "y": 0.6859375
+         },
+         {
+          "x": 0.7097222,
+          "y": 0.684375
+         },
+         {
+          "x": 0.7097222,
+          "y": 0.7125
+         },
+         {
+          "x": 0.2847222,
+          "y": 0.7140625
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/72_57.13.673b5a329ff66c92e2eece11ae7031b1.1723638_1743867.webp"
+     },
+     {
+      "id": "med_8e4e0e557c25210587527ab18495",
+      "position": 73,
+      "timestampSeconds": 58.7,
+      "onScreenTextRegions": [
+       {
+        "text": "600515154",
+        "polygon": [
+         {
+          "x": 0.21666667,
+          "y": 0.4703125
+         },
+         {
+          "x": 0.36944443,
+          "y": 0.50625
+         },
+         {
+          "x": 0.3472222,
+          "y": 0.5359375
+         },
+         {
+          "x": 0.19305556,
+          "y": 0.49921876
+         }
+        ]
+       },
+       {
+        "text": "00221\n10343",
+        "polygon": [
+         {
+          "x": 0.8819444,
+          "y": 0.6539062
+         },
+         {
+          "x": 1,
+          "y": 0.6539062
+         },
+         {
+          "x": 1,
+          "y": 0.709375
+         },
+         {
+          "x": 0.8819444,
+          "y": 0.709375
+         }
+        ]
+       },
+       {
+        "text": "your foot control",
+        "polygon": [
+         {
+          "x": 0.3013889,
+          "y": 0.6875
+         },
+         {
+          "x": 0.69027776,
+          "y": 0.6875
+         },
+         {
+          "x": 0.69027776,
+          "y": 0.7140625
+         },
+         {
+          "x": 0.3013889,
+          "y": 0.7140625
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/73_58.70.673b5a329ff66c92e2eece11ae7031b1.1743868_1791621.webp"
+     },
+     {
+      "id": "med_0fc8e77c075ae41d6dbdee4ae1ac",
+      "position": 74,
+      "timestampSeconds": 60.43,
+      "onScreenTextRegions": [
+       {
+        "text": "250",
+        "polygon": [
+         {
+          "x": 0.9166667,
+          "y": 0.38203126
+         },
+         {
+          "x": 1,
+          "y": 0.3875
+         },
+         {
+          "x": 0.99583334,
+          "y": 0.4140625
+         },
+         {
+          "x": 0.9111111,
+          "y": 0.40859374
+         }
+        ]
+       },
+       {
+        "text": "600515154\nEL ENGCE DRIVING",
+        "polygon": [
+         {
+          "x": 0,
+          "y": 0.4734375
+         },
+         {
+          "x": 0.3472222,
+          "y": 0.4734375
+         },
+         {
+          "x": 0.3472222,
+          "y": 0.5765625
+         },
+         {
+          "x": 0,
+          "y": 0.5765625
+         }
+        ]
+       },
+       {
+        "text": "on the road?",
+        "polygon": [
+         {
+          "x": 0.35,
+          "y": 0.6859375
+         },
+         {
+          "x": 0.64444447,
+          "y": 0.6859375
+         },
+         {
+          "x": 0.64444447,
+          "y": 0.7125
+         },
+         {
+          "x": 0.35,
+          "y": 0.7125
+         }
+        ]
+       },
+       {
+        "text": "002810\n10",
+        "polygon": [
+         {
+          "x": 0.9375,
+          "y": 0.6859375
+         },
+         {
+          "x": 1,
+          "y": 0.6859375
+         },
+         {
+          "x": 1,
+          "y": 0.740625
+         },
+         {
+          "x": 0.9375,
+          "y": 0.740625
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/74_60.43.673b5a329ff66c92e2eece11ae7031b1.1791622_1837449.webp"
+     },
+     {
+      "id": "med_581d13ff7dc9c9b9a99885153392",
+      "position": 75,
+      "timestampSeconds": 60.63,
+      "onScreenTextRegions": [
+       {
+        "text": "250",
+        "polygon": [
+         {
+          "x": 0.85,
+          "y": 0.38125
+         },
+         {
+          "x": 0.93194443,
+          "y": 0.390625
+         },
+         {
+          "x": 0.9222222,
+          "y": 0.415625
+         },
+         {
+          "x": 0.84166664,
+          "y": 0.40625
+         }
+        ]
+       },
+       {
+        "text": "600515154",
+        "polygon": [
+         {
+          "x": 0.093055554,
+          "y": 0.46953124
+         },
+         {
+          "x": 0.2777778,
+          "y": 0.50859374
+         },
+         {
+          "x": 0.25416666,
+          "y": 0.5414063
+         },
+         {
+          "x": 0.07083333,
+          "y": 0.5023438
+         }
+        ]
+       },
+       {
+        "text": "VING",
+        "polygon": [
+         {
+          "x": 0,
+          "y": 0.5359375
+         },
+         {
+          "x": 0.034722224,
+          "y": 0.5359375
+         },
+         {
+          "x": 0.034722224,
+          "y": 0.571875
+         },
+         {
+          "x": 0,
+          "y": 0.571875
+         }
+        ]
+       },
+       {
+        "text": "10343",
+        "polygon": [
+         {
+          "x": 0.8625,
+          "y": 0.67109376
+         },
+         {
+          "x": 1,
+          "y": 0.67109376
+         },
+         {
+          "x": 1,
+          "y": 0.7320312
+         },
+         {
+          "x": 0.8625,
+          "y": 0.7320312
+         }
+        ]
+       },
+       {
+        "text": "on the road?",
+        "polygon": [
+         {
+          "x": 0.3472222,
+          "y": 0.6859375
+         },
+         {
+          "x": 0.64444447,
+          "y": 0.6859375
+         },
+         {
+          "x": 0.64444447,
+          "y": 0.7125
+         },
+         {
+          "x": 0.3472222,
+          "y": 0.7125
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/75_60.63.673b5a329ff66c92e2eece11ae7031b1.1837450_1884559.webp"
+     },
+     {
+      "id": "med_e72d102f0e436282e104f406d476",
+      "position": 76,
+      "timestampSeconds": 61.23,
+      "onScreenTextRegions": [
+       {
+        "text": "Do you anticipate",
+        "polygon": [
+         {
+          "x": 0.29583332,
+          "y": 0.6875
+         },
+         {
+          "x": 0.7013889,
+          "y": 0.6875
+         },
+         {
+          "x": 0.7013889,
+          "y": 0.7140625
+         },
+         {
+          "x": 0.29583332,
+          "y": 0.7140625
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/76_61.23.673b5a329ff66c92e2eece11ae7031b1.1884560_1929771.webp"
+     },
+     {
+      "id": "med_b6b54b7bb87415e8d29777cf4d3c",
+      "position": 77,
+      "timestampSeconds": 63.5,
+      "onScreenTextRegions": [
+       {
+        "text": "what other might do",
+        "polygon": [
+         {
+          "x": 0.25277779,
+          "y": 0.6859375
+         },
+         {
+          "x": 0.73888886,
+          "y": 0.6859375
+         },
+         {
+          "x": 0.73888886,
+          "y": 0.7125
+         },
+         {
+          "x": 0.25277779,
+          "y": 0.7125
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/77_63.50.673b5a329ff66c92e2eece11ae7031b1.1929772_1966603.webp"
+     },
+     {
+      "id": "med_82b85e4d4c6b9b2d8ece9c44016d",
+      "position": 78,
+      "timestampSeconds": 63.53,
+      "onScreenTextRegions": [
+       {
+        "text": "what other might do",
+        "polygon": [
+         {
+          "x": 0.25555557,
+          "y": 0.6859375
+         },
+         {
+          "x": 0.73888886,
+          "y": 0.6859375
+         },
+         {
+          "x": 0.73888886,
+          "y": 0.7125
+         },
+         {
+          "x": 0.25555557,
+          "y": 0.7125
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/78_63.53.673b5a329ff66c92e2eece11ae7031b1.1966604_2007101.webp"
+     },
+     {
+      "id": "med_3f7c5c30473ce4b478e018a359e6",
+      "position": 79,
+      "timestampSeconds": 63.57,
+      "onScreenTextRegions": [
+       {
+        "text": "what other might do",
+        "polygon": [
+         {
+          "x": 0.25555557,
+          "y": 0.6859375
+         },
+         {
+          "x": 0.73888886,
+          "y": 0.6859375
+         },
+         {
+          "x": 0.73888886,
+          "y": 0.7125
+         },
+         {
+          "x": 0.25555557,
+          "y": 0.7125
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/79_63.57.673b5a329ff66c92e2eece11ae7031b1.2007102_2042015.webp"
+     },
+     {
+      "id": "med_196376e276605bfa9473ce4f06f4",
+      "position": 80,
+      "timestampSeconds": 63.63,
+      "onScreenTextRegions": [
+       {
+        "text": "and what is the right",
+        "polygon": [
+         {
+          "x": 0.25555557,
+          "y": 0.6859375
+         },
+         {
+          "x": 0.7416667,
+          "y": 0.6859375
+         },
+         {
+          "x": 0.7416667,
+          "y": 0.7125
+         },
+         {
+          "x": 0.25555557,
+          "y": 0.7125
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/80_63.63.673b5a329ff66c92e2eece11ae7031b1.2042016_2061269.webp"
+     },
+     {
+      "id": "med_c3befd6a414f3cc9aa049ea7e20c",
+      "position": 81,
+      "timestampSeconds": 63.67,
+      "onScreenTextRegions": [
+       {
+        "text": "and what is the right",
+        "polygon": [
+         {
+          "x": 0.25555557,
+          "y": 0.684375
+         },
+         {
+          "x": 0.7416667,
+          "y": 0.684375
+         },
+         {
+          "x": 0.7416667,
+          "y": 0.7125
+         },
+         {
+          "x": 0.25555557,
+          "y": 0.7125
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/81_63.67.673b5a329ff66c92e2eece11ae7031b1.2061270_2076307.webp"
+     },
+     {
+      "id": "med_228cd68e30325a91c02fc92dbb5b",
+      "position": 82,
+      "timestampSeconds": 63.7,
+      "onScreenTextRegions": [
+       {
+        "text": "and what is the right",
+        "polygon": [
+         {
+          "x": 0.25277779,
+          "y": 0.6828125
+         },
+         {
+          "x": 0.74444443,
+          "y": 0.6828125
+         },
+         {
+          "x": 0.74444443,
+          "y": 0.715625
+         },
+         {
+          "x": 0.25277779,
+          "y": 0.715625
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/82_63.70.673b5a329ff66c92e2eece11ae7031b1.2076308_2084027.webp"
+     },
+     {
+      "id": "med_902444d6953041ad0dbd6a0a6c5e",
+      "position": 83,
+      "timestampSeconds": 63.73,
+      "onScreenTextRegions": [
+       {
+        "text": "and what is the right",
+        "polygon": [
+         {
+          "x": 0.25833333,
+          "y": 0.6859375
+         },
+         {
+          "x": 0.7416667,
+          "y": 0.6859375
+         },
+         {
+          "x": 0.7416667,
+          "y": 0.7125
+         },
+         {
+          "x": 0.25833333,
+          "y": 0.7125
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/83_63.73.673b5a329ff66c92e2eece11ae7031b1.2084028_2109651.webp"
+     },
+     {
+      "id": "med_0c6767f2604997676d2634d7b690",
+      "position": 84,
+      "timestampSeconds": 64.83,
+      "onScreenTextRegions": [
+       {
+        "text": "you should",
+        "polygon": [
+         {
+          "x": 0.3638889,
+          "y": 0.6859375
+         },
+         {
+          "x": 0.625,
+          "y": 0.684375
+         },
+         {
+          "x": 0.625,
+          "y": 0.7125
+         },
+         {
+          "x": 0.3638889,
+          "y": 0.7140625
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/84_64.83.673b5a329ff66c92e2eece11ae7031b1.2109652_2143205.webp"
+     },
+     {
+      "id": "med_a53dcf6149baf43d332087142a03",
+      "position": 85,
+      "timestampSeconds": 66.83,
+      "onScreenTextRegions": [
+       {
+        "text": "You are responsible",
+        "polygon": [
+         {
+          "x": 0.275,
+          "y": 0.6859375
+         },
+         {
+          "x": 0.7222222,
+          "y": 0.6859375
+         },
+         {
+          "x": 0.7222222,
+          "y": 0.7140625
+         },
+         {
+          "x": 0.275,
+          "y": 0.7140625
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/85_66.83.673b5a329ff66c92e2eece11ae7031b1.2143206_2189419.webp"
+     },
+     {
+      "id": "med_414986e9a7693ed7b7ceaa4e5802",
+      "position": 86,
+      "timestampSeconds": 68.67,
+      "onScreenTextRegions": [
+       {
+        "text": "for other road users",
+        "polygon": [
+         {
+          "x": 0.27222222,
+          "y": 0.6859375
+         },
+         {
+          "x": 0.7277778,
+          "y": 0.6859375
+         },
+         {
+          "x": 0.7277778,
+          "y": 0.7125
+         },
+         {
+          "x": 0.27222222,
+          "y": 0.7125
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/86_68.67.673b5a329ff66c92e2eece11ae7031b1.2189420_2236717.webp"
+     },
+     {
+      "id": "med_d15171606734cabeec70577d2652",
+      "position": 87,
+      "timestampSeconds": 71.9,
+      "onScreenTextRegions": [
+       {
+        "text": "that, okay",
+        "polygon": [
+         {
+          "x": 0.37638888,
+          "y": 0.68046874
+         },
+         {
+          "x": 0.6236111,
+          "y": 0.68671876
+         },
+         {
+          "x": 0.62083334,
+          "y": 0.71953124
+         },
+         {
+          "x": 0.37361112,
+          "y": 0.7132813
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/87_71.90.673b5a329ff66c92e2eece11ae7031b1.2236718_2277147.webp"
+     },
+     {
+      "id": "med_4eae48a93a618d51c599e16db665",
+      "position": 88,
+      "timestampSeconds": 71.93,
+      "onScreenTextRegions": [
+       {
+        "text": "that, okay",
+        "polygon": [
+         {
+          "x": 0.37638888,
+          "y": 0.67890626
+         },
+         {
+          "x": 0.61944443,
+          "y": 0.6851562
+         },
+         {
+          "x": 0.6180556,
+          "y": 0.7210938
+         },
+         {
+          "x": 0.37361112,
+          "y": 0.71484375
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/88_71.93.673b5a329ff66c92e2eece11ae7031b1.2277148_2284091.webp"
+     },
+     {
+      "id": "med_a74efa5143ea505a062c80524614",
+      "position": 89,
+      "timestampSeconds": 72.17,
+      "onScreenTextRegions": [
+       {
+        "text": "you are capable",
+        "polygon": [
+         {
+          "x": 0.30694443,
+          "y": 0.6859375
+         },
+         {
+          "x": 0.68472224,
+          "y": 0.684375
+         },
+         {
+          "x": 0.68472224,
+          "y": 0.7140625
+         },
+         {
+          "x": 0.30694443,
+          "y": 0.715625
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/89_72.17.673b5a329ff66c92e2eece11ae7031b1.2284092_2296939.webp"
+     },
+     {
+      "id": "med_eca55411962b9f6d84ce56c87ca8",
+      "position": 90,
+      "timestampSeconds": 72.2,
+      "onScreenTextRegions": [
+       {
+        "text": "you are capable",
+        "polygon": [
+         {
+          "x": 0.30694443,
+          "y": 0.6875
+         },
+         {
+          "x": 0.67777777,
+          "y": 0.684375
+         },
+         {
+          "x": 0.6791667,
+          "y": 0.7125
+         },
+         {
+          "x": 0.30694443,
+          "y": 0.715625
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/90_72.20.673b5a329ff66c92e2eece11ae7031b1.2296940_2335389.webp"
+     },
+     {
+      "id": "med_77c1dd034f112904e9aa441c9ee7",
+      "position": 91,
+      "timestampSeconds": 72.23,
+      "onScreenTextRegions": [
+       {
+        "text": "you are capable",
+        "polygon": [
+         {
+          "x": 0.3125,
+          "y": 0.6890625
+         },
+         {
+          "x": 0.6791667,
+          "y": 0.6875
+         },
+         {
+          "x": 0.6791667,
+          "y": 0.7140625
+         },
+         {
+          "x": 0.3125,
+          "y": 0.715625
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/91_72.23.673b5a329ff66c92e2eece11ae7031b1.2335390_2382817.webp"
+     },
+     {
+      "id": "med_15101ddb4a1919cef57379b37c0c",
+      "position": 92,
+      "timestampSeconds": 75.43,
+      "onScreenTextRegions": [
+       {
+        "text": "Definitely passing",
+        "polygon": [
+         {
+          "x": 0.2888889,
+          "y": 0.68125
+         },
+         {
+          "x": 0.7083333,
+          "y": 0.68125
+         },
+         {
+          "x": 0.7083333,
+          "y": 0.7171875
+         },
+         {
+          "x": 0.2888889,
+          "y": 0.7171875
+         }
+        ]
+       },
+       {
+        "text": "Catch the full",
+        "polygon": [
+         {
+          "x": 0.3013889,
+          "y": 0.81875
+         },
+         {
+          "x": 0.6875,
+          "y": 0.81875
+         },
+         {
+          "x": 0.6875,
+          "y": 0.8515625
+         },
+         {
+          "x": 0.3013889,
+          "y": 0.8515625
+         }
+        ]
+       },
+       {
+        "text": "episode on Youtube",
+        "polygon": [
+         {
+          "x": 0.2125,
+          "y": 0.8578125
+         },
+         {
+          "x": 0.7875,
+          "y": 0.8578125
+         },
+         {
+          "x": 0.7875,
+          "y": 0.890625
+         },
+         {
+          "x": 0.2125,
+          "y": 0.890625
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/92_75.43.673b5a329ff66c92e2eece11ae7031b1.2382818_2432603.webp"
+     },
+     {
+      "id": "med_97f5a6a19c89d7d0b61b3c947e82",
+      "position": 93,
+      "timestampSeconds": 77,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/93_77.00.673b5a329ff66c92e2eece11ae7031b1.2432604_2436599.webp"
+     },
+     {
+      "id": "med_fb29f537f4de49b1837c25b54b82",
+      "position": 94,
+      "timestampSeconds": 77.07,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/94_77.07.673b5a329ff66c92e2eece11ae7031b1.2436600_2440927.webp"
+     },
+     {
+      "id": "med_015ae750225d1b300d7a135546f1",
+      "position": 95,
+      "timestampSeconds": 77.13,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/95_77.13.673b5a329ff66c92e2eece11ae7031b1.2440928_2446277.webp"
+     },
+     {
+      "id": "med_85314b4281d1daa550e7bea3d23a",
+      "position": 96,
+      "timestampSeconds": 77.17,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/96_77.17.673b5a329ff66c92e2eece11ae7031b1.2446278_2452503.webp"
+     },
+     {
+      "id": "med_1ef0fd04936f513e783c6a58b977",
+      "position": 97,
+      "timestampSeconds": 77.2,
+      "onScreenTextRegions": [
+       {
+        "text": "ARN",
+        "polygon": [
+         {
+          "x": 0.74444443,
+          "y": 0.3671875
+         },
+         {
+          "x": 1,
+          "y": 0.3671875
+         },
+         {
+          "x": 1,
+          "y": 0.4390625
+         },
+         {
+          "x": 0.74444443,
+          "y": 0.4390625
+         }
+        ]
+       },
+       {
+        "text": "10.6",
+        "polygon": [
+         {
+          "x": 0,
+          "y": 0.63671875
+         },
+         {
+          "x": 0.6666667,
+          "y": 0.60234374
+         },
+         {
+          "x": 0.6944444,
+          "y": 0.7757813
+         },
+         {
+          "x": 0.0013888889,
+          "y": 0.8101562
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/97_77.20.673b5a329ff66c92e2eece11ae7031b1.2452504_2457497.webp"
+     },
+     {
+      "id": "med_62198182c7af4441f7bcc49f1bd2",
+      "position": 98,
+      "timestampSeconds": 77.3,
+      "onScreenTextRegions": [
+       {
+        "text": "cit",
+        "polygon": [
+         {
+          "x": 0,
+          "y": 0.34140626
+         },
+         {
+          "x": 0.73055553,
+          "y": 0.32734376
+         },
+         {
+          "x": 0.7513889,
+          "y": 0.65546876
+         },
+         {
+          "x": 0,
+          "y": 0.6695312
+         }
+        ]
+       },
+       {
+        "text": "1016",
+        "polygon": [
+         {
+          "x": 0,
+          "y": 0.6304687
+         },
+         {
+          "x": 0.6611111,
+          "y": 0.61015624
+         },
+         {
+          "x": 0.67777777,
+          "y": 0.77734375
+         },
+         {
+          "x": 0,
+          "y": 0.79765624
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/98_77.30.673b5a329ff66c92e2eece11ae7031b1.2457498_2467809.webp"
+     },
+     {
+      "id": "med_94bf3993f5f205ae8d722e2971b2",
+      "position": 99,
+      "timestampSeconds": 77.6,
+      "onScreenTextRegions": [
+       {
+        "text": "ARD",
+        "polygon": [
+         {
+          "x": 0.6861111,
+          "y": 0.34140626
+         },
+         {
+          "x": 0.9388889,
+          "y": 0.34140626
+         },
+         {
+          "x": 0.9388889,
+          "y": 0.40390626
+         },
+         {
+          "x": 0.6861111,
+          "y": 0.40390626
+         }
+        ]
+       },
+       {
+        "text": "1015",
+        "polygon": [
+         {
+          "x": 0.029166667,
+          "y": 0.5679687
+         },
+         {
+          "x": 0.64444447,
+          "y": 0.5609375
+         },
+         {
+          "x": 0.6486111,
+          "y": 0.7109375
+         },
+         {
+          "x": 0.034722224,
+          "y": 0.71796876
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/99_77.60.673b5a329ff66c92e2eece11ae7031b1.2467810_2482159.webp"
+     },
+     {
+      "id": "med_9bc75079bdc61328e614c1213dd9",
+      "position": 100,
+      "timestampSeconds": 77.67,
+      "onScreenTextRegions": [
+       {
+        "text": "city\n1916",
+        "polygon": [
+         {
+          "x": 0,
+          "y": 0.3484375
+         },
+         {
+          "x": 0.92638886,
+          "y": 0.3484375
+         },
+         {
+          "x": 0.92638886,
+          "y": 0.7164062
+         },
+         {
+          "x": 0,
+          "y": 0.7164062
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/100_77.67.673b5a329ff66c92e2eece11ae7031b1.2482160_2497885.webp"
+     },
+     {
+      "id": "med_0e9a62a67ef565d96c3e6916ec56",
+      "position": 101,
+      "timestampSeconds": 77.7,
+      "onScreenTextRegions": [
+       {
+        "text": "cit",
+        "polygon": [
+         {
+          "x": 0,
+          "y": 0.3109375
+         },
+         {
+          "x": 0.7361111,
+          "y": 0.3109375
+         },
+         {
+          "x": 0.7361111,
+          "y": 0.6
+         },
+         {
+          "x": 0,
+          "y": 0.6
+         }
+        ]
+       },
+       {
+        "text": "ARN",
+        "polygon": [
+         {
+          "x": 0.69305557,
+          "y": 0.33984375
+         },
+         {
+          "x": 0.9236111,
+          "y": 0.34453124
+         },
+         {
+          "x": 0.92083335,
+          "y": 0.39765626
+         },
+         {
+          "x": 0.6888889,
+          "y": 0.39296874
+         }
+        ]
+       },
+       {
+        "text": "1016",
+        "polygon": [
+         {
+          "x": 0.04027778,
+          "y": 0.5679687
+         },
+         {
+          "x": 0.65694445,
+          "y": 0.5601562
+         },
+         {
+          "x": 0.6638889,
+          "y": 0.70234376
+         },
+         {
+          "x": 0.047222223,
+          "y": 0.71015626
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd1PkN2v7Qc/101_77.70.673b5a329ff66c92e2eece11ae7031b1.2497886_2519939.webp"
+     }
+    ]
+   }
+  ],
+  "profileEmails": [
+   "info@city1016.ae"
+  ],
+  "engagementRatePerViews": 6.6170422766902455,
+  "engagementRatePerFollowers": 1.0764125824536053,
+  "viewsRatePerFollowers": 16.2672767898955,
+  "profileFollowingCount": 131,
+  "profilePostsCount": 10752,
+  "coAuthors": [
+   {
+    "id": null,
+    "platformId": null,
+    "profileHandle": "excellence.driving"
+   },
+   {
+    "id": "prf_ffdc9f703777c1b23ee1dbd8bff0",
+    "platformId": "231339476",
+    "profileHandle": "siiddharthvohra"
+   }
+  ],
+  "profileBio": "UAE’s No.1 Bollywood Music Station. Desi at heart, the station’s vibrant presenters stay connected to their listeners. Part of ARN.",
+  "profileVerified": false,
+  "locationPlatformId": "111070818917271",
+  "locationName": "Dubai, United Arab Emirates",
+  "locationAddress": null,
+  "locationCity": "Dubai",
+  "locationCitySource": "inferred",
+  "locationCityConfidence": 0.99,
+  "locationProvince": "Dubai",
+  "locationProvinceSource": "inferred",
+  "locationProvinceConfidence": 0.99,
+  "locationCountry": "United Arab Emirates",
+  "locationCountryCode": "AE",
+  "locationCountrySource": "inferred",
+  "locationCountryConfidence": 0.99,
+  "locationCompleteAddress": "Dubai, United Arab Emirates",
+  "locationCoordinates": {
+   "latitude": 25.12899032873837,
+   "longitude": 55.31816661125282
+  },
+  "locationCoordinatesSource": "inferred",
+  "locationCoordinatesConfidence": 0.99,
+  "profileLocationPlatformId": "124193897651",
+  "profileLocationCompleteAddress": null,
+  "profileLocationLatitude": null,
+  "profileLocationLongitude": null,
+  "audioPlatformId": "18626669560031582",
+  "audioTitle": "Original audio",
+  "audioAuthor": "city1016",
+  "audioType": "original",
+  "audioCopyrighted": false,
+  "commentsGlobalSentimentPolarity": 0,
+  "commentsGlobalSentimentPolarityConfidence": 0,
+  "captionLanguage": "en",
+  "popularComments": [],
+  "createdAt": "2026-10-02T12:41:18.899Z",
+  "updatedAt": "2026-11-24T06:58:15.108Z"
+ }
+}

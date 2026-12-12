@@ -1,0 +1,1361 @@
+{
+ "source": "search",
+ "projection": "full",
+ "post": {
+  "id": "cnt_224e93483c68ea01f3b54be316b6",
+  "matchedQueries": [],
+  "platform": "instagram",
+  "profileId": "prf_d457bba38bf876c1b47e67ba14c6",
+  "profileHandle": "jacklynne",
+  "profileDisplayName": "JACKY | Dubai’s Internet Bestie 🇦🇪👯🏻",
+  "format": "video",
+  "platformType": "reel",
+  "title": null,
+  "caption": "28 failed driving tests later, and I’m already looking at cars.\n\n@cars24uae has zero down payment options and loan approval in as little as 2 days. Now if only getting my licence was that easy. #cars24 #dubai #driving",
+  "thumbnailMediaId": "med_3d91ec70afdab636e051d8aadbcd",
+  "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/Df2Li9YouNh/thumbnail.webp",
+  "publishedAt": "2026-11-17T14:52:08.000Z",
+  "viewsCount": 54140,
+  "likesCount": 992,
+  "sharesCount": null,
+  "commentsCount": 35,
+  "interactionsCount": 1027,
+  "profileFollowersCount": 76608,
+  "mediaCount": 1,
+  "hashtags": [
+   "#cars24",
+   "#dubai",
+   "#driving"
+  ],
+  "mentions": [
+   {
+    "id": "prf_d8d4a990007363ec8a79c8aa33c3",
+    "platformId": "46764465908",
+    "profileHandle": "cars24uae"
+   }
+  ],
+  "platformId": "Df2Li9YouNh",
+  "profilePlatformId": "5150591",
+  "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/jacklynne/pfp.webp",
+  "media": [
+   {
+    "type": "video",
+    "duration": 50.316,
+    "caption": null,
+    "onScreenText": [
+     "driving",
+     "FAILED28x\nCOMBINED",
+     "manifestation",
+     "THINK IT\nFEEL IT\nBELIEVE IT\nRECEIVE IT",
+     "What drives you",
+     "Cars24",
+     "What drives you, shapes you.",
+     "worrying",
+     "looking",
+     "Can2",
+     "Cars",
+     "own",
+     "WVILLYS",
+     "#DELULU",
+     "SO",
+     "Ask us about our",
+     "30 day return policy",
+     "UAE's FIRST AND ONLY\n30 DAY\nRETURN\nIve RANTE",
+     "GUARANTEE",
+     "ZERO DOWNPAYMENT FINANCING OPTIO",
+     "financing",
+     "ZERO DOWNPAYMENT FINANCING",
+     "50,000 OPTIONS 4. Cars R",
+     "Delivered",
+     "on",
+     "plus",
+     ". Real ne",
+     "TWO-DAYLOANLe.",
+     "APPROVAL",
+     "4.8",
+     "Rating",
+     "on Google",
+     "little",
+     "already",
+     "responsibly",
+     "financially"
+    ],
+    "transcript": "You guys know that I failed my driving test in Dubai 28 times now, like a combined of 28 times. But I'm on my final road test now and I'm choosing to be positive because you know what they say about manifestation? Think it, feel it, believe it, and receive it. Guys, so instead of worrying about whether I'm gonna pass, I've started looking for my own car. Hashtag the Lulu. Obviously, I want something nice, but I also don't want to spend all my money on a car. so i've been browsing cars 24 and they have zero down payment financing options plus loan approval and as little as two days girl just two days meanwhile it's taken me years to get a driving license anyway i haven't passed yet but when i do i already know where i'm gonna get my car manifest responsibly guys financially at least with cars 24",
+    "transcriptSentimentPolarity": 0.6175297498703003,
+    "transcriptSentimentPolarityConfidence": 0.652773380279541,
+    "tags": [
+     {
+      "id": "prf_d8d4a990007363ec8a79c8aa33c3",
+      "platformId": "46764465908",
+      "profileHandle": "cars24uae",
+      "positionX": 0,
+      "positionY": 0
+     }
+    ],
+    "transcriptLanguage": "en",
+    "transcriptChunks": [
+     {
+      "startSeconds": 0,
+      "endSeconds": 5.94,
+      "text": "You guys know that I failed my driving test in Dubai 28 times now, like a combined of 28 times."
+     },
+     {
+      "startSeconds": 6.72,
+      "endSeconds": 12.9,
+      "text": "But I'm on my final road test now and I'm choosing to be positive because you know what they say about manifestation?"
+     },
+     {
+      "startSeconds": 13.48,
+      "endSeconds": 16.5,
+      "text": "Think it, feel it, believe it, and receive it."
+     },
+     {
+      "startSeconds": 16.62,
+      "endSeconds": 21.26,
+      "text": "Guys, so instead of worrying about whether I'm gonna pass, I've started looking for my own car."
+     },
+     {
+      "startSeconds": 21.5,
+      "endSeconds": 22.2,
+      "text": "Hashtag the Lulu."
+     },
+     {
+      "startSeconds": 22.64,
+      "endSeconds": 26.52,
+      "text": "Obviously, I want something nice, but I also don't want to spend all my money on a car."
+     },
+     {
+      "startSeconds": 26.52,
+      "endSeconds": 33.58,
+      "text": "so i've been browsing cars 24 and they have zero down payment financing options plus loan approval"
+     },
+     {
+      "startSeconds": 33.58,
+      "endSeconds": 39.84,
+      "text": "and as little as two days girl just two days meanwhile it's taken me years to get a driving"
+     },
+     {
+      "startSeconds": 39.84,
+      "endSeconds": 44.78,
+      "text": "license anyway i haven't passed yet but when i do i already know where i'm gonna get my car"
+     },
+     {
+      "startSeconds": 44.78,
+      "endSeconds": 49.78,
+      "text": "manifest responsibly guys financially at least with cars 24"
+     }
+    ],
+    "frames": [
+     {
+      "id": "med_b8f50496bfd1f4db46d03eb66e62",
+      "position": 1,
+      "timestampSeconds": 1.6,
+      "onScreenTextRegions": [
+       {
+        "text": "driving",
+        "polygon": [
+         {
+          "x": 0.41111112,
+          "y": 0.75390625
+         },
+         {
+          "x": 0.59305555,
+          "y": 0.76171875
+         },
+         {
+          "x": 0.5861111,
+          "y": 0.8023437
+         },
+         {
+          "x": 0.40416667,
+          "y": 0.7945312
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Df2Li9YouNh/1_1.60.webp"
+     },
+     {
+      "id": "med_29ceba5d064193d4f972aa486be8",
+      "position": 2,
+      "timestampSeconds": 3.6,
+      "onScreenTextRegions": [
+       {
+        "text": "FAILED28x\nCOMBINED",
+        "polygon": [
+         {
+          "x": 0.19305556,
+          "y": 0.603125
+         },
+         {
+          "x": 0.8347222,
+          "y": 0.603125
+         },
+         {
+          "x": 0.8347222,
+          "y": 0.7421875
+         },
+         {
+          "x": 0.19305556,
+          "y": 0.7421875
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Df2Li9YouNh/2_3.60.webp"
+     },
+     {
+      "id": "med_8baa314676b3fa0ed1840bf153a1",
+      "position": 3,
+      "timestampSeconds": 12.8,
+      "onScreenTextRegions": [
+       {
+        "text": "manifestation",
+        "polygon": [
+         {
+          "x": 0.3472222,
+          "y": 0.7609375
+         },
+         {
+          "x": 0.65555555,
+          "y": 0.7609375
+         },
+         {
+          "x": 0.65555555,
+          "y": 0.7953125
+         },
+         {
+          "x": 0.3472222,
+          "y": 0.7953125
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Df2Li9YouNh/3_12.80.webp"
+     },
+     {
+      "id": "med_359ce770cf1ccc8ad0f1e9591b14",
+      "position": 4,
+      "timestampSeconds": 13.6,
+      "onScreenTextRegions": [
+       {
+        "text": "THINK IT\nFEEL IT\nBELIEVE IT\nRECEIVE IT",
+        "polygon": [
+         {
+          "x": 0.21527778,
+          "y": 0.4234375
+         },
+         {
+          "x": 0.7847222,
+          "y": 0.4234375
+         },
+         {
+          "x": 0.7847222,
+          "y": 0.70625
+         },
+         {
+          "x": 0.21527778,
+          "y": 0.70625
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Df2Li9YouNh/4_13.60.webp"
+     },
+     {
+      "id": "med_4c1879607f2299f8fad8abb28012",
+      "position": 5,
+      "timestampSeconds": 16.4,
+      "onScreenTextRegions": [
+       {
+        "text": "What drives you",
+        "polygon": [
+         {
+          "x": 0.7375,
+          "y": 0.1125
+         },
+         {
+          "x": 1,
+          "y": 0.19453125
+         },
+         {
+          "x": 0.99027777,
+          "y": 0.2234375
+         },
+         {
+          "x": 0.7097222,
+          "y": 0.14140625
+         }
+        ]
+       },
+       {
+        "text": "Cars24",
+        "polygon": [
+         {
+          "x": 0.46805555,
+          "y": 0.328125
+         },
+         {
+          "x": 0.6,
+          "y": 0.328125
+         },
+         {
+          "x": 0.6,
+          "y": 0.534375
+         },
+         {
+          "x": 0.46805555,
+          "y": 0.534375
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Df2Li9YouNh/5_16.40.webp"
+     },
+     {
+      "id": "med_f52f8013eacba38db2fd73fe1498",
+      "position": 6,
+      "timestampSeconds": 17.8,
+      "onScreenTextRegions": [
+       {
+        "text": "What drives you, shapes you.",
+        "polygon": [
+         {
+          "x": 0.59305555,
+          "y": 0.10078125
+         },
+         {
+          "x": 1,
+          "y": 0.22578125
+         },
+         {
+          "x": 0.98194444,
+          "y": 0.25625
+         },
+         {
+          "x": 0.5625,
+          "y": 0.13203125
+         }
+        ]
+       },
+       {
+        "text": "Cars24",
+        "polygon": [
+         {
+          "x": 0.33194444,
+          "y": 0.315625
+         },
+         {
+          "x": 0.46666667,
+          "y": 0.315625
+         },
+         {
+          "x": 0.46666667,
+          "y": 0.528125
+         },
+         {
+          "x": 0.33194444,
+          "y": 0.528125
+         }
+        ]
+       },
+       {
+        "text": "worrying",
+        "polygon": [
+         {
+          "x": 0.3875,
+          "y": 0.759375
+         },
+         {
+          "x": 0.61388886,
+          "y": 0.7625
+         },
+         {
+          "x": 0.6125,
+          "y": 0.803125
+         },
+         {
+          "x": 0.3861111,
+          "y": 0.8
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Df2Li9YouNh/6_17.80.webp"
+     },
+     {
+      "id": "med_53c53eaa0a72e5f4ac5cfec71ede",
+      "position": 7,
+      "timestampSeconds": 20,
+      "onScreenTextRegions": [
+       {
+        "text": "Cars24",
+        "polygon": [
+         {
+          "x": 0.26666668,
+          "y": 0.5046875
+         },
+         {
+          "x": 0.31944445,
+          "y": 0.515625
+         },
+         {
+          "x": 0.31111112,
+          "y": 0.528125
+         },
+         {
+          "x": 0.25833333,
+          "y": 0.5171875
+         }
+        ]
+       },
+       {
+        "text": "looking",
+        "polygon": [
+         {
+          "x": 0.40694445,
+          "y": 0.7554687
+         },
+         {
+          "x": 0.59444445,
+          "y": 0.76171875
+         },
+         {
+          "x": 0.5902778,
+          "y": 0.8023437
+         },
+         {
+          "x": 0.4027778,
+          "y": 0.79609376
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Df2Li9YouNh/7_20.00.webp"
+     },
+     {
+      "id": "med_7fc826a998f09e1b091e96b2ac2c",
+      "position": 8,
+      "timestampSeconds": 20.8,
+      "onScreenTextRegions": [
+       {
+        "text": "Can2",
+        "polygon": [
+         {
+          "x": 0.21111111,
+          "y": 0.4828125
+         },
+         {
+          "x": 0.2611111,
+          "y": 0.49140626
+         },
+         {
+          "x": 0.25277779,
+          "y": 0.5046875
+         },
+         {
+          "x": 0.20416667,
+          "y": 0.49609375
+         }
+        ]
+       },
+       {
+        "text": "Cars",
+        "polygon": [
+         {
+          "x": 0.90833336,
+          "y": 0.5734375
+         },
+         {
+          "x": 1,
+          "y": 0.590625
+         },
+         {
+          "x": 0.99444443,
+          "y": 0.609375
+         },
+         {
+          "x": 0.8972222,
+          "y": 0.5921875
+         }
+        ]
+       },
+       {
+        "text": "own",
+        "polygon": [
+         {
+          "x": 0.44305557,
+          "y": 0.76875
+         },
+         {
+          "x": 0.5541667,
+          "y": 0.76875
+         },
+         {
+          "x": 0.5541667,
+          "y": 0.79375
+         },
+         {
+          "x": 0.44305557,
+          "y": 0.79375
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Df2Li9YouNh/8_20.80.webp"
+     },
+     {
+      "id": "med_9ff4d9682522aaf8f7d03f10ce53",
+      "position": 9,
+      "timestampSeconds": 22,
+      "onScreenTextRegions": [
+       {
+        "text": "WVILLYS",
+        "polygon": [
+         {
+          "x": 0.2986111,
+          "y": 0.36015624
+         },
+         {
+          "x": 0.40416667,
+          "y": 0.36796874
+         },
+         {
+          "x": 0.4,
+          "y": 0.38671875
+         },
+         {
+          "x": 0.29444444,
+          "y": 0.37890625
+         }
+        ]
+       },
+       {
+        "text": "Cars24",
+        "polygon": [
+         {
+          "x": 0.06666667,
+          "y": 0.5992187
+         },
+         {
+          "x": 0.16944444,
+          "y": 0.5765625
+         },
+         {
+          "x": 0.18333334,
+          "y": 0.59453124
+         },
+         {
+          "x": 0.08055556,
+          "y": 0.6171875
+         }
+        ]
+       },
+       {
+        "text": "#DELULU",
+        "polygon": [
+         {
+          "x": 0.19722222,
+          "y": 0.64140624
+         },
+         {
+          "x": 0.80138886,
+          "y": 0.63203126
+         },
+         {
+          "x": 0.8055556,
+          "y": 0.71484375
+         },
+         {
+          "x": 0.2013889,
+          "y": 0.7242187
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Df2Li9YouNh/9_22.00.webp"
+     },
+     {
+      "id": "med_bdb622fc2f0ace30978c35dd0c58",
+      "position": 10,
+      "timestampSeconds": 27.2,
+      "onScreenTextRegions": [
+       {
+        "text": "SO",
+        "polygon": [
+         {
+          "x": 0.4722222,
+          "y": 0.7703125
+         },
+         {
+          "x": 0.525,
+          "y": 0.7703125
+         },
+         {
+          "x": 0.525,
+          "y": 0.7921875
+         },
+         {
+          "x": 0.4722222,
+          "y": 0.7921875
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Df2Li9YouNh/10_27.20.webp"
+     },
+     {
+      "id": "med_bfc3cfdde2e2d1c7bce48de565a3",
+      "position": 11,
+      "timestampSeconds": 27.6,
+      "onScreenTextRegions": [
+       {
+        "text": "Cars24",
+        "polygon": [
+         {
+          "x": 0.24305555,
+          "y": 0.24453124
+         },
+         {
+          "x": 0.53055555,
+          "y": 0.23359375
+         },
+         {
+          "x": 0.5361111,
+          "y": 0.28046876
+         },
+         {
+          "x": 0.24861111,
+          "y": 0.29140624
+         }
+        ]
+       },
+       {
+        "text": "Ask us about our",
+        "polygon": [
+         {
+          "x": 0.12916666,
+          "y": 0.34453124
+         },
+         {
+          "x": 0.68472224,
+          "y": 0.32890624
+         },
+         {
+          "x": 0.6888889,
+          "y": 0.36796874
+         },
+         {
+          "x": 0.13333334,
+          "y": 0.38359374
+         }
+        ]
+       },
+       {
+        "text": "30 day return policy",
+        "polygon": [
+         {
+          "x": 0.06944445,
+          "y": 0.39921874
+         },
+         {
+          "x": 0.7708333,
+          "y": 0.38515624
+         },
+         {
+          "x": 0.7736111,
+          "y": 0.43359375
+         },
+         {
+          "x": 0.07361111,
+          "y": 0.44765624
+         }
+        ]
+       },
+       {
+        "text": "UAE's FIRST AND ONLY\n30 DAY\nRETURN\nIve RANTE",
+        "polygon": [
+         {
+          "x": 0.06944445,
+          "y": 0.62109375
+         },
+         {
+          "x": 0.6652778,
+          "y": 0.62109375
+         },
+         {
+          "x": 0.6652778,
+          "y": 0.796875
+         },
+         {
+          "x": 0.06944445,
+          "y": 0.796875
+         }
+        ]
+       },
+       {
+        "text": "GUARANTEE",
+        "polygon": [
+         {
+          "x": 0.43333334,
+          "y": 0.7476562
+         },
+         {
+          "x": 0.7652778,
+          "y": 0.7476562
+         },
+         {
+          "x": 0.7652778,
+          "y": 0.79609376
+         },
+         {
+          "x": 0.43333334,
+          "y": 0.79609376
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Df2Li9YouNh/11_27.60.webp"
+     },
+     {
+      "id": "med_89b341c6ee9c444370e578020978",
+      "position": 12,
+      "timestampSeconds": 31.2,
+      "onScreenTextRegions": [
+       {
+        "text": "ZERO DOWNPAYMENT FINANCING OPTIO",
+        "polygon": [
+         {
+          "x": 0.13055556,
+          "y": 0.159375
+         },
+         {
+          "x": 0.85555553,
+          "y": 0.159375
+         },
+         {
+          "x": 0.85555553,
+          "y": 0.378125
+         },
+         {
+          "x": 0.13055556,
+          "y": 0.378125
+         }
+        ]
+       },
+       {
+        "text": "financing",
+        "polygon": [
+         {
+          "x": 0.3875,
+          "y": 0.7578125
+         },
+         {
+          "x": 0.61388886,
+          "y": 0.7609375
+         },
+         {
+          "x": 0.6125,
+          "y": 0.8
+         },
+         {
+          "x": 0.3861111,
+          "y": 0.796875
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Df2Li9YouNh/12_31.20.webp"
+     },
+     {
+      "id": "med_16361993c7aa5858196d3481744b",
+      "position": 13,
+      "timestampSeconds": 32.6,
+      "onScreenTextRegions": [
+       {
+        "text": "ZERO DOWNPAYMENT FINANCING",
+        "polygon": [
+         {
+          "x": 0,
+          "y": 0.14375
+         },
+         {
+          "x": 1,
+          "y": 0.14375
+         },
+         {
+          "x": 1,
+          "y": 0.3203125
+         },
+         {
+          "x": 0,
+          "y": 0.3203125
+         }
+        ]
+       },
+       {
+        "text": "50,000 OPTIONS 4. Cars R",
+        "polygon": [
+         {
+          "x": 0,
+          "y": 0.3171875
+         },
+         {
+          "x": 1,
+          "y": 0.3171875
+         },
+         {
+          "x": 1,
+          "y": 0.503125
+         },
+         {
+          "x": 0,
+          "y": 0.503125
+         }
+        ]
+       },
+       {
+        "text": "Delivered",
+        "polygon": [
+         {
+          "x": 0,
+          "y": 0.4984375
+         },
+         {
+          "x": 0.4861111,
+          "y": 0.503125
+         },
+         {
+          "x": 0.48472223,
+          "y": 0.565625
+         },
+         {
+          "x": 0,
+          "y": 0.5609375
+         }
+        ]
+       },
+       {
+        "text": "on",
+        "polygon": [
+         {
+          "x": 0.7986111,
+          "y": 0.515625
+         },
+         {
+          "x": 1,
+          "y": 0.515625
+         },
+         {
+          "x": 1,
+          "y": 0.5765625
+         },
+         {
+          "x": 0.7986111,
+          "y": 0.5765625
+         }
+        ]
+       },
+       {
+        "text": "plus",
+        "polygon": [
+         {
+          "x": 0.44305557,
+          "y": 0.7609375
+         },
+         {
+          "x": 0.55972224,
+          "y": 0.7609375
+         },
+         {
+          "x": 0.55972224,
+          "y": 0.8
+         },
+         {
+          "x": 0.44305557,
+          "y": 0.8
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Df2Li9YouNh/13_32.60.webp"
+     },
+     {
+      "id": "med_33d10dd30fc8d07b631d37a04b7b",
+      "position": 14,
+      "timestampSeconds": 34.6,
+      "onScreenTextRegions": [
+       {
+        "text": ". Real ne",
+        "polygon": [
+         {
+          "x": 0.0027777778,
+          "y": 0.1359375
+         },
+         {
+          "x": 0.69027776,
+          "y": 0.1578125
+         },
+         {
+          "x": 0.68194443,
+          "y": 0.2375
+         },
+         {
+          "x": 0,
+          "y": 0.215625
+         }
+        ]
+       },
+       {
+        "text": "TWO-DAYLOANLe.",
+        "polygon": [
+         {
+          "x": 0.094444446,
+          "y": 0.190625
+         },
+         {
+          "x": 0.99722224,
+          "y": 0.190625
+         },
+         {
+          "x": 0.99722224,
+          "y": 0.2734375
+         },
+         {
+          "x": 0.094444446,
+          "y": 0.2734375
+         }
+        ]
+       },
+       {
+        "text": "APPROVAL",
+        "polygon": [
+         {
+          "x": 0.24444444,
+          "y": 0.26875
+         },
+         {
+          "x": 0.76666665,
+          "y": 0.26875
+         },
+         {
+          "x": 0.76666665,
+          "y": 0.3234375
+         },
+         {
+          "x": 0.24444444,
+          "y": 0.3234375
+         }
+        ]
+       },
+       {
+        "text": "4.8",
+        "polygon": [
+         {
+          "x": 0.38194445,
+          "y": 0.31796876
+         },
+         {
+          "x": 0.62916666,
+          "y": 0.32421875
+         },
+         {
+          "x": 0.6236111,
+          "y": 0.39921874
+         },
+         {
+          "x": 0.37638888,
+          "y": 0.39296874
+         }
+        ]
+       },
+       {
+        "text": "Rating",
+        "polygon": [
+         {
+          "x": 0.40555555,
+          "y": 0.4234375
+         },
+         {
+          "x": 0.7513889,
+          "y": 0.4375
+         },
+         {
+          "x": 0.7416667,
+          "y": 0.5046875
+         },
+         {
+          "x": 0.39722222,
+          "y": 0.490625
+         }
+        ]
+       },
+       {
+        "text": "on Google",
+        "polygon": [
+         {
+          "x": 0.31111112,
+          "y": 0.49296874
+         },
+         {
+          "x": 0.8347222,
+          "y": 0.5078125
+         },
+         {
+          "x": 0.8277778,
+          "y": 0.575
+         },
+         {
+          "x": 0.30555555,
+          "y": 0.5601562
+         }
+        ]
+       },
+       {
+        "text": "little",
+        "polygon": [
+         {
+          "x": 0.44305557,
+          "y": 0.6953125
+         },
+         {
+          "x": 0.89166665,
+          "y": 0.6953125
+         },
+         {
+          "x": 0.89166665,
+          "y": 0.825
+         },
+         {
+          "x": 0.44305557,
+          "y": 0.825
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Df2Li9YouNh/14_34.60.webp"
+     },
+     {
+      "id": "med_6885826dae8b47260b431d2ad2ea",
+      "position": 15,
+      "timestampSeconds": 39.6,
+      "onScreenTextRegions": [
+       {
+        "text": "driving",
+        "polygon": [
+         {
+          "x": 0.40833333,
+          "y": 0.75703126
+         },
+         {
+          "x": 0.59166664,
+          "y": 0.76171875
+         },
+         {
+          "x": 0.5888889,
+          "y": 0.8023437
+         },
+         {
+          "x": 0.40555555,
+          "y": 0.79765624
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Df2Li9YouNh/15_39.60.webp"
+     },
+     {
+      "id": "med_17b06e1d133dcb57ca7d747c8249",
+      "position": 16,
+      "timestampSeconds": 43.2,
+      "onScreenTextRegions": [
+       {
+        "text": "already",
+        "polygon": [
+         {
+          "x": 0.4097222,
+          "y": 0.7578125
+         },
+         {
+          "x": 0.5902778,
+          "y": 0.7578125
+         },
+         {
+          "x": 0.5902778,
+          "y": 0.8
+         },
+         {
+          "x": 0.4097222,
+          "y": 0.8
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Df2Li9YouNh/16_43.20.webp"
+     },
+     {
+      "id": "med_e521b38ae77efe4f5577babf99b7",
+      "position": 17,
+      "timestampSeconds": 46,
+      "onScreenTextRegions": [
+       {
+        "text": "responsibly",
+        "polygon": [
+         {
+          "x": 0.35972223,
+          "y": 0.753125
+         },
+         {
+          "x": 0.63472223,
+          "y": 0.753125
+         },
+         {
+          "x": 0.63472223,
+          "y": 0.803125
+         },
+         {
+          "x": 0.35972223,
+          "y": 0.803125
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Df2Li9YouNh/17_46.00.webp"
+     },
+     {
+      "id": "med_032077b3f630bd9d8ec671d75615",
+      "position": 18,
+      "timestampSeconds": 47.8,
+      "onScreenTextRegions": [
+       {
+        "text": "financially",
+        "polygon": [
+         {
+          "x": 0.375,
+          "y": 0.7546875
+         },
+         {
+          "x": 0.62222224,
+          "y": 0.7546875
+         },
+         {
+          "x": 0.62222224,
+          "y": 0.8
+         },
+         {
+          "x": 0.375,
+          "y": 0.8
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Df2Li9YouNh/18_47.80.webp"
+     }
+    ]
+   }
+  ],
+  "profileEmails": [
+   "contact@jacklynne.me"
+  ],
+  "engagementRatePerViews": 1.8969338751385296,
+  "engagementRatePerFollowers": 1.3405910609857978,
+  "viewsRatePerFollowers": 70.67147034252298,
+  "profileFollowingCount": 594,
+  "profilePostsCount": 609,
+  "coAuthors": [],
+  "profileBio": "˖᯽ ݁ 𝙖𝙘𝙦𝙪𝙞𝙧𝙚𝙙 𝙩𝙖𝙨𝙩𝙚 ♡ 𝙣𝙤𝙩𝙝𝙞𝙣𝙜 𝙨𝙚𝙧𝙞𝙤𝙪𝙨\n💌 collab: contact@jacklynne.me\n🇦🇪 Dubai | ad permit: 6260492\nViews do not reflect my employer’s",
+  "profileVerified": true,
+  "locationPlatformId": "111070818917271",
+  "locationName": "Dubai, United Arab Emirates",
+  "locationAddress": null,
+  "locationCity": "Dubai",
+  "locationCitySource": "inferred",
+  "locationCityConfidence": 0.99,
+  "locationProvince": "Dubai",
+  "locationProvinceSource": "inferred",
+  "locationProvinceConfidence": 0.99,
+  "locationCountry": "United Arab Emirates",
+  "locationCountryCode": "AE",
+  "locationCountrySource": "inferred",
+  "locationCountryConfidence": 0.99,
+  "locationCompleteAddress": "Dubai, United Arab Emirates",
+  "locationCoordinates": {
+   "latitude": 25.12899032873837,
+   "longitude": 55.31816661125282
+  },
+  "locationCoordinatesSource": "inferred",
+  "locationCoordinatesConfidence": 0.99,
+  "profileLocationPlatformId": null,
+  "profileLocationCompleteAddress": null,
+  "profileLocationLatitude": null,
+  "profileLocationLongitude": null,
+  "audioPlatformId": "27487614020936666",
+  "audioTitle": "Original audio",
+  "audioAuthor": "jacklynne",
+  "audioType": "original",
+  "audioCopyrighted": false,
+  "commentsGlobalSentimentPolarity": 0,
+  "commentsGlobalSentimentPolarityConfidence": 0,
+  "captionLanguage": "en",
+  "popularComments": [
+   {
+    "platformId": "18234948655325178",
+    "profilePlatformId": "1289464902",
+    "profileHandle": "nerissa.borja.ibaoc",
+    "content": "You look so gorgeous 💜 sameeeddd here failed parking several times and nag stopped 🙈🙈🙈 now, nabuhayan seeing your video✌️✌️✌️ manifesting…",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": 0.9069948196411133,
+    "sentimentPolarityConfidence": 0.9392603039741516,
+    "publishedAt": "2026-11-23T14:09:19.000Z",
+    "createdAt": "2026-11-25T04:11:13.538Z",
+    "updatedAt": "2026-11-26T21:36:01.706Z"
+   },
+   {
+    "platformId": "18101887709535358",
+    "profilePlatformId": "286701536",
+    "profileHandle": "cjgmrng",
+    "content": "grabe super prettyy mo mhieee❤️",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": 0.9618733525276184,
+    "sentimentPolarityConfidence": 0.9746688008308411,
+    "publishedAt": "2026-11-19T15:19:08.000Z",
+    "createdAt": "2026-11-25T04:11:13.538Z",
+    "updatedAt": "2026-11-26T21:36:01.706Z"
+   },
+   {
+    "platformId": "18084119702720383",
+    "profilePlatformId": "6369734",
+    "profileHandle": "patsantiago_",
+    "content": "teeeee apaka sariwa mo",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": 0.47426271438598633,
+    "sentimentPolarityConfidence": 0.6402163505554199,
+    "publishedAt": "2026-11-19T14:14:19.000Z",
+    "createdAt": "2026-11-25T04:11:13.538Z",
+    "updatedAt": "2026-11-26T21:36:01.706Z"
+   },
+   {
+    "platformId": "17947994856361642",
+    "profilePlatformId": "5581406942",
+    "profileHandle": "pjc_0220",
+    "content": "Praying u get your license this time.. and also praying for the everyone else sharing the road with you! 😂",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": 0.8450872302055359,
+    "sentimentPolarityConfidence": 0.8911076784133911,
+    "publishedAt": "2026-11-18T20:26:27.000Z",
+    "createdAt": "2026-11-25T04:11:13.538Z",
+    "updatedAt": "2026-11-26T21:36:01.706Z"
+   },
+   {
+    "platformId": "18116736521144153",
+    "profilePlatformId": "196441010",
+    "profileHandle": "fafa.music",
+    "content": "Yesssss if you own it it’ll just happen 🧚🏽‍♀️🧚🏽‍♀️🧚🏽‍♀️🧚🏽‍♀️🧚🏽‍♀️🧚🏽‍♀️ following the logic",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": 0.7981286644935608,
+    "sentimentPolarityConfidence": 0.8331971168518066,
+    "publishedAt": "2026-11-18T15:16:42.000Z",
+    "createdAt": "2026-11-25T04:11:13.538Z",
+    "updatedAt": "2026-11-26T21:36:01.706Z"
+   },
+   {
+    "platformId": "18125485673058502",
+    "profilePlatformId": "336718076",
+    "profileHandle": "qwertyzzcc",
+    "content": "Maaa perfluk ng hair mo!!! ❤️",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": 0.8728529214859009,
+    "sentimentPolarityConfidence": 0.9221314787864685,
+    "publishedAt": "2026-11-18T11:57:45.000Z",
+    "createdAt": "2026-11-25T04:11:13.538Z",
+    "updatedAt": "2026-11-26T21:36:01.706Z"
+   },
+   {
+    "platformId": "18084827819345612",
+    "profilePlatformId": "293288970",
+    "profileHandle": "hafshay",
+    "content": "Omg 😂",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": 0.9387927055358887,
+    "sentimentPolarityConfidence": 0.9569108486175537,
+    "publishedAt": "2026-11-18T08:31:17.000Z",
+    "createdAt": "2026-11-25T04:11:13.538Z",
+    "updatedAt": "2026-11-26T21:36:01.706Z"
+   },
+   {
+    "platformId": "18091966940284361",
+    "profilePlatformId": "47230527776",
+    "profileHandle": "abcdefghijk_1993",
+    "content": "the hair girl sobrang bagay sayow 🔥🔥",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": 0.9417605400085449,
+    "sentimentPolarityConfidence": 0.965918242931366,
+    "publishedAt": "2026-11-18T07:49:57.000Z",
+    "createdAt": "2026-11-25T04:11:13.538Z",
+    "updatedAt": "2026-11-26T21:36:01.706Z"
+   },
+   {
+    "platformId": "18361704793217995",
+    "profilePlatformId": "7544953354",
+    "profileHandle": "jheeeen_",
+    "content": "ohhhhhh sobrang fresh mo naman miiii 😍❤️ this look suits youuuuuu",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": 0.9779151082038879,
+    "sentimentPolarityConfidence": 0.9863161444664001,
+    "publishedAt": "2026-11-18T02:20:22.000Z",
+    "createdAt": "2026-11-25T04:11:13.538Z",
+    "updatedAt": "2026-11-26T21:36:01.706Z"
+   },
+   {
+    "platformId": "17988852615106498",
+    "profilePlatformId": "688752882",
+    "profileHandle": "pbperezz",
+    "content": "Gorgeous",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": 0.9292069673538208,
+    "sentimentPolarityConfidence": 0.9475554823875427,
+    "publishedAt": "2026-11-18T00:17:10.000Z",
+    "createdAt": "2026-11-25T04:11:13.538Z",
+    "updatedAt": "2026-11-26T21:36:01.706Z"
+   },
+   {
+    "platformId": "18099091415659545",
+    "profilePlatformId": "314644917",
+    "profileHandle": "icar_king",
+    "content": "this is yet the most positive video I've seen from you miii & I'm loving it!😅❤️",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": 0.9804326295852661,
+    "sentimentPolarityConfidence": 0.9883720278739929,
+    "publishedAt": "2026-11-17T23:30:13.000Z",
+    "createdAt": "2026-11-25T04:11:13.538Z",
+    "updatedAt": "2026-11-26T21:36:01.706Z"
+   },
+   {
+    "platformId": "18143086315616207",
+    "profilePlatformId": "76198546489",
+    "profileHandle": "emilia.ccff",
+    "content": "Be patient now we have driverless cars 😂",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": 0.6242793798446655,
+    "sentimentPolarityConfidence": 0.7638660073280334,
+    "publishedAt": "2026-11-17T23:12:06.000Z",
+    "createdAt": "2026-11-25T04:11:13.538Z",
+    "updatedAt": "2026-11-26T21:36:01.706Z"
+   }
+  ],
+  "createdAt": "2026-11-25T03:38:23.002Z",
+  "updatedAt": "2026-12-11T11:13:24.399Z"
+ }
+}

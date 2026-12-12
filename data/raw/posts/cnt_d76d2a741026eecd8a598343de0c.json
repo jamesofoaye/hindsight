@@ -1,0 +1,402 @@
+{
+ "source": "acquire",
+ "projection": "full",
+ "post": {
+  "id": "cnt_d76d2a741026eecd8a598343de0c",
+  "matchedQueries": [],
+  "platform": "youtube",
+  "profileId": "prf_b4dd2ebb0238cfe4a2026d3dd4a0",
+  "profileHandle": "atifawan495",
+  "profileDisplayName": "Driving Mentor in Abudhabi UAE",
+  "format": "video",
+  "platformType": "short",
+  "title": "Abudhabi road test key points and tips part 01",
+  "caption": null,
+  "thumbnailMediaId": "med_b14d147d810e26ea5c28f9cf92e7",
+  "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/youtube/vBT-X7YgSX4/thumbnail.webp",
+  "publishedAt": "2025-04-17T17:06:14.000Z",
+  "viewsCount": 133048,
+  "likesCount": null,
+  "sharesCount": null,
+  "commentsCount": 14,
+  "interactionsCount": 14,
+  "profileFollowersCount": 1740,
+  "mediaCount": 1,
+  "hashtags": [],
+  "mentions": [],
+  "platformId": "vBT-X7YgSX4",
+  "profilePlatformId": "UCcQxmpq6pZ48cegWNyHLhAQ",
+  "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/youtube/atifawan495/pfp.webp",
+  "media": [
+   {
+    "type": "video",
+    "duration": 30,
+    "caption": null,
+    "onScreenText": [
+     "0526321290",
+     "2024",
+     "000"
+    ],
+    "transcript": "जैसे ही आप लोग टेस्ट के लिए कार के अंदर जाते हैं तो अपना एम्रेस आईडी हाथ में रखना है और ऐसे लेफ्ट हैंड से दरवाजा खोल के अंदर बैठ जाना है। अंदर बैठते ही आपने एग्जामिनर को ग्रीटिंग्स करनी है। लाइक सलाम वालेकुम गुड मॉर्निंग। उसके बाद आपने वेट करना है। कब तक? जब तक एग्जामिनर आपको गो स्टार्ट करने का ना बोले। ठीक है? जब एग्जामिनर आपको बोलता है कि गो स्टार्ट तो उसके बाद आपने सबसे पहले एसएमएस कर क्लियर करना है। ठीक है? सीट मिरर, सीट बेल्ट।",
+    "transcriptSentimentPolarity": 0.00022412557154893875,
+    "transcriptSentimentPolarityConfidence": 0.9966199398040771,
+    "tags": [],
+    "transcriptLanguage": "hi",
+    "transcriptChunks": [
+     {
+      "startSeconds": 0.08,
+      "endSeconds": 10.719,
+      "text": "जैसे ही आप लोग टेस्ट के लिए कार के अंदर जाते हैं तो अपना एम्रेस आईडी हाथ में रखना है और ऐसे लेफ्ट हैंड से दरवाजा खोल के अंदर बैठ जाना है।"
+     },
+     {
+      "startSeconds": 10.719,
+      "endSeconds": 18.48,
+      "text": "अंदर बैठते ही आपने एग्जामिनर को ग्रीटिंग्स करनी है। लाइक सलाम वालेकुम गुड मॉर्निंग। उसके बाद आपने वेट करना है। कब तक?"
+     },
+     {
+      "startSeconds": 18.48,
+      "endSeconds": 22.56,
+      "text": "जब तक एग्जामिनर आपको गो स्टार्ट करने का ना बोले। ठीक है?"
+     },
+     {
+      "startSeconds": 22.56,
+      "endSeconds": 28.24,
+      "text": "जब एग्जामिनर आपको बोलता है कि गो स्टार्ट तो उसके बाद आपने सबसे पहले एसएमएस कर क्लियर करना है। ठीक है?"
+     },
+     {
+      "startSeconds": 28.24,
+      "endSeconds": 31.599,
+      "text": "सीट मिरर, सीट बेल्ट।"
+     }
+    ],
+    "frames": [
+     {
+      "id": "med_e402e52ea4356c564766b7f58001",
+      "position": 1,
+      "timestampSeconds": 0,
+      "onScreenTextRegions": [
+       {
+        "text": "0526321290",
+        "polygon": [
+         {
+          "x": 0.25416666,
+          "y": 0.8919492
+         },
+         {
+          "x": 0.73888886,
+          "y": 0.8919492
+         },
+         {
+          "x": 0.73888886,
+          "y": 0.9957627
+         },
+         {
+          "x": 0.25416666,
+          "y": 0.9957627
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/vBT-X7YgSX4/1_0.00.cd559f1213494a309f01dc7b950b1f37.0_55467.webp"
+     },
+     {
+      "id": "med_1721771dc4e96193f72f8ed26482",
+      "position": 2,
+      "timestampSeconds": 7.3,
+      "onScreenTextRegions": [
+       {
+        "text": "2024",
+        "polygon": [
+         {
+          "x": 0.31666666,
+          "y": 0.595339
+         },
+         {
+          "x": 0.35,
+          "y": 0.56567794
+         },
+         {
+          "x": 0.3611111,
+          "y": 0.595339
+         },
+         {
+          "x": 0.3263889,
+          "y": 0.625
+         }
+        ]
+       },
+       {
+        "text": "0526321290",
+        "polygon": [
+         {
+          "x": 0.25416666,
+          "y": 0.8919492
+         },
+         {
+          "x": 0.73888886,
+          "y": 0.8919492
+         },
+         {
+          "x": 0.73888886,
+          "y": 0.9957627
+         },
+         {
+          "x": 0.25416666,
+          "y": 0.9957627
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/vBT-X7YgSX4/2_7.30.cd559f1213494a309f01dc7b950b1f37.55468_106541.webp"
+     },
+     {
+      "id": "med_91ef565beffb2a513a3c4956f18c",
+      "position": 3,
+      "timestampSeconds": 10.48,
+      "onScreenTextRegions": [
+       {
+        "text": "2024",
+        "polygon": [
+         {
+          "x": 0.3611111,
+          "y": 0.4766949
+         },
+         {
+          "x": 0.40694445,
+          "y": 0.4470339
+         },
+         {
+          "x": 0.41666666,
+          "y": 0.47881356
+         },
+         {
+          "x": 0.37083334,
+          "y": 0.51059324
+         }
+        ]
+       },
+       {
+        "text": "000",
+        "polygon": [
+         {
+          "x": 0.4236111,
+          "y": 0.5127119
+         },
+         {
+          "x": 0.44166666,
+          "y": 0.5127119
+         },
+         {
+          "x": 0.44166666,
+          "y": 0.5677966
+         },
+         {
+          "x": 0.4236111,
+          "y": 0.5677966
+         }
+        ]
+       },
+       {
+        "text": "0526321290",
+        "polygon": [
+         {
+          "x": 0.25416666,
+          "y": 0.8940678
+         },
+         {
+          "x": 0.7416667,
+          "y": 0.8940678
+         },
+         {
+          "x": 0.7416667,
+          "y": 0.99788135
+         },
+         {
+          "x": 0.25416666,
+          "y": 0.99788135
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/vBT-X7YgSX4/3_10.48.cd559f1213494a309f01dc7b950b1f37.106542_148271.webp"
+     },
+     {
+      "id": "med_5a9800e65f1b4608e9b3e14b4354",
+      "position": 4,
+      "timestampSeconds": 11.82,
+      "onScreenTextRegions": [
+       {
+        "text": "0526321290",
+        "polygon": [
+         {
+          "x": 0.25416666,
+          "y": 0.8940678
+         },
+         {
+          "x": 0.74027777,
+          "y": 0.8940678
+         },
+         {
+          "x": 0.74027777,
+          "y": 0.99788135
+         },
+         {
+          "x": 0.25416666,
+          "y": 0.99788135
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/vBT-X7YgSX4/4_11.82.cd559f1213494a309f01dc7b950b1f37.148272_176729.webp"
+     }
+    ]
+   }
+  ],
+  "profileEmails": [],
+  "engagementRatePerViews": 0.010522518188924298,
+  "engagementRatePerFollowers": 0.8045977011494253,
+  "viewsRatePerFollowers": 7646.436781609195,
+  "profileFollowingCount": null,
+  "profilePostsCount": 61,
+  "coAuthors": [],
+  "profileBio": "Atif - Driving Instructor | Abu Dhabi\nLinda Car Auto Driving School - Mussafah-Yas Driving Academy \n\nServices:\n✅ Light Vehicle License\n✅ File Opening+ License translations\n✅ Theory $ practical classes booking \n✅ Road Training\n✅ Parking test Training \n✅ Test Booking - Normal & Urgent\n✅ English , Urdu, Hindi , Punjabi ,Arabic \n✅ Heavy Machinery 8 no License services \nFast Track: 15 to 20 Days\nWhatsApp: 0526321290\nWe helps to pass Road \nTest in 1st Attempt in very short time \nI trained my students with my best always \n",
+  "profileVerified": false,
+  "locationPlatformId": "ChIJi1kmZwA5Xj4R7c0bb6sMBKo",
+  "locationName": "Shabiya",
+  "locationAddress": null,
+  "locationCity": null,
+  "locationCitySource": null,
+  "locationCityConfidence": null,
+  "locationProvince": null,
+  "locationProvinceSource": null,
+  "locationProvinceConfidence": null,
+  "locationCountry": null,
+  "locationCountryCode": null,
+  "locationCountrySource": null,
+  "locationCountryConfidence": null,
+  "locationCompleteAddress": "Shabiya",
+  "locationCoordinates": null,
+  "locationCoordinatesSource": null,
+  "locationCoordinatesConfidence": null,
+  "profileLocationPlatformId": null,
+  "profileLocationCompleteAddress": "United Arab Emirates",
+  "profileLocationLatitude": null,
+  "profileLocationLongitude": null,
+  "audioPlatformId": null,
+  "audioTitle": null,
+  "audioAuthor": null,
+  "audioType": null,
+  "audioCopyrighted": null,
+  "commentsGlobalSentimentPolarity": 0.7247185410084609,
+  "commentsGlobalSentimentPolarityConfidence": 0.4474881727992447,
+  "captionLanguage": "en",
+  "popularComments": [
+   {
+    "platformId": "UgyNzdpLx2-UKXTCynd4AaABAg",
+    "profilePlatformId": "UCQLB5k3bjx2SrPZsoHWNPVQ",
+    "profileHandle": "rafaystar14",
+    "content": "Mr. Atif, is a fantastic driving instructor. He was patient, clear, and made every lesson engaging and stress-free. His tips and encouragement boosted my confidence, and I passed my test with ease. Highly recommend",
+    "likesCount": 5,
+    "repliesCount": 1,
+    "sentimentPolarity": 0.9957137703895569,
+    "sentimentPolarityConfidence": 0.9973931312561035,
+    "publishedAt": "2025-12-12T07:58:29.965Z",
+    "createdAt": "2026-12-12T07:58:55.348Z",
+    "updatedAt": "2026-12-12T07:58:56.086Z"
+   },
+   {
+    "platformId": "UgwWLrxmY2XlsvPan0B4AaABAg",
+    "profilePlatformId": "UCSDhlzaeoURGGhpE9RSYlLA",
+    "profileHandle": "shreekantabhuyan1504",
+    "content": "Next part???",
+    "likesCount": 1,
+    "repliesCount": 2,
+    "sentimentPolarity": 0.03696197271347046,
+    "sentimentPolarityConfidence": 0.9512630701065063,
+    "publishedAt": "2026-11-30T07:58:29.965Z",
+    "createdAt": "2026-12-12T07:58:55.348Z",
+    "updatedAt": "2026-12-12T07:58:56.086Z"
+   },
+   {
+    "platformId": "UgyjziP34GRCoDPSmqF4AaABAg",
+    "profilePlatformId": "UCelhE9dZMDLI2_34FS5vl8Q",
+    "profileHandle": "naduntharaka1357",
+    "content": "Good job",
+    "likesCount": 1,
+    "repliesCount": 0,
+    "sentimentPolarity": 0.8700116276741028,
+    "sentimentPolarityConfidence": 0.895746648311615,
+    "publishedAt": "2025-12-12T07:58:29.965Z",
+    "createdAt": "2026-12-12T07:58:55.348Z",
+    "updatedAt": "2026-12-12T07:58:56.086Z"
+   },
+   {
+    "platformId": "UgxVIQPfGgJG3KRZP454AaABAg",
+    "profilePlatformId": "UCtsfz1rifVbrtZk-zZym_qg",
+    "profileHandle": "eimrats.driving.school",
+    "content": "Video for you me hi 😊",
+    "likesCount": 1,
+    "repliesCount": 0,
+    "sentimentPolarity": 0.6734682321548462,
+    "sentimentPolarityConfidence": 0.686247706413269,
+    "publishedAt": "2025-12-12T07:58:29.965Z",
+    "createdAt": "2026-12-12T07:58:55.348Z",
+    "updatedAt": "2026-12-12T07:58:56.086Z"
+   },
+   {
+    "platformId": "Ugx9Ik9rizF-8tyUJMl4AaABAg",
+    "profilePlatformId": "UCtsfz1rifVbrtZk-zZym_qg",
+    "profileHandle": "eimrats.driving.school",
+    "content": "Aslamoalikom",
+    "likesCount": 1,
+    "repliesCount": 1,
+    "sentimentPolarity": 0.4421178698539734,
+    "sentimentPolarityConfidence": 0.49336162209510803,
+    "publishedAt": "2025-12-12T07:58:29.965Z",
+    "createdAt": "2026-12-12T07:58:55.348Z",
+    "updatedAt": "2026-12-12T07:58:56.086Z"
+   },
+   {
+    "platformId": "Ugy-smT7LpyBy0mPRGp4AaABAg",
+    "profilePlatformId": "UC7ngiWKt7g6Ml3f8EJMAoow",
+    "profileHandle": "hemrajkunwar-i1o",
+    "content": "❤️",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": 0.9266325831413269,
+    "sentimentPolarityConfidence": 0.9385044574737549,
+    "publishedAt": "2026-08-14T07:58:29.965Z",
+    "createdAt": "2026-12-12T07:58:55.348Z",
+    "updatedAt": "2026-12-12T07:58:56.086Z"
+   },
+   {
+    "platformId": "UgyjV6S1uO6WrC6a1g14AaABAg",
+    "profilePlatformId": "UCdrgYSLwR85Ry8p3hTQ57pQ",
+    "profileHandle": "creativeworldhindii",
+    "content": "How can I apply for DL in abu dhabi and how much money needed please tell me brother?",
+    "likesCount": 0,
+    "repliesCount": 1,
+    "sentimentPolarity": -0.0015834454679861665,
+    "sentimentPolarityConfidence": 0.9972121119499207,
+    "publishedAt": "2025-12-12T07:58:29.965Z",
+    "createdAt": "2026-12-12T07:58:55.348Z",
+    "updatedAt": "2026-12-12T07:58:56.086Z"
+   },
+   {
+    "platformId": "Ugx7WoSGOV-Ptghoc_N4AaABAg",
+    "profilePlatformId": "UCTvooRPWQSGbpVNX132QIkw",
+    "profileHandle": "alizaman-z2m",
+    "content": "اسلام علیکم جناب",
+    "likesCount": 0,
+    "repliesCount": 1,
+    "sentimentPolarity": 0.8076027631759644,
+    "sentimentPolarityConfidence": 0.8271311521530151,
+    "publishedAt": "2025-12-12T07:58:29.965Z",
+    "createdAt": "2026-12-12T07:58:55.348Z",
+    "updatedAt": "2026-12-12T07:58:56.086Z"
+   }
+  ],
+  "createdAt": "2026-12-12T07:56:00.190Z",
+  "updatedAt": "2026-12-12T07:59:04.327Z"
+ }
+}

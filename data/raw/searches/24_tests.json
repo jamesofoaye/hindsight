@@ -1,0 +1,3070 @@
+{
+ "name": "24_tests",
+ "request": {
+  "operator": "or",
+  "queries": [
+   {
+    "name": "caption",
+    "operator": "and",
+    "filters": {
+     "caption": {
+      "includesExactly": {
+       "values": [
+        "theory test",
+        "theory exam",
+        "theory class",
+        "theory classes",
+        "signal test",
+        "yard test",
+        "parking test",
+        "smart yard",
+        "garage parking",
+        "parallel parking",
+        "hill test",
+        "internal test",
+        "assessment test",
+        "road test",
+        "final road test",
+        "final test",
+        "rta test",
+        "rta road test",
+        "rta parking test",
+        "rta theory",
+        "retest",
+        "failed my driving",
+        "passed my driving"
+       ]
+      }
+     }
+    },
+    "queries": [
+     {
+      "operator": "or",
+      "filters": {
+       "caption": {
+        "includesExactly": {
+         "values": [
+          "uae",
+          "u.a.e",
+          "dubai",
+          "abu dhabi",
+          "abudhabi",
+          "sharjah",
+          "ajman",
+          "al ain",
+          "ras al khaimah",
+          "fujairah",
+          "mussafah",
+          "emirates driving"
+         ]
+        }
+       },
+       "transcript": {
+        "includesExactly": {
+         "values": [
+          "uae",
+          "u.a.e",
+          "dubai",
+          "abu dhabi",
+          "abudhabi",
+          "sharjah",
+          "ajman",
+          "al ain",
+          "ras al khaimah",
+          "fujairah",
+          "mussafah",
+          "emirates driving"
+         ]
+        }
+       },
+       "onScreenText": {
+        "includesExactly": {
+         "values": [
+          "uae",
+          "u.a.e",
+          "dubai",
+          "abu dhabi",
+          "abudhabi",
+          "sharjah",
+          "ajman",
+          "al ain",
+          "ras al khaimah",
+          "fujairah",
+          "mussafah",
+          "emirates driving"
+         ]
+        }
+       },
+       "hashtags": {
+        "includesFuzzy": {
+         "values": [
+          "uae",
+          "dubai",
+          "abudhabi",
+          "sharjah"
+         ],
+         "operator": "or"
+        }
+       },
+       "locationCountryCode": {
+        "includes": [
+         "AE"
+        ]
+       }
+      }
+     },
+     {
+      "operator": "or",
+      "filters": {
+       "caption": {
+        "includesExactly": {
+         "values": [
+          "licence",
+          "license",
+          "driving school",
+          "driving test",
+          "driving class",
+          "driving classes",
+          "driving lessons",
+          "driving instructor",
+          "instructor",
+          "learner",
+          "rta",
+          "driving institute",
+          "driving academy",
+          "driving center",
+          "driving centre"
+         ]
+        }
+       },
+       "transcript": {
+        "includesExactly": {
+         "values": [
+          "licence",
+          "license",
+          "driving school",
+          "driving test",
+          "driving class",
+          "driving classes",
+          "driving lessons",
+          "driving instructor",
+          "instructor",
+          "learner",
+          "rta",
+          "driving institute",
+          "driving academy",
+          "driving center",
+          "driving centre"
+         ]
+        }
+       },
+       "onScreenText": {
+        "includesExactly": {
+         "values": [
+          "licence",
+          "license",
+          "driving school",
+          "driving test",
+          "driving class",
+          "driving classes",
+          "driving lessons",
+          "driving instructor",
+          "instructor",
+          "learner",
+          "rta",
+          "driving institute",
+          "driving academy",
+          "driving center",
+          "driving centre"
+         ]
+        }
+       }
+      }
+     }
+    ]
+   },
+   {
+    "name": "said",
+    "operator": "and",
+    "filters": {
+     "transcript": {
+      "includesExactly": {
+       "values": [
+        "theory test",
+        "theory exam",
+        "theory class",
+        "theory classes",
+        "signal test",
+        "yard test",
+        "parking test",
+        "smart yard",
+        "garage parking",
+        "parallel parking",
+        "hill test",
+        "internal test",
+        "assessment test",
+        "road test",
+        "final road test",
+        "final test",
+        "rta test",
+        "rta road test",
+        "rta parking test",
+        "rta theory",
+        "retest",
+        "failed my driving",
+        "passed my driving"
+       ]
+      }
+     }
+    },
+    "queries": [
+     {
+      "operator": "or",
+      "filters": {
+       "caption": {
+        "includesExactly": {
+         "values": [
+          "uae",
+          "u.a.e",
+          "dubai",
+          "abu dhabi",
+          "abudhabi",
+          "sharjah",
+          "ajman",
+          "al ain",
+          "ras al khaimah",
+          "fujairah",
+          "mussafah",
+          "emirates driving"
+         ]
+        }
+       },
+       "transcript": {
+        "includesExactly": {
+         "values": [
+          "uae",
+          "u.a.e",
+          "dubai",
+          "abu dhabi",
+          "abudhabi",
+          "sharjah",
+          "ajman",
+          "al ain",
+          "ras al khaimah",
+          "fujairah",
+          "mussafah",
+          "emirates driving"
+         ]
+        }
+       },
+       "onScreenText": {
+        "includesExactly": {
+         "values": [
+          "uae",
+          "u.a.e",
+          "dubai",
+          "abu dhabi",
+          "abudhabi",
+          "sharjah",
+          "ajman",
+          "al ain",
+          "ras al khaimah",
+          "fujairah",
+          "mussafah",
+          "emirates driving"
+         ]
+        }
+       },
+       "hashtags": {
+        "includesFuzzy": {
+         "values": [
+          "uae",
+          "dubai",
+          "abudhabi",
+          "sharjah"
+         ],
+         "operator": "or"
+        }
+       },
+       "locationCountryCode": {
+        "includes": [
+         "AE"
+        ]
+       }
+      }
+     },
+     {
+      "operator": "or",
+      "filters": {
+       "caption": {
+        "includesExactly": {
+         "values": [
+          "licence",
+          "license",
+          "driving school",
+          "driving test",
+          "driving class",
+          "driving classes",
+          "driving lessons",
+          "driving instructor",
+          "instructor",
+          "learner",
+          "rta",
+          "driving institute",
+          "driving academy",
+          "driving center",
+          "driving centre"
+         ]
+        }
+       },
+       "transcript": {
+        "includesExactly": {
+         "values": [
+          "licence",
+          "license",
+          "driving school",
+          "driving test",
+          "driving class",
+          "driving classes",
+          "driving lessons",
+          "driving instructor",
+          "instructor",
+          "learner",
+          "rta",
+          "driving institute",
+          "driving academy",
+          "driving center",
+          "driving centre"
+         ]
+        }
+       },
+       "onScreenText": {
+        "includesExactly": {
+         "values": [
+          "licence",
+          "license",
+          "driving school",
+          "driving test",
+          "driving class",
+          "driving classes",
+          "driving lessons",
+          "driving instructor",
+          "instructor",
+          "learner",
+          "rta",
+          "driving institute",
+          "driving academy",
+          "driving center",
+          "driving centre"
+         ]
+        }
+       }
+      }
+     }
+    ]
+   },
+   {
+    "name": "onscreen",
+    "operator": "and",
+    "filters": {
+     "onScreenText": {
+      "includesExactly": {
+       "values": [
+        "theory test",
+        "theory exam",
+        "theory class",
+        "theory classes",
+        "signal test",
+        "yard test",
+        "parking test",
+        "smart yard",
+        "garage parking",
+        "parallel parking",
+        "hill test",
+        "internal test",
+        "assessment test",
+        "road test",
+        "final road test",
+        "final test",
+        "rta test",
+        "rta road test",
+        "rta parking test",
+        "rta theory",
+        "retest",
+        "failed my driving",
+        "passed my driving"
+       ]
+      }
+     }
+    },
+    "queries": [
+     {
+      "operator": "or",
+      "filters": {
+       "caption": {
+        "includesExactly": {
+         "values": [
+          "uae",
+          "u.a.e",
+          "dubai",
+          "abu dhabi",
+          "abudhabi",
+          "sharjah",
+          "ajman",
+          "al ain",
+          "ras al khaimah",
+          "fujairah",
+          "mussafah",
+          "emirates driving"
+         ]
+        }
+       },
+       "transcript": {
+        "includesExactly": {
+         "values": [
+          "uae",
+          "u.a.e",
+          "dubai",
+          "abu dhabi",
+          "abudhabi",
+          "sharjah",
+          "ajman",
+          "al ain",
+          "ras al khaimah",
+          "fujairah",
+          "mussafah",
+          "emirates driving"
+         ]
+        }
+       },
+       "onScreenText": {
+        "includesExactly": {
+         "values": [
+          "uae",
+          "u.a.e",
+          "dubai",
+          "abu dhabi",
+          "abudhabi",
+          "sharjah",
+          "ajman",
+          "al ain",
+          "ras al khaimah",
+          "fujairah",
+          "mussafah",
+          "emirates driving"
+         ]
+        }
+       },
+       "hashtags": {
+        "includesFuzzy": {
+         "values": [
+          "uae",
+          "dubai",
+          "abudhabi",
+          "sharjah"
+         ],
+         "operator": "or"
+        }
+       },
+       "locationCountryCode": {
+        "includes": [
+         "AE"
+        ]
+       }
+      }
+     },
+     {
+      "operator": "or",
+      "filters": {
+       "caption": {
+        "includesExactly": {
+         "values": [
+          "licence",
+          "license",
+          "driving school",
+          "driving test",
+          "driving class",
+          "driving classes",
+          "driving lessons",
+          "driving instructor",
+          "instructor",
+          "learner",
+          "rta",
+          "driving institute",
+          "driving academy",
+          "driving center",
+          "driving centre"
+         ]
+        }
+       },
+       "transcript": {
+        "includesExactly": {
+         "values": [
+          "licence",
+          "license",
+          "driving school",
+          "driving test",
+          "driving class",
+          "driving classes",
+          "driving lessons",
+          "driving instructor",
+          "instructor",
+          "learner",
+          "rta",
+          "driving institute",
+          "driving academy",
+          "driving center",
+          "driving centre"
+         ]
+        }
+       },
+       "onScreenText": {
+        "includesExactly": {
+         "values": [
+          "licence",
+          "license",
+          "driving school",
+          "driving test",
+          "driving class",
+          "driving classes",
+          "driving lessons",
+          "driving instructor",
+          "instructor",
+          "learner",
+          "rta",
+          "driving institute",
+          "driving academy",
+          "driving center",
+          "driving centre"
+         ]
+        }
+       }
+      }
+     }
+    ]
+   },
+   {
+    "name": "hashtag",
+    "operator": "and",
+    "filters": {
+     "hashtags": {
+      "includesFuzzy": {
+       "values": [
+        "theorytest",
+        "parkingtest",
+        "yardtest",
+        "smartyard",
+        "roadtest",
+        "rtatest"
+       ],
+       "operator": "or"
+      }
+     }
+    },
+    "queries": [
+     {
+      "operator": "or",
+      "filters": {
+       "caption": {
+        "includesExactly": {
+         "values": [
+          "uae",
+          "u.a.e",
+          "dubai",
+          "abu dhabi",
+          "abudhabi",
+          "sharjah",
+          "ajman",
+          "al ain",
+          "ras al khaimah",
+          "fujairah",
+          "mussafah",
+          "emirates driving"
+         ]
+        }
+       },
+       "transcript": {
+        "includesExactly": {
+         "values": [
+          "uae",
+          "u.a.e",
+          "dubai",
+          "abu dhabi",
+          "abudhabi",
+          "sharjah",
+          "ajman",
+          "al ain",
+          "ras al khaimah",
+          "fujairah",
+          "mussafah",
+          "emirates driving"
+         ]
+        }
+       },
+       "onScreenText": {
+        "includesExactly": {
+         "values": [
+          "uae",
+          "u.a.e",
+          "dubai",
+          "abu dhabi",
+          "abudhabi",
+          "sharjah",
+          "ajman",
+          "al ain",
+          "ras al khaimah",
+          "fujairah",
+          "mussafah",
+          "emirates driving"
+         ]
+        }
+       },
+       "hashtags": {
+        "includesFuzzy": {
+         "values": [
+          "uae",
+          "dubai",
+          "abudhabi",
+          "sharjah"
+         ],
+         "operator": "or"
+        }
+       },
+       "locationCountryCode": {
+        "includes": [
+         "AE"
+        ]
+       }
+      }
+     },
+     {
+      "operator": "or",
+      "filters": {
+       "caption": {
+        "includesExactly": {
+         "values": [
+          "licence",
+          "license",
+          "driving school",
+          "driving test",
+          "driving class",
+          "driving classes",
+          "driving lessons",
+          "driving instructor",
+          "instructor",
+          "learner",
+          "rta",
+          "driving institute",
+          "driving academy",
+          "driving center",
+          "driving centre"
+         ]
+        }
+       },
+       "transcript": {
+        "includesExactly": {
+         "values": [
+          "licence",
+          "license",
+          "driving school",
+          "driving test",
+          "driving class",
+          "driving classes",
+          "driving lessons",
+          "driving instructor",
+          "instructor",
+          "learner",
+          "rta",
+          "driving institute",
+          "driving academy",
+          "driving center",
+          "driving centre"
+         ]
+        }
+       },
+       "onScreenText": {
+        "includesExactly": {
+         "values": [
+          "licence",
+          "license",
+          "driving school",
+          "driving test",
+          "driving class",
+          "driving classes",
+          "driving lessons",
+          "driving instructor",
+          "instructor",
+          "learner",
+          "rta",
+          "driving institute",
+          "driving academy",
+          "driving center",
+          "driving centre"
+         ]
+        }
+       }
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "projection": "basic",
+ "sort": "viewsCount:desc",
+ "totalCount": 54,
+ "pulled": 54,
+ "creditsConsumed": 108,
+ "pages": [
+  {
+   "data": {
+    "aggregations": {
+     "totalViewsCount": 3097682,
+     "averageViewsCount": 59570.807692307695,
+     "totalInteractionsCount": 94486,
+     "averageInteractionsCount": 1749.7407407407406
+    },
+    "results": [
+     {
+      "id": "cnt_ad196d08e32e6fb8c928ee6a1759",
+      "matchedQueries": [
+       "onscreen"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_0d1f40f5b5c0614b0ded05c0cdfe",
+      "profileHandle": "shibla_marzook",
+      "profileDisplayName": "Shibla ✨| ✨ شبلة",
+      "format": "video",
+      "platformType": "reel",
+      "title": null,
+      "caption": "🚗 DUBAI, YOUR DRIVING LICENCE JOURNEY STARTS HERE! 🎉\n\nPlanning to get your UAE driving licence? Before choosing a driving school, check out Excellence Driving!\n\nHere’s why you should know about them:\n\n✅ Regular Driving Package\n⭐ Check out their Google customer reviews\n🌙 Evening classes with NO EXTRA CHARGES\n📅 Saturday classes with NO EXTRA CHARGES\n💯 Transparent pricing – NO HIDDEN CHARGES!\n\nWhether you’re a beginner or finally ready to turn your driving dream into reality, Excellence Driving is ready to help you get started!\n\n📞 Call now:\n+971 52 974 1484\n\n🌐 Website: www.excellencedriving.com\n\n📍 Visit your nearest Excellence Driving branch in Dubai.\n\nYour driving journey deserves the right start! 🏁\n\n#ExcellenceDriving #DubaiDrivingSchool #DrivingLicenceDubai #DubaiLife #UAEOffers Dubai",
+      "thumbnailMediaId": "med_2185da44f0db684f9a6fb8a33826",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DfhmUNpMFqI/thumbnail.webp",
+      "publishedAt": "2026-11-09T15:02:00.000Z",
+      "viewsCount": 534073,
+      "likesCount": 722,
+      "sharesCount": null,
+      "commentsCount": 42,
+      "interactionsCount": 764,
+      "profileFollowersCount": 134058,
+      "mediaCount": 1,
+      "hashtags": [
+       "#excellencedriving",
+       "#dubaidrivingschool",
+       "#drivinglicencedubai",
+       "#dubailife",
+       "#uaeoffers"
+      ],
+      "mentions": [],
+      "platformId": "DfhmUNpMFqI",
+      "profilePlatformId": "7613691944",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/shibla_marzook/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 76.113,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_35ac1ab118f405e745f7fd195be0",
+      "matchedQueries": [
+       "onscreen"
+      ],
+      "platform": "youtube",
+      "profileId": "prf_5f90891b4912b622d6264bc27c70",
+      "profileHandle": "stephanielange",
+      "profileDisplayName": "Stephanie Lange",
+      "format": "video",
+      "platformType": "video",
+      "title": "she's a multi millionaire 'mentor' but the math ain't mathing.",
+      "caption": "so it's not just Shelby Sapp who's noticed a niche in the market. Create the problem, sell the girls the solution. Afnan Khalifa, who earned her first million in an MLM has now turned her hand to... you guessed it! selling courses. is this the new gold rush? create a problem, create a solution and then sell it in the form of... a course? now i'll be honest, i really like afnan! i thinj she's super intelligent, motivating and ambitious. i really hope she succeeds. but im a little dissapointed that so many wonderfully driven women seem to be getting rich off the back of vulnerable women, who are counting on you to give them the 'secret' to getting rich...",
+      "thumbnailMediaId": "med_db0b75d2c6e1ef187eed7c5b19a8",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/youtube/Q19qwzJhrFo/thumbnail.webp",
+      "publishedAt": "2026-11-30T10:20:25.000Z",
+      "viewsCount": 420849,
+      "likesCount": 7547,
+      "sharesCount": null,
+      "commentsCount": 848,
+      "interactionsCount": 8395,
+      "profileFollowersCount": 2100000,
+      "mediaCount": 1,
+      "hashtags": [],
+      "mentions": [],
+      "platformId": "Q19qwzJhrFo",
+      "profilePlatformId": "UCZQ0XPE7wxMafUf8dIHOxgQ",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/youtube/stephanielange/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 873,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_869e45b57ece4e327f01944e1877",
+      "matchedQueries": [
+       "said"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_bfc69340b24c1755f4569909efed",
+      "profileHandle": "rj_akshayuthaman",
+      "profileDisplayName": "RJ Akshay Uthaman",
+      "format": "video",
+      "platformType": "reel",
+      "title": null,
+      "caption": "Driving License Update\n\nKerala motor vehicle. Driving license. Kerala vehicles . MVD . Driving license. Indian driving licence",
+      "thumbnailMediaId": "med_cccd11540942476483ecf65b35ec",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DdTXMD1ufjk/thumbnail.webp",
+      "publishedAt": "2026-09-15T09:20:27.000Z",
+      "viewsCount": 192187,
+      "likesCount": 2895,
+      "sharesCount": 4930,
+      "commentsCount": 24,
+      "interactionsCount": 7849,
+      "profileFollowersCount": 96857,
+      "mediaCount": 1,
+      "hashtags": [],
+      "mentions": [],
+      "platformId": "DdTXMD1ufjk",
+      "profilePlatformId": "1394789391",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/rj_akshayuthaman/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 97.833,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_ddb80f6e6f3525d330514ab7ae69",
+      "matchedQueries": [
+       "onscreen"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_621a709298e3ca3ac34a00abbb24",
+      "profileHandle": "ibnfatota",
+      "profileDisplayName": "Adel 🇸🇦🇦🇪🇰🇼 ابن فطوطة",
+      "format": "video",
+      "platformType": "reel",
+      "title": null,
+      "caption": "جهزوا نفسكم لما هو قادم بعد 😍\n\nBe prepared for what’s coming 😍\n\n#ROX #MadeInTheUAE #MadeForTheWorld #ProudofUAE #AdvancedAIManufacturingCentre",
+      "thumbnailMediaId": "med_9aa20532498b62067351779a97eb",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DfKSytbNtk_/thumbnail.webp",
+      "publishedAt": "2026-10-31T13:49:34.000Z",
+      "viewsCount": 180370,
+      "likesCount": 1098,
+      "sharesCount": 0,
+      "commentsCount": 54,
+      "interactionsCount": 1152,
+      "profileFollowersCount": 607770,
+      "mediaCount": 1,
+      "hashtags": [
+       "#rox",
+       "#madeintheuae",
+       "#madefortheworld",
+       "#proudofuae",
+       "#advancedaimanufacturingcentre"
+      ],
+      "mentions": [],
+      "platformId": "DfKSytbNtk_",
+      "profilePlatformId": "373270591",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/ibnfatota/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 66.066,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_6c8464c9e02f3f3c0035e3efdbaf",
+      "matchedQueries": [
+       "said",
+       "onscreen"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_0c75b5874131ef1173afc696ce5d",
+      "profileHandle": "the_fatimablejournal",
+      "profileDisplayName": "Fathima Abdulla | UAE Lifestyle + Travel",
+      "format": "video",
+      "platformType": "reel",
+      "title": null,
+      "caption": "🚗 Ready to get your Dubai driving licence? Make your journey easier with Excellence Driving School!\n\n✨ Regular Package starting at just AED 3,287, including VAT and licence issuance!\n\n✅ No hidden charges\n✅ 33 locations across Dubai\n✅ No extra charges for evening & Saturday classes\n✅ Free transportation across Dubai, Sharjah & Ajman (subject to availability)\n✅ 4.5 Google customer service rating\n\n🎁 Get an additional AED 500 OFF with my exclusive code FATHIM!\n\n📞 Book now: 056 693 3660\n🌐 https://www.excellencedriving.com/en\n\n#ExcellenceDrivingSchool #DubaiDrivingLicence #dubaioffers",
+      "thumbnailMediaId": "med_036cf2d80389bf5fe56ef1318e17",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/Dfhp0XLI2ic/thumbnail.webp",
+      "publishedAt": "2026-11-09T15:30:12.000Z",
+      "viewsCount": 175549,
+      "likesCount": 3,
+      "sharesCount": null,
+      "commentsCount": 250,
+      "interactionsCount": 253,
+      "profileFollowersCount": 214088,
+      "mediaCount": 1,
+      "hashtags": [
+       "#excellencedrivingschool",
+       "#dubaidrivinglicence",
+       "#dubaioffers"
+      ],
+      "mentions": [],
+      "platformId": "Dfhp0XLI2ic",
+      "profilePlatformId": "310588617",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/the_fatimablejournal/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 86.5,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_998bbc1f91789797f4b003488440",
+      "matchedQueries": [
+       "said"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_4a3ab6f3fb3df0d1ac847d52f65c",
+      "profileHandle": "averyindubai",
+      "profileDisplayName": "avery larsson",
+      "format": "video",
+      "platformType": "reel",
+      "title": null,
+      "caption": "Getting Your Boat License in Dubai: Part 1 ⚓️\n\nWanted to make this video to share just how simple it is to get your boating license! I had always wondered the process so I’m hoping that this will clarify any confusion and hopefully encourage you to get your license as well! If you have any questions you can drop them in the comments 🤍 or you can reach out to @thecaptainsclub directly, they made this entire process so easy!\n\n#boatlicense #dubaiboat #boating",
+      "thumbnailMediaId": "med_0b95fef05a16e52f4f44011eaf25",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/Dd3JEhjtX7N/thumbnail.webp",
+      "publishedAt": "2026-09-29T06:45:28.000Z",
+      "viewsCount": 174389,
+      "likesCount": 3513,
+      "sharesCount": 4419,
+      "commentsCount": 69,
+      "interactionsCount": 8001,
+      "profileFollowersCount": 12475,
+      "mediaCount": 1,
+      "hashtags": [
+       "#boatlicense",
+       "#dubaiboat",
+       "#boating"
+      ],
+      "mentions": [
+       {
+        "id": "prf_144063f9a775aa30183643dcd922",
+        "platformId": "1598530615",
+        "profileHandle": "thecaptainsclub"
+       }
+      ],
+      "platformId": "Dd3JEhjtX7N",
+      "profilePlatformId": "35871182270",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/averyindubai/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 106.136,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_19cb0b40645fda436b9e5d84a00e",
+      "matchedQueries": [
+       "onscreen",
+       "said"
+      ],
+      "platform": "tiktok",
+      "profileId": "prf_78009dba1668fb9cfa5561c801b4",
+      "profileHandle": "mr.abbosi",
+      "profileDisplayName": "Mrabbosi",
+      "format": "video",
+      "platformType": "video",
+      "title": null,
+      "caption": "@💫 SAMY DUBAI 💫 what you think? 🫪👀 or do I ask for to much? I heard I the biggest here 😈 #mrabbosi #travel #worldtour ",
+      "thumbnailMediaId": "med_55d7cd50db92c7d5e6c25e33af39",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7690346057963703574/thumbnail.webp",
+      "publishedAt": "2026-09-27T22:30:35.000Z",
+      "viewsCount": 144500,
+      "likesCount": 12400,
+      "sharesCount": 359,
+      "commentsCount": 265,
+      "interactionsCount": 13024,
+      "profileFollowersCount": 2449735,
+      "mediaCount": 1,
+      "hashtags": [
+       "#mrabbosi",
+       "#travel",
+       "#worldtour"
+      ],
+      "mentions": [
+       {
+        "id": "prf_5f75d5f1aa032fea16a7f718fed2",
+        "platformId": "6591117733630377989",
+        "profileHandle": "__samy_dybai_"
+       }
+      ],
+      "platformId": "7690346057963703574",
+      "profilePlatformId": "15602128",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/mr.abbosi/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 112,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_605d415482506f9c0a5fc5e95673",
+      "matchedQueries": [
+       "said"
+      ],
+      "platform": "tiktok",
+      "profileId": "prf_72d376b8ba772217c9970064727e",
+      "profileHandle": "iamzxki",
+      "profileDisplayName": "Zaki",
+      "format": "video",
+      "platformType": "video",
+      "title": null,
+      "caption": "passed by 1 mark as well 😮‍💨",
+      "thumbnailMediaId": "med_c9d0f6ce86bde0f5b9738a482121",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7636740129679281430/thumbnail.webp",
+      "publishedAt": "2026-05-06T11:32:09.000Z",
+      "viewsCount": 128900,
+      "likesCount": 8203,
+      "sharesCount": 608,
+      "commentsCount": 75,
+      "interactionsCount": 8886,
+      "profileFollowersCount": 115199,
+      "mediaCount": 1,
+      "hashtags": [],
+      "mentions": [],
+      "platformId": "7636740129679281430",
+      "profilePlatformId": "6749959992256807941",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/iamzxki/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 55,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_4df9731de3a10c9bb9129d93e27f",
+      "matchedQueries": [
+       "onscreen"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_a6bb8eecd6c2a6427d072dc096d1",
+      "profileHandle": "filipinaanndubai",
+      "profileDisplayName": "AvaAnn Dubai | زينب 🇵🇭🇦🇪",
+      "format": "video",
+      "platformType": "reel",
+      "title": null,
+      "caption": "Ready ka na bang kumuha ng driving license? 🚗 @ecodrivinginstitute \n\nCheck out Eco Drive Driving Institute in the center of Dubai! With their exclusive limited-time offer, choose from 2 amazing packages starting from just AED 698! 🙌\n\nEasy payment plans, no waiting time for classes and tests, fast-track classes, 3 free test attempts, and more! 💯\n\nDon’t miss out—book today and start your driving journey with Eco Drive! 🚘\n\n📞0502178907",
+      "thumbnailMediaId": "med_9cf00d33d0dc144b6210b35ef4c5",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DdL763zqAIo/thumbnail.webp",
+      "publishedAt": "2026-09-12T12:06:02.000Z",
+      "viewsCount": 114504,
+      "likesCount": 3,
+      "sharesCount": 838,
+      "commentsCount": 89,
+      "interactionsCount": 930,
+      "profileFollowersCount": 215108,
+      "mediaCount": 1,
+      "hashtags": [],
+      "mentions": [
+       {
+        "id": null,
+        "platformId": null,
+        "profileHandle": "ecodrivinginstitute"
+       },
+       {
+        "id": "prf_d57d91749dab3450b569fa6f32fa",
+        "platformId": "48824067804",
+        "profileHandle": "ecodriveuae"
+       }
+      ],
+      "platformId": "DdL763zqAIo",
+      "profilePlatformId": "37943634320",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/filipinaanndubai/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 65.779,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_1eee8fdf82e6ca8d6f982784b7b6",
+      "matchedQueries": [
+       "said"
+      ],
+      "platform": "tiktok",
+      "profileId": "prf_5c1f38555bed3a4358eb8b568206",
+      "profileHandle": "arunaanddillini",
+      "profileDisplayName": "Aruna and Dilini",
+      "format": "video",
+      "platformType": "video",
+      "title": null,
+      "caption": "“ඩිරාම් 698 ඩුබායි Driving License ගන්න පුලුවන්ද..?? 🚗🤔” @Eco Drive - Driving Institute  . . . . . . #dubaisrilankan #dubaidrivinglicense #viral ",
+      "thumbnailMediaId": "med_6b1070ebb0ae3c441e95176bdf73",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7711012434659560710/thumbnail.webp",
+      "publishedAt": "2026-11-22T15:06:33.000Z",
+      "viewsCount": 103200,
+      "likesCount": 7675,
+      "sharesCount": 3287,
+      "commentsCount": 152,
+      "interactionsCount": 11114,
+      "profileFollowersCount": 129871,
+      "mediaCount": 1,
+      "hashtags": [
+       "#dubaisrilankan",
+       "#dubaidrivinglicense",
+       "#viral"
+      ],
+      "mentions": [
+       {
+        "id": "prf_6cb50759b66b5d8b8b98a04e4cfe",
+        "platformId": "7034970378049209349",
+        "profileHandle": "ecodriveuae"
+       }
+      ],
+      "platformId": "7711012434659560710",
+      "profilePlatformId": "6803813072131048453",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/arunaanddillini/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 252,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_f19686a6a0cb96a130e2918ad916",
+      "matchedQueries": [
+       "onscreen"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_37720b29628c77f15bc19c088d6f",
+      "profileHandle": "_ayishaaysh_",
+      "profileDisplayName": "𝓐𝔂𝓲𝓼𝓱𝓪 𝓚𝓪𝓭𝓪𝓻",
+      "format": "video",
+      "platformType": "reel",
+      "title": null,
+      "caption": "698 AED UAE Driving Licence @ecodriveuae \n\nAED 698 UAE driving license, Dubai driving license, UAE driving school, Dubai driving course, driving license Malayalam, UAE Malayali, Dubai Malayali, UAE offers, Dubai offers, home country driving license, driving license offer Dubai, AED 698 driving course, AED 5000 lucky draw, driving test Dubai, driving classes UAE, fast track driving course, easy payment driving course, UAE expats, Dubai life Malayalam, UAE news Malayalam, driving license for expats, Dubai driving school offer, no waiting driving classes, UAE driving tips, Malayalam UAE updates",
+      "thumbnailMediaId": "med_3bbfa0359cd3e2962761464f50e7",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/Dgj2nQsRbpI/thumbnail.webp",
+      "publishedAt": "2026-12-05T08:32:09.000Z",
+      "viewsCount": 89696,
+      "likesCount": 1978,
+      "sharesCount": null,
+      "commentsCount": 26,
+      "interactionsCount": 2004,
+      "profileFollowersCount": 36897,
+      "mediaCount": 1,
+      "hashtags": [],
+      "mentions": [
+       {
+        "id": "prf_d57d91749dab3450b569fa6f32fa",
+        "platformId": "48824067804",
+        "profileHandle": "ecodriveuae"
+       }
+      ],
+      "platformId": "Dgj2nQsRbpI",
+      "profilePlatformId": "4914975040",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/_ayishaaysh_/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 75.833,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_7b5dd72814cfc4ccbaafa9a67246",
+      "matchedQueries": [
+       "onscreen"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_1a2689984944b91b19e54329b0c3",
+      "profileHandle": "karelvagner_",
+      "profileDisplayName": "karel vágner",
+      "format": "video",
+      "platformType": "reel",
+      "title": null,
+      "caption": "Jak jsem si v Dubaji neudělal řidičák 🇦🇪🚗\n\n2. část zítra.\n\n#dubai #studentlife #dubailife #vlog #czsk",
+      "thumbnailMediaId": "med_5e49d079daded75c9e360361920e",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DeMtKFlNuZh/thumbnail.webp",
+      "publishedAt": "2026-10-07T15:43:28.000Z",
+      "viewsCount": 87151,
+      "likesCount": 2810,
+      "sharesCount": 0,
+      "commentsCount": 15,
+      "interactionsCount": 2825,
+      "profileFollowersCount": 12017,
+      "mediaCount": 1,
+      "hashtags": [
+       "#dubai",
+       "#studentlife",
+       "#dubailife",
+       "#vlog",
+       "#czsk"
+      ],
+      "mentions": [],
+      "platformId": "DeMtKFlNuZh",
+      "profilePlatformId": "5493916898",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/karelvagner_/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 57.433,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_a47bb6370907db16c92e6c34b533",
+      "matchedQueries": [
+       "onscreen"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_5d80137a2e4f0a5c873be5fbcd30",
+      "profileHandle": "dubai.trekker",
+      "profileDisplayName": "ABDUL RAHMAN",
+      "format": "video",
+      "platformType": "reel",
+      "title": null,
+      "caption": "Tamil Support layaeh Dubai License Edukalaam✨\n\n📲+971 55 549 5147\nFayas (Tamil Support)\n\n#ecodrive #dubailicense #tamil #dubaitrekker #drivinglicense",
+      "thumbnailMediaId": "med_df8a5a47a22be3a9434bdbb78a1a",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DdDs6cSIUCy/thumbnail.webp",
+      "publishedAt": "2026-09-09T07:18:16.000Z",
+      "viewsCount": 85203,
+      "likesCount": 3701,
+      "sharesCount": 1668,
+      "commentsCount": 47,
+      "interactionsCount": 5416,
+      "profileFollowersCount": 169667,
+      "mediaCount": 1,
+      "hashtags": [
+       "#ecodrive",
+       "#dubailicense",
+       "#tamil",
+       "#dubaitrekker",
+       "#drivinglicense"
+      ],
+      "mentions": [
+       {
+        "id": "prf_d57d91749dab3450b569fa6f32fa",
+        "platformId": "48824067804",
+        "profileHandle": "ecodriveuae"
+       }
+      ],
+      "platformId": "DdDs6cSIUCy",
+      "profilePlatformId": "64045591753",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/dubai.trekker/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 68.5,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_7ea584f29fedd78ef0c79bc410e9",
+      "matchedQueries": [
+       "said"
+      ],
+      "platform": "tiktok",
+      "profileId": "prf_4528e77399569de33a598ebf25d3",
+      "profileHandle": "mehran.gadoon.vlo",
+      "profileDisplayName": "Mehran Gadoon Vlog 2",
+      "format": "video",
+      "platformType": "video",
+      "title": null,
+      "caption": "Jwand✈️#foryou #poshto #vlog #dubailife #peshawar @Mehran Gadoon Vlogs 🇦🇪 ",
+      "thumbnailMediaId": "med_bd2380f21db68e97cdad3f3daaba",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7702840731974569229/thumbnail.webp",
+      "publishedAt": "2026-10-31T14:36:32.000Z",
+      "viewsCount": 63200,
+      "likesCount": 8423,
+      "sharesCount": 22,
+      "commentsCount": 404,
+      "interactionsCount": 8849,
+      "profileFollowersCount": 18974,
+      "mediaCount": 1,
+      "hashtags": [
+       "#foryou",
+       "#poshto",
+       "#vlog",
+       "#dubailife",
+       "#peshawar"
+      ],
+      "mentions": [
+       {
+        "id": "prf_70fb913724d4f2be5e9be76a5203",
+        "platformId": "7633998109736289281",
+        "profileHandle": "mehran.gadoon.vlogs"
+       }
+      ],
+      "platformId": "7702840731974569229",
+      "profilePlatformId": "7569776634351862798",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/mehran.gadoon.vlo/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 60,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_883d953ee044fecb9d03076b8e13",
+      "matchedQueries": [
+       "hashtag",
+       "said"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_d457bba38bf876c1b47e67ba14c6",
+      "profileHandle": "jacklynne",
+      "profileDisplayName": "JACKY | Dubai’s Internet Bestie 🇦🇪👯🏻",
+      "format": "video",
+      "platformType": "reel",
+      "title": null,
+      "caption": "Dubai (worst) passenger Princess 💀😭 #dubai #driving #RTAtest",
+      "thumbnailMediaId": "med_2928efc52b119b40c2baa102a86a",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/Dc4ZYh_ISjr/thumbnail.webp",
+      "publishedAt": "2026-09-04T21:54:40.000Z",
+      "viewsCount": 62946,
+      "likesCount": 1674,
+      "sharesCount": 490,
+      "commentsCount": 137,
+      "interactionsCount": 2301,
+      "profileFollowersCount": 76608,
+      "mediaCount": 1,
+      "hashtags": [
+       "#dubai",
+       "#driving",
+       "#rtatest"
+      ],
+      "mentions": [],
+      "platformId": "Dc4ZYh_ISjr",
+      "profilePlatformId": "5150591",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/jacklynne/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 142.615,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_224e93483c68ea01f3b54be316b6",
+      "matchedQueries": [
+       "said"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_d457bba38bf876c1b47e67ba14c6",
+      "profileHandle": "jacklynne",
+      "profileDisplayName": "JACKY | Dubai’s Internet Bestie 🇦🇪👯🏻",
+      "format": "video",
+      "platformType": "reel",
+      "title": null,
+      "caption": "28 failed driving tests later, and I’m already looking at cars.\n\n@cars24uae has zero down payment options and loan approval in as little as 2 days. Now if only getting my licence was that easy. #cars24 #dubai #driving",
+      "thumbnailMediaId": "med_3d91ec70afdab636e051d8aadbcd",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/Df2Li9YouNh/thumbnail.webp",
+      "publishedAt": "2026-11-17T14:52:08.000Z",
+      "viewsCount": 54140,
+      "likesCount": 992,
+      "sharesCount": null,
+      "commentsCount": 35,
+      "interactionsCount": 1027,
+      "profileFollowersCount": 76608,
+      "mediaCount": 1,
+      "hashtags": [
+       "#cars24",
+       "#dubai",
+       "#driving"
+      ],
+      "mentions": [
+       {
+        "id": "prf_d8d4a990007363ec8a79c8aa33c3",
+        "platformId": "46764465908",
+        "profileHandle": "cars24uae"
+       }
+      ],
+      "platformId": "Df2Li9YouNh",
+      "profilePlatformId": "5150591",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/jacklynne/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 50.316,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_50528a8586af2119c911eef0dc8b",
+      "matchedQueries": [
+       "said"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_c9bdeb9480a6f45e46578662e360",
+      "profileHandle": "nichus.vlogz",
+      "profileDisplayName": "Nizamuddin pulliyil musthafa",
+      "format": "video",
+      "platformType": "reel",
+      "title": null,
+      "caption": "DRIVING LICENSE COURSE STARTED ECP DRIVING SCHOOL STARTED AT 698 I AM SO EXCIED TO TAKE LICENSE PART 1#viral #uae #license #uaelicense",
+      "thumbnailMediaId": "med_8665b85ab53c843e91a2a339ea10",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DdL8b9VIHV5/thumbnail.webp",
+      "publishedAt": "2026-09-12T12:06:25.000Z",
+      "viewsCount": 51806,
+      "likesCount": 170,
+      "sharesCount": 182,
+      "commentsCount": 46,
+      "interactionsCount": 398,
+      "profileFollowersCount": 170597,
+      "mediaCount": 1,
+      "hashtags": [
+       "#viral",
+       "#uae",
+       "#license",
+       "#uaelicense"
+      ],
+      "mentions": [
+       {
+        "id": "prf_d57d91749dab3450b569fa6f32fa",
+        "platformId": "48824067804",
+        "profileHandle": "ecodriveuae"
+       }
+      ],
+      "platformId": "DdL8b9VIHV5",
+      "profilePlatformId": "62126221712",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/nichus.vlogz/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 31.232,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_5544f18b2a2bc676dbf256988926",
+      "matchedQueries": [
+       "onscreen"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_66aaf94b263e6e29967f8dc921bf",
+      "profileHandle": "karelvagner",
+      "profileDisplayName": "K a r e l  V a g n e r",
+      "format": "video",
+      "platformType": "reel",
+      "title": null,
+      "caption": "🤔🙈 Jak mě Dubaj 4× vyhodila z řidičáku 😅 Slováci si svůj řidičák v Emirátech jednoduše vymění. My Češi máme kvůli administrativě cestu trošku „zábavnější“, takže po 30 letech za volantem a bez nehody jsem si mohl udělat řidičák pěkně znovu. 😂 Říkal jsem si: Co by se asi tak mohlo stát? První teoretický test 67 % – vyhazov. Takže ego stranou a začal jsem se fakt učit. Asi 15× testy nanečisto, pravidla v angličtině, krizové situace, videa… až jsem teorii konečně dal. Pak přišly jízdy. „Karle, dej si předtím pár hodin s instruktorem,“ radili mi ostatní. Samozřejmě jsem si je nedal. 😂 První praktická zkouška, konec asi za 3 minuty, druhá za 4 a třetí za 5. Tady totiž řeší opravdu všechno, zrcátka, blinkry, ruce na volantu, vzdálenost od obrubníku… A každý neúspěšný pokus znamená zhruba dalších 4 500 Kč za nový test nebo další jízdu a zkoušku. Takže moje „ekonomicky racionálnější varianta“ se začala pěkně prodražovat. 😂 Je tu samozřejmě i Platinum varianta zhruba za 80 tisíc Kč, VIP servis a místo malého Nissanu třeba Gčko. Ale když už jsme se s Kájou rozhodli, že přesun do Emirátů bude taky o vystoupení z komfortní zóny, dali jsme si to od podlahy, bez zkratek a ekonomicky racionálněji. Kája byl mimochodem podstatně úspěšnější než já. 🩶 Zpětně ale chápu, proč jsou tady tak přísní. V Emirátech žijí lidé ze spousty zemí, takový malý Babylon, každý s jinými řidičskými návyky. Proto chtějí, aby všichni jezdili podle místních pravidel. Stálo mě to dost času, nervů i peněz a moje řidičské sebevědomí dostalo po 30 letech brutální ránu. 😂 Pak jsem ale zjistil, že rozhodně nejsem jediný. Hromada našich známých to dala až na třetí, čtvrtý nebo pátý pokus, takže se moje ego zase trochu uklidnilo. 😂🙏 Nakonec jsem to dal 💪 a úplně upřímně, jsem strašně rád, že už to mám za sebou. Další dubajská zkušenost splněna. ✅ Mějte krásný den 🤟",
+      "thumbnailMediaId": "med_26ede81b4036d6f37852aadac2e7",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/Derf-xCoT1h/thumbnail.webp",
+      "publishedAt": "2026-10-19T14:45:07.000Z",
+      "viewsCount": 51646,
+      "likesCount": 325,
+      "sharesCount": 0,
+      "commentsCount": 14,
+      "interactionsCount": 339,
+      "profileFollowersCount": 66880,
+      "mediaCount": 1,
+      "hashtags": [],
+      "mentions": [],
+      "platformId": "Derf-xCoT1h",
+      "profilePlatformId": "306244404",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/karelvagner/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 50.269,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_0fc2964e8019aacb1377341464dc",
+      "matchedQueries": [
+       "onscreen",
+       "said"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_c9bdeb9480a6f45e46578662e360",
+      "profileHandle": "nichus.vlogz",
+      "profileDisplayName": "Nizamuddin pulliyil musthafa",
+      "format": "video",
+      "platformType": "reel",
+      "title": null,
+      "caption": "DRIVING COURSE AT ECO DRIVE PART 2 #license #uae",
+      "thumbnailMediaId": "med_84c469c675a541400c138c7947f3",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DdWZg6WI0e6/thumbnail.webp",
+      "publishedAt": "2026-09-16T13:35:18.000Z",
+      "viewsCount": 50952,
+      "likesCount": 164,
+      "sharesCount": 88,
+      "commentsCount": 48,
+      "interactionsCount": 300,
+      "profileFollowersCount": 170452,
+      "mediaCount": 1,
+      "hashtags": [
+       "#license",
+       "#uae"
+      ],
+      "mentions": [
+       {
+        "id": "prf_d57d91749dab3450b569fa6f32fa",
+        "platformId": "48824067804",
+        "profileHandle": "ecodriveuae"
+       }
+      ],
+      "platformId": "DdWZg6WI0e6",
+      "profilePlatformId": "62126221712",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/nichus.vlogz/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 22.766,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_873fc5b8b64194f444f1714f9d4d",
+      "matchedQueries": [
+       "onscreen",
+       "said"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_c9bdeb9480a6f45e46578662e360",
+      "profileHandle": "nichus.vlogz",
+      "profileDisplayName": "Nizamuddin pulliyil musthafa",
+      "format": "video",
+      "platformType": "reel",
+      "title": null,
+      "caption": "GOT DRIVING LICENSE DREAM COME TRUE MOMENT THANKS TO ECO DRIVE #license #dubaï #trending #explore",
+      "thumbnailMediaId": "med_e3ab54975527a40a4cca9c2ef7bb",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/Dd56gXaxpkf/thumbnail.webp",
+      "publishedAt": "2026-09-30T08:36:32.000Z",
+      "viewsCount": 45210,
+      "likesCount": 245,
+      "sharesCount": 190,
+      "commentsCount": 49,
+      "interactionsCount": 484,
+      "profileFollowersCount": 170452,
+      "mediaCount": 1,
+      "hashtags": [
+       "#license",
+       "#dubaï",
+       "#trending",
+       "#explore"
+      ],
+      "mentions": [],
+      "platformId": "Dd56gXaxpkf",
+      "profilePlatformId": "62126221712",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/nichus.vlogz/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 38.7,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_cfa42859867e751fc20685d1a2cf",
+      "matchedQueries": [
+       "said",
+       "onscreen"
+      ],
+      "platform": "tiktok",
+      "profileId": "prf_3cac85bdcbeb3b42aa0fab23614b",
+      "profileHandle": "fathima_abdulla61",
+      "profileDisplayName": "fathima_abdulla",
+      "format": "video",
+      "platformType": "video",
+      "title": null,
+      "caption": "🚗 Ready to get your Dubai driving licence? Make your journey easier with Excellence Driving School! ✨ Regular Package starting at just AED 3,287, including VAT and licence issuance! ✅ No hidden charges ✅ 33 locations across Dubai ✅ No extra charges for evening & Saturday classes ✅ Free transportation across Dubai, Sharjah & Ajman (subject to availability) ✅ 4.5 Google customer service rating 🎁 Get an additional AED 500 OFF with my exclusive code FATHIM! 📞 Book now: 056 693 3660 🌐 https://www.excellencedriving.com/en #ExcellenceDrivingSchool #DubaiDrivingLicence #DubaiOffers",
+      "thumbnailMediaId": "med_a6afc13320ba6bb6b8a3a6123d56",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7706194934625225990/thumbnail.webp",
+      "publishedAt": "2026-11-09T15:32:31.000Z",
+      "viewsCount": 42000,
+      "likesCount": 93,
+      "sharesCount": 4,
+      "commentsCount": 0,
+      "interactionsCount": 97,
+      "profileFollowersCount": 43477,
+      "mediaCount": 1,
+      "hashtags": [
+       "#excellencedrivingschool",
+       "#dubaidrivinglicence",
+       "#dubaioffers"
+      ],
+      "mentions": [],
+      "platformId": "7706194934625225990",
+      "profilePlatformId": "201824828079697920",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/fathima_abdulla61/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 86,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_a9214a81b6b18f1470a5829ef6a0",
+      "matchedQueries": [
+       "caption"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_165abda09271768311d7c8edddc0",
+      "profileHandle": "city1016",
+      "profileDisplayName": "City1016",
+      "format": "video",
+      "platformType": "reel",
+      "title": null,
+      "caption": "Failed your driving test? The head of operations at Excellence Driving School says the problem usually isn’t the instructor. 🚗\n\nWe sat down with Mr. Khalid Javed, Head of Operations at @excellence.driving , to ask why so many learners blame their instructors after failing the final test. His answer might sting a little 😅\n\nWatch till the end for what actually separates the people who pass from the people who retake.\n\nBe honest: did you blame your instructor after a fail? 👇",
+      "thumbnailMediaId": "med_9f7d756ade337c35fbdd1e12f091",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/Dd1PkN2v7Qc/thumbnail.webp",
+      "publishedAt": "2026-09-28T13:00:05.000Z",
+      "viewsCount": 24316,
+      "likesCount": 1497,
+      "sharesCount": 90,
+      "commentsCount": 22,
+      "interactionsCount": 1609,
+      "profileFollowersCount": 150610,
+      "mediaCount": 1,
+      "hashtags": [],
+      "mentions": [
+       {
+        "id": null,
+        "platformId": null,
+        "profileHandle": "excellence.driving"
+       }
+      ],
+      "platformId": "Dd1PkN2v7Qc",
+      "profilePlatformId": "582762430",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/city1016/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 79.735,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_a5aa68169144b53aed43d3018f2b",
+      "matchedQueries": [
+       "said"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_8e85421994498d8c5fc3c715ca7a",
+      "profileHandle": "spoorthi.kirpa",
+      "profileDisplayName": "Spoorthi | Kannada Realtor Dubai",
+      "format": "video",
+      "platformType": "reel",
+      "title": null,
+      "caption": "Dubai Driving License 😅🙏🏻\n\n#dubai #kannada #viral #driving #license",
+      "thumbnailMediaId": "med_8e3f8d5e6e8b52a5180e8b13b7be",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/Df08OeboR9y/thumbnail.webp",
+      "publishedAt": "2026-11-17T03:16:24.000Z",
+      "viewsCount": 23605,
+      "likesCount": 588,
+      "sharesCount": null,
+      "commentsCount": 57,
+      "interactionsCount": 645,
+      "profileFollowersCount": 15878,
+      "mediaCount": 1,
+      "hashtags": [
+       "#dubai",
+       "#kannada",
+       "#viral",
+       "#driving",
+       "#license"
+      ],
+      "mentions": [],
+      "platformId": "Df08OeboR9y",
+      "profilePlatformId": "77251094943",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/spoorthi.kirpa/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 32.333,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_59d1cb25aa98a3d5d83e540a7520",
+      "matchedQueries": [
+       "said"
+      ],
+      "platform": "tiktok",
+      "profileId": "prf_7c55b3513870b2d0de7470da3df0",
+      "profileHandle": "misspopsasa",
+      "profileDisplayName": "Misspopsasa",
+      "format": "video",
+      "platformType": "video",
+      "title": null,
+      "caption": "WISH ME LUCK ON THE NEXT ONE 🥲  -btw this was the internal assessment only! #drivinglessons #drivingtest #drivinglicense #dubaidrivinglicense ",
+      "thumbnailMediaId": "med_6b63690cd2b255ca7ca47a90be23",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7688637127751421204/thumbnail.webp",
+      "publishedAt": "2026-09-23T07:58:57.000Z",
+      "viewsCount": 17000,
+      "likesCount": 336,
+      "sharesCount": 5,
+      "commentsCount": 35,
+      "interactionsCount": 376,
+      "profileFollowersCount": 393838,
+      "mediaCount": 1,
+      "hashtags": [
+       "#drivinglessons",
+       "#drivingtest",
+       "#drivinglicense",
+       "#dubaidrivinglicense"
+      ],
+      "mentions": [],
+      "platformId": "7688637127751421204",
+      "profilePlatformId": "6541659864103124994",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/misspopsasa/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 62,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_affb9e6af7abbebfdf20a4b4a57e",
+      "matchedQueries": [
+       "onscreen"
+      ],
+      "platform": "tiktok",
+      "profileId": "prf_e86da6c818c42060748be621492a",
+      "profileHandle": "user620358558126",
+      "profileDisplayName": "Nachricht",
+      "format": "video",
+      "platformType": "video",
+      "title": null,
+      "caption": "DESTRUIMOS NUESTROS TECLADOS EN LA VIDA REAL!⌨️ part 8 #viral #fyp #trending #foryoupage",
+      "thumbnailMediaId": "med_4ae269151a9c40c06b9cd8f387eb",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7669962742635171094/thumbnail.webp",
+      "publishedAt": "2026-08-04T00:12:49.000Z",
+      "viewsCount": 14200,
+      "likesCount": 100,
+      "sharesCount": 1,
+      "commentsCount": 9,
+      "interactionsCount": 110,
+      "profileFollowersCount": 21665,
+      "mediaCount": 1,
+      "hashtags": [],
+      "mentions": [],
+      "platformId": "7669962742635171094",
+      "profilePlatformId": "7354065248134038560",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/user620358558126/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 154,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_1ac5e17285b6ebae4251eb5f2a4e",
+      "matchedQueries": [
+       "caption"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_e8776963867c807c2dd47b32a3ea",
+      "profileHandle": "aishaaknowsdubai",
+      "profileDisplayName": "𝐀𝐢𝐬𝐡𝐚 𝐎𝐦𝐚𝐢𝐫 🇦🇪 عائشة",
+      "format": "video",
+      "platformType": "reel",
+      "title": null,
+      "caption": "Driving in Dubai gives you so much confidence and freedom ✨🚗\n\nGaladari Motor Driving Center LUMPSUM EXCLUSIVE OFFER is here — AED 5200 ONLY!\n\n✅ Unlimited Training Classes\n✅ Unlimited Initial Driving Assessment\n✅ Unlimited GMDC Parking Test\n💰 RTA Test at just AED 220 per attempt\n\n💳 Pay in 3 Easy Installments: 1500 | 2000 | 1700\n💳 Tabby & Tamara Available\n📅 RTA Test Appointment Within a Week — No Long Waits!\n📍 60+ Branches Across Dubai + Free Pick & Drop\n🕐 Training 7 Days a Week, No Class Restrictions\n\nVisit Muhammad Muzammil at Souk Extra Branch for the best assistance & fastest registration!\n📞 0505472760 | gmdc.ae\n\n#galadari #dubai🇦🇪 #driving #car #dubailicense",
+      "thumbnailMediaId": "med_039100060b73457bca862c43d769",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/Ddthlr5o_EG/thumbnail.webp",
+      "publishedAt": "2026-09-25T13:05:32.000Z",
+      "viewsCount": 12843,
+      "likesCount": 3,
+      "sharesCount": 0,
+      "commentsCount": 80,
+      "interactionsCount": 83,
+      "profileFollowersCount": 64065,
+      "mediaCount": 1,
+      "hashtags": [
+       "#galadari",
+       "#dubai",
+       "#driving",
+       "#car",
+       "#dubailicense"
+      ],
+      "mentions": [
+       {
+        "id": "prf_1615914084d877639677a1b3d8c9",
+        "platformId": "1969770571",
+        "profileHandle": "galadarimotordrivingcentre"
+       }
+      ],
+      "platformId": "Ddthlr5o_EG",
+      "profilePlatformId": "26275351585",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/aishaaknowsdubai/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 36.569,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_9687f9c20f4be6c119f1cd0d13f6",
+      "matchedQueries": [
+       "said"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_fd05eb1605797d36877388e5b93c",
+      "profileHandle": "virginradiodxb",
+      "profileDisplayName": "Virgin Radio Dubai 104.4",
+      "format": "video",
+      "platformType": "reel",
+      "title": null,
+      "caption": "Would you go on a boat with captain big rossi? 🚤😂",
+      "thumbnailMediaId": "med_d21cf9d56cbb500967563f28842f",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/De4EGXxoNWm/thumbnail.webp",
+      "publishedAt": "2026-10-24T12:00:00.000Z",
+      "viewsCount": 12318,
+      "likesCount": 144,
+      "sharesCount": 0,
+      "commentsCount": 16,
+      "interactionsCount": 160,
+      "profileFollowersCount": 230588,
+      "mediaCount": 1,
+      "hashtags": [],
+      "mentions": [],
+      "platformId": "De4EGXxoNWm",
+      "profilePlatformId": "377969587",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/virginradiodxb/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 76.3,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_a1e4abb850d8aadfb1b0cddc7b68",
+      "matchedQueries": [
+       "caption",
+       "hashtag"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_972f4612b886555ead1adf98ab2f",
+      "profileHandle": "news18kerala",
+      "profileDisplayName": "News18 Kerala",
+      "format": "video",
+      "platformType": "reel",
+      "title": null,
+      "caption": "Dubai Driving License | ദുബായ് ഡ്രൈവിങ് ലൈസൻസ് ഇനി എളുപ്പത്തിൽ നേടാം |AI Smart Yard Test | RTA \n\n#dubaidrivinglicense #rta #ai #smartyardtest",
+      "thumbnailMediaId": "med_756940f4aefafebe8cb19ca5741d",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/Dd9QoJAFCGI/thumbnail.webp",
+      "publishedAt": "2026-10-01T15:44:42.000Z",
+      "viewsCount": 11432,
+      "likesCount": 101,
+      "sharesCount": 100,
+      "commentsCount": 1,
+      "interactionsCount": 202,
+      "profileFollowersCount": 580988,
+      "mediaCount": 1,
+      "hashtags": [
+       "#dubaidrivinglicense",
+       "#rta",
+       "#ai",
+       "#smartyardtest"
+      ],
+      "mentions": [],
+      "platformId": "Dd9QoJAFCGI",
+      "profilePlatformId": "8119209607",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/news18kerala/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 52.616,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_88791d5b6e6db203ba5d1240a42c",
+      "matchedQueries": [
+       "caption"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_4efb69b92faf6f7b6be26270d474",
+      "profileHandle": "trufflemandubai",
+      "profileDisplayName": "Massimo Vidoni",
+      "format": "video",
+      "platformType": "reel",
+      "title": null,
+      "caption": "I❤️🇦🇪 ! Thank you @dubaitv for spreading the news!  I suggest all my car lovers friends to try it \nRta test at home by Aber!",
+      "thumbnailMediaId": "med_8ffff1cb193292c9104e5495beaa",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/De1SVX3IdvC/thumbnail.webp",
+      "publishedAt": "2026-10-23T10:00:20.000Z",
+      "viewsCount": 11235,
+      "likesCount": 2650,
+      "sharesCount": null,
+      "commentsCount": 12,
+      "interactionsCount": 2662,
+      "profileFollowersCount": 541869,
+      "mediaCount": 1,
+      "hashtags": [],
+      "mentions": [
+       {
+        "id": "prf_1e6cfa41c2cb0a7af4779b5e6f28",
+        "platformId": "220343467",
+        "profileHandle": "dubaitv"
+       }
+      ],
+      "platformId": "De1SVX3IdvC",
+      "profilePlatformId": "805669972",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/trufflemandubai/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 60,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_bab68a3527fe89c27a25ecd577d5",
+      "matchedQueries": [
+       "onscreen",
+       "said"
+      ],
+      "platform": "tiktok",
+      "profileId": "prf_7c55b3513870b2d0de7470da3df0",
+      "profileHandle": "misspopsasa",
+      "profileDisplayName": "Misspopsasa",
+      "format": "video",
+      "platformType": "video",
+      "title": null,
+      "caption": "I CAN FINALLY DRIVE IN DUBAI! 🇦🇪✨ #dubai #drivingschool ",
+      "thumbnailMediaId": "med_8f8f43827dc3021fe4cec412ebf4",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7699497477061365012/thumbnail.webp",
+      "publishedAt": "2026-10-22T14:22:38.000Z",
+      "viewsCount": 11100,
+      "likesCount": 370,
+      "sharesCount": 2,
+      "commentsCount": 18,
+      "interactionsCount": 390,
+      "profileFollowersCount": 393838,
+      "mediaCount": 1,
+      "hashtags": [
+       "#dubai",
+       "#drivingschool"
+      ],
+      "mentions": [],
+      "platformId": "7699497477061365012",
+      "profilePlatformId": "6541659864103124994",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/misspopsasa/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 22,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_a42d26a0523d1192a6d017eef1b6",
+      "matchedQueries": [
+       "said"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_88f6333ff5558e5a54e83cf515e5",
+      "profileHandle": "dannyswole",
+      "profileDisplayName": "Danny Jakab",
+      "format": "video",
+      "platformType": "reel",
+      "title": null,
+      "caption": "; telling one of my many stories of my Air Force career on Veteran’s Day. \n\n#military #veteran #airforce #gym #explore",
+      "thumbnailMediaId": "med_1053c3027d413844189ce56789f6",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/Dfp6gM6hv4s/thumbnail.webp",
+      "publishedAt": "2026-11-12T20:36:53.000Z",
+      "viewsCount": 9047,
+      "likesCount": 357,
+      "sharesCount": null,
+      "commentsCount": 12,
+      "interactionsCount": 369,
+      "profileFollowersCount": 748837,
+      "mediaCount": 1,
+      "hashtags": [
+       "#military",
+       "#veteran",
+       "#airforce",
+       "#gym",
+       "#explore"
+      ],
+      "mentions": [],
+      "platformId": "Dfp6gM6hv4s",
+      "profilePlatformId": "27168005",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/dannyswole/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 1086.666,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_25afd1fba1adfa7b089a1f885508",
+      "matchedQueries": [
+       "said"
+      ],
+      "platform": "tiktok",
+      "profileId": "prf_22b3d061c41c6a0562df458f504e",
+      "profileHandle": "carology.ae",
+      "profileDisplayName": "Carology.ae",
+      "format": "video",
+      "platformType": "video",
+      "title": null,
+      "caption": "NEVER THOUGHT YOU COULD OWN ONE? THINK AGAIN This 2014 Range Rover Sports HSE  is going for just 40,000 Dhs!!! ALL INCLUSIVE: ✔️ Insurance ✔️ RTA Passing ✔️ Registration 📞 Call Carology Now 058-9-10-11-12 #carologyae #usedcarsforsale #allinclusive #rangerover #rangeroversports",
+      "thumbnailMediaId": "med_94db3169f3b6469c2f4bdfb29198",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7696545317973478674/thumbnail.webp",
+      "publishedAt": "2026-10-14T15:26:44.000Z",
+      "viewsCount": 7866,
+      "likesCount": 137,
+      "sharesCount": 19,
+      "commentsCount": 4,
+      "interactionsCount": 160,
+      "profileFollowersCount": 46739,
+      "mediaCount": 1,
+      "hashtags": [
+       "#carologyae",
+       "#usedcarsforsale",
+       "#allinclusive",
+       "#rangerover",
+       "#rangeroversports"
+      ],
+      "mentions": [],
+      "platformId": "7696545317973478674",
+      "profilePlatformId": "7251599614532502533",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/carology.ae/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 192,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_a5b6a55700c80e4bd47321a1cb87",
+      "matchedQueries": [
+       "said"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_9d559766c5eaffa04263fb37bd4c",
+      "profileHandle": "travelwithbalnur",
+      "profileDisplayName": "Travel with Balnur",
+      "format": "video",
+      "platformType": "reel",
+      "title": null,
+      "caption": "Before starting my UAE driving journey, I heard stories of people taking up to two years and repeatedly failing exams!\nDespite these warnings, I stayed calm, prepared thoroughly, and passed all 4 exams on my first attempt! 🎉\n3 months, AED 3,300 for training and exams, plus AED 322 for my digital and physical driving licence!\nAlhamdulillah! Another milestone achieved in Ras Al Khaimah! 🇦🇪❤️\n\n#rasalkhaimah #uaedrivinglicense #travelwithbalnur",
+      "thumbnailMediaId": "med_93c773b5b48b4b67edd0a443e212",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DfHriLEMFXX/thumbnail.webp",
+      "publishedAt": "2026-10-30T13:27:14.000Z",
+      "viewsCount": 7855,
+      "likesCount": 192,
+      "sharesCount": 0,
+      "commentsCount": 22,
+      "interactionsCount": 214,
+      "profileFollowersCount": 381213,
+      "mediaCount": 1,
+      "hashtags": [
+       "#rasalkhaimah",
+       "#uaedrivinglicense",
+       "#travelwithbalnur"
+      ],
+      "mentions": [],
+      "platformId": "DfHriLEMFXX",
+      "profilePlatformId": "1941901402",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/travelwithbalnur/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 190.832,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_863b41cda7483e88b2d55901a4c1",
+      "matchedQueries": [
+       "said"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_0c691721d5ebbac3a2249993eeaa",
+      "profileHandle": "legallyyoursdubai",
+      "profileDisplayName": "Chinar Jethwani",
+      "format": "video",
+      "platformType": "reel",
+      "title": null,
+      "caption": "Driving license process in Dubai | How to obtain a driving license in Dubai 🚘\n\n#dubai #legal #uae #dubailife #mydubai \n\n[UAE, Dubai, MOHRE, Sick Leave, DHA, medical certificate, Termination, Maternity Leave, Resignation, Redundancy, Employees, Employer, Employment, Expats, Indians, Asians, Legal, Rules, Labour Law, Legally Yours Dubai, India, Company, Law, Ramadan, Holy Month, Ramadan in Dubai, Muslims, Non-Muslims, Islamic Country, Islam, ILOE, Insurance, Job Loss Insurance, Middle East Crisis, Dubai situation, War, Iran, US, economy]",
+      "thumbnailMediaId": "med_bf4b0c5497dcbd8d491bf425bd41",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DfCKt-UB8P8/thumbnail.webp",
+      "publishedAt": "2026-10-28T10:00:06.000Z",
+      "viewsCount": 7736,
+      "likesCount": 108,
+      "sharesCount": null,
+      "commentsCount": 17,
+      "interactionsCount": 125,
+      "profileFollowersCount": 10698,
+      "mediaCount": 1,
+      "hashtags": [
+       "#dubai",
+       "#legal",
+       "#uae",
+       "#dubailife",
+       "#mydubai"
+      ],
+      "mentions": [],
+      "platformId": "DfCKt-UB8P8",
+      "profilePlatformId": "33497567839",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/legallyyoursdubai/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 105.486,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_f5f40b28d70d45ab3804acc27e16",
+      "matchedQueries": [
+       "onscreen"
+      ],
+      "platform": "tiktok",
+      "profileId": "prf_e65d3da1b60bdece53d5e6f61cfc",
+      "profileHandle": "filipinaanndubai",
+      "profileDisplayName": "FilipinaAnnDubai زينب",
+      "format": "video",
+      "platformType": "video",
+      "title": null,
+      "caption": "Ready ka na bang kumuha ng driving license? 🚗 @ECO DRIVE DUBAI  Check out Eco Drive Driving Institute in the center of Dubai! With their exclusive limited-time offer, choose from 2 amazing packages starting from just AED 698! 🙌 Easy payment plans, no waiting time for classes and tests, fast-track classes, 3 free test attempts, and more! 💯 Don’t miss out—book today and start your driving journey with Eco Drive! 🚘 📞0502178907",
+      "thumbnailMediaId": "med_01c49b7184e0bad94ee8b48e12f2",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7684619769382718740/thumbnail.webp",
+      "publishedAt": "2026-09-12T12:09:31.000Z",
+      "viewsCount": 7204,
+      "likesCount": 71,
+      "sharesCount": 28,
+      "commentsCount": 18,
+      "interactionsCount": 117,
+      "profileFollowersCount": 236844,
+      "mediaCount": 1,
+      "hashtags": [],
+      "mentions": [
+       {
+        "id": "prf_a4b5c5b3f05c813bbcf33f042eee",
+        "platformId": "7185101471678465025",
+        "profileHandle": "ecodrivedrivinginstitute"
+       }
+      ],
+      "platformId": "7684619769382718740",
+      "profilePlatformId": "86812601560522753",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/filipinaanndubai/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 65,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_d94d09ad18386cf26a5f5dcaafc8",
+      "matchedQueries": [
+       "onscreen"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_c9bdeb9480a6f45e46578662e360",
+      "profileHandle": "nichus.vlogz",
+      "profileDisplayName": "Nizamuddin pulliyil musthafa",
+      "format": "video",
+      "platformType": "reel",
+      "title": null,
+      "caption": "DRIVING LICENESE JOURNEY THANKS TO ECO DRIVE #viral #license #new #licensetocreate",
+      "thumbnailMediaId": "med_91a410a963d7d880790593c174e2",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DdoDtO0I3Av/thumbnail.webp",
+      "publishedAt": "2026-09-23T10:12:35.000Z",
+      "viewsCount": 7076,
+      "likesCount": 149,
+      "sharesCount": 89,
+      "commentsCount": 26,
+      "interactionsCount": 264,
+      "profileFollowersCount": 170452,
+      "mediaCount": 1,
+      "hashtags": [
+       "#viral",
+       "#license",
+       "#new",
+       "#licensetocreate"
+      ],
+      "mentions": [],
+      "platformId": "DdoDtO0I3Av",
+      "profilePlatformId": "62126221712",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/nichus.vlogz/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 46.508,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_6387d56e692ae62d00d7a29ede8f",
+      "matchedQueries": [
+       "caption",
+       "hashtag",
+       "onscreen"
+      ],
+      "platform": "tiktok",
+      "profileId": "prf_7c55b3513870b2d0de7470da3df0",
+      "profileHandle": "misspopsasa",
+      "profileDisplayName": "Misspopsasa",
+      "format": "video",
+      "platformType": "video",
+      "title": null,
+      "caption": "FINAL RTA ROAD TEST Let’s gooooo! #rtaroadtest #dubai #",
+      "thumbnailMediaId": "med_15e7691b1abb946176d4c18143fa",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7699425032296271125/thumbnail.webp",
+      "publishedAt": "2026-10-22T09:41:32.000Z",
+      "viewsCount": 7058,
+      "likesCount": 105,
+      "sharesCount": 1,
+      "commentsCount": 6,
+      "interactionsCount": 112,
+      "profileFollowersCount": 393838,
+      "mediaCount": 1,
+      "hashtags": [
+       "#rtaroadtest",
+       "#dubai"
+      ],
+      "mentions": [],
+      "platformId": "7699425032296271125",
+      "profilePlatformId": "6541659864103124994",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/misspopsasa/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 55,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_f686ef409dec208935820ea7fe45",
+      "matchedQueries": [
+       "onscreen"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_1615914084d877639677a1b3d8c9",
+      "profileHandle": "galadarimotordrivingcentre",
+      "profileDisplayName": "Galadari Driving School",
+      "format": "video",
+      "platformType": "reel",
+      "title": null,
+      "caption": "Looking for a reliable, cost-effective way to get your driving license in Dubai? Register for our signature management solution today and enjoy structured training with Dubai’s finest professional instructors.\n\n✨ Why choose this package?\n• Affordable & Transparent\n• Flexible Timings\n📍 Locations: Al Qusais, Al Quoz, Muhaisnah & multiple branches across Dubai.\n💳 Flexible payment options available with Tabby and Tamara.\n\n📞 Call us now: 600 595956\n📲 WhatsApp: +971 50 880 5757\n🌐 Visit: www.gmdc.ae\n\n#galadarimotordrivingcentre #dubaidrivingschool #UAE #dubailicense",
+      "thumbnailMediaId": "med_5b0218b97558bbfdc94a6d5e2e99",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DfhMd4Qs_56/thumbnail.webp",
+      "publishedAt": "2026-11-09T11:16:40.000Z",
+      "viewsCount": 6179,
+      "likesCount": 138,
+      "sharesCount": null,
+      "commentsCount": 55,
+      "interactionsCount": 193,
+      "profileFollowersCount": 71435,
+      "mediaCount": 1,
+      "hashtags": [
+       "#galadarimotordrivingcentre",
+       "#dubaidrivingschool",
+       "#uae",
+       "#dubailicense"
+      ],
+      "mentions": [],
+      "platformId": "DfhMd4Qs_56",
+      "profilePlatformId": "1969770571",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/galadarimotordrivingcentre/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 25.981,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_939c43f0c8e13c6198bb8f1c3dee",
+      "matchedQueries": [
+       "said",
+       "onscreen"
+      ],
+      "platform": "tiktok",
+      "profileId": "prf_7c55b3513870b2d0de7470da3df0",
+      "profileHandle": "misspopsasa",
+      "profileDisplayName": "Misspopsasa",
+      "format": "video",
+      "platformType": "video",
+      "title": null,
+      "caption": "RTA PARKING ✅  #dubaidrivinglicense #rtadubai ",
+      "thumbnailMediaId": "med_716b5762cb42df4d5b76dc217b99",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7694595982767492373/thumbnail.webp",
+      "publishedAt": "2026-10-09T09:22:20.000Z",
+      "viewsCount": 6040,
+      "likesCount": 96,
+      "sharesCount": 0,
+      "commentsCount": 16,
+      "interactionsCount": 112,
+      "profileFollowersCount": 393838,
+      "mediaCount": 1,
+      "hashtags": [
+       "#dubaidrivinglicense",
+       "#rtadubai"
+      ],
+      "mentions": [],
+      "platformId": "7694595982767492373",
+      "profilePlatformId": "6541659864103124994",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/misspopsasa/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 11,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_9783b25781868e1afdf7e89f4255",
+      "matchedQueries": [
+       "said"
+      ],
+      "platform": "tiktok",
+      "profileId": "prf_16a496f78c6b4fb34e5505724f40",
+      "profileHandle": "tradebani",
+      "profileDisplayName": "TradeBani",
+      "format": "video",
+      "platformType": "video",
+      "title": null,
+      "caption": "It gets better 💔 #parking #parallel ",
+      "thumbnailMediaId": "med_92ea68c8b7cd99edbd971b39a4c9",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7637563767219309846/thumbnail.webp",
+      "publishedAt": "2026-05-08T16:48:12.000Z",
+      "viewsCount": 4749,
+      "likesCount": 353,
+      "sharesCount": 8,
+      "commentsCount": 12,
+      "interactionsCount": 373,
+      "profileFollowersCount": 60531,
+      "mediaCount": 1,
+      "hashtags": [
+       "#parking",
+       "#parallel"
+      ],
+      "mentions": [],
+      "platformId": "7637563767219309846",
+      "profilePlatformId": "6641690224148905990",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/tradebani/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 20,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_9a7f00591675d53dde781ce4547f",
+      "matchedQueries": [
+       "said"
+      ],
+      "platform": "tiktok",
+      "profileId": "prf_6bd0e678ac01e2c93c9a5cca5fca",
+      "profileHandle": "bexblah",
+      "profileDisplayName": "rebecca",
+      "format": "video",
+      "platformType": "video",
+      "title": null,
+      "caption": "learning to drive in my 30s update!!!!  #learningtodrive #drivingtest #storytime ",
+      "thumbnailMediaId": "med_9074827b8e7a0b9139c16e1f93ad",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7612222606170672406/thumbnail.webp",
+      "publishedAt": "2026-03-01T09:51:35.000Z",
+      "viewsCount": 4604,
+      "likesCount": 144,
+      "sharesCount": 3,
+      "commentsCount": 6,
+      "interactionsCount": 153,
+      "profileFollowersCount": 29734,
+      "mediaCount": 1,
+      "hashtags": [
+       "#learningtodrive",
+       "#drivingtest",
+       "#storytime"
+      ],
+      "mentions": [],
+      "platformId": "7612222606170672406",
+      "profilePlatformId": "6719897920893895686",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/bexblah/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 45,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_e874bb470cf129ad094642425d44",
+      "matchedQueries": [
+       "caption"
+      ],
+      "platform": "tiktok",
+      "profileId": "prf_8eedf8fb3bd9caf26ad2804df330",
+      "profileHandle": "itsyourgeneva",
+      "profileDisplayName": "GENEVA REYES ON YT 🇦🇪",
+      "format": "video",
+      "platformType": "video",
+      "title": null,
+      "caption": "Hello, September 1st! ✨ It took me more than a year! 😭 It’s been a long journey, but I finally made it to the finish line. After being on and off, so many reschedules, stress, tears, failures, and a LOT of effort… I finally got my driving license! 🥳🚗🇦🇪 Now I really understand why getting a driving license in the UAE is such a BIG achievement. It’s not easy, definitely NOT CHEAP, and you won’t know how hard it is until you actually go through it especially here in Dubai. 🥳 Initial driving — failed 3x  Parking — failed 2x  RTA parking — failed 2x  Final road test — failed 1x  Student permit renewed — 3x 😭😂 And yes, I’m gonna flex this because I WORKED HARD FOR IT! 😎 TYL!  Driving School : @drivedubai ",
+      "thumbnailMediaId": "med_d81cb3a6790a19417fe05d7ac345",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7680528210269981972/thumbnail.webp",
+      "publishedAt": "2026-09-01T11:32:15.000Z",
+      "viewsCount": 4550,
+      "likesCount": 79,
+      "sharesCount": 10,
+      "commentsCount": 28,
+      "interactionsCount": 117,
+      "profileFollowersCount": 71744,
+      "mediaCount": 1,
+      "hashtags": [],
+      "mentions": [],
+      "platformId": "7680528210269981972",
+      "profilePlatformId": "6550572309353480194",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/itsyourgeneva/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 13,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_f835a42311b61a4cdfcab6135c13",
+      "matchedQueries": [
+       "onscreen"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_9adf5ef10ca4af8853b5bc164536",
+      "profileHandle": "diaryofvish",
+      "profileDisplayName": "Vishnupriya Arora",
+      "format": "video",
+      "platformType": "reel",
+      "title": null,
+      "caption": "iykyk 😞\n\n.\n#dubai #rta #rtadubai #parkinggarage #claude",
+      "thumbnailMediaId": "med_bab041f362046b26a6063003305b",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DeKRdRZMyUH/thumbnail.webp",
+      "publishedAt": "2026-10-06T17:02:29.000Z",
+      "viewsCount": 4212,
+      "likesCount": 60,
+      "sharesCount": 17,
+      "commentsCount": 17,
+      "interactionsCount": 94,
+      "profileFollowersCount": 12905,
+      "mediaCount": 1,
+      "hashtags": [
+       "#dubai",
+       "#rta",
+       "#rtadubai",
+       "#parkinggarage",
+       "#claude"
+      ],
+      "mentions": [],
+      "platformId": "DeKRdRZMyUH",
+      "profilePlatformId": "1768800457",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/diaryofvish/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 13.732,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_9c522aa1c44d2b5bb91015d35489",
+      "matchedQueries": [
+       "said"
+      ],
+      "platform": "tiktok",
+      "profileId": "prf_16a496f78c6b4fb34e5505724f40",
+      "profileHandle": "tradebani",
+      "profileDisplayName": "TradeBani",
+      "format": "video",
+      "platformType": "video",
+      "title": null,
+      "caption": "The world is yours! Keep being the annoying guy, the pestering guy, there’s always a solution #motivation #business #lifeadvice",
+      "thumbnailMediaId": "med_76c60de5aa6eb26fbf1c9b7e6524",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7690670622682254614/thumbnail.webp",
+      "publishedAt": "2026-09-28T19:30:00.000Z",
+      "viewsCount": 3950,
+      "likesCount": 357,
+      "sharesCount": 7,
+      "commentsCount": 12,
+      "interactionsCount": 376,
+      "profileFollowersCount": 60531,
+      "mediaCount": 1,
+      "hashtags": [
+       "#motivation",
+       "#business",
+       "#lifeadvice"
+      ],
+      "mentions": [],
+      "platformId": "7690670622682254614",
+      "profilePlatformId": "6641690224148905990",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/tradebani/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 180,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_4aec2660b5f807903539b2eeee4a",
+      "matchedQueries": [
+       "onscreen"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_d8d4a990007363ec8a79c8aa33c3",
+      "profileHandle": "cars24uae",
+      "profileDisplayName": "Cars24Arabia",
+      "format": "video",
+      "platformType": "reel",
+      "title": null,
+      "caption": "Some car mistakes can turn out to be quite costly... 🙈\n\nEpisode 1 of Driving School is here. Tell us below...are you team BMW or Merc?\n\n(For entertainment only. This video is not driving instruction and does not represent a real driving school.)\n\n#Dubaicars #Dubai #DrivingInDubai #uaecars #dubaireels",
+      "thumbnailMediaId": "med_47dd962703fc060b2b550b95ef76",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/Df44tXTvt01/thumbnail.webp",
+      "publishedAt": "2026-11-18T16:00:10.000Z",
+      "viewsCount": 3882,
+      "likesCount": 40,
+      "sharesCount": null,
+      "commentsCount": 0,
+      "interactionsCount": 40,
+      "profileFollowersCount": 54388,
+      "mediaCount": 1,
+      "hashtags": [
+       "#dubaicars",
+       "#dubai",
+       "#drivingindubai",
+       "#uaecars",
+       "#dubaireels"
+      ],
+      "mentions": [],
+      "platformId": "Df44tXTvt01",
+      "profilePlatformId": "46764465908",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/cars24uae/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 67.305,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_e98647fed27d99ff3b11775123be",
+      "matchedQueries": [
+       "said",
+       "onscreen",
+       "hashtag"
+      ],
+      "platform": "tiktok",
+      "profileId": "prf_0b1457a3f06e22c552bdf6df858c",
+      "profileHandle": "jaycuteofficial_",
+      "profileDisplayName": "🤺J͎A͎Y͎C͎U͎T͎E͎OFFICIAL✪",
+      "format": "video",
+      "platformType": "video",
+      "title": null,
+      "caption": "My Experience Obtaining a  Drivers License in UAE 🇦🇪  #uaedrivinglicense #rtatest ",
+      "thumbnailMediaId": "med_e6afacd978be8663facc813a262b",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7717285500914076946/thumbnail.webp",
+      "publishedAt": "2026-12-09T12:49:18.000Z",
+      "viewsCount": 3035,
+      "likesCount": 235,
+      "sharesCount": 2,
+      "commentsCount": 60,
+      "interactionsCount": 297,
+      "profileFollowersCount": 1398646,
+      "mediaCount": 1,
+      "hashtags": [
+       "#uaedrivinglicense",
+       "#rtatest"
+      ],
+      "mentions": [],
+      "platformId": "7717285500914076946",
+      "profilePlatformId": "6991529430560719878",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/jaycuteofficial_/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 944,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_a0dbe255c083b5addf8b88c910ae",
+      "matchedQueries": [
+       "onscreen"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_6bc02094481df6fa437cc9a49aeb",
+      "profileHandle": "excellence.driving",
+      "profileDisplayName": "Excellence Driving",
+      "format": "video",
+      "platformType": "reel",
+      "title": null,
+      "caption": "Being recognised is one thing. Earning that trust every day is another.\n\nFor us, it comes down to making the driving journey more convenient, supportive and focused on helping every student become a confident driver.\n\nStart your journey with Excellence. Call 600 515154.\n\n#ExcellenceDriving #DrivingDubai #LearnToDrive #Dubai",
+      "thumbnailMediaId": "med_89df084fcab44f14cead69a3c4fc",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DfPX_m-y1h_/thumbnail.webp",
+      "publishedAt": "2026-11-02T13:06:59.000Z",
+      "viewsCount": 2923,
+      "likesCount": 43,
+      "sharesCount": null,
+      "commentsCount": 1,
+      "interactionsCount": 44,
+      "profileFollowersCount": 25600,
+      "mediaCount": 1,
+      "hashtags": [
+       "#excellencedriving",
+       "#drivingdubai",
+       "#learntodrive",
+       "#dubai"
+      ],
+      "mentions": [],
+      "platformId": "DfPX_m-y1h_",
+      "profilePlatformId": "24805278189",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/excellence.driving/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 53.972,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_a06cb3d48e02bfcd434ac5eba6a3",
+      "matchedQueries": [
+       "onscreen"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_1615914084d877639677a1b3d8c9",
+      "profileHandle": "galadarimotordrivingcentre",
+      "profileDisplayName": "Galadari Driving School",
+      "format": "video",
+      "platformType": "reel",
+      "title": null,
+      "caption": "From everyday work to big moments of celebration, nothing beats coming together as GMDC to mark the spirit of the UAE. Wishing everyone a joyful and memorable National Day! 🇦🇪❤️\n#GMDC #TeamSpirit #UAENationalDay #EidAlEtihad #uae",
+      "thumbnailMediaId": "med_189fc45a19cf76918ea0c1e1e3ac",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DgZEhgmslra/thumbnail.webp",
+      "publishedAt": "2026-12-01T04:01:40.000Z",
+      "viewsCount": 2912,
+      "likesCount": 83,
+      "sharesCount": null,
+      "commentsCount": 0,
+      "interactionsCount": 83,
+      "profileFollowersCount": 71385,
+      "mediaCount": 1,
+      "hashtags": [
+       "#gmdc",
+       "#teamspirit",
+       "#uaenationalday",
+       "#eidaletihad",
+       "#uae"
+      ],
+      "mentions": [],
+      "platformId": "DgZEhgmslra",
+      "profilePlatformId": "1969770571",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/galadarimotordrivingcentre/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 50.533,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_24c377b7af1470b6b16c1bba467d",
+      "matchedQueries": [
+       "onscreen"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_6bc02094481df6fa437cc9a49aeb",
+      "profileHandle": "excellence.driving",
+      "profileDisplayName": "Excellence Driving",
+      "format": "video",
+      "platformType": "reel",
+      "title": null,
+      "caption": "One failed test doesn’t erase all the progress you’ve already made.\n\nUse the feedback, work on the areas that need improvement and go into your next attempt better prepared.\n\nNeed help getting back on track? Call 600 515154.\n\n#ExcellenceDriving #DrivingTest #DubaiDrivingLicense #LearnToDrive #DrivingSchoolDubai",
+      "thumbnailMediaId": "med_66ef9647ea2082891b4c96a5dad7",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/Det5vTcjwKY/thumbnail.webp",
+      "publishedAt": "2026-10-20T13:07:30.000Z",
+      "viewsCount": 2638,
+      "likesCount": 49,
+      "sharesCount": null,
+      "commentsCount": 2,
+      "interactionsCount": 51,
+      "profileFollowersCount": 25600,
+      "mediaCount": 1,
+      "hashtags": [
+       "#excellencedriving",
+       "#drivingtest",
+       "#dubaidrivinglicense",
+       "#learntodrive",
+       "#drivingschooldubai"
+      ],
+      "mentions": [],
+      "platformId": "Det5vTcjwKY",
+      "profilePlatformId": "24805278189",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/excellence.driving/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 61.353,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_33d3d194459dc950ee71d4521e2a",
+      "matchedQueries": [
+       "caption"
+      ],
+      "platform": "tiktok",
+      "profileId": "prf_79cc08e27a009b38de62d0acbc7d",
+      "profileHandle": "nuktadubai",
+      "profileDisplayName": "Nukta Dubai",
+      "format": "video",
+      "platformType": "video",
+      "title": null,
+      "caption": "Could you get a UAE driving licence without taking a test? If your driving licence was issued in one of 50+ approved countries, the answer could be yes. Dubai allows eligible residents to exchange their foreign licence without attending driving school or taking a road test. You’ll still need a valid licence, an eye test and, in some cases, embassy verification or translated documents before applying. Not on the approved list? The standard RTA driving process, including training and tests, still applies. Follow us for more UAE transport updates and Dubai expat guides. Video source: abdulla_dubai UAE driving licence | Dubai RTA | UAE expats | Driving licence exchange | Dubai roads",
+      "thumbnailMediaId": "med_42ba2ae2c9d9cab4f3a990ae5397",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7645587314986454279/thumbnail.webp",
+      "publishedAt": "2026-05-30T07:43:36.000Z",
+      "viewsCount": 2244,
+      "likesCount": 31,
+      "sharesCount": 1,
+      "commentsCount": 1,
+      "interactionsCount": 33,
+      "profileFollowersCount": 75520,
+      "mediaCount": 1,
+      "hashtags": [],
+      "mentions": [],
+      "platformId": "7645587314986454279",
+      "profilePlatformId": "7336940108421743618",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/nuktadubai/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 10,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_25d8ab915524e418546e48f5d6b3",
+      "matchedQueries": [
+       "said"
+      ],
+      "platform": "tiktok",
+      "profileId": "prf_54ff2cb29965146959f6ac98c7b3",
+      "profileHandle": "business_academy10",
+      "profileDisplayName": "Lynda_youtseu",
+      "format": "video",
+      "platformType": "video",
+      "title": null,
+      "caption": "#titokafrique🇧🇯🇹🇬🇳🇬🇨🇮🇸🇳🇨🇲🇬🇦🇨🇩🇨🇬🇳🇪🇬🇳🇬🇼🇧🇫 #tiktokuae🇦🇪🇦🇪🇦🇪🇦🇪 #achatdevoitureadubai #bestcardeller #tiktokafrique🇳🇬🇨🇬🇨🇮🇨🇲🇬🇳🇬🇼🇧🇯🇹🇬🇳🇪🇧🇫 ",
+      "thumbnailMediaId": "med_26afc1bfebe70890c290fd10accc",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7613323536781823254/thumbnail.webp",
+      "publishedAt": "2026-03-04T09:03:49.000Z",
+      "viewsCount": 1175,
+      "likesCount": 58,
+      "sharesCount": 2,
+      "commentsCount": 7,
+      "interactionsCount": 67,
+      "profileFollowersCount": 78461,
+      "mediaCount": 1,
+      "hashtags": [
+       "#titokafrique🇧🇯🇹🇬🇳🇬🇨🇮🇸🇳🇨🇲🇬🇦🇨🇩🇨🇬🇳🇪🇬🇳🇬🇼🇧🇫",
+       "#tiktokuae🇦🇪🇦🇪🇦🇪🇦🇪",
+       "#achatdevoitureadubai",
+       "#bestcardeller",
+       "#tiktokafrique🇳🇬🇨🇬🇨🇮🇨🇲🇬🇳🇬🇼🇧🇯🇹🇬🇳🇪🇧🇫"
+      ],
+      "mentions": [],
+      "platformId": "7613323536781823254",
+      "profilePlatformId": "7353557247630328865",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/business_academy10/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 61,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_5ce22031a65bd9b61311b464ede0",
+      "matchedQueries": [
+       "caption"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_ae6269bce367f207dba7159bbd95",
+      "profileHandle": "cargarageautomotive",
+      "profileDisplayName": "Car Garage",
+      "format": "video",
+      "platformType": "reel",
+      "title": null,
+      "caption": "🚗 RTA Passing Inspection & Pre-Purchase Car Checkup | Professional Automotive Garage\n\nBuying a used car or preparing for RTA passing?\nAvoid unexpected repair costs with our complete vehicle inspection service.\n\n✔ Suspension Checkup\n✔ Engine Oil Leakage Inspection\n✔ Road Test Drive\n✔ Exhaust Emissions Testing\n✔ Smoke CO Test with Machine\n✔ Engine & Transmission Check\n✔ Headlight & Electrical Inspection\n✔ Full Computer Diagnostic Report\n✔ Paint & Body Checkup\n\nGet a detailed inspection report for better safety, performance, and smooth RTA passing.\n\n📍 Trusted Automotive Garage\n📞 Book Your Vehicle Inspection Today\n💬 Message us for appointment & inspection charges.\n\n#RTAPassing #CarInspection #PrePurchaseInspection #AutoGarage #CarCheckup #ComputerDiagnostics #UsedCarInspection #AutomotiveService #DubaiCars",
+      "thumbnailMediaId": "med_39a4c74384ac5cfb09fe507f7e01",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DYY0kEMgHxu/thumbnail.webp",
+      "publishedAt": "2026-05-16T05:29:36.000Z",
+      "viewsCount": 227,
+      "likesCount": 1,
+      "sharesCount": 0,
+      "commentsCount": 0,
+      "interactionsCount": 1,
+      "profileFollowersCount": 9446,
+      "mediaCount": 1,
+      "hashtags": [
+       "#prepurchaseinspection",
+       "#rtapassing",
+       "#computerdiagnostics",
+       "#carinspection",
+       "#automotiveservice",
+       "#autogarage",
+       "#usedcarinspection",
+       "#dubaicars",
+       "#carcheckup"
+      ],
+      "mentions": [],
+      "platformId": "DYY0kEMgHxu",
+      "profilePlatformId": "45074864051",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/cargarageautomotive/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 10.026,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_7b5e9342b45eebc56c74efbedebf",
+      "matchedQueries": [
+       "caption"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_f60621b1b4eb9bda121f36757d70",
+      "profileHandle": "oneclickdrive",
+      "profileDisplayName": "OneClickDrive Car Marketplace",
+      "format": "carousel",
+      "platformType": "carousel_album",
+      "title": null,
+      "caption": "Your car looks perfectly fine. RTA might disagree. 👀🚗\n\nWorn brakes, faulty lights, or even tyres that look brand new could be the reason your car fails its passing test in Dubai.\n\nAnd failing means another trip… and another fee. 💸\n\nWe’ve put together a checklist of what to check BEFORE your next RTA inspection.\n\n📌 Save this carousel before your next car passing test!\n\n💬 Have you ever failed an RTA test for something unexpected?\n\n#RTADubai #CarPassingDubai #DubaiDrivers #CarMaintenance #OneClickDrive",
+      "thumbnailMediaId": "med_24abdde63117844e8039667507d2",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DgIEOpXiCDu/thumbnail.webp",
+      "publishedAt": "2026-11-24T13:30:11.000Z",
+      "viewsCount": null,
+      "likesCount": 1,
+      "sharesCount": null,
+      "commentsCount": 0,
+      "interactionsCount": 1,
+      "profileFollowersCount": 30812,
+      "mediaCount": 7,
+      "hashtags": [
+       "#rtadubai",
+       "#carpassingdubai",
+       "#dubaidrivers",
+       "#carmaintenance",
+       "#oneclickdrive"
+      ],
+      "mentions": [],
+      "platformId": "DgIEOpXiCDu",
+      "profilePlatformId": "1533065579",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/oneclickdrive/pfp.webp",
+      "media": [
+       {
+        "type": "image",
+        "duration": null,
+        "caption": null
+       },
+       {
+        "type": "image",
+        "duration": null,
+        "caption": null
+       },
+       {
+        "type": "image",
+        "duration": null,
+        "caption": null
+       },
+       {
+        "type": "image",
+        "duration": null,
+        "caption": null
+       },
+       {
+        "type": "image",
+        "duration": null,
+        "caption": null
+       },
+       {
+        "type": "image",
+        "duration": null,
+        "caption": null
+       },
+       {
+        "type": "image",
+        "duration": null,
+        "caption": null
+       }
+      ]
+     },
+     {
+      "id": "cnt_912dae6b1c669756042cd1158249",
+      "matchedQueries": [
+       "caption",
+       "onscreen"
+      ],
+      "platform": "instagram",
+      "profileId": "prf_886251e8b01810ddf775ab480db3",
+      "profileHandle": "dubaisecret_",
+      "profileDisplayName": "Dubai Secret",
+      "format": "carousel",
+      "platformType": "carousel_album",
+      "title": null,
+      "caption": "Your Dubai driving licence from zero: every step and what it really costs in 2026 🚗\n\nWe checked RTA's own pages today. Apply on the RTA website with your Emirates ID, pick a driving school (it calls you within 3 working days) and your learning permit comes by SMS. RTA fees: learning permit AED 100, traffic file AED 200, handbook AED 50, an eye test at an approved centre AED 140 to 180, AED 220 for each test (knowledge, yard, road) and AED 300 for the licence at 21+ (AED 100 under 21), plus two AED 20 fees. That's AED 1,350 in RTA fees, before the eye test, if you pass every test first time.\n\nThe big part is the school. Beginners usually book 20 hours. On the price lists we read today, a 20-hour course works out at about AED 4,800 to 6,300 all-in with VAT, depending on the school and your timings (shifts and weekends cost more). Every extra hour is AED 100 to 150, and each retest about AED 290.\n\nFrom 1 January 2027 (Cabinet Decision 174 of 2026) you fail the practical test below 75%, and even with 75% if you cause danger or the examiner has to step in: touching a kerb or barrier, a gear mistake, ignoring a sign. Already hold a licence from home? When you apply, RTA checks automatically if you qualify for a \"golden chance\".\n\nWhich step was the hardest for you? 👇\n\nSend this to a friend who's about to start lessons.\n\nFollow @dubaisecret_ for every Dubai fee before you pay it.\n\n📸 Images: illustrative\nSource: RTA service pages (updated 10 Nov 2026), UAE Legislation Platform (Cabinet Decision 174 of 2026), published price lists of Dubai Driving Center and Galadari Motor Driving Centre (16 Nov 2026). Rates can change.\n\n#dubai #uae #drivinglicence #dubailife #mydubai",
+      "thumbnailMediaId": "med_c40dc3b2beea3bc827b64463b2ee",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DfzoP3xDIEp/thumbnail.webp",
+      "publishedAt": "2026-11-16T15:00:56.000Z",
+      "viewsCount": null,
+      "likesCount": 443,
+      "sharesCount": null,
+      "commentsCount": 2,
+      "interactionsCount": 445,
+      "profileFollowersCount": 379646,
+      "mediaCount": 9,
+      "hashtags": [
+       "#dubai",
+       "#uae",
+       "#drivinglicence",
+       "#dubailife",
+       "#mydubai"
+      ],
+      "mentions": [
+       {
+        "id": "prf_886251e8b01810ddf775ab480db3",
+        "platformId": "72684117962",
+        "profileHandle": "dubaisecret_"
+       }
+      ],
+      "platformId": "DfzoP3xDIEp",
+      "profilePlatformId": "72684117962",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/dubaisecret_/pfp.webp",
+      "media": [
+       {
+        "type": "image",
+        "duration": null,
+        "caption": null
+       },
+       {
+        "type": "image",
+        "duration": null,
+        "caption": null
+       },
+       {
+        "type": "image",
+        "duration": null,
+        "caption": null
+       },
+       {
+        "type": "image",
+        "duration": null,
+        "caption": null
+       },
+       {
+        "type": "image",
+        "duration": null,
+        "caption": null
+       },
+       {
+        "type": "image",
+        "duration": null,
+        "caption": null
+       },
+       {
+        "type": "image",
+        "duration": null,
+        "caption": null
+       },
+       {
+        "type": "image",
+        "duration": null,
+        "caption": null
+       },
+       {
+        "type": "image",
+        "duration": null,
+        "caption": null
+       }
+      ]
+     }
+    ]
+   },
+   "metadata": {
+    "requestId": "req_cI3wLdc1ChEQOzPn7OHraJUoPwWP",
+    "executionTime": 2227,
+    "timestamp": 1797061616171,
+    "creditsConsumed": 108,
+    "pagination": {
+     "offset": 0,
+     "limit": 100,
+     "totalCount": 54
+    }
+   }
+  }
+ ]
+}
