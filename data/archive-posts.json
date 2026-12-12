@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T08:16:20+00:00",
+ "generated_at": "2026-12-12T08:38:09+00:00",
  "source": "Oriane (connect.oriane.xyz), full projection",
  "notes": [
   "Reviewed and kept, but not current: see archive_reason on each post."
@@ -392,6 +392,7 @@
    "sponsored_why": "an instructor's or channel's own content with their contact or product in it; no third-party sponsor seen",
    "self_promotion": true,
    "kind": "tips",
+   "tags_from": "title, caption and opening of the transcript",
    "topics": [
     "parking_test"
    ],
@@ -605,6 +606,7 @@
    "sponsored_why": "no brand tagged or promoted",
    "self_promotion": false,
    "kind": "story",
+   "tags_from": "title, caption and opening of the transcript",
    "topics": [
     "road_test",
     "pass",
@@ -772,6 +774,7 @@
    "sponsored_why": "an instructor's or channel's own content with their contact or product in it; no third-party sponsor seen",
    "self_promotion": true,
    "kind": "tips",
+   "tags_from": "title, caption and opening of the transcript",
    "topics": [
     "road_test",
     "smart_test"
@@ -940,6 +943,7 @@
    "sponsored_why": "an instructor's or channel's own content with their contact or product in it; no third-party sponsor seen",
    "self_promotion": true,
    "kind": "tips",
+   "tags_from": "title, caption and opening of the transcript",
    "topics": [
     "road_test"
    ],
@@ -1585,8 +1589,8 @@
      "ur"
     ],
     "primary": "ur",
-    "primary_source": "oriane",
-    "review_note": null
+    "primary_source": "review",
+    "review_note": "spoken language from the full-transcript read"
    },
    "duration_seconds": 360,
    "thumbnail_url": "https://social-catalog-static.oriane.xyz/oriane-contents/youtube/ySgxpNJ6AGk/thumbnail.webp",
@@ -1690,14 +1694,15 @@
     }
    ],
    "emirate": "abu dhabi",
-   "emirate_evidence": "title 'Pass Abu Dhabi (UAE) Driving Test (Golden Chance)'",
+   "emirate_evidence": "مصفحہ میں جو سمارٹ ڈرائیونگ ٹیسٹ ہوتا ہے",
    "applies_in_abu_dhabi": null,
-   "school": "none",
-   "school_evidence": null,
+   "school": "edc",
+   "school_evidence": "مصفحہ میں جو سمارٹ ڈرائیونگ ٹیسٹ ہوتا ہے",
    "sponsored": "false",
    "sponsored_why": "no brand tagged and no offer in the title, caption or mentions",
    "self_promotion": false,
-   "kind": "story",
+   "kind": "tips",
+   "tags_from": "full transcript",
    "topics": [
     "golden_chance",
     "road_test",
@@ -2155,6 +2160,7 @@
    "sponsored_why": "an instructor's or channel's own content with their contact or product in it; no third-party sponsor seen",
    "self_promotion": true,
    "kind": "tips",
+   "tags_from": "title, caption and opening of the transcript",
    "topics": [
     "parking_test"
    ],
@@ -2309,6 +2315,7 @@
    "sponsored_why": "an instructor's or channel's own content with their contact or product in it; no third-party sponsor seen",
    "self_promotion": true,
    "kind": "tips",
+   "tags_from": "title, caption and opening of the transcript",
    "topics": [
     "road_test"
    ],
@@ -2476,6 +2483,7 @@
    "sponsored_why": "an instructor's or channel's own content with their contact or product in it; no third-party sponsor seen",
    "self_promotion": true,
    "kind": "tips",
+   "tags_from": "title, caption and opening of the transcript",
    "topics": [
     "theory_test"
    ],
@@ -2666,8 +2674,8 @@
      "ar"
     ],
     "primary": "ar",
-    "primary_source": "oriane",
-    "review_note": null
+    "primary_source": "review",
+    "review_note": "spoken language from the full-transcript read"
    },
    "duration_seconds": 635,
    "thumbnail_url": "https://social-catalog-static.oriane.xyz/oriane-contents/youtube/zR4Hu_vBcgA/thumbnail.webp",
@@ -2771,14 +2779,15 @@
     }
    ],
    "emirate": "abu dhabi",
-   "emirate_evidence": "title names Abu Dhabi and Dubai; he says his own licence is from Abu Dhabi",
+   "emirate_evidence": "بيتلاقي مدربين هناك في نفس مكالة انت بتمتاحن فيه في مصفح",
    "applies_in_abu_dhabi": null,
-   "school": "none",
-   "school_evidence": null,
+   "school": "edc",
+   "school_evidence": "انت بتمتاحن فيه في مصفح",
    "sponsored": "false",
    "sponsored_why": "no brand tagged and no offer in the title, caption or mentions",
    "self_promotion": false,
    "kind": "story",
+   "tags_from": "full transcript",
    "topics": [
     "process",
     "total_cost",
@@ -5815,6 +5824,7 @@
    "sponsored_why": "an instructor's or channel's own content with their contact or product in it; no third-party sponsor seen",
    "self_promotion": true,
    "kind": "tips",
+   "tags_from": "title, caption and opening of the transcript",
    "topics": [
     "theory_test"
    ],
@@ -6463,6 +6473,7 @@
    "sponsored_why": "no brand tagged and no offer in the title, caption or mentions",
    "self_promotion": false,
    "kind": "story",
+   "tags_from": "title, caption and opening of the transcript",
    "topics": [
     "road_test",
     "fail"
@@ -6711,6 +6722,7 @@
    "sponsored_why": "tags @cars24uae and pitches its financing",
    "self_promotion": false,
    "kind": "story",
+   "tags_from": "title, caption and opening of the transcript",
    "topics": [
     "road_test",
     "fail",
@@ -7355,6 +7367,7 @@
    "sponsored_why": "an instructor's or channel's own content with their contact or product in it; no third-party sponsor seen",
    "self_promotion": true,
    "kind": "tips",
+   "tags_from": "title, caption and opening of the transcript",
    "topics": [
     "road_test",
     "golden_chance",
@@ -7601,6 +7614,7 @@
    "sponsored_why": "no brand tagged and no offer in the title, caption or mentions",
    "self_promotion": false,
    "kind": "story",
+   "tags_from": "title, caption and opening of the transcript",
    "topics": [
     "total_cost",
     "golden_chance"
@@ -7998,6 +8012,7 @@
    "sponsored_why": "an instructor's or channel's own content with their contact or product in it; no third-party sponsor seen",
    "self_promotion": true,
    "kind": "tips",
+   "tags_from": "title, caption and opening of the transcript",
    "topics": [
     "road_test",
     "mistakes"
@@ -8732,14 +8747,15 @@
     }
    ],
    "emirate": "abu dhabi",
-   "emirate_evidence": "title 'How to Get an Abu Dhabi Driving License'",
+   "emirate_evidence": "How to Get an Abu Dhabi Driving License",
    "applies_in_abu_dhabi": null,
    "school": "edc",
-   "school_evidence": "te! Anytime. here IEE ARS ARAB EMIRATES EDCAD Edcstudentapp RS24 شركة الإمارات لتعليم",
+   "school_evidence": "Edcstudentapp",
    "sponsored": "false",
    "sponsored_why": "no brand tagged and no offer in the title, caption or mentions",
    "self_promotion": false,
-   "kind": "story",
+   "kind": "tips",
+   "tags_from": "full transcript",
    "topics": [
     "process",
     "traffic_file",
@@ -9028,6 +9044,7 @@
    "sponsored_why": "no brand tagged and no offer in the title, caption or mentions",
    "self_promotion": false,
    "kind": "tips",
+   "tags_from": "title, caption and opening of the transcript",
    "topics": [
     "eye_test"
    ],
@@ -9736,6 +9753,7 @@
    "sponsored_why": "an instructor's or channel's own content with their contact or product in it; no third-party sponsor seen",
    "self_promotion": true,
    "kind": "tips",
+   "tags_from": "title, caption and opening of the transcript",
    "topics": [
     "total_cost"
    ],
@@ -10125,6 +10143,7 @@
    "sponsored_why": "an instructor's or channel's own content with their contact or product in it; no third-party sponsor seen",
    "self_promotion": true,
    "kind": "tips",
+   "tags_from": "title, caption and opening of the transcript",
    "topics": [
     "total_cost",
     "golden_chance"
@@ -10347,6 +10366,7 @@
    "sponsored_why": "no brand tagged and no offer in the title, caption or mentions",
    "self_promotion": false,
    "kind": "tips",
+   "tags_from": "title, caption and opening of the transcript",
    "topics": [
     "traffic_file",
     "visa"
@@ -10841,8 +10861,8 @@
      "en"
     ],
     "primary": "en",
-    "primary_source": "oriane",
-    "review_note": null
+    "primary_source": "review",
+    "review_note": "spoken language from the full-transcript read"
    },
    "duration_seconds": 348,
    "thumbnail_url": "https://social-catalog-static.oriane.xyz/oriane-contents/youtube/JFN6Q2KVSXo/thumbnail.webp",
@@ -10946,14 +10966,15 @@
     }
    ],
    "emirate": "abu dhabi",
-   "emirate_evidence": "title 'Driving Test in Abu Dhabi 2025'",
+   "emirate_evidence": "how I got my driving license in Abu Dhabi",
    "applies_in_abu_dhabi": null,
-   "school": "none",
-   "school_evidence": null,
+   "school": "edc",
+   "school_evidence": "building number three in Mustafa, Abu Dhabi",
    "sponsored": "false",
    "sponsored_why": "no brand tagged and no offer in the title, caption or mentions",
    "self_promotion": false,
    "kind": "story",
+   "tags_from": "full transcript",
    "topics": [
     "golden_chance",
     "process",
@@ -11104,6 +11125,7 @@
    "sponsored_why": "Excellence Driving branding is on screen; no offer or tag",
    "self_promotion": false,
    "kind": "story",
+   "tags_from": "title, caption and opening of the transcript",
    "topics": [
     "road_test",
     "pass"
@@ -11635,6 +11657,7 @@
    "sponsored_why": "no brand tagged and no offer in the title, caption or mentions",
    "self_promotion": false,
    "kind": "story",
+   "tags_from": "title, caption and opening of the transcript",
    "topics": [
     "road_test",
     "fail",
@@ -11850,6 +11873,7 @@
    "sponsored_why": "no brand tagged and no offer in the title, caption or mentions",
    "self_promotion": false,
    "kind": "tips",
+   "tags_from": "title, caption and opening of the transcript",
    "topics": [
     "road_test",
     "nerves"
@@ -12189,6 +12213,7 @@
    "sponsored_why": "an instructor's or channel's own content with their contact or product in it; no third-party sponsor seen",
    "self_promotion": true,
    "kind": "tips",
+   "tags_from": "title, caption and opening of the transcript",
    "topics": [
     "parking_test"
    ],
@@ -13507,6 +13532,7 @@
    "sponsored_why": "no brand tagged and no offer in the title, caption or mentions",
    "self_promotion": false,
    "kind": "story",
+   "tags_from": "title, caption and opening of the transcript",
    "topics": [
     "golden_chance",
     "road_test",
@@ -13976,8 +14002,8 @@
      "en"
     ],
     "primary": "en",
-    "primary_source": "oriane",
-    "review_note": null
+    "primary_source": "review",
+    "review_note": "spoken language from the full-transcript read"
    },
    "duration_seconds": 636,
    "thumbnail_url": "https://social-catalog-static.oriane.xyz/oriane-contents/youtube/C0_cWvJTAuE/thumbnail.webp",
@@ -14081,14 +14107,15 @@
     }
    ],
    "emirate": "abu dhabi",
-   "emirate_evidence": "title 'Abu Dhabi Driving License total Cost'",
+   "emirate_evidence": "I got a driving license in Abu Dhabi",
    "applies_in_abu_dhabi": null,
-   "school": "none",
-   "school_evidence": null,
+   "school": "edc",
+   "school_evidence": "I have to go Mustafa for M-Def driving",
    "sponsored": "false",
    "sponsored_why": "no brand tagged and no offer in the title, caption or mentions",
    "self_promotion": false,
    "kind": "story",
+   "tags_from": "full transcript",
    "topics": [
     "total_cost",
     "eye_test",
@@ -14440,8 +14467,8 @@
      "en"
     ],
     "primary": "en",
-    "primary_source": "oriane",
-    "review_note": null
+    "primary_source": "review",
+    "review_note": "spoken language from the full-transcript read"
    },
    "duration_seconds": 321,
    "thumbnail_url": "https://social-catalog-static.oriane.xyz/oriane-contents/youtube/pM8gsQhx9AM/thumbnail.webp",
@@ -14521,7 +14548,7 @@
     }
    ],
    "emirate": null,
-   "emirate_evidence": "title tags both #Dubai and #Abudhabi, so the emirate of this test is not certain",
+   "emirate_evidence": "never stated in the title, caption or transcript",
    "applies_in_abu_dhabi": null,
    "school": "none",
    "school_evidence": null,
@@ -14529,6 +14556,7 @@
    "sponsored_why": "no brand tagged and no offer in the title, caption or mentions",
    "self_promotion": false,
    "kind": "story",
+   "tags_from": "full transcript",
    "topics": [
     "golden_chance",
     "fail",
@@ -14683,14 +14711,15 @@
     }
    ],
    "emirate": "abu dhabi",
-   "emirate_evidence": "title 'How To Get Abu Dhabi License'",
+   "emirate_evidence": "Abu Dhabi License",
    "applies_in_abu_dhabi": null,
    "school": "none",
    "school_evidence": null,
    "sponsored": "false",
    "sponsored_why": "no brand tagged and no offer in the title, caption or mentions",
    "self_promotion": false,
-   "kind": "story",
+   "kind": "tips",
+   "tags_from": "full transcript",
    "topics": [
     "process",
     "pass"
@@ -15285,8 +15314,8 @@
      "hi"
     ],
     "primary": "hi",
-    "primary_source": "oriane",
-    "review_note": null
+    "primary_source": "review",
+    "review_note": "spoken language from the full-transcript read"
    },
    "duration_seconds": 757,
    "thumbnail_url": "https://social-catalog-static.oriane.xyz/oriane-contents/youtube/stcInVlfVdo/thumbnail.webp",
@@ -15390,14 +15419,15 @@
     }
    ],
    "emirate": "abu dhabi",
-   "emirate_evidence": "title 'Abu Dhabi Golden Chance License'",
+   "emirate_evidence": "तो आप अबू धाबी में फाइल ओपन करिए।",
    "applies_in_abu_dhabi": null,
-   "school": "none",
-   "school_evidence": null,
+   "school": "edc",
+   "school_evidence": "अबू धाबी के अंदर एक ही है मुसाफा के अंदर",
    "sponsored": "false",
    "sponsored_why": "no brand tagged and no offer in the title, caption or mentions",
    "self_promotion": false,
    "kind": "story",
+   "tags_from": "full transcript",
    "topics": [
     "golden_chance",
     "total_cost",
@@ -15762,6 +15792,7 @@
    "sponsored_why": "no brand tagged and no offer in the title, caption or mentions",
    "self_promotion": false,
    "kind": "tips",
+   "tags_from": "title, caption and opening of the transcript",
    "topics": [
     "process",
     "abu_dhabi_vs_dubai"
@@ -16254,8 +16285,8 @@
      "en"
     ],
     "primary": "en",
-    "primary_source": "oriane",
-    "review_note": null
+    "primary_source": "review",
+    "review_note": "spoken language from the full-transcript read"
    },
    "duration_seconds": 401,
    "thumbnail_url": "https://social-catalog-static.oriane.xyz/oriane-contents/youtube/eHSSME9pmtM/thumbnail.webp",
@@ -16323,14 +16354,15 @@
     }
    ],
    "emirate": "abu dhabi",
-   "emirate_evidence": "title 'Driving License in Abu Dhabi?? Cost Breakdown (2025)'",
+   "emirate_evidence": "how you can get your driving license in Abu Dhabi",
    "applies_in_abu_dhabi": null,
    "school": "edc",
-   "school_evidence": "app. Step three, opening an account in Emirates driving company and enrolling yourself for the theory c",
+   "school_evidence": "opening an account in Emirates driving company",
    "sponsored": "false",
    "sponsored_why": "no brand tagged and no offer in the title, caption or mentions",
    "self_promotion": false,
    "kind": "story",
+   "tags_from": "full transcript",
    "topics": [
     "total_cost",
     "process"
@@ -16700,6 +16732,7 @@
    "sponsored_why": "an instructor's or channel's own content with their contact or product in it; no third-party sponsor seen",
    "self_promotion": true,
    "kind": "tips",
+   "tags_from": "title, caption and opening of the transcript",
    "topics": [
     "road_test",
     "fail",
@@ -17271,6 +17304,7 @@
    "sponsored_why": "no brand tagged and no offer in the title, caption or mentions",
    "self_promotion": false,
    "kind": "tips",
+   "tags_from": "title, caption and opening of the transcript",
    "topics": [
     "theory_test",
     "edc"
@@ -18037,6 +18071,7 @@
    "sponsored_why": "names Emirates Driving Company as the school she attended; no offer or tag",
    "self_promotion": false,
    "kind": "story",
+   "tags_from": "title, caption and opening of the transcript",
    "topics": [
     "edc",
     "process",
@@ -18176,6 +18211,7 @@
    "sponsored_why": "an instructor's or channel's own content with their contact or product in it; no third-party sponsor seen",
    "self_promotion": true,
    "kind": "other",
+   "tags_from": "title, caption and opening of the transcript",
    "topics": [
     "golden_chance",
     "road_test",
@@ -18630,6 +18666,7 @@
    "sponsored_why": "no brand tagged and no offer in the title, caption or mentions",
    "self_promotion": false,
    "kind": "tips",
+   "tags_from": "title, caption and opening of the transcript",
    "topics": [
     "golden_chance",
     "process"
@@ -18959,8 +18996,8 @@
      "en"
     ],
     "primary": "en",
-    "primary_source": "oriane",
-    "review_note": null
+    "primary_source": "review",
+    "review_note": "spoken language from the full-transcript read"
    },
    "duration_seconds": 468,
    "thumbnail_url": "https://social-catalog-static.oriane.xyz/oriane-contents/youtube/h4tjg-xZqBU/thumbnail.webp",
@@ -18986,14 +19023,15 @@
     }
    ],
    "emirate": "abu dhabi",
-   "emirate_evidence": "title 'my experience in Abu Dhabi'",
+   "emirate_evidence": "that can be also done through abu dhabi police",
    "applies_in_abu_dhabi": null,
    "school": "edc",
-   "school_evidence": "- step 4: theory classes - https://www.edcad.ae/Default 03:34 - step 5: theory test",
+   "school_evidence": "and musafa on the set date and time",
    "sponsored": "false",
    "sponsored_why": "no brand tagged and no offer in the title, caption or mentions",
    "self_promotion": false,
    "kind": "story",
+   "tags_from": "full transcript",
    "topics": [
     "process",
     "timeline",
@@ -19086,6 +19124,7 @@
    "sponsored_why": "no brand tagged or promoted",
    "self_promotion": false,
    "kind": "tips",
+   "tags_from": "title, caption and opening of the transcript",
    "topics": [
     "retake",
     "cost"
@@ -19182,6 +19221,7 @@
    "sponsored_why": "no brand tagged or promoted",
    "self_promotion": false,
    "kind": "tips",
+   "tags_from": "title, caption and opening of the transcript",
    "topics": [
     "foreign_licence_exchange"
    ],
@@ -19330,6 +19370,7 @@
    "sponsored_why": "no brand tagged or promoted",
    "self_promotion": false,
    "kind": "tips",
+   "tags_from": "title, caption and opening of the transcript",
    "topics": [
     "process",
     "total_cost"
@@ -19483,6 +19524,7 @@
    "sponsored_why": "no brand tagged or promoted",
    "self_promotion": false,
    "kind": "other",
+   "tags_from": "title, caption and opening of the transcript",
    "topics": [
     "rule_change_2027",
     "road_test"

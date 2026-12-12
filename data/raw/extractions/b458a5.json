@@ -1,0 +1,52 @@
+{
+ "post_id": "cnt_38cef81ea212cfebafb686b458a5",
+ "read_all_chunks": true,
+ "transcript_quality": "good",
+ "spoken_language": "hi",
+ "kind": "tips",
+ "kind_why": "An instructor runs a learner through a mock road test and corrects them",
+ "emirate": "abu dhabi",
+ "emirate_proof": {
+  "src": "title",
+  "quote": "Abu Dhabi Road Test"
+ },
+ "route": "unclear",
+ "school": "none",
+ "school_proof": [],
+ "sponsor_quotes": [
+  {
+   "src": "caption",
+   "quote": "Contact For Driving classes Automatic car 056 7868565"
+  }
+ ],
+ "lessons": [
+  {
+   "step_id": "road-test",
+   "type": "worked",
+   "text": "When you get in with the examiner, adjust the seat and everything else before anything.",
+   "do_instead": "Finish your set-up, then wait to be told to start.",
+   "cost_claim": null,
+   "fail_reason": "seatbelt_setup",
+   "guide_conflict": null,
+   "proof": {
+    "src": "c1",
+    "quote": "जब आप एग्जामिनर के साथ आओगे तो सबसे पहले सीट सब कुछ आपने एडजस्ट कर देना है।",
+    "quote_en": "when you come with the examiner, first of all you have to adjust the seat and everything"
+   }
+  },
+  {
+   "step_id": "road-test",
+   "type": "mistake",
+   "text": "The learner changed lane without looking into the blind spot when a car was alongside.",
+   "do_instead": "Look over your shoulder into the blind spot before every lane change.",
+   "cost_claim": null,
+   "fail_reason": "shoulder_checks",
+   "guide_conflict": null,
+   "proof": {
+    "src": "c8",
+    "quote": "जो आप लाइन चेंज कर रहा था ना जैसे ब्लाइंड स्पॉट में देखना चाहिए",
+    "quote_en": "when you were changing lane, you should have looked in the blind spot"
+   }
+  }
+ ]
+}

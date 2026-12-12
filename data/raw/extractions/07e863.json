@@ -1,0 +1,33 @@
+{
+ "post_id": "cnt_dbe9e93b541ff34ea0d03c07e863",
+ "read_all_chunks": true,
+ "transcript_quality": "noisy",
+ "spoken_language": "ml",
+ "kind": "story",
+ "kind_why": "Vlog of exchanging a UK licence for a Dubai one; the speech is Malayalam and badly transcribed",
+ "emirate": "dubai",
+ "emirate_proof": {
+  "src": "caption",
+  "quote": "Got My Dubai Driving License"
+ },
+ "school": "none",
+ "school_proof": [],
+ "route": "exchange",
+ "sponsor_quotes": [],
+ "lessons": [
+  {
+   "step_id": "ex-exchange",
+   "type": "worked",
+   "text": "With a UK licence, the exchange took about ten minutes after an eye test.",
+   "do_instead": "If your licence is on the exchange list, do the eye test and exchange instead of enrolling in a school.",
+   "cost_claim": null,
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "caption",
+    "quote": "Got My Dubai Driving License in 10 MIN",
+    "quote_en": "Got My Dubai Driving License in 10 MIN"
+   }
+  }
+ ]
+}

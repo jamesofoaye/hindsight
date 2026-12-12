@@ -1,0 +1,28 @@
+{
+ "post_id": "cnt_1d0f12737687df6850a1b90dd5d9",
+ "read_all_chunks": true,
+ "transcript_quality": "noisy",
+ "spoken_language": "hi",
+ "kind": "story", "kind_why": "Vlog of the creator's own day going to Mussafah to practise in a trainer car and asking about his test date.",
+ "emirate": "abu dhabi", "emirate_proof": {"src": "title", "quote": "Abu Dhabi Driving school"},
+ "school": "edc", "school_proof": [{"src": "c23", "quote": "मैं मुसाफा में उतर चुका हूं जो केएम हाइपर मार्केट है"}],
+ "route": "unclear",
+ "sponsor_quotes": [],
+ "lessons": [
+  {"step_id": "practical", "type": "mistake",
+   "text": "Driving any car other than the designated trainer cars as a learner risks a heavy fine.",
+   "do_instead": "Practise only in the marked manual or automatic training cars.",
+   "cost_claim": null, "fail_reason": "other", "guide_conflict": null,
+   "proof": {"src": "c30", "quote": "गाड़ी दूसरी चला नहीं सकते। अगर चलाने का ट्राई करते हैं ना काफी तगड़ा फाइन आ सकता है।", "quote_en": "You cannot drive another car; if you try driving one there can be a big fine."}},
+  {"step_id": "road-test", "type": "worked",
+   "text": "Changing a far-out test date costs AED 300 through the school or AED 400 privately.",
+   "do_instead": "Weigh whether the earlier date is worth the AED 300 change fee.",
+   "cost_claim": {"aed": 300, "for": "official test-date change (400 via private instructor)", "src": "c47", "quote": "बोल रहे हैं अगर आपको डेट चेंज करानी है ना तो 300 दम लगेंगे।"}, "fail_reason": null, "guide_conflict": null,
+   "proof": {"src": "c48", "quote": "मैं प्राइवेट तरीके से कराता हूं ना तो वो 400 दम ले रहा है।", "quote_en": "If I get it done privately, he charges 400 dirhams."}},
+  {"step_id": "practical", "type": "worked",
+   "text": "He drove the automatic trainer car for about an hour and a half in one session.",
+   "do_instead": "Pick the automatic trainer car if you applied for an automatic licence.",
+   "cost_claim": null, "fail_reason": null, "guide_conflict": null,
+   "proof": {"src": "c37", "quote": "सो गाइस अभी फिलहाल डेढ़ घंटा मैं गाड़ी चला चुका हूं।", "quote_en": "So guys, I have now driven the car for an hour and a half."}}
+ ]
+}

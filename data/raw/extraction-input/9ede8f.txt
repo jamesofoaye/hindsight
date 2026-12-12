@@ -1,0 +1,35 @@
+POST cnt_6387d56e692ae62d00d7a29ede8f | set=current | tiktok | @misspopsasa | published 2026-10-22 | views 7058 | Oriane speech label ['en']
+CURRENT TAGS: kind=story school=none emirate=dubai
+TITLE: 
+CAPTION: FINAL RTA ROAD TEST Let’s gooooo! #rtaroadtest #dubai #
+ON-SCREEN TEXT (18 lines, first 70 of 4+ characters shown):
+os: one hour before my
+os: RTA ROAD TEST
+os: I'll be going for my final driving test here in Dubai
+os: in almost an hour
+os: I kind of wanna get excited
+os: cause I really wanna pass
+os: I kind of wanna get excited cause I really wanna pass
+os: you're confident but once you
+os: get into a test car
+os: CW7A
+os: just need to remember all the
+os: points
+os: and just stay focused
+os: you can tell when someone is
+os: nervous
+os: and I get my driver's license
+os: today
+TRANSCRIPT CHUNKS (12):
+c0 [0-4.46] So I'll be going for my final driving test here in Dubai in almost an hour.
+c1 [5.72-8.4] Just folding some socks to calm my nerves down.
+c2 [9.14-12.56] I kind of want to get excited because I really want to pass.
+c3 [13.02-15.22] But at the same time, I don't want to jinx it.
+c4 [15.22-19.56] You know, as much as you think you're a good driver, you know, you're steady, you're confident.
+c5 [20.28-25.14] But once you get into a test car, it's a whole different story, right?
+c6 [25.14-32.06] your nerves start to set in and you're just like feeling giddy. Just need to remember all the points
+c7 [32.06-38.68] and just stay focused. The important part is not to allow the assessor to smell your fear. You can
+c8 [38.68-43.44] tell when someone is nervous. You gotta stay calm, collected, even though you might be sweating under
+c9 [43.44-48.94] your pits, but that's okay. They can't see that. They might smell it though, but they can't see it.
+c10 [48.94-54.06] All the best to me. So fingers crossed everything works out and I get my drug license today.
+c11 [55.14-55.26] you

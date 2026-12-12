@@ -34,4 +34,24 @@ python3 details.py    # posts in data/raw/selection.json at full detail, 48 cred
 python3 build.py
 ```
 
+## Lessons (step 2 of 4)
+
+`data/lessons.json` turns the posts into lessons per step of the three routes
+(exchange, Golden Chance, full course). Its shape is in `data/SCHEMA.md`.
+
+- `data/transcripts.json` full transcript, timestamped chunks, on-screen text and audio fields per post
+- `data/raw/extractions/` the tags and lessons read out of each post; every quote is copied word for word
+- `scripts/lessons/EXTRACTION.md` the rules used to read a post
+- `scripts/lessons/merge.py` which per-post lessons say the same thing
+- `scripts/lessons/guide.py` routes, steps and cost estimates from the DrivingInstructor.ae guide (Feb 2026)
+
+```sh
+python3 scripts/lessons/make_inputs.py          # transcripts.json and one reading file per post
+python3 scripts/lessons/verify_extractions.py   # every quote must match its transcript word for word
+python3 scripts/collect/build.py                # re-tag posts from the full-transcript read
+python3 scripts/lessons/build_lessons.py        # data/lessons.json and a printed summary
+```
+
+None of these spend Oriane credits.
+
 Python 3.9+, standard library only.

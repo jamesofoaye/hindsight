@@ -1,0 +1,33 @@
+{
+ "post_id": "cnt_94a1d6eeaf0c4c800dd23f9b49ea",
+ "read_all_chunks": true,
+ "transcript_quality": "good",
+ "spoken_language": "hi",
+ "kind": "story", "kind_why": "Creator recounts his own first steps of the Golden Chance file opening in Abu Dhabi with costs.",
+ "emirate": "abu dhabi", "emirate_proof": {"src": "c4", "quote": "अबू धाबी आरटीए मुसाफा में जाना चाहिए"},
+ "school": "none", "school_proof": [],
+ "route": "golden-chance",
+ "sponsor_quotes": [],
+ "lessons": [
+  {"step_id": "eye-test", "type": "worked",
+   "text": "The eye test comes first on Golden Chance and cost him AED 100.",
+   "do_instead": null,
+   "cost_claim": {"aed": 100, "for": "eye test", "src": "c9", "quote": "आई टेस्ट का 100 दिरहम लगेगा"}, "fail_reason": null, "guide_conflict": null,
+   "proof": {"src": "c9", "quote": "गोल्डन चांस में देखो पहले आई टेस्ट होगा। आई टेस्ट का 100 दिरहम लगेगा।", "quote_en": "In Golden Chance, first the eye test happens. The eye test costs 100 dirhams."}},
+  {"step_id": "traffic-file", "type": "worked",
+   "text": "His file opening cost AED 580, AED 680 with the eye test.",
+   "do_instead": null,
+   "cost_claim": {"aed": 580, "for": "file opening", "src": "c9", "quote": "फाइल ओपनिंग का भाई देखो 580 खर्चा"}, "fail_reason": null, "guide_conflict": "says file opening AED 580; guide says AED 200",
+   "proof": {"src": "c12", "quote": "टोटल खर्चा हुआ है मेरा 680 आई टेस्ट के साथ फाइल ओपनिंग।", "quote_en": "My total cost was 680, file opening together with the eye test."}},
+  {"step_id": "traffic-file", "type": "worked",
+   "text": "About 24 hours pass after file opening before the next step can start.",
+   "do_instead": null,
+   "cost_claim": null, "fail_reason": null, "guide_conflict": null,
+   "proof": {"src": "c6", "quote": "फाइल ओपनिंग के बाद 24 आवर्स टाइम लगेगा आगे का प्रोसेस स्टार्ट होने के लिए।", "quote_en": "After file opening it takes 24 hours for the next process to start."}},
+  {"step_id": "traffic-file", "type": "worked",
+   "text": "Golden Chance applicants first go to the Abu Dhabi RTA office in Mussafah.",
+   "do_instead": null,
+   "cost_claim": null, "fail_reason": null, "guide_conflict": null,
+   "proof": {"src": "c4", "quote": "अब जो भी गोल्डन चांस लेने वाले हैं भाई वो लोग पहले तो अबू धाबी आरटीए मुसाफा में जाना चाहिए।", "quote_en": "Whoever is taking Golden Chance should first go to Abu Dhabi RTA in Mussafah."}}
+ ]
+}

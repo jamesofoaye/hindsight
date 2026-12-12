@@ -1,0 +1,5017 @@
+{
+ "generated_at": "2026-12-12T08:38:09+00:00",
+ "totals": {
+  "posts": 44,
+  "creators": 38,
+  "views": 1960000,
+  "from": "2021-09-12",
+  "to": "2026-12-10"
+ },
+ "routes": [
+  {
+   "id": "exchange",
+   "title": "Exchange",
+   "who": "Licence from one of the 55 listed countries",
+   "duration": "same day",
+   "cost_estimate_aed": {
+    "min": 700,
+    "max": 900
+   },
+   "step_ids": [
+    "ex-check-country",
+    "eye-test",
+    "ex-translation",
+    "ex-exchange"
+   ],
+   "note": null
+  },
+  {
+   "id": "golden-chance",
+   "title": "Golden Chance",
+   "who": "Any valid licence from a country that is not on the exchange list (not only 10 countries)",
+   "duration": "2-4 weeks",
+   "cost_estimate_aed": {
+    "min": 2500,
+    "max": 4500
+   },
+   "step_ids": [
+    "eye-test",
+    "traffic-file",
+    "gc-theory",
+    "gc-road-sessions",
+    "gc-road-test",
+    "licence-issue"
+   ],
+   "note": "One road test attempt and no yard training. A fail means the full course, plus 1-2 months."
+  },
+  {
+   "id": "full-course",
+   "title": "Full course",
+   "who": "No licence, or a failed Golden Chance",
+   "duration": "3-6 months",
+   "cost_estimate_aed": {
+    "min": 5400,
+    "max": 7500
+   },
+   "step_ids": [
+    "eye-test",
+    "traffic-file",
+    "enrol-school",
+    "theory",
+    "practical",
+    "yard-test",
+    "road-test",
+    "licence-issue"
+   ],
+   "note": "Practical minimum: 13 lessons at YDA, 19 at EDC."
+  }
+ ],
+ "steps": [
+  {
+   "id": "ex-check-country",
+   "order": 1,
+   "title": "Check your licence can be exchanged",
+   "routes": [
+    "exchange"
+   ],
+   "official_url": "https://u.ae/en/information-and-services/transportation/get-a-driving-licence",
+   "status": "confirmed"
+  },
+  {
+   "id": "eye-test",
+   "order": 2,
+   "title": "Eye test",
+   "routes": [
+    "exchange",
+    "golden-chance",
+    "full-course"
+   ],
+   "official_url": "https://admobility.gov.ae/en/driver-licensing-services",
+   "status": "confirmed"
+  },
+  {
+   "id": "ex-translation",
+   "order": 3,
+   "title": "Translate your licence",
+   "routes": [
+    "exchange"
+   ],
+   "official_url": "https://u.ae/en/information-and-services/transportation/get-a-driving-licence",
+   "status": "confirmed"
+  },
+  {
+   "id": "ex-exchange",
+   "order": 4,
+   "title": "Exchange the licence",
+   "routes": [
+    "exchange"
+   ],
+   "official_url": "https://admobility.gov.ae/en/driver-licensing-services",
+   "status": "confirmed"
+  },
+  {
+   "id": "traffic-file",
+   "order": 5,
+   "title": "Open your traffic file in TAMM",
+   "routes": [
+    "golden-chance",
+    "full-course"
+   ],
+   "official_url": "https://admobility.gov.ae/en/driver-licensing-services",
+   "status": "confirmed"
+  },
+  {
+   "id": "enrol-school",
+   "order": 6,
+   "title": "Enrol at EDC or YDA",
+   "routes": [
+    "full-course"
+   ],
+   "official_url": "https://u.ae/en/information-and-services/transportation/get-a-driving-licence",
+   "status": "confirmed"
+  },
+  {
+   "id": "gc-theory",
+   "order": 7,
+   "title": "Theory class and test (Golden Chance)",
+   "routes": [
+    "golden-chance"
+   ],
+   "official_url": "https://u.ae/en/information-and-services/transportation/get-a-driving-licence",
+   "status": "changes-2027"
+  },
+  {
+   "id": "theory",
+   "order": 8,
+   "title": "Theory classes and test",
+   "routes": [
+    "full-course"
+   ],
+   "official_url": "https://u.ae/en/information-and-services/transportation/get-a-driving-licence",
+   "status": "changes-2027"
+  },
+  {
+   "id": "gc-road-sessions",
+   "order": 9,
+   "title": "Six road sessions",
+   "routes": [
+    "golden-chance"
+   ],
+   "official_url": "https://u.ae/en/information-and-services/transportation/get-a-driving-licence",
+   "status": "confirmed"
+  },
+  {
+   "id": "practical",
+   "order": 10,
+   "title": "Practical lessons",
+   "routes": [
+    "full-course"
+   ],
+   "official_url": "https://u.ae/en/information-and-services/transportation/get-a-driving-licence",
+   "status": "confirmed"
+  },
+  {
+   "id": "yard-test",
+   "order": 11,
+   "title": "Yard test",
+   "routes": [
+    "full-course"
+   ],
+   "official_url": "https://admobility.gov.ae/en/driver-licensing-services",
+   "status": "changes-2027"
+  },
+  {
+   "id": "gc-road-test",
+   "order": 12,
+   "title": "Road test, one attempt (Golden Chance)",
+   "routes": [
+    "golden-chance"
+   ],
+   "official_url": "https://admobility.gov.ae/en/driver-licensing-services",
+   "status": "changes-2027"
+  },
+  {
+   "id": "road-test",
+   "order": 13,
+   "title": "Road test",
+   "routes": [
+    "full-course"
+   ],
+   "official_url": "https://admobility.gov.ae/en/driver-licensing-services",
+   "status": "changes-2027"
+  },
+  {
+   "id": "licence-issue",
+   "order": 14,
+   "title": "Licence issued",
+   "routes": [
+    "golden-chance",
+    "full-course"
+   ],
+   "official_url": "https://admobility.gov.ae/en/driver-licensing-services",
+   "status": "confirmed"
+  }
+ ],
+ "guide": {
+  "source": "DrivingInstructor.ae guide, February 2026",
+  "costs_label": "guide estimate",
+  "costs": [
+   {
+    "item": "Eye test",
+    "step_id": "eye-test",
+    "aed": "100"
+   },
+   {
+    "item": "Traffic file",
+    "step_id": "traffic-file",
+    "aed": "200"
+   },
+   {
+    "item": "Theory",
+    "step_id": "theory",
+    "aed": "819 (YDA) / 1,019 (EDC)"
+   },
+   {
+    "item": "Practical",
+    "step_id": "practical",
+    "aed": "from 1,774.50 (YDA) / 2,982-4,032 (EDC)"
+   },
+   {
+    "item": "Learner permit",
+    "step_id": "practical",
+    "aed": "100"
+   },
+   {
+    "item": "Road test",
+    "step_id": "road-test",
+    "aed": "200"
+   },
+   {
+    "item": "Licence",
+    "step_id": "licence-issue",
+    "aed": "100 (under 21) or 300 (21+)"
+   },
+   {
+    "item": "Exchange",
+    "step_id": "ex-exchange",
+    "aed": "600"
+   },
+   {
+    "item": "Translation",
+    "step_id": "ex-translation",
+    "aed": "150-200"
+   }
+  ],
+  "rule_2027": {
+   "label": "Federal rule from 1 Jan 2027 (Cabinet Resolution 174/2026); Abu Dhabi procedures to be confirmed",
+   "pass_mark_percent": 75,
+   "automatic_fails": [
+    "touching boundaries",
+    "rolling back",
+    "gear error",
+    "not stopping where told",
+    "breaking signals",
+    "examiner intervention"
+   ]
+  },
+  "examiners_mark": [
+   "mirrors",
+   "lane discipline",
+   "shoulder checks",
+   "roundabouts",
+   "speed control",
+   "pedestrian priority"
+  ]
+ },
+ "posts": [
+  {
+   "id": "cnt_a3796c1b4824dff1812e72b12b3b",
+   "url": "https://www.instagram.com/reel/DgpGwiapMvw/",
+   "platform": "instagram",
+   "creator_handle": "mediaoneuae",
+   "creator_name": "MediaOne UAE",
+   "creator_url": "https://www.instagram.com/mediaoneuae/",
+   "views": 423048,
+   "published": "2026-12-07",
+   "language": "ml",
+   "emirate": null,
+   "school": "none",
+   "kind": "other",
+   "sponsored": "false",
+   "set": "current",
+   "self_promotion": false,
+   "title": null,
+   "applies_in_abu_dhabi": null,
+   "proof_in_lessons": 0
+  },
+  {
+   "id": "cnt_305b4e1bc58f4f9a7226fec1e00c",
+   "url": "https://www.instagram.com/reel/Dfcj_g5R-sQ/",
+   "platform": "instagram",
+   "creator_handle": "ahmad.alteneiji",
+   "creator_name": "Ahmad Al Teneiji أحمد بن هاشل الطنيجي",
+   "creator_url": "https://www.instagram.com/ahmad.alteneiji/",
+   "views": 319569,
+   "published": "2026-11-07",
+   "language": "en",
+   "emirate": "dubai",
+   "school": "none",
+   "kind": "tips",
+   "sponsored": "false",
+   "set": "current",
+   "self_promotion": false,
+   "title": null,
+   "applies_in_abu_dhabi": "the first question in Abu Dhabi is the same: can my licence be swapped, or do I need lessons and tests",
+   "proof_in_lessons": 1
+  },
+  {
+   "id": "cnt_4102480c32e6be48be0668fd31b0",
+   "url": "https://www.instagram.com/reel/DbNRKYJJWDA/",
+   "platform": "instagram",
+   "creator_handle": "dubaiculture.in",
+   "creator_name": "Dubai Culture",
+   "creator_url": "https://www.instagram.com/dubaiculture.in/",
+   "views": 293838,
+   "published": "2026-07-25",
+   "language": "hi",
+   "emirate": "dubai",
+   "school": "none",
+   "kind": "story",
+   "sponsored": "false",
+   "set": "current",
+   "self_promotion": false,
+   "title": null,
+   "applies_in_abu_dhabi": "shows how retakes push the cost and time up",
+   "proof_in_lessons": 1
+  },
+  {
+   "id": "cnt_500713d6e35b1514ba24c0523a69",
+   "url": "https://www.instagram.com/reel/DfXaiUFhp4o/",
+   "platform": "instagram",
+   "creator_handle": "ahmad.alteneiji",
+   "creator_name": "Ahmad Al Teneiji أحمد بن هاشل الطنيجي",
+   "creator_url": "https://www.instagram.com/ahmad.alteneiji/",
+   "views": 230544,
+   "published": "2026-11-05",
+   "language": "en",
+   "emirate": "dubai",
+   "school": "none",
+   "kind": "tips",
+   "sponsored": "false",
+   "set": "current",
+   "self_promotion": false,
+   "title": null,
+   "applies_in_abu_dhabi": "the first question in Abu Dhabi is the same: can my licence be swapped, or do I need lessons and tests",
+   "proof_in_lessons": 1
+  },
+  {
+   "id": "cnt_35570cd6369b526e6e7b6f9339df",
+   "url": "https://www.instagram.com/reel/DeMpSiLgzmZ/",
+   "platform": "instagram",
+   "creator_handle": "dr.shijina_dentist",
+   "creator_name": "Shijina Dentist",
+   "creator_url": "https://www.instagram.com/dr.shijina_dentist/",
+   "views": 86342,
+   "published": "2026-10-07",
+   "language": "en",
+   "emirate": "abu dhabi",
+   "school": "none",
+   "kind": "story",
+   "sponsored": "false",
+   "set": "current",
+   "self_promotion": false,
+   "title": null,
+   "applies_in_abu_dhabi": null,
+   "proof_in_lessons": 1
+  },
+  {
+   "id": "cnt_883d953ee044fecb9d03076b8e13",
+   "url": "https://www.instagram.com/reel/Dc4ZYh_ISjr/",
+   "platform": "instagram",
+   "creator_handle": "jacklynne",
+   "creator_name": "JACKY | Dubai’s Internet Bestie 🇦🇪👯🏻",
+   "creator_url": "https://www.instagram.com/jacklynne/",
+   "views": 62946,
+   "published": "2026-09-04",
+   "language": "en",
+   "emirate": "dubai",
+   "school": "none",
+   "kind": "story",
+   "sponsored": "false",
+   "set": "current",
+   "self_promotion": false,
+   "title": null,
+   "applies_in_abu_dhabi": "the driving mistakes behind repeated fails carry over, even if the test stages are named differently",
+   "proof_in_lessons": 2
+  },
+  {
+   "id": "cnt_dbe9e93b541ff34ea0d03c07e863",
+   "url": "https://www.tiktok.com/@linturony/video/7618656652505533716",
+   "platform": "tiktok",
+   "creator_handle": "linturony",
+   "creator_name": "Lintu Rony",
+   "creator_url": "https://www.tiktok.com/@linturony",
+   "views": 60500,
+   "published": "2026-03-18",
+   "language": "ml",
+   "emirate": "dubai",
+   "school": "none",
+   "kind": "story",
+   "sponsored": "unknown",
+   "set": "current",
+   "self_promotion": false,
+   "title": null,
+   "applies_in_abu_dhabi": "shows how short the exchange route is for an eligible licence",
+   "proof_in_lessons": 1
+  },
+  {
+   "id": "cnt_c77fa3365d98afdb6b8a57f05601",
+   "url": "https://www.tiktok.com/@bigkamiofficial/video/7655745117449424148",
+   "platform": "tiktok",
+   "creator_handle": "bigkamiofficial",
+   "creator_name": "💓big kami💓",
+   "creator_url": "https://www.tiktok.com/@bigkamiofficial",
+   "views": 29200,
+   "published": "2026-06-26",
+   "language": "en",
+   "emirate": null,
+   "school": "none",
+   "kind": "other",
+   "sponsored": "false",
+   "set": "current",
+   "self_promotion": false,
+   "title": null,
+   "applies_in_abu_dhabi": null,
+   "proof_in_lessons": 0
+  },
+  {
+   "id": "cnt_a9214a81b6b18f1470a5829ef6a0",
+   "url": "https://www.instagram.com/reel/Dd1PkN2v7Qc/",
+   "platform": "instagram",
+   "creator_handle": "city1016",
+   "creator_name": "City1016",
+   "creator_url": "https://www.instagram.com/city1016/",
+   "views": 24316,
+   "published": "2026-09-28",
+   "language": "en",
+   "emirate": "dubai",
+   "school": "none",
+   "kind": "tips",
+   "sponsored": "unknown",
+   "set": "current",
+   "self_promotion": false,
+   "title": null,
+   "applies_in_abu_dhabi": "what a road-test examiner looks for is not specific to one emirate",
+   "proof_in_lessons": 2
+  },
+  {
+   "id": "cnt_59d1cb25aa98a3d5d83e540a7520",
+   "url": "https://www.tiktok.com/@misspopsasa/video/7688637127751421204",
+   "platform": "tiktok",
+   "creator_handle": "misspopsasa",
+   "creator_name": "Misspopsasa",
+   "creator_url": "https://www.tiktok.com/@misspopsasa",
+   "views": 17000,
+   "published": "2026-09-23",
+   "language": "en",
+   "emirate": "dubai",
+   "school": "none",
+   "kind": "story",
+   "sponsored": "false",
+   "set": "current",
+   "self_promotion": false,
+   "title": null,
+   "applies_in_abu_dhabi": "failing for hesitating is a road-test lesson anywhere",
+   "proof_in_lessons": 1
+  },
+  {
+   "id": "cnt_dd6c1ded1d1c0b578d01f779291a",
+   "url": "https://www.youtube.com/watch?v=KWdLX2bFTYc",
+   "platform": "youtube",
+   "creator_handle": "uaeupdates2.0",
+   "creator_name": "UAE Updates 2.0",
+   "creator_url": "https://www.youtube.com/channel/UCROibHWhwsNr6n9TooWCyQg",
+   "views": 10518,
+   "published": "2026-06-04",
+   "language": "en",
+   "emirate": "abu dhabi",
+   "school": "both",
+   "kind": "tips",
+   "sponsored": "false",
+   "set": "current",
+   "self_promotion": false,
+   "title": "Abu Dhabi Golden Chance Driving License 2026: Cost & Step-by-Step Guide! #GoldenChance #AbuDhabi",
+   "applies_in_abu_dhabi": null,
+   "proof_in_lessons": 8
+  },
+  {
+   "id": "cnt_38cef81ea212cfebafb686b458a5",
+   "url": "https://www.youtube.com/watch?v=W06C1-pVY1o",
+   "platform": "youtube",
+   "creator_handle": "mrmohibdrivinginstructor7357",
+   "creator_name": "Mr MOHIB DRIVING INSTRUCTOR",
+   "creator_url": "https://www.youtube.com/channel/UCJvdqPL-WFQGp5dLbsU0PAQ",
+   "views": 8334,
+   "published": "2026-09-03",
+   "language": "hi",
+   "emirate": "abu dhabi",
+   "school": "none",
+   "kind": "tips",
+   "sponsored": "false",
+   "set": "current",
+   "self_promotion": true,
+   "title": "Abu Dhabi Driving Test 2026/UAE Driving License/Abu Dhabi Road Test/1st Mock Test/ Road Test Tips/",
+   "applies_in_abu_dhabi": null,
+   "proof_in_lessons": 2
+  },
+  {
+   "id": "cnt_82868dbf1980d0b7b88da46591f2",
+   "url": "https://www.youtube.com/watch?v=oz8WSE_Kzj0",
+   "platform": "youtube",
+   "creator_handle": "dilna_john",
+   "creator_name": "Zindagi of Dilna",
+   "creator_url": "https://www.youtube.com/channel/UCBHkQjoHLnM5UnY50ZhBviQ",
+   "views": 7998,
+   "published": "2026-01-19",
+   "language": "ml",
+   "emirate": "abu dhabi",
+   "school": "edc",
+   "kind": "story",
+   "sponsored": "false",
+   "set": "current",
+   "self_promotion": false,
+   "title": "How to get UAE DRIVING LICENSE?! Step By Step Explanation/ABUDHABI/UAE DRIVING LICENSE JOURNEY ❤️🚗",
+   "applies_in_abu_dhabi": null,
+   "proof_in_lessons": 12
+  },
+  {
+   "id": "cnt_a5b6a55700c80e4bd47321a1cb87",
+   "url": "https://www.instagram.com/reel/DfHriLEMFXX/",
+   "platform": "instagram",
+   "creator_handle": "travelwithbalnur",
+   "creator_name": "Travel with Balnur",
+   "creator_url": "https://www.instagram.com/travelwithbalnur/",
+   "views": 7855,
+   "published": "2026-10-30",
+   "language": "en",
+   "emirate": "ras al khaimah",
+   "school": "none",
+   "kind": "story",
+   "sponsored": "unknown",
+   "set": "current",
+   "self_promotion": false,
+   "title": null,
+   "applies_in_abu_dhabi": null,
+   "proof_in_lessons": 4
+  },
+  {
+   "id": "cnt_c24077427b856dfd1e92cecde7d4",
+   "url": "https://www.youtube.com/watch?v=nOAqx_yN5ho",
+   "platform": "youtube",
+   "creator_handle": "atifawan495",
+   "creator_name": "Driving Mentor in Abudhabi UAE",
+   "creator_url": "https://www.youtube.com/channel/UCcQxmpq6pZ48cegWNyHLhAQ",
+   "views": 7442,
+   "published": "2026-11-13",
+   "language": "en",
+   "emirate": "abu dhabi",
+   "school": "edc",
+   "kind": "tips",
+   "sponsored": "false",
+   "set": "current",
+   "self_promotion": true,
+   "title": "Abu Dhabi Driving Test PASSED First Attempt! Key points | 1st Mock Test | Driving Mentor in ABUDHABI",
+   "applies_in_abu_dhabi": null,
+   "proof_in_lessons": 8
+  },
+  {
+   "id": "cnt_e1fdf5569cc155f53663c6dc8f42",
+   "url": "https://www.tiktok.com/@lovindubai/video/7705022111110171925",
+   "platform": "tiktok",
+   "creator_handle": "lovindubai",
+   "creator_name": "lovindubai",
+   "creator_url": "https://www.tiktok.com/@lovindubai",
+   "views": 7305,
+   "published": "2026-11-06",
+   "language": "en",
+   "emirate": "uae-wide",
+   "school": "none",
+   "kind": "other",
+   "sponsored": "false",
+   "set": "current",
+   "self_promotion": false,
+   "title": null,
+   "applies_in_abu_dhabi": null,
+   "proof_in_lessons": 0
+  },
+  {
+   "id": "cnt_6387d56e692ae62d00d7a29ede8f",
+   "url": "https://www.tiktok.com/@misspopsasa/video/7699425032296271125",
+   "platform": "tiktok",
+   "creator_handle": "misspopsasa",
+   "creator_name": "Misspopsasa",
+   "creator_url": "https://www.tiktok.com/@misspopsasa",
+   "views": 7058,
+   "published": "2026-10-22",
+   "language": "en",
+   "emirate": "dubai",
+   "school": "none",
+   "kind": "story",
+   "sponsored": "false",
+   "set": "current",
+   "self_promotion": false,
+   "title": null,
+   "applies_in_abu_dhabi": "test-day nerves before the final road test",
+   "proof_in_lessons": 1
+  },
+  {
+   "id": "cnt_e874bb470cf129ad094642425d44",
+   "url": "https://www.tiktok.com/@itsyourgeneva/video/7680528210269981972",
+   "platform": "tiktok",
+   "creator_handle": "itsyourgeneva",
+   "creator_name": "GENEVA REYES ON YT 🇦🇪",
+   "creator_url": "https://www.tiktok.com/@itsyourgeneva",
+   "views": 4550,
+   "published": "2026-09-01",
+   "language": "en",
+   "emirate": "dubai",
+   "school": "none",
+   "kind": "story",
+   "sponsored": "unknown",
+   "set": "current",
+   "self_promotion": false,
+   "title": null,
+   "applies_in_abu_dhabi": "stopping and restarting stretched the licence past a year",
+   "proof_in_lessons": 1
+  },
+  {
+   "id": "cnt_e98647fed27d99ff3b11775123be",
+   "url": "https://www.tiktok.com/@jaycuteofficial_/video/7717285500914076946",
+   "platform": "tiktok",
+   "creator_handle": "jaycuteofficial_",
+   "creator_name": "🤺J͎A͎Y͎C͎U͎T͎E͎OFFICIAL✪",
+   "creator_url": "https://www.tiktok.com/@jaycuteofficial_",
+   "views": 3035,
+   "published": "2026-12-09",
+   "language": "en",
+   "emirate": "sharjah",
+   "school": "none",
+   "kind": "story",
+   "sponsored": "false",
+   "set": "current",
+   "self_promotion": false,
+   "title": null,
+   "applies_in_abu_dhabi": "stage-by-stage account of theory, parking and road test fails",
+   "proof_in_lessons": 6
+  },
+  {
+   "id": "cnt_188597b7010e5c43738d4da973b1",
+   "url": "https://www.youtube.com/watch?v=OU_NsMLbefI",
+   "platform": "youtube",
+   "creator_handle": "iamroshan_rj",
+   "creator_name": "Roshan",
+   "creator_url": "https://www.youtube.com/channel/UCTau9WRIksvsIOGQq-Kr5sQ",
+   "views": 2675,
+   "published": "2026-10-28",
+   "language": "hi",
+   "emirate": "abu dhabi",
+   "school": "none",
+   "kind": "story",
+   "sponsored": "false",
+   "set": "current",
+   "self_promotion": false,
+   "title": "Failed Golden Chance Driving Test in Abu Dhabi? 🇦🇪🚗 Full Procedure & Fees Explained! #drivinglicense",
+   "applies_in_abu_dhabi": null,
+   "proof_in_lessons": 6
+  },
+  {
+   "id": "cnt_33d3d194459dc950ee71d4521e2a",
+   "url": "https://www.tiktok.com/@nuktadubai/video/7645587314986454279",
+   "platform": "tiktok",
+   "creator_handle": "nuktadubai",
+   "creator_name": "Nukta Dubai",
+   "creator_url": "https://www.tiktok.com/@nuktadubai",
+   "views": 2244,
+   "published": "2026-05-30",
+   "language": "en",
+   "emirate": "dubai",
+   "school": "none",
+   "kind": "tips",
+   "sponsored": "false",
+   "set": "current",
+   "self_promotion": false,
+   "title": null,
+   "applies_in_abu_dhabi": "foreign-licence exchange decides the route in Abu Dhabi too",
+   "proof_in_lessons": 2
+  },
+  {
+   "id": "cnt_87c4b6005c2b526ff8287399958a",
+   "url": "https://www.youtube.com/watch?v=BL76-HbdaJ4",
+   "platform": "youtube",
+   "creator_handle": "anamikasapekshuae",
+   "creator_name": "AnamikaSapekshUAE",
+   "creator_url": "https://www.youtube.com/channel/UCPa0rxVNljL_bctH4Wz1QYw",
+   "views": 674,
+   "published": "2026-09-25",
+   "language": "hi",
+   "emirate": "abu dhabi",
+   "school": "edc",
+   "kind": "story",
+   "sponsored": "false",
+   "set": "current",
+   "self_promotion": false,
+   "title": "UAE Normal Chance Driving License Process | What Happens After You Fail Golden Chance in Abu Dhabi",
+   "applies_in_abu_dhabi": null,
+   "proof_in_lessons": 13
+  },
+  {
+   "id": "cnt_04e445c98b4bba9e7a426e0d465d",
+   "url": "https://www.youtube.com/watch?v=0ABzL71_Kck",
+   "platform": "youtube",
+   "creator_handle": "mahmoud-ramzy-1",
+   "creator_name": "المهندس محمود رمزي(engineering corner)",
+   "creator_url": "https://www.youtube.com/channel/UCHgnJWOmlMOuMTXREW8j7wA",
+   "views": 534,
+   "published": "2026-05-17",
+   "language": "ar",
+   "emirate": "abu dhabi",
+   "school": "none",
+   "kind": "story",
+   "sponsored": "false",
+   "set": "current",
+   "self_promotion": false,
+   "title": "خطوات استخراج رخصة قيادة اماراتية (امارة ابوظبي)بكل سهولة",
+   "applies_in_abu_dhabi": null,
+   "proof_in_lessons": 5
+  },
+  {
+   "id": "cnt_d5c06c48782ef250ed159ef46a6e",
+   "url": "https://www.tiktok.com/@nuktadubai/video/7701336244407651605",
+   "platform": "tiktok",
+   "creator_handle": "nuktadubai",
+   "creator_name": "Nukta Dubai",
+   "creator_url": "https://www.tiktok.com/@nuktadubai",
+   "views": 530,
+   "published": "2026-10-27",
+   "language": "en",
+   "emirate": "uae-wide",
+   "school": "none",
+   "kind": "other",
+   "sponsored": "false",
+   "set": "current",
+   "self_promotion": false,
+   "title": null,
+   "applies_in_abu_dhabi": null,
+   "proof_in_lessons": 1
+  },
+  {
+   "id": "cnt_03f8a40d380b6da20fa066e940ff",
+   "url": "https://www.youtube.com/watch?v=-1TDkHFo5vQ",
+   "platform": "youtube",
+   "creator_handle": "mrmohibdrivinginstructor7357",
+   "creator_name": "Mr MOHIB DRIVING INSTRUCTOR",
+   "creator_url": "https://www.youtube.com/channel/UCJvdqPL-WFQGp5dLbsU0PAQ",
+   "views": 450,
+   "published": "2026-11-25",
+   "language": "hi",
+   "emirate": "abu dhabi",
+   "school": "none",
+   "kind": "tips",
+   "sponsored": "false",
+   "set": "current",
+   "self_promotion": true,
+   "title": "Abu Dhabi Driving Test 2026 🚗 | Real Mock Test | Pass First Attempt | UAE   056 7868565",
+   "applies_in_abu_dhabi": null,
+   "proof_in_lessons": 1
+  },
+  {
+   "id": "cnt_67a708d0c2d0f31d17ee879b41a9",
+   "url": "https://www.youtube.com/watch?v=1-H6fBRBmeo",
+   "platform": "youtube",
+   "creator_handle": "saeedullahinuae6155",
+   "creator_name": "Saeed ullah In UAE",
+   "creator_url": "https://www.youtube.com/channel/UCIrmcfIF_PiTEnBWFOFpU4A",
+   "views": 438,
+   "published": "2026-03-15",
+   "language": "ur",
+   "emirate": "abu dhabi",
+   "school": "edc",
+   "kind": "tips",
+   "sponsored": "false",
+   "set": "current",
+   "self_promotion": false,
+   "title": "How to Get Your Abu Dhabi Driving License Without Visiting Traffic Office",
+   "applies_in_abu_dhabi": null,
+   "proof_in_lessons": 2
+  },
+  {
+   "id": "cnt_b754815b2516ddb35cab47cd3734",
+   "url": "https://www.youtube.com/watch?v=iB07X6vI4IQ",
+   "platform": "youtube",
+   "creator_handle": "reyasmo",
+   "creator_name": "Reyas Mo",
+   "creator_url": "https://www.youtube.com/channel/UCM9hkiVBEK2tPPyQjpxh7eQ",
+   "views": 278,
+   "published": "2026-05-29",
+   "language": "ta",
+   "emirate": "abu dhabi",
+   "school": "edc",
+   "kind": "story",
+   "sponsored": "false",
+   "set": "current",
+   "self_promotion": false,
+   "title": "🚙My Driving License experience Abu Dhabi | First attemptல பாஸ் பண்ணிட்டேன் | #Tips & Tricks",
+   "applies_in_abu_dhabi": null,
+   "proof_in_lessons": 0
+  },
+  {
+   "id": "cnt_80303c1a49a9a1e6c1f18cb265a9",
+   "url": "https://www.youtube.com/watch?v=xmV2T6WGyko",
+   "platform": "youtube",
+   "creator_handle": "sanukanchhaofficial98",
+   "creator_name": "Sanu kanchha Tamang",
+   "creator_url": "https://www.youtube.com/channel/UC7tYvjBsGghOKB9R1Buq_Lg",
+   "views": 166,
+   "published": "2026-01-05",
+   "language": "en",
+   "emirate": "abu dhabi",
+   "school": "edc",
+   "kind": "story",
+   "sponsored": "false",
+   "set": "current",
+   "self_promotion": false,
+   "title": "Finally I Got My Driving License  Dubai..Abu Dhabi, UAE. #hilights #happymoments #keepsupporting",
+   "applies_in_abu_dhabi": null,
+   "proof_in_lessons": 0
+  },
+  {
+   "id": "cnt_1d0f12737687df6850a1b90dd5d9",
+   "url": "https://www.youtube.com/watch?v=FQ5DTenzK8I",
+   "platform": "youtube",
+   "creator_handle": "dubaistanrachitvlogs",
+   "creator_name": "Dubaistan Rachit Vlogs",
+   "creator_url": "https://www.youtube.com/channel/UCGxDIIDq_3MFh0yCWvENFeA",
+   "views": 156,
+   "published": "2026-01-02",
+   "language": "hi",
+   "emirate": "abu dhabi",
+   "school": "edc",
+   "kind": "story",
+   "sponsored": "false",
+   "set": "current",
+   "self_promotion": false,
+   "title": "Abu Dhabi Driving school 😍😍 ||UAE||2026||Driving license",
+   "applies_in_abu_dhabi": null,
+   "proof_in_lessons": 1
+  },
+  {
+   "id": "cnt_458bd5659223be4fcbfd4494e83b",
+   "url": "https://www.youtube.com/watch?v=Dt87IubLUAA",
+   "platform": "youtube",
+   "creator_handle": "dubailens-qurat",
+   "creator_name": "Dubai Lens",
+   "creator_url": "https://www.youtube.com/channel/UC40yffHRD_2LONi7Sj1TY_Q",
+   "views": 151,
+   "published": "2026-04-10",
+   "language": "hi",
+   "emirate": "abu dhabi",
+   "school": "none",
+   "kind": "story",
+   "sponsored": "false",
+   "set": "current",
+   "self_promotion": false,
+   "title": "My driving license success story | which emirate is easy to get driving license | Dubai or Abu dhabi",
+   "applies_in_abu_dhabi": null,
+   "proof_in_lessons": 3
+  },
+  {
+   "id": "cnt_3849f451e5e73af9050f3569da58",
+   "url": "https://www.youtube.com/watch?v=iOSQDhLJaZ8",
+   "platform": "youtube",
+   "creator_handle": "drivinginstructorarfat",
+   "creator_name": "Driving Instructor Arfat | Abu Dhabi",
+   "creator_url": "https://www.youtube.com/channel/UCRB_OlD9JX26bEK5GUvAZJQ",
+   "views": 129,
+   "published": "2026-06-26",
+   "language": "bn",
+   "emirate": "abu dhabi",
+   "school": "edc",
+   "kind": "tips",
+   "sponsored": "false",
+   "set": "current",
+   "self_promotion": true,
+   "title": "Abu Dhabi Driving Test Tips | Pass Your Driving Test First Time | Automatic Driving Test UAE",
+   "applies_in_abu_dhabi": null,
+   "proof_in_lessons": 3
+  },
+  {
+   "id": "cnt_6cd3b18ac00f3c8e88015b2a92b8",
+   "url": "https://www.youtube.com/watch?v=Y7AKD_p15-c",
+   "platform": "youtube",
+   "creator_handle": "noorulameenkalathil2001",
+   "creator_name": "Noorul Ameen Alain",
+   "creator_url": "https://www.youtube.com/channel/UCadVE1HL1OZhKVj5NDT6jaw",
+   "views": 113,
+   "published": "2026-09-17",
+   "language": "hi",
+   "emirate": "abu dhabi",
+   "school": "none",
+   "kind": "tips",
+   "sponsored": "false",
+   "set": "current",
+   "self_promotion": false,
+   "title": "How to Get a Driving License in Abu Dhabi: Complete Guide",
+   "applies_in_abu_dhabi": null,
+   "proof_in_lessons": 1
+  },
+  {
+   "id": "cnt_ac5010e085344ce15aa6b72c8e5c",
+   "url": "https://www.youtube.com/watch?v=91VM286JEEo",
+   "platform": "youtube",
+   "creator_handle": "uaeupdates2.0",
+   "creator_name": "UAE Updates 2.0",
+   "creator_url": "https://www.youtube.com/channel/UCROibHWhwsNr6n9TooWCyQg",
+   "views": 86,
+   "published": "2026-12-05",
+   "language": "en",
+   "emirate": "abu dhabi",
+   "school": "none",
+   "kind": "tips",
+   "sponsored": "false",
+   "set": "current",
+   "self_promotion": false,
+   "title": "How to Get a Driving Licence in Abu Dhabi 🚗 (6 Easy Steps)",
+   "applies_in_abu_dhabi": null,
+   "proof_in_lessons": 0
+  },
+  {
+   "id": "cnt_94a1d6eeaf0c4c800dd23f9b49ea",
+   "url": "https://www.youtube.com/watch?v=2Gra7EAJpQk",
+   "platform": "youtube",
+   "creator_handle": "arabmainkareem",
+   "creator_name": "Arab Main Kareem",
+   "creator_url": "https://www.youtube.com/channel/UCopMGMujkqz6Af5JofvNqFQ",
+   "views": 17,
+   "published": "2026-12-10",
+   "language": "hi",
+   "emirate": "abu dhabi",
+   "school": "none",
+   "kind": "story",
+   "sponsored": "false",
+   "set": "current",
+   "self_promotion": false,
+   "title": "How to open driving licence file in Abu Dhabi | Total cost driving licence in UAE  | #abudhabi #rta",
+   "applies_in_abu_dhabi": null,
+   "proof_in_lessons": 1
+  },
+  {
+   "id": "cnt_598d46ebb837fce221cf06bc571b",
+   "url": "https://www.youtube.com/watch?v=ySgxpNJ6AGk",
+   "platform": "youtube",
+   "creator_handle": "khan_adventures",
+   "creator_name": "Khan Adventures",
+   "creator_url": "https://www.youtube.com/channel/UCJvzVifAFek6ynW-vL578zg",
+   "views": 194484,
+   "published": "2024-05-28",
+   "language": "ur",
+   "emirate": "abu dhabi",
+   "school": "edc",
+   "kind": "tips",
+   "sponsored": "false",
+   "set": "archive",
+   "self_promotion": false,
+   "title": "Pass Abu Dhabi (UAE) Driving Test (Golden Chance) in 1st Try",
+   "applies_in_abu_dhabi": null,
+   "proof_in_lessons": 10
+  },
+  {
+   "id": "cnt_dda1d2e27a51f4cba31be1d79501",
+   "url": "https://www.youtube.com/watch?v=zR4Hu_vBcgA",
+   "platform": "youtube",
+   "creator_handle": "abdelrhmanbadr",
+   "creator_name": "Abdelrhman Badr",
+   "creator_url": "https://www.youtube.com/channel/UCwd7Od56JXsGNqYYkqA2cRw",
+   "views": 81258,
+   "published": "2022-09-04",
+   "language": "ar",
+   "emirate": "abu dhabi",
+   "school": "edc",
+   "kind": "story",
+   "sponsored": "false",
+   "set": "archive",
+   "self_promotion": false,
+   "title": "استخراج رخصة القيادة في الإمارات من أبوظبي و دبي| الخطوات | التكلفة | و الفرصة الذهبية؟!",
+   "applies_in_abu_dhabi": null,
+   "proof_in_lessons": 10
+  },
+  {
+   "id": "cnt_d6c5975a36eca3ce818c2f57ce8c",
+   "url": "https://www.youtube.com/watch?v=nk9ongz5ibM",
+   "platform": "youtube",
+   "creator_handle": "janinedlv",
+   "creator_name": "Janine DLV",
+   "creator_url": "https://www.youtube.com/channel/UCiaeEErSh543Ro1VR1lbJHA",
+   "views": 17473,
+   "published": "2024-09-08",
+   "language": "en",
+   "emirate": "abu dhabi",
+   "school": "edc",
+   "kind": "tips",
+   "sponsored": "false",
+   "set": "archive",
+   "self_promotion": false,
+   "title": "How to Get an Abu Dhabi Driving License | Complete Process from File Opening to Getting License Card",
+   "applies_in_abu_dhabi": null,
+   "proof_in_lessons": 1
+  },
+  {
+   "id": "cnt_b2953fc6d5c4dfc4b38bfac36612",
+   "url": "https://www.youtube.com/watch?v=JFN6Q2KVSXo",
+   "platform": "youtube",
+   "creator_handle": "bhramantik",
+   "creator_name": "Bhramantik",
+   "creator_url": "https://www.youtube.com/channel/UClyqrGsIcML08znlXhqAs7A",
+   "views": 12355,
+   "published": "2025-04-02",
+   "language": "en",
+   "emirate": "abu dhabi",
+   "school": "edc",
+   "kind": "story",
+   "sponsored": "false",
+   "set": "archive",
+   "self_promotion": false,
+   "title": "Driving Test in Abu Dhabi 2025 | Complete Guide",
+   "applies_in_abu_dhabi": null,
+   "proof_in_lessons": 10
+  },
+  {
+   "id": "cnt_58c7b1501963cadb4586b325d7f9",
+   "url": "https://www.youtube.com/watch?v=C0_cWvJTAuE",
+   "platform": "youtube",
+   "creator_handle": "rakeshraushanofficial",
+   "creator_name": "RAKESH RAUSHAN",
+   "creator_url": "https://www.youtube.com/channel/UC35YgA-29BtugXSWUVJkVHA",
+   "views": 8057,
+   "published": "2024-12-20",
+   "language": "en",
+   "emirate": "abu dhabi",
+   "school": "edc",
+   "kind": "story",
+   "sponsored": "false",
+   "set": "archive",
+   "self_promotion": false,
+   "title": "Abu Dhabi Driving License total Cost, Eye Test , Theory Test, Parking & Final Road Test guide 2025",
+   "applies_in_abu_dhabi": null,
+   "proof_in_lessons": 8
+  },
+  {
+   "id": "cnt_59749c238817c2b6f92fcb0bb7e7",
+   "url": "https://www.youtube.com/watch?v=pM8gsQhx9AM",
+   "platform": "youtube",
+   "creator_handle": "iamroshan_rj",
+   "creator_name": "Roshan",
+   "creator_url": "https://www.youtube.com/channel/UCTau9WRIksvsIOGQq-Kr5sQ",
+   "views": 7978,
+   "published": "2025-12-21",
+   "language": "en",
+   "emirate": null,
+   "school": "none",
+   "kind": "story",
+   "sponsored": "false",
+   "set": "archive",
+   "self_promotion": false,
+   "title": "Golden chance driving test failed #Dubai #Abudhabi 😒 what next? Process total cost💰🇦🇪 #driving #dxb",
+   "applies_in_abu_dhabi": null,
+   "proof_in_lessons": 2
+  },
+  {
+   "id": "cnt_0294dce7a8f8c5d1765806c969c6",
+   "url": "https://www.youtube.com/watch?v=Mft1EHLU1i0",
+   "platform": "youtube",
+   "creator_handle": "jaymievillanueva6771",
+   "creator_name": "Jaymie Villanueva",
+   "creator_url": "https://www.youtube.com/channel/UCQn9rdWBacc2u4mqe99QN-A",
+   "views": 7837,
+   "published": "2022-04-12",
+   "language": "en",
+   "emirate": "abu dhabi",
+   "school": "none",
+   "kind": "tips",
+   "sponsored": "false",
+   "set": "archive",
+   "self_promotion": false,
+   "title": "How To Get Abu Dhabi License and Pass At First Tryas A Beginners 😍😍😍 Tips Tips Tips by Jaymie",
+   "applies_in_abu_dhabi": null,
+   "proof_in_lessons": 0
+  },
+  {
+   "id": "cnt_757400e74777fb5a0aa638183da6",
+   "url": "https://www.youtube.com/watch?v=stcInVlfVdo",
+   "platform": "youtube",
+   "creator_handle": "sahilxvlogss",
+   "creator_name": "Sahil vhora",
+   "creator_url": "https://www.youtube.com/channel/UCAYP0rqIzYCpvzkQwgE1r4g",
+   "views": 6781,
+   "published": "2025-06-11",
+   "language": "hi",
+   "emirate": "abu dhabi",
+   "school": "edc",
+   "kind": "story",
+   "sponsored": "false",
+   "set": "archive",
+   "self_promotion": false,
+   "title": "🚗 Abu Dhabi Golden Chance License | Full Process, Price & My License Success Story! 🇦🇪",
+   "applies_in_abu_dhabi": null,
+   "proof_in_lessons": 13
+  },
+  {
+   "id": "cnt_1a5a29f7ef05b9964d93dc695bc7",
+   "url": "https://www.youtube.com/watch?v=eHSSME9pmtM",
+   "platform": "youtube",
+   "creator_handle": "christinadasilva19",
+   "creator_name": "Christina Da'silva",
+   "creator_url": "https://www.youtube.com/channel/UCwLCP259lpv8EUphowNP_Mg",
+   "views": 3381,
+   "published": "2025-04-22",
+   "language": "en",
+   "emirate": "abu dhabi",
+   "school": "edc",
+   "kind": "story",
+   "sponsored": "false",
+   "set": "archive",
+   "self_promotion": false,
+   "title": "How to Get a Driving License in Abu Dhabi?? Cost Breakdown (2025) || #AbuDhabi #DrivingLicense",
+   "applies_in_abu_dhabi": null,
+   "proof_in_lessons": 9
+  },
+  {
+   "id": "cnt_bd7e4f59eda9ca0e92a7daf6602f",
+   "url": "https://www.youtube.com/watch?v=h4tjg-xZqBU",
+   "platform": "youtube",
+   "creator_handle": "aidanaassylbekova",
+   "creator_name": "Aidana Assylbekova",
+   "creator_url": "https://www.youtube.com/channel/UCX3OAxZ6_hm5Hpw6AipWfqA",
+   "views": 357,
+   "published": "2021-09-12",
+   "language": "en",
+   "emirate": "abu dhabi",
+   "school": "edc",
+   "kind": "story",
+   "sponsored": "false",
+   "set": "archive",
+   "self_promotion": false,
+   "title": "How to get driving license in UAE: my experience in Abu Dhabi",
+   "applies_in_abu_dhabi": null,
+   "proof_in_lessons": 7
+  }
+ ],
+ "lessons": [
+  {
+   "id": "L01",
+   "step_id": "ex-check-country",
+   "type": "worked",
+   "text": "Creators say a licence from a listed country converts directly, with no classes or road test.",
+   "do_instead": "Check the list before you pay for any lessons.",
+   "cost_claim": null,
+   "creators": 2,
+   "views": 5625,
+   "newest": "2026-05-30",
+   "languages": [
+    "en"
+   ],
+   "source": "creators",
+   "fail_reason": null,
+   "also_steps": [],
+   "flags": {
+    "stale": false,
+    "single_source": false,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": "Guide: 55 listed countries, same day.",
+   "proof": [
+    {
+     "post_id": "cnt_1a5a29f7ef05b9964d93dc695bc7",
+     "creator_handle": "christinadasilva19",
+     "quote": "If you're from countries like the UK, US, Canada, or any European countries, you might be eligible for a direct driving license",
+     "quote_en": "If you're from countries like the UK, US, Canada, or any European countries, you might be eligible for a direct driving license",
+     "timestamp": 299.36,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_33d3d194459dc950ee71d4521e2a",
+     "creator_handle": "nuktadubai",
+     "quote": "If your driving licence was issued in one of 50+ approved countries, the answer could be yes.",
+     "quote_en": "If your driving licence was issued in one of 50+ approved countries, the answer could be yes.",
+     "timestamp": null,
+     "source": "caption"
+    }
+   ]
+  },
+  {
+   "id": "L02",
+   "step_id": "ex-check-country",
+   "type": "mistake",
+   "text": "Creators say Indian and Pakistani licences cannot be exchanged, so you need lessons and a test.",
+   "do_instead": "Check the exchange list first; if your country is not on it, ask about Golden Chance.",
+   "cost_claim": null,
+   "creators": 1,
+   "views": 550113,
+   "newest": "2026-11-07",
+   "languages": [
+    "en"
+   ],
+   "source": "both",
+   "fail_reason": null,
+   "also_steps": [],
+   "flags": {
+    "stale": false,
+    "single_source": true,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": null,
+   "proof": [
+    {
+     "post_id": "cnt_305b4e1bc58f4f9a7226fec1e00c",
+     "creator_handle": "ahmad.alteneiji",
+     "quote": "An Indian license can't be swapped directly here.",
+     "quote_en": "An Indian license can't be swapped directly here.",
+     "timestamp": 4.1,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_500713d6e35b1514ba24c0523a69",
+     "creator_handle": "ahmad.alteneiji",
+     "quote": "A Pakistani license can't be swapped",
+     "quote_en": "A Pakistani license can't be swapped",
+     "timestamp": 4.44,
+     "source": "speech"
+    }
+   ]
+  },
+  {
+   "id": "L03",
+   "step_id": "eye-test",
+   "type": "mistake",
+   "text": "Creators say nothing else can start until the eye test is done, so do it first.",
+   "do_instead": "Do the eye test before the translation, the file or the school.",
+   "cost_claim": {
+    "aed": 100,
+    "for": "eye test",
+    "creator_handle": "arabmainkareem",
+    "post_id": "cnt_94a1d6eeaf0c4c800dd23f9b49ea",
+    "quote": "आई टेस्ट का 100 दिरहम लगेगा"
+   },
+   "creators": 5,
+   "views": 15400,
+   "newest": "2026-12-10",
+   "languages": [
+    "en",
+    "hi",
+    "ml",
+    "ur"
+   ],
+   "source": "both",
+   "fail_reason": null,
+   "also_steps": [],
+   "flags": {
+    "stale": false,
+    "single_source": false,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": "Guide seed: turning up with no eye test.",
+   "proof": [
+    {
+     "post_id": "cnt_82868dbf1980d0b7b88da46591f2",
+     "creator_handle": "dilna_john",
+     "quote": "ഫസ്റ്റ് ചെയ്യേണ്ടത് ഐ ടെസ്റ്റ് ആണ് അതിനു വേണ്ടിയിട്ട് നമുക്ക് 100 ദ",
+     "quote_en": "The first thing to do is the eye test; for that we need 100 dirhams.",
+     "timestamp": 101.759,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_757400e74777fb5a0aa638183da6",
+     "creator_handle": "sahilxvlogss",
+     "quote": "आपको सबसे पहले कराना है आई टेस्ट। आई टेस्ट कराना यहां पे लाजमी है।",
+     "quote_en": "First you have to do the eye test; the eye test is mandatory here.",
+     "timestamp": 183.92,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_67a708d0c2d0f31d17ee879b41a9",
+     "creator_handle": "saeedullahinuae6155",
+     "quote": "یاد رکھیں پائل اوپننگ سے پہلے آپ کو اپنا آئی ٹسک لازمی کرنا چاہیے",
+     "quote_en": "Remember, before file opening you must do your eye test.",
+     "timestamp": 158.348,
+     "source": "speech"
+    }
+   ]
+  },
+  {
+   "id": "L04",
+   "step_id": "eye-test",
+   "type": "worked",
+   "text": "Creators say the eye test takes minutes at any approved optician; bring your Emirates ID.",
+   "do_instead": "Walk into an approved optician in a mall with your Emirates ID.",
+   "cost_claim": {
+    "aed": 100,
+    "for": "eye test",
+    "creator_handle": "uaeupdates2.0",
+    "post_id": "cnt_dd6c1ded1d1c0b578d01f779291a",
+    "quote": "Pay 100 dirhams at an approved optical center."
+   },
+   "creators": 4,
+   "views": 23771,
+   "newest": "2026-12-05",
+   "languages": [
+    "ar",
+    "en",
+    "ta"
+   ],
+   "source": "creators",
+   "fail_reason": null,
+   "also_steps": [],
+   "flags": {
+    "stale": false,
+    "single_source": false,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": null,
+   "proof": [
+    {
+     "post_id": "cnt_b2953fc6d5c4dfc4b38bfac36612",
+     "creator_handle": "bhramantik",
+     "quote": "It will cost you around 100 dirham for the itis and the test result will be automatically submitted to the authority against your emirates",
+     "quote_en": "It will cost you around 100 dirham for the itis and the test result will be automatically submitted to the authority against your emirates",
+     "timestamp": 48.879,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_dd6c1ded1d1c0b578d01f779291a",
+     "creator_handle": "uaeupdates2.0",
+     "quote": "Pay 100 dirhams at an approved optical center.",
+     "quote_en": "Pay 100 dirhams at an approved optical center.",
+     "timestamp": 36.92,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_04e445c98b4bba9e7a426e0d465d",
+     "creator_handle": "mahmoud-ramzy-1",
+     "quote": "أي مول قريب منك يبقى فيه حد بتاع مكتب بتاع نظر بتعمل فحص بيقدمهولك بـ 100 درهم.",
+     "quote_en": "Any mall near you with an optician office does the test for 100 dirhams.",
+     "timestamp": 41.44,
+     "source": "speech"
+    }
+   ]
+  },
+  {
+   "id": "L05",
+   "step_id": "eye-test",
+   "type": "mistake",
+   "text": "Creators say the eye test expires after six months; an old one blocked a licence being issued.",
+   "do_instead": "If your course runs past six months, redo the eye test before the licence step.",
+   "cost_claim": {
+    "aed": 100,
+    "for": "eye test retake",
+    "creator_handle": "anamikasapekshuae",
+    "post_id": "cnt_87c4b6005c2b526ff8287399958a",
+    "quote": "आई टेस्ट का लगा 100 दम प्लस टैक्स"
+   },
+   "creators": 2,
+   "views": 18147,
+   "newest": "2026-09-25",
+   "languages": [
+    "en",
+    "hi"
+   ],
+   "source": "creators",
+   "fail_reason": null,
+   "also_steps": [
+    "licence-issue"
+   ],
+   "flags": {
+    "stale": false,
+    "single_source": false,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": null,
+   "proof": [
+    {
+     "post_id": "cnt_d6c5975a36eca3ce818c2f57ce8c",
+     "creator_handle": "janinedlv",
+     "quote": "This eye test valid for six months from the test date.",
+     "quote_en": "This eye test valid for six months from the test date.",
+     "timestamp": null,
+     "source": "on-screen text"
+    },
+    {
+     "post_id": "cnt_87c4b6005c2b526ff8287399958a",
+     "creator_handle": "anamikasapekshuae",
+     "quote": "लाइसेंस मेरा इशू नहीं हो पा रहा था क्योंकि जो मैंने आई टेस्ट करवाया था वो 6 महीने से ऊपर हो गया था",
+     "quote_en": "My licence could not be issued because the eye test I had done was more than six months old.",
+     "timestamp": 990.079,
+     "source": "speech"
+    }
+   ]
+  },
+  {
+   "id": "L06",
+   "step_id": "ex-translation",
+   "type": "mistake",
+   "text": "Creators say an exchange still needs a valid licence, an eye test and sometimes translated documents.",
+   "do_instead": "Get the legal translation done before you go to exchange.",
+   "cost_claim": null,
+   "creators": 1,
+   "views": 2244,
+   "newest": "2026-05-30",
+   "languages": [
+    "en"
+   ],
+   "source": "both",
+   "fail_reason": null,
+   "also_steps": [],
+   "flags": {
+    "stale": false,
+    "single_source": true,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": "Guide seed: skipping the translation.",
+   "proof": [
+    {
+     "post_id": "cnt_33d3d194459dc950ee71d4521e2a",
+     "creator_handle": "nuktadubai",
+     "quote": "still need a valid licence, an eye test and, in some cases, embassy verification or translated documents before applying",
+     "quote_en": "still need a valid licence, an eye test and, in some cases, embassy verification or translated documents before applying",
+     "timestamp": null,
+     "source": "caption"
+    }
+   ]
+  },
+  {
+   "id": "L07",
+   "step_id": "ex-exchange",
+   "type": "worked",
+   "text": "Creators say that with a listed licence the exchange itself took about ten minutes.",
+   "do_instead": "If your licence is listed, exchange it instead of enrolling in a school.",
+   "cost_claim": null,
+   "creators": 1,
+   "views": 60500,
+   "newest": "2026-03-18",
+   "languages": [
+    "ml"
+   ],
+   "source": "creators",
+   "fail_reason": null,
+   "also_steps": [],
+   "flags": {
+    "stale": false,
+    "single_source": true,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": null,
+   "proof": [
+    {
+     "post_id": "cnt_dbe9e93b541ff34ea0d03c07e863",
+     "creator_handle": "linturony",
+     "quote": "Got My Dubai Driving License in 10 MIN",
+     "quote_en": "Got My Dubai Driving License in 10 MIN",
+     "timestamp": null,
+     "source": "caption"
+    }
+   ]
+  },
+  {
+   "id": "L08",
+   "step_id": "traffic-file",
+   "type": "mistake",
+   "text": "Creators say opening the file cost them AED 350 to 1,300 through a centre or the school.",
+   "do_instead": "Pay the official fee in TAMM, and ask what any extra covers before paying.",
+   "cost_claim": {
+    "aed": 580,
+    "for": "file opening",
+    "creator_handle": "arabmainkareem",
+    "post_id": "cnt_94a1d6eeaf0c4c800dd23f9b49ea",
+    "quote": "फाइल ओपनिंग का भाई देखो 580 खर्चा"
+   },
+   "creators": 5,
+   "views": 108409,
+   "newest": "2026-12-10",
+   "languages": [
+    "ar",
+    "en",
+    "hi",
+    "ml"
+   ],
+   "source": "creators",
+   "fail_reason": null,
+   "also_steps": [],
+   "flags": {
+    "stale": false,
+    "single_source": false,
+    "sponsored": false,
+    "contradicts_guide": true
+   },
+   "guide_note": "Guide estimate for the traffic file is AED 200. These creators paid through a typing centre or the school, and one figure appears to include school fees.",
+   "proof": [
+    {
+     "post_id": "cnt_dda1d2e27a51f4cba31be1d79501",
+     "creator_handle": "abdelrhmanbadr",
+     "quote": "الملف ده بكام يا سيدي 350 درهم. بسيدفع وتقول له عايزة افتح ملف.",
+     "quote_en": "How much is the file, sir? 350 dirhams. You pay and say you want to open a file.",
+     "timestamp": 30.988,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_b2953fc6d5c4dfc4b38bfac36612",
+     "creator_handle": "bhramantik",
+     "quote": "You will need 400 dirham for opening the traffic file",
+     "quote_en": "You will need 400 dirham for opening the traffic file",
+     "timestamp": 104,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_82868dbf1980d0b7b88da46591f2",
+     "creator_handle": "dilna_john",
+     "quote": "ഫയൽ ഓപ്പണിങ്ങിന് വേണ്ടിയിട്ടുള്ളതാണ് അതിന് ഓൾമോസ്റ്റ് 1300 ദിറംസ് ആണ് വേണ്ടത്",
+     "quote_en": "For the file opening, almost 1300 dirhams is needed.",
+     "timestamp": 111.92,
+     "source": "speech"
+    }
+   ]
+  },
+  {
+   "id": "L09",
+   "step_id": "traffic-file",
+   "type": "worked",
+   "text": "Creators say Golden Chance needs an Arabic translation of your licence; typing centres are cheaper than the school.",
+   "do_instead": "Do the eye test, then get the translation at a typing centre.",
+   "cost_claim": {
+    "aed": 150,
+    "for": "Normal Chance licence translation",
+    "creator_handle": "anamikasapekshuae",
+    "post_id": "cnt_87c4b6005c2b526ff8287399958a",
+    "quote": "एंड इसका कॉस्ट लगा था मुझे लगा था 150 दह।"
+   },
+   "creators": 5,
+   "views": 26579,
+   "newest": "2026-10-28",
+   "languages": [
+    "en",
+    "hi"
+   ],
+   "source": "creators",
+   "fail_reason": null,
+   "also_steps": [],
+   "flags": {
+    "stale": false,
+    "single_source": false,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": "Guide estimate for translation is AED 150-200; creators quote AED 70 to 150.",
+   "proof": [
+    {
+     "post_id": "cnt_b2953fc6d5c4dfc4b38bfac36612",
+     "creator_handle": "bhramantik",
+     "quote": "So for the golden chance, you need to translate your driving license into Arabic language.",
+     "quote_en": "So for the golden chance, you need to translate your driving license into Arabic language.",
+     "timestamp": 87.759,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_dd6c1ded1d1c0b578d01f779291a",
+     "creator_handle": "uaeupdates2.0",
+     "quote": "Use a certified legal center so the traffic department accepts it.",
+     "quote_en": "Use a certified legal center so the traffic department accepts it.",
+     "timestamp": 44.92,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_188597b7010e5c43738d4da973b1",
+     "creator_handle": "iamroshan_rj",
+     "quote": "व्हिच इज़ जनरली चार्ज्ड 100 टू 150 दिम बाय द लोकल टाइपिंग सेंटर।",
+     "quote_en": "Which is generally charged 100 to 150 dirhams by the local typing centre.",
+     "timestamp": 73.28,
+     "source": "speech"
+    }
+   ]
+  },
+  {
+   "id": "L10",
+   "step_id": "traffic-file",
+   "type": "worked",
+   "text": "Creators say open the traffic file yourself in TAMM with UAE Pass; typing centres charge more.",
+   "do_instead": "Set up UAE Pass, then open the file in the TAMM app for the official fee.",
+   "cost_claim": {
+    "aed": 200,
+    "for": "opening the traffic file",
+    "creator_handle": "uaeupdates2.0",
+    "post_id": "cnt_dd6c1ded1d1c0b578d01f779291a",
+    "quote": "This official government record is 200 dirhams."
+   },
+   "creators": 5,
+   "views": 15235,
+   "newest": "2026-12-05",
+   "languages": [
+    "ar",
+    "en",
+    "ta",
+    "ur"
+   ],
+   "source": "creators",
+   "fail_reason": null,
+   "also_steps": [],
+   "flags": {
+    "stale": false,
+    "single_source": false,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": null,
+   "proof": [
+    {
+     "post_id": "cnt_dd6c1ded1d1c0b578d01f779291a",
+     "creator_handle": "uaeupdates2.0",
+     "quote": "Use your Emirates ID and translated license.",
+     "quote_en": "Use your Emirates ID and translated license.",
+     "timestamp": 53.52,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_1a5a29f7ef05b9964d93dc695bc7",
+     "creator_handle": "christinadasilva19",
+     "quote": "But in case if you get your file opening done in any typing center, they will charge you more than 203 G.",
+     "quote_en": "But in case if you get your file opening done in any typing center, they will charge you more than 203 G.",
+     "timestamp": 178.48,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_04e445c98b4bba9e7a426e0d465d",
+     "creator_handle": "mahmoud-ramzy-1",
+     "quote": "الملف المروري ده بكام؟ الملف المروري ده بـ 200 درهم.",
+     "quote_en": "How much is the traffic file? The traffic file is 200 dirhams.",
+     "timestamp": 31.64,
+     "source": "speech"
+    }
+   ]
+  },
+  {
+   "id": "L11",
+   "step_id": "traffic-file",
+   "type": "worked",
+   "text": "Creators say the whole Golden Chance licence cost them AED 2,500 to 3,200.",
+   "do_instead": "Budget inside that range, plus more road sessions if you want them.",
+   "cost_claim": {
+    "aed": 3500,
+    "for": "golden chance licence",
+    "creator_handle": "noorulameenkalathil2001",
+    "post_id": "cnt_6cd3b18ac00f3c8e88015b2a92b8",
+    "quote": "गोल्डन चांस निकालने के लिए आपको कम से कम 3500 का आता है।"
+   },
+   "creators": 4,
+   "views": 19606,
+   "newest": "2026-09-17",
+   "languages": [
+    "en",
+    "hi"
+   ],
+   "source": "creators",
+   "fail_reason": null,
+   "also_steps": [],
+   "flags": {
+    "stale": false,
+    "single_source": false,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": "Guide estimate for Golden Chance is AED 2,500-4,500.",
+   "proof": [
+    {
+     "post_id": "cnt_b2953fc6d5c4dfc4b38bfac36612",
+     "creator_handle": "bhramantik",
+     "quote": "It took me around 3200 dirham till I get the driving license in hand.",
+     "quote_en": "It took me around 3200 dirham till I get the driving license in hand.",
+     "timestamp": 319.759,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_757400e74777fb5a0aa638183da6",
+     "creator_handle": "sahilxvlogss",
+     "quote": "कितना 3000 से 3100 है। इससे ज्यादा मुझे मेरा पैसा नहीं गया।",
+     "quote_en": "It is 3,000 to 3,100; no more of my money went than that.",
+     "timestamp": 640.72,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_bd7e4f59eda9ca0e92a7daf6602f",
+     "creator_handle": "aidanaassylbekova",
+     "quote": "fees and everything i spent around 2500 durhams on obtaining the license",
+     "quote_en": "fees and everything i spent around 2500 durhams on obtaining the license",
+     "timestamp": 443.52,
+     "source": "speech"
+    }
+   ]
+  },
+  {
+   "id": "L12",
+   "step_id": "traffic-file",
+   "type": "mistake",
+   "text": "Creators say only an original, valid home licence counts; an expired one cannot be used.",
+   "do_instead": "Bring the original hard-copy licence and check its expiry date first.",
+   "cost_claim": null,
+   "creators": 4,
+   "views": 17563,
+   "newest": "2026-09-17",
+   "languages": [
+    "en",
+    "hi"
+   ],
+   "source": "both",
+   "fail_reason": null,
+   "also_steps": [],
+   "flags": {
+    "stale": false,
+    "single_source": false,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": "Guide seed: missing documents.",
+   "proof": [
+    {
+     "post_id": "cnt_dd6c1ded1d1c0b578d01f779291a",
+     "creator_handle": "uaeupdates2.0",
+     "quote": "You must have a valid foreign license and residency.",
+     "quote_en": "You must have a valid foreign license and residency.",
+     "timestamp": 29.08,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_757400e74777fb5a0aa638183da6",
+     "creator_handle": "sahilxvlogss",
+     "quote": "अगर आपके पास लाइसेंस है तो यहां पे आप गोल्डन चांस में फाइल ओपन कर सकते हो।",
+     "quote_en": "If you have a licence you can open a file in Golden Chance here.",
+     "timestamp": 163.44,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_458bd5659223be4fcbfd4494e83b",
+     "creator_handle": "dubailens-qurat",
+     "quote": "अगर यह एक्सपायर है तो इसके साथ हम आपका यहां पे गोल्डन ट्राई अप्लाई नहीं कर सकते।",
+     "quote_en": "If this is expired then we cannot apply for your Golden Try here with it.",
+     "timestamp": 264.24,
+     "source": "speech"
+    }
+   ]
+  },
+  {
+   "id": "L13",
+   "step_id": "traffic-file",
+   "type": "worked",
+   "text": "Creators say GCC licence holders skip the classes and go straight to a road test.",
+   "do_instead": "Confirm your own route with the licensing service before paying anyone.",
+   "cost_claim": null,
+   "creators": 2,
+   "views": 81371,
+   "newest": "2026-09-17",
+   "languages": [
+    "ar",
+    "hi"
+   ],
+   "source": "creators",
+   "fail_reason": null,
+   "also_steps": [],
+   "flags": {
+    "stale": false,
+    "single_source": false,
+    "sponsored": false,
+    "contradicts_guide": true
+   },
+   "guide_note": "Guide: a listed licence is exchanged the same day with no road test. Two creators say GCC licence holders sit a road test. Not verified.",
+   "proof": [
+    {
+     "post_id": "cnt_dda1d2e27a51f4cba31be1d79501",
+     "creator_handle": "abdelrhmanbadr",
+     "quote": "لو انت كنت قاعد في السعودية او دولة من دول الخليج ومعاك رخصة من هناك. فابوظابي بتيجي بتروح تدفع الامتحان وتخش الامتحان على طول.",
+     "quote_en": "If you live in Saudi or a Gulf country and have a licence from there, in Abu Dhabi you go pay the exam and enter the exam directly.",
+     "timestamp": 598.1,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_6cd3b18ac00f3c8e88015b2a92b8",
+     "creator_handle": "noorulameenkalathil2001",
+     "quote": "हाई टेस्ट करेगा। हाई टेस्ट फाइल ओपन सीधा रोड टेस्ट।",
+     "quote_en": "He does the eye test, file open, then a direct road test.",
+     "timestamp": 90.4,
+     "source": "speech"
+    }
+   ]
+  },
+  {
+   "id": "L14",
+   "step_id": "traffic-file",
+   "type": "worked",
+   "text": "Creators say a home licence that cannot be exchanged can still qualify for Golden Chance.",
+   "do_instead": "Ask for Golden Chance when you open the file; it saves money and months.",
+   "cost_claim": null,
+   "creators": 2,
+   "views": 3738,
+   "newest": "2025-04-22",
+   "languages": [
+    "en"
+   ],
+   "source": "both",
+   "fail_reason": null,
+   "also_steps": [],
+   "flags": {
+    "stale": true,
+    "single_source": false,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": "Guide: Golden Chance is for any valid licence from a non-exchange country, not only 10 countries.",
+   "proof": [
+    {
+     "post_id": "cnt_1a5a29f7ef05b9964d93dc695bc7",
+     "creator_handle": "christinadasilva19",
+     "quote": "I would recommend you to opt for the golden chance instead of taking the practical lessons in the Emirates driving company.",
+     "quote_en": "I would recommend you to opt for the golden chance instead of taking the practical lessons in the Emirates driving company.",
+     "timestamp": 330,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_bd7e4f59eda9ca0e92a7daf6602f",
+     "creator_handle": "aidanaassylbekova",
+     "quote": "however that's not the case for kazakhstan but we are eligible for golden chance",
+     "quote_en": "however that's not the case for kazakhstan but we are eligible for golden chance",
+     "timestamp": 30.96,
+     "source": "speech"
+    }
+   ]
+  },
+  {
+   "id": "L15",
+   "step_id": "traffic-file",
+   "type": "mistake",
+   "text": "Creators say opening a normal file, then switching to Golden Chance, cost an extra AED 250.",
+   "do_instead": "Choose the Golden Chance file type from the start.",
+   "cost_claim": {
+    "aed": 250,
+    "for": "extra fee for switching file type",
+    "creator_handle": "abdelrhmanbadr",
+    "post_id": "cnt_dda1d2e27a51f4cba31be1d79501",
+    "quote": "بحصل 250 درهم كمان."
+   },
+   "creators": 1,
+   "views": 81258,
+   "newest": "2022-09-04",
+   "languages": [
+    "ar"
+   ],
+   "source": "creators",
+   "fail_reason": null,
+   "also_steps": [],
+   "flags": {
+    "stale": true,
+    "single_source": true,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": null,
+   "proof": [
+    {
+     "post_id": "cnt_dda1d2e27a51f4cba31be1d79501",
+     "creator_handle": "abdelrhmanbadr",
+     "quote": "ونت هدفعه مرة واحدة لو فتحت فرصة دهبية من الأول.",
+     "quote_en": "You would pay it once if you opened golden chance from the start.",
+     "timestamp": 61.26,
+     "source": "speech"
+    }
+   ]
+  },
+  {
+   "id": "L16",
+   "step_id": "traffic-file",
+   "type": "mistake",
+   "text": "Creators say arriving without a home-country licence means no Golden Chance, only the full course.",
+   "do_instead": "If you can, get your home licence before you move.",
+   "cost_claim": null,
+   "creators": 1,
+   "views": 8057,
+   "newest": "2024-12-20",
+   "languages": [
+    "en"
+   ],
+   "source": "creators",
+   "fail_reason": null,
+   "also_steps": [],
+   "flags": {
+    "stale": true,
+    "single_source": true,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": null,
+   "proof": [
+    {
+     "post_id": "cnt_58c7b1501963cadb4586b325d7f9",
+     "creator_handle": "rakeshraushanofficial",
+     "quote": "And I didn't get a golden chance because I don't have an India license.",
+     "quote_en": "And I didn't get a golden chance because I don't have an India license.",
+     "timestamp": 110.46,
+     "source": "speech"
+    }
+   ]
+  },
+  {
+   "id": "L17",
+   "step_id": "traffic-file",
+   "type": "worked",
+   "text": "Creators say you can open the file in Abu Dhabi whatever emirate issued your visa.",
+   "do_instead": "Check this is still the rule before you start; the only source is from 2025.",
+   "cost_claim": null,
+   "creators": 1,
+   "views": 6781,
+   "newest": "2025-06-11",
+   "languages": [
+    "hi"
+   ],
+   "source": "creators",
+   "fail_reason": null,
+   "also_steps": [],
+   "flags": {
+    "stale": true,
+    "single_source": true,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": null,
+   "proof": [
+    {
+     "post_id": "cnt_757400e74777fb5a0aa638183da6",
+     "creator_handle": "sahilxvlogss",
+     "quote": "शारजा का होगा, कहीं का भी होगा यूएई का। तो आप अबू धाबी में फाइल ओपन करिए।",
+     "quote_en": "Sharjah's or anywhere's in the UAE; open your file in Abu Dhabi.",
+     "timestamp": 153.36,
+     "source": "speech"
+    }
+   ]
+  },
+  {
+   "id": "L18",
+   "step_id": "traffic-file",
+   "type": "worked",
+   "text": "Creators say the TAMM request asks for address, photo, test centre, vehicle type and auto or manual.",
+   "do_instead": "Decide automatic or manual and your school before you start the form.",
+   "cost_claim": null,
+   "creators": 1,
+   "views": 438,
+   "newest": "2026-03-15",
+   "languages": [
+    "ur"
+   ],
+   "source": "creators",
+   "fail_reason": null,
+   "also_steps": [],
+   "flags": {
+    "stale": false,
+    "single_source": true,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": null,
+   "proof": [
+    {
+     "post_id": "cnt_67a708d0c2d0f31d17ee879b41a9",
+     "creator_handle": "saeedullahinuae6155",
+     "quote": "اپنا ہوم ایڈریس موبائل نمبر اور ای میل ایڈریس انٹر کرنے کے بعد اپنا پاسپورٹ سائز پوٹو اپلوڈ کریں",
+     "quote_en": "After entering your home address, mobile number and email, upload your passport-size photo.",
+     "timestamp": 110.988,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_67a708d0c2d0f31d17ee879b41a9",
+     "creator_handle": "saeedullahinuae6155",
+     "quote": "اس لیسنس ڈیٹیل میں ہم نے اپنے لئے اسسمنٹ سنٹر اور اسسمنٹ ٹائپ سلٹ کرنا ہے",
+     "quote_en": "In licence details we have to select our assessment centre and assessment type.",
+     "timestamp": 83.668,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_67a708d0c2d0f31d17ee879b41a9",
+     "creator_handle": "saeedullahinuae6155",
+     "quote": "اب اپنے کنسرن اسسمنٹ سنٹر سے رابطہ کریں",
+     "quote_en": "Now contact your chosen assessment centre.",
+     "timestamp": 158.348,
+     "source": "speech"
+    }
+   ]
+  },
+  {
+   "id": "L19",
+   "step_id": "traffic-file",
+   "type": "worked",
+   "text": "Creators say about a day passes after the file opens before the next step can start.",
+   "do_instead": null,
+   "cost_claim": null,
+   "creators": 1,
+   "views": 17,
+   "newest": "2026-12-10",
+   "languages": [
+    "hi"
+   ],
+   "source": "creators",
+   "fail_reason": null,
+   "also_steps": [],
+   "flags": {
+    "stale": false,
+    "single_source": true,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": null,
+   "proof": [
+    {
+     "post_id": "cnt_94a1d6eeaf0c4c800dd23f9b49ea",
+     "creator_handle": "arabmainkareem",
+     "quote": "फाइल ओपनिंग के बाद 24 आवर्स टाइम लगेगा आगे का प्रोसेस स्टार्ट होने के लिए।",
+     "quote_en": "After file opening it takes 24 hours for the next process to start.",
+     "timestamp": 44.06,
+     "source": "speech"
+    }
+   ]
+  },
+  {
+   "id": "L20",
+   "step_id": "traffic-file",
+   "type": "mistake",
+   "text": "Guide: names that do not match across your documents hold up the file.",
+   "do_instead": "Check your name is spelled the same on passport, Emirates ID and licence.",
+   "cost_claim": null,
+   "creators": 0,
+   "views": 0,
+   "newest": null,
+   "languages": [],
+   "source": "guide",
+   "fail_reason": null,
+   "also_steps": [],
+   "flags": {
+    "stale": false,
+    "single_source": true,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": null,
+   "proof": []
+  },
+  {
+   "id": "L21",
+   "step_id": "enrol-school",
+   "type": "worked",
+   "text": "Creators say the full course cost them AED 6,250 to 7,500 in total.",
+   "do_instead": "Budget for the top of the range if you might need a retake.",
+   "cost_claim": {
+    "aed": 6500,
+    "for": "full course licence",
+    "creator_handle": "noorulameenkalathil2001",
+    "post_id": "cnt_6cd3b18ac00f3c8e88015b2a92b8",
+    "quote": "अगर नॉर्मल है तो तकरीबन 6500 ऐसा आता है।"
+   },
+   "creators": 4,
+   "views": 19549,
+   "newest": "2026-09-17",
+   "languages": [
+    "en",
+    "hi",
+    "ml"
+   ],
+   "source": "creators",
+   "fail_reason": null,
+   "also_steps": [],
+   "flags": {
+    "stale": false,
+    "single_source": false,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": "Guide estimate for the full course is AED 5,400-7,500 and 3-6 months. One creator finished in a month and a half.",
+   "proof": [
+    {
+     "post_id": "cnt_58c7b1501963cadb4586b325d7f9",
+     "creator_handle": "rakeshraushanofficial",
+     "quote": "spend around 7500 dirham which is uh around uh 180 000 imr i spent for a this driving license only",
+     "quote_en": "spend around 7500 dirham which is uh around uh 180 000 imr i spent for a this driving license only",
+     "timestamp": 558.892,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_82868dbf1980d0b7b88da46591f2",
+     "creator_handle": "dilna_john",
+     "quote": "അതർവൈസ് ഒരു 10 5000 ഒരു 10 4000 ദിർഹംസിന്റെ ഉള്ളിൽ ഇത് നിൽക്കേണ്ടതാണ്",
+     "quote_en": "Otherwise this should stay within four to five thousand dirhams.",
+     "timestamp": 1145.039,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_1a5a29f7ef05b9964d93dc695bc7",
+     "creator_handle": "christinadasilva19",
+     "quote": "For me, the total cost came up to 6,250 dirhams, which is excluding the transport.",
+     "quote_en": "For me, the total cost came up to 6,250 dirhams, which is excluding the transport.",
+     "timestamp": 288.8,
+     "source": "speech"
+    }
+   ]
+  },
+  {
+   "id": "L22",
+   "step_id": "enrol-school",
+   "type": "mistake",
+   "text": "Creators say a licence can take five months and far more money than you expect.",
+   "do_instead": null,
+   "cost_claim": {
+    "aed": null,
+    "for": "2.5 lakh rupees for the whole licence (Dubai)",
+    "creator_handle": "dubaiculture.in",
+    "post_id": "cnt_4102480c32e6be48be0668fd31b0",
+    "quote": "मैंने धाई लाक रुपे स्पेंड करें हैं"
+   },
+   "creators": 1,
+   "views": 293838,
+   "newest": "2026-07-25",
+   "languages": [
+    "hi"
+   ],
+   "source": "creators",
+   "fail_reason": null,
+   "also_steps": [],
+   "flags": {
+    "stale": false,
+    "single_source": true,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": null,
+   "proof": [
+    {
+     "post_id": "cnt_4102480c32e6be48be0668fd31b0",
+     "creator_handle": "dubaiculture.in",
+     "quote": "इस काल्ड को पाने में मैंने धाई लाक रुपे स्पेंड करें हैं और पांच महिनी से जादा",
+     "quote_en": "to get this card I spent two and a half lakh rupees and more than five months",
+     "timestamp": 0.137,
+     "source": "speech"
+    }
+   ]
+  },
+  {
+   "id": "L23",
+   "step_id": "enrol-school",
+   "type": "mistake",
+   "text": "Creators say choosing manual with no manual experience made the road test much harder.",
+   "do_instead": "Pick automatic unless you really need a manual licence.",
+   "cost_claim": null,
+   "creators": 1,
+   "views": 3035,
+   "newest": "2026-12-09",
+   "languages": [
+    "en"
+   ],
+   "source": "creators",
+   "fail_reason": null,
+   "also_steps": [],
+   "flags": {
+    "stale": false,
+    "single_source": true,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": null,
+   "proof": [
+    {
+     "post_id": "cnt_e98647fed27d99ff3b11775123be",
+     "creator_handle": "jaycuteofficial_",
+     "quote": "but maybe i would not have failed if i took automatic i actually did manual",
+     "quote_en": "but maybe i would not have failed if i took automatic i actually did manual",
+     "timestamp": 74.892,
+     "source": "speech"
+    }
+   ]
+  },
+  {
+   "id": "L24",
+   "step_id": "enrol-school",
+   "type": "mistake",
+   "text": "Creators say the Mussafah school is a long trip; one paid AED 140 per return taxi.",
+   "do_instead": "Count travel to the school into your budget and your choice of school.",
+   "cost_claim": {
+    "aed": 140,
+    "for": "round-trip taxi Reem Island to Mussafah school",
+    "creator_handle": "anamikasapekshuae",
+    "post_id": "cnt_87c4b6005c2b526ff8287399958a",
+    "quote": "तो आना जाना दोनों साइड मिला के 140 दरहम हो जा रहा है"
+   },
+   "creators": 1,
+   "views": 674,
+   "newest": "2026-09-25",
+   "languages": [
+    "hi"
+   ],
+   "source": "creators",
+   "fail_reason": null,
+   "also_steps": [],
+   "flags": {
+    "stale": false,
+    "single_source": true,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": null,
+   "proof": [
+    {
+     "post_id": "cnt_87c4b6005c2b526ff8287399958a",
+     "creator_handle": "anamikasapekshuae",
+     "quote": "रीम आइलैंड से मुझे वो मुसफा जो ड्राइविंग स्कूल है वही जाने में टैक्सी में एक साइड का 70 दहम",
+     "quote_en": "From Reem Island, going to that Mussafah driving school costs 70 dirhams one way by taxi.",
+     "timestamp": 250.56,
+     "source": "speech"
+    }
+   ]
+  },
+  {
+   "id": "L25",
+   "step_id": "enrol-school",
+   "type": "worked",
+   "text": "Creators say an experienced driver was given eight lessons, done in an intensive three-day package.",
+   "do_instead": "Ask the school how many lessons your experience level requires.",
+   "cost_claim": {
+    "aed": 2500,
+    "for": "intensive 8-lesson package",
+    "creator_handle": "anamikasapekshuae",
+    "post_id": "cnt_87c4b6005c2b526ff8287399958a",
+    "quote": "उसका मुझे कॉस्ट पड़ा था अराउंड 2500"
+   },
+   "creators": 1,
+   "views": 674,
+   "newest": "2026-09-25",
+   "languages": [
+    "hi"
+   ],
+   "source": "creators",
+   "fail_reason": null,
+   "also_steps": [],
+   "flags": {
+    "stale": false,
+    "single_source": true,
+    "sponsored": false,
+    "contradicts_guide": true
+   },
+   "guide_note": "Guide: practical minimum is 19 lessons at EDC and 13 at YDA.",
+   "proof": [
+    {
+     "post_id": "cnt_87c4b6005c2b526ff8287399958a",
+     "creator_handle": "anamikasapekshuae",
+     "quote": "तो मुझे सिर्फ एट लेसन लेना पड़",
+     "quote_en": "So I only had to take eight lessons.",
+     "timestamp": 200.319,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_87c4b6005c2b526ff8287399958a",
+     "creator_handle": "anamikasapekshuae",
+     "quote": "मैंने इंटेंस वाला लिया था जिसमें ये आठ लेसंस मेरे तीन दिन में ही कंप्लीट हो जाए",
+     "quote_en": "I took the intensive one, in which my eight lessons get completed in three days.",
+     "timestamp": 237.28,
+     "source": "speech"
+    }
+   ]
+  },
+  {
+   "id": "L26",
+   "step_id": "gc-theory",
+   "type": "mistake",
+   "text": "Creators say Golden Chance theory is a real test: pass it first, and a fail costs again.",
+   "do_instead": "Pay attention to the lessons the first time; they cannot be rewatched.",
+   "cost_claim": null,
+   "creators": 5,
+   "views": 101079,
+   "newest": "2026-05-17",
+   "languages": [
+    "ar",
+    "en",
+    "hi"
+   ],
+   "source": "both",
+   "fail_reason": null,
+   "also_steps": [],
+   "flags": {
+    "stale": false,
+    "single_source": false,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": "Guide seed: underestimating theory.",
+   "proof": [
+    {
+     "post_id": "cnt_dda1d2e27a51f4cba31be1d79501",
+     "creator_handle": "abdelrhmanbadr",
+     "quote": "الامتحان كان تقريبا حوالي 45 سؤال ما اسموح لك تغلط في 9 اسئلة منهم وتبقى ناجح ا",
+     "quote_en": "The exam was roughly 45 questions; they allow you to get 9 wrong and still pass.",
+     "timestamp": 91.844,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_b2953fc6d5c4dfc4b38bfac36612",
+     "creator_handle": "bhramantik",
+     "quote": "once you watch all the slides and submit the lesson, you can't watch them again",
+     "quote_en": "once you watch all the slides and submit the lesson, you can't watch them again",
+     "timestamp": 138.72,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_757400e74777fb5a0aa638183da6",
+     "creator_handle": "sahilxvlogss",
+     "quote": "45 आंसर में से आपको 36 करेक्ट देने हैं। 36 35 भी आप देंगे आप फेल हो जाएंगे।",
+     "quote_en": "Out of 45 answers you must give 36 correct; even 35 and you fail.",
+     "timestamp": 310.32,
+     "source": "speech"
+    }
+   ]
+  },
+  {
+   "id": "L27",
+   "step_id": "gc-theory",
+   "type": "worked",
+   "text": "Creators say the Golden Chance theory package cost them about AED 1,300 to 1,400.",
+   "do_instead": "Study the official app; the fee is paid again if you fail.",
+   "cost_claim": {
+    "aed": 1300,
+    "for": "Golden Chance package at Emirates Driving Company (theory step)",
+    "creator_handle": "uaeupdates2.0",
+    "post_id": "cnt_dd6c1ded1d1c0b578d01f779291a",
+    "quote": "Pay around 1,300 dirhams for the golden package at Emirates Driving Company."
+   },
+   "creators": 3,
+   "views": 17833,
+   "newest": "2026-06-04",
+   "languages": [
+    "ar",
+    "en",
+    "hi"
+   ],
+   "source": "creators",
+   "fail_reason": null,
+   "also_steps": [],
+   "flags": {
+    "stale": false,
+    "single_source": false,
+    "sponsored": false,
+    "contradicts_guide": true
+   },
+   "guide_note": "Guide lists theory at AED 819 (YDA) or 1,019 (EDC). Creators quote about AED 1,300-1,400 for the Golden Chance package; one says that includes the simulator.",
+   "proof": [
+    {
+     "post_id": "cnt_dd6c1ded1d1c0b578d01f779291a",
+     "creator_handle": "uaeupdates2.0",
+     "quote": "Do not skip studying the official app.",
+     "quote_en": "Do not skip studying the official app.",
+     "timestamp": 64.68,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_757400e74777fb5a0aa638183da6",
+     "creator_handle": "sahilxvlogss",
+     "quote": "तो 1400 करीब 1390 करीब आपका चार्ज रहेगा अगर आप वहां जाके करवाओगे",
+     "quote_en": "So your charge will be around 1,400, 1,390, if you get it done there.",
+     "timestamp": 234.879,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_04e445c98b4bba9e7a426e0d465d",
+     "creator_handle": "mahmoud-ramzy-1",
+     "quote": "طيب بتدفع كام؟ بتدفع 1390 درهم يعني 1400 درهم.",
+     "quote_en": "So how much do you pay? You pay 1,390 dirhams, meaning 1,400.",
+     "timestamp": 59.08,
+     "source": "speech"
+    }
+   ]
+  },
+  {
+   "id": "L28",
+   "step_id": "gc-theory",
+   "type": "worked",
+   "text": "Creators say revise from the school's own PDF and drill practice questions.",
+   "do_instead": "Use the school PDF first, then practice questions.",
+   "cost_claim": null,
+   "creators": 2,
+   "views": 12712,
+   "newest": "2025-04-02",
+   "languages": [
+    "en"
+   ],
+   "source": "creators",
+   "fail_reason": null,
+   "also_steps": [
+    "theory"
+   ],
+   "flags": {
+    "stale": true,
+    "single_source": false,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": null,
+   "proof": [
+    {
+     "post_id": "cnt_b2953fc6d5c4dfc4b38bfac36612",
+     "creator_handle": "bhramantik",
+     "quote": "Do not go for any other app or references from Google.",
+     "quote_en": "Do not go for any other app or references from Google.",
+     "timestamp": 185.68,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_bd7e4f59eda9ca0e92a7daf6602f",
+     "creator_handle": "aidanaassylbekova",
+     "quote": "similar questions that drill you on the theory exam so that helped me a lot as well",
+     "quote_en": "similar questions that drill you on the theory exam so that helped me a lot as well",
+     "timestamp": 258.959,
+     "source": "speech"
+    }
+   ]
+  },
+  {
+   "id": "L29",
+   "step_id": "gc-theory",
+   "type": "worked",
+   "text": "Creators say online theory is convenient, but set a finish date or it drags on.",
+   "do_instead": "Book the theory exam date as soon as the classes are done.",
+   "cost_claim": null,
+   "creators": 2,
+   "views": 891,
+   "newest": "2026-05-17",
+   "languages": [
+    "ar",
+    "en"
+   ],
+   "source": "creators",
+   "fail_reason": null,
+   "also_steps": [],
+   "flags": {
+    "stale": false,
+    "single_source": false,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": null,
+   "proof": [
+    {
+     "post_id": "cnt_04e445c98b4bba9e7a426e0d465d",
+     "creator_handle": "mahmoud-ramzy-1",
+     "quote": "أنت تاخد 8 فيديوهات أونلاين وماتروحش المدرسة.",
+     "quote_en": "You take eight videos online and do not go to the school.",
+     "timestamp": 74.36,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_bd7e4f59eda9ca0e92a7daf6602f",
+     "creator_handle": "aidanaassylbekova",
+     "quote": "so since it was online i had all the time in the world to procrastinate and not actually study so it took me a while",
+     "quote_en": "so since it was online i had all the time in the world to procrastinate and not actually study so it took me a while",
+     "timestamp": 196.959,
+     "source": "speech"
+    }
+   ]
+  },
+  {
+   "id": "L30",
+   "step_id": "gc-theory",
+   "type": "worked",
+   "text": "Creators say the simulator session cannot be failed; it cost one learner about AED 370.",
+   "do_instead": null,
+   "cost_claim": {
+    "aed": 370,
+    "for": "simulation session",
+    "creator_handle": "abdelrhmanbadr",
+    "post_id": "cnt_dda1d2e27a51f4cba31be1d79501",
+    "quote": "simulation ده بيبقى في 371 درهم او 370 درهم."
+   },
+   "creators": 1,
+   "views": 81258,
+   "newest": "2022-09-04",
+   "languages": [
+    "ar"
+   ],
+   "source": "creators",
+   "fail_reason": null,
+   "also_steps": [
+    "theory"
+   ],
+   "flags": {
+    "stale": true,
+    "single_source": true,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": null,
+   "proof": [
+    {
+     "post_id": "cnt_dda1d2e27a51f4cba31be1d79501",
+     "creator_handle": "abdelrhmanbadr",
+     "quote": "فلو تعبت عادي جدا تقول للواقف ان انت حابيب ترتاح او تاخد بريك هيقولك مفيش مشكلة",
+     "quote_en": "If you get tired just tell the attendant you want to rest or take a break; he will say no problem.",
+     "timestamp": 182.116,
+     "source": "speech"
+    }
+   ]
+  },
+  {
+   "id": "L31",
+   "step_id": "theory",
+   "type": "mistake",
+   "text": "Creators say theory is not common sense: signs and rules differ from home, so study properly.",
+   "do_instead": "Study every module yourself; the class only introduces them.",
+   "cost_claim": null,
+   "creators": 2,
+   "views": 16055,
+   "newest": "2026-01-19",
+   "languages": [
+    "en",
+    "ml"
+   ],
+   "source": "both",
+   "fail_reason": null,
+   "also_steps": [
+    "gc-theory"
+   ],
+   "flags": {
+    "stale": false,
+    "single_source": false,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": "Guide seed: underestimating theory.",
+   "proof": [
+    {
+     "post_id": "cnt_58c7b1501963cadb4586b325d7f9",
+     "creator_handle": "rakeshraushanofficial",
+     "quote": "sign and symbol it's not similar to India or your country might be different from your country so be",
+     "quote_en": "sign and symbol it's not similar to India or your country might be different from your country so be",
+     "timestamp": 296.68,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_82868dbf1980d0b7b88da46591f2",
+     "creator_handle": "dilna_john",
+     "quote": "നിങ്ങൾ ഈ മൊഡ്യൂൾ നിങ്ങൾ ഡൗൺലോഡ് ചെയ്തിട്ട് പ്രിന്റ് എടുത്തിട്ട് പഠിക്കണം എന്നിട്ട് അതിൽ നിന്നുള്ള ക്വസ്റ്റ്യൻസ് ആണ് വരു",
+     "quote_en": "You download these modules, print them and study; the questions that come are from them.",
+     "timestamp": 162.959,
+     "source": "speech"
+    }
+   ]
+  },
+  {
+   "id": "L32",
+   "step_id": "theory",
+   "type": "worked",
+   "text": "Creators say the theory test is computer-based multiple choice, offered in several languages.",
+   "do_instead": "Choose the language you read fastest.",
+   "cost_claim": null,
+   "creators": 2,
+   "views": 10162,
+   "newest": "2025-06-11",
+   "languages": [
+    "en",
+    "hi"
+   ],
+   "source": "creators",
+   "fail_reason": null,
+   "also_steps": [
+    "gc-theory"
+   ],
+   "flags": {
+    "stale": true,
+    "single_source": false,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": null,
+   "proof": [
+    {
+     "post_id": "cnt_757400e74777fb5a0aa638183da6",
+     "creator_handle": "sahilxvlogss",
+     "quote": "अगर आपको इंग्लिश नहीं आता है, आपको हिंदी आता है तो आप उर्दू ले लीजिए।",
+     "quote_en": "If you do not know English but know Hindi, take Urdu.",
+     "timestamp": 278.8,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_1a5a29f7ef05b9964d93dc695bc7",
+     "creator_handle": "christinadasilva19",
+     "quote": "It's a computer-based exam, multiplechoice questions, and it's available in different languages.",
+     "quote_en": "It's a computer-based exam, multiplechoice questions, and it's available in different languages.",
+     "timestamp": 101.92,
+     "source": "speech"
+    }
+   ]
+  },
+  {
+   "id": "L33",
+   "step_id": "theory",
+   "type": "worked",
+   "text": "Creators say going through the theory material two or three times gets you through the test.",
+   "do_instead": "Read the whole PDF and rewatch the lessons before booking.",
+   "cost_claim": null,
+   "creators": 1,
+   "views": 8057,
+   "newest": "2024-12-20",
+   "languages": [
+    "en"
+   ],
+   "source": "creators",
+   "fail_reason": null,
+   "also_steps": [
+    "gc-theory"
+   ],
+   "flags": {
+    "stale": true,
+    "single_source": true,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": null,
+   "proof": [
+    {
+     "post_id": "cnt_58c7b1501963cadb4586b325d7f9",
+     "creator_handle": "rakeshraushanofficial",
+     "quote": "So if you studied two three times you will definitely pass",
+     "quote_en": "So if you studied two three times you will definitely pass",
+     "timestamp": 323.56,
+     "source": "speech"
+    }
+   ]
+  },
+  {
+   "id": "L34",
+   "step_id": "theory",
+   "type": "mistake",
+   "text": "Guide: federal rule from 1 Jan 2027 sets a 75% pass mark; Abu Dhabi procedures to be confirmed.",
+   "do_instead": "Aim well above the pass mark in practice tests.",
+   "cost_claim": null,
+   "creators": 0,
+   "views": 0,
+   "newest": null,
+   "languages": [],
+   "source": "guide",
+   "fail_reason": null,
+   "also_steps": [
+    "gc-theory",
+    "yard-test",
+    "road-test",
+    "gc-road-test"
+   ],
+   "flags": {
+    "stale": false,
+    "single_source": true,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": "Cabinet Resolution 174/2026.",
+   "proof": []
+  },
+  {
+   "id": "L35",
+   "step_id": "gc-road-sessions",
+   "type": "worked",
+   "text": "Creators say Golden Chance requires six road sessions, logged before you can test.",
+   "do_instead": "Book the sessions as soon as the theory is passed.",
+   "cost_claim": {
+    "aed": 595,
+    "for": "permit and six road sessions",
+    "creator_handle": "uaeupdates2.0",
+    "post_id": "cnt_dd6c1ded1d1c0b578d01f779291a",
+    "quote": "The permit and sessions cost about approximately 595 dirhams."
+   },
+   "creators": 6,
+   "views": 111803,
+   "newest": "2026-06-04",
+   "languages": [
+    "ar",
+    "en",
+    "hi"
+   ],
+   "source": "creators",
+   "fail_reason": null,
+   "also_steps": [],
+   "flags": {
+    "stale": false,
+    "single_source": false,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": "Guide: six road sessions.",
+   "proof": [
+    {
+     "post_id": "cnt_dda1d2e27a51f4cba31be1d79501",
+     "creator_handle": "abdelrhmanbadr",
+     "quote": "وقبل الاختور النهائي تكونوا اخد الست ساعات التدريب مع المدرق.",
+     "quote_en": "And before the final test you must have taken the six training hours with the trainer.",
+     "timestamp": 274.508,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_b2953fc6d5c4dfc4b38bfac36612",
+     "creator_handle": "bhramantik",
+     "quote": "And for the golden chance, you will need at least six classes.",
+     "quote_en": "And for the golden chance, you will need at least six classes.",
+     "timestamp": 233.44,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_dd6c1ded1d1c0b578d01f779291a",
+     "creator_handle": "uaeupdates2.0",
+     "quote": "Step five, six road training sessions.",
+     "quote_en": "Step five, six road training sessions.",
+     "timestamp": 66.68,
+     "source": "speech"
+    }
+   ]
+  },
+  {
+   "id": "L36",
+   "step_id": "gc-road-sessions",
+   "type": "worked",
+   "text": "Creators say take more than the minimum: eight to twelve sessions on the real test roads.",
+   "do_instead": "Add a few sessions; you only get one attempt.",
+   "cost_claim": {
+    "aed": 150,
+    "for": "a day of extra road practice",
+    "creator_handle": "iamroshan_rj",
+    "post_id": "cnt_188597b7010e5c43738d4da973b1",
+    "quote": "दैट 150 दिरम अ डे इज़ वेरी लेस अमाउंट"
+   },
+   "creators": 2,
+   "views": 3209,
+   "newest": "2026-10-28",
+   "languages": [
+    "ar",
+    "hi"
+   ],
+   "source": "creators",
+   "fail_reason": null,
+   "also_steps": [],
+   "flags": {
+    "stale": false,
+    "single_source": false,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": null,
+   "proof": [
+    {
+     "post_id": "cnt_188597b7010e5c43738d4da973b1",
+     "creator_handle": "iamroshan_rj",
+     "quote": "डोंट जस्ट प्रैक्टिस फॉर सिक्स आवर्स। प्रैक्टिस फॉर मोर देन 8 टू 10 आवर्स ऑन द",
+     "quote_en": "Do not just practise for six hours; practise for more than 8 to 10 hours on the roads.",
+     "timestamp": 563.36,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_04e445c98b4bba9e7a426e0d465d",
+     "creator_handle": "mahmoud-ramzy-1",
+     "quote": "فأنت زود في الحصص عشان ما تسقطش وترجع تدفع تاني مبلغ كبير قد كده",
+     "quote_en": "So add more sessions so you do not fail and go back to paying another big amount.",
+     "timestamp": 198.959,
+     "source": "speech"
+    }
+   ]
+  },
+  {
+   "id": "L37",
+   "step_id": "gc-road-sessions",
+   "type": "mistake",
+   "text": "Creators say Golden Chance teaches no parking; one passed and still could not parallel park.",
+   "do_instead": null,
+   "cost_claim": null,
+   "creators": 1,
+   "views": 86342,
+   "newest": "2026-10-07",
+   "languages": [
+    "en"
+   ],
+   "source": "creators",
+   "fail_reason": null,
+   "also_steps": [],
+   "flags": {
+    "stale": false,
+    "single_source": true,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": "Guide: Golden Chance has no yard training.",
+   "proof": [
+    {
+     "post_id": "cnt_35570cd6369b526e6e7b6f9339df",
+     "creator_handle": "dr.shijina_dentist",
+     "quote": "I literally learned parking by watching YouTube videos!",
+     "quote_en": "I literally learned parking by watching YouTube videos!",
+     "timestamp": null,
+     "source": "caption"
+    }
+   ]
+  },
+  {
+   "id": "L38",
+   "step_id": "gc-road-sessions",
+   "type": "worked",
+   "text": "Creators say keep one of your six sessions for the morning of the test.",
+   "do_instead": "Schedule the last session a few hours before the test.",
+   "cost_claim": null,
+   "creators": 1,
+   "views": 6781,
+   "newest": "2025-06-11",
+   "languages": [
+    "hi"
+   ],
+   "source": "creators",
+   "fail_reason": null,
+   "also_steps": [],
+   "flags": {
+    "stale": true,
+    "single_source": true,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": null,
+   "proof": [
+    {
+     "post_id": "cnt_757400e74777fb5a0aa638183da6",
+     "creator_handle": "sahilxvlogss",
+     "quote": "टोटल पांच लीजिए और एक क्लास आप उसको होल्ड पे रखिए और जब आपका टेस्ट है उस दिन मॉर्निंग में ले लीजिए।",
+     "quote_en": "Take five total and keep one class on hold; take it on the morning of your test.",
+     "timestamp": 584.16,
+     "source": "speech"
+    }
+   ]
+  },
+  {
+   "id": "L39",
+   "step_id": "gc-road-sessions",
+   "type": "mistake",
+   "text": "Guide: booking the six road sessions late delays the Golden Chance test.",
+   "do_instead": "Book all six as soon as theory is passed.",
+   "cost_claim": null,
+   "creators": 0,
+   "views": 0,
+   "newest": null,
+   "languages": [],
+   "source": "guide",
+   "fail_reason": null,
+   "also_steps": [],
+   "flags": {
+    "stale": false,
+    "single_source": true,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": null,
+   "proof": []
+  },
+  {
+   "id": "L40",
+   "step_id": "practical",
+   "type": "mistake",
+   "text": "Creators say long gaps between lessons make you forget and can stretch the licence past a year.",
+   "do_instead": "Keep lessons close together until the tests are done.",
+   "cost_claim": null,
+   "creators": 2,
+   "views": 67496,
+   "newest": "2026-09-04",
+   "languages": [
+    "en"
+   ],
+   "source": "creators",
+   "fail_reason": null,
+   "also_steps": [],
+   "flags": {
+    "stale": false,
+    "single_source": false,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": null,
+   "proof": [
+    {
+     "post_id": "cnt_883d953ee044fecb9d03076b8e13",
+     "creator_handle": "jacklynne",
+     "quote": "And then I forgot how to drive.",
+     "quote_en": "And then I forgot how to drive.",
+     "timestamp": 35.526,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_e874bb470cf129ad094642425d44",
+     "creator_handle": "itsyourgeneva",
+     "quote": "After being on and off, so many reschedules, stress, tears, failures, and a LOT of effort",
+     "quote_en": "After being on and off, so many reschedules, stress, tears, failures, and a LOT of effort",
+     "timestamp": null,
+     "source": "caption"
+    }
+   ]
+  },
+  {
+   "id": "L41",
+   "step_id": "practical",
+   "type": "worked",
+   "text": "Creators say change instructor if their style is not working; a harsh one nearly made a learner quit.",
+   "do_instead": "Ask the school for a different instructor early.",
+   "cost_claim": null,
+   "creators": 2,
+   "views": 15853,
+   "newest": "2026-10-30",
+   "languages": [
+    "en",
+    "ml"
+   ],
+   "source": "creators",
+   "fail_reason": null,
+   "also_steps": [],
+   "flags": {
+    "stale": false,
+    "single_source": false,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": null,
+   "proof": [
+    {
+     "post_id": "cnt_82868dbf1980d0b7b88da46591f2",
+     "creator_handle": "dilna_john",
+     "quote": "രണ്ടാമത്തെ ദിവസത്തിലേക്ക് വന്ന സമയത്ത് നമ്മുടെ ആ ഇൻസ്ട്രക്ടർ നമ്മളെ തീരെ ഒന്ന് ഭയങ്കര ഡീമോട്ടിവേറ്റ് ചെയ്യുന്ന രീതിയിൽ",
+     "quote_en": "When I came for the second class, our instructor spoke in a very demotivating way.",
+     "timestamp": 376.8,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_a5b6a55700c80e4bd47321a1cb87",
+     "creator_handle": "travelwithbalnur",
+     "quote": "If their teaching style doesn't help, then request another instructor.",
+     "quote_en": "If their teaching style doesn't help, then request another instructor.",
+     "timestamp": 162.74,
+     "source": "speech"
+    }
+   ]
+  },
+  {
+   "id": "L42",
+   "step_id": "practical",
+   "type": "worked",
+   "text": "Creators say take a few extra lessons before a test if you do not feel ready.",
+   "do_instead": "Book three to five extra classes rather than rushing the test.",
+   "cost_claim": {
+    "aed": 65,
+    "for": "per road class",
+    "creator_handle": "dilna_john",
+    "post_id": "cnt_82868dbf1980d0b7b88da46591f2",
+    "quote": "ഓരോ ക്ലാസ്സിലും നമുക്ക് 65 ദിറംസ് ആണ് വേണ്ടിവന്നത്"
+   },
+   "creators": 2,
+   "views": 15853,
+   "newest": "2026-10-30",
+   "languages": [
+    "en",
+    "ml"
+   ],
+   "source": "creators",
+   "fail_reason": null,
+   "also_steps": [],
+   "flags": {
+    "stale": false,
+    "single_source": false,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": null,
+   "proof": [
+    {
+     "post_id": "cnt_82868dbf1980d0b7b88da46591f2",
+     "creator_handle": "dilna_john",
+     "quote": "ഓരോ ക്ലാസ്സിലും നമുക്ക് 65 ദിറംസ് ആണ് വേണ്ടിവന്നത് അങ്ങനെ ഞാൻ ഓൾമോസ്റ്റ് 24 ക്ലാസ്സ് എടുത്തു എന്റെ ഫസ്റ്റ് അറ്റെംറ്റിന് മുന്നേ",
+     "quote_en": "Each class cost us 65 dirhams; I took almost 24 classes before my first attempt.",
+     "timestamp": 766.399,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_a5b6a55700c80e4bd47321a1cb87",
+     "creator_handle": "travelwithbalnur",
+     "quote": "Second, take 3 or 5 extra driving classes if you are not confident before your exam,",
+     "quote_en": "Second, take 3 or 5 extra driving classes if you are not confident before your exam,",
+     "timestamp": 167.1,
+     "source": "speech"
+    }
+   ]
+  },
+  {
+   "id": "L43",
+   "step_id": "practical",
+   "type": "worked",
+   "text": "Creators say practical lessons at Emirates Driving Company cost one learner AED 3,192.",
+   "do_instead": null,
+   "cost_claim": {
+    "aed": 3192,
+    "for": "practical lessons at Emirates Driving Company",
+    "creator_handle": "christinadasilva19",
+    "post_id": "cnt_1a5a29f7ef05b9964d93dc695bc7",
+    "quote": "The practical lessons costed me 3,192 dirhams"
+   },
+   "creators": 1,
+   "views": 3381,
+   "newest": "2025-04-22",
+   "languages": [
+    "en"
+   ],
+   "source": "creators",
+   "fail_reason": null,
+   "also_steps": [],
+   "flags": {
+    "stale": true,
+    "single_source": true,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": "Guide estimate for EDC practical is AED 2,982-4,032.",
+   "proof": [
+    {
+     "post_id": "cnt_1a5a29f7ef05b9964d93dc695bc7",
+     "creator_handle": "christinadasilva19",
+     "quote": "The practical lessons costed me 3,192 dirhams",
+     "quote_en": "The practical lessons costed me 3,192 dirhams",
+     "timestamp": 192.08,
+     "source": "speech"
+    }
+   ]
+  },
+  {
+   "id": "L44",
+   "step_id": "practical",
+   "type": "worked",
+   "text": "Creators say six road lessons before the test cost AED 450, at AED 75 each.",
+   "do_instead": null,
+   "cost_claim": {
+    "aed": 450,
+    "for": "six road lessons",
+    "creator_handle": "anamikasapekshuae",
+    "post_id": "cnt_87c4b6005c2b526ff8287399958a",
+    "quote": "75 450 हां 450 दहम मेरे को इसका लगा।"
+   },
+   "creators": 1,
+   "views": 674,
+   "newest": "2026-09-25",
+   "languages": [
+    "hi"
+   ],
+   "source": "creators",
+   "fail_reason": null,
+   "also_steps": [],
+   "flags": {
+    "stale": false,
+    "single_source": true,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": null,
+   "proof": [
+    {
+     "post_id": "cnt_87c4b6005c2b526ff8287399958a",
+     "creator_handle": "anamikasapekshuae",
+     "quote": "हर लेसन का यहां पे 75 दहम चार्ज करते हैं।",
+     "quote_en": "They charge 75 dirhams per lesson here.",
+     "timestamp": 674.72,
+     "source": "speech"
+    }
+   ]
+  },
+  {
+   "id": "L45",
+   "step_id": "practical",
+   "type": "worked",
+   "text": "Creators say school track sessions are slow and repetitive, capped at 20 km/h.",
+   "do_instead": null,
+   "cost_claim": null,
+   "creators": 1,
+   "views": 674,
+   "newest": "2026-09-25",
+   "languages": [
+    "hi"
+   ],
+   "source": "creators",
+   "fail_reason": null,
+   "also_steps": [],
+   "flags": {
+    "stale": false,
+    "single_source": true,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": null,
+   "proof": [
+    {
+     "post_id": "cnt_87c4b6005c2b526ff8287399958a",
+     "creator_handle": "anamikasapekshuae",
+     "quote": "और वो जो गाड़ी मिलती है एकदम खटारी सी गाड़ी एक तो मिलती है। ना एसी चलता रहता है ना कुछ। और ना उसकी स्पीड 20",
+     "quote_en": "And the car you get is a real beater; no AC or anything, and its speed does not go above 20.",
+     "timestamp": 398.639,
+     "source": "speech"
+    }
+   ]
+  },
+  {
+   "id": "L46",
+   "step_id": "practical",
+   "type": "mistake",
+   "text": "Creators say a learner driving anything but the school's trainer cars risks a heavy fine.",
+   "do_instead": "Do not practise in a private car before you hold the licence.",
+   "cost_claim": null,
+   "creators": 1,
+   "views": 156,
+   "newest": "2026-01-02",
+   "languages": [
+    "hi"
+   ],
+   "source": "creators",
+   "fail_reason": null,
+   "also_steps": [],
+   "flags": {
+    "stale": false,
+    "single_source": true,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": null,
+   "proof": [
+    {
+     "post_id": "cnt_1d0f12737687df6850a1b90dd5d9",
+     "creator_handle": "dubaistanrachitvlogs",
+     "quote": "गाड़ी दूसरी चला नहीं सकते। अगर चलाने का ट्राई करते हैं ना काफी तगड़ा फाइन आ सकता है।",
+     "quote_en": "You cannot drive another car; if you try driving one there can be a big fine.",
+     "timestamp": 295.12,
+     "source": "speech"
+    }
+   ]
+  },
+  {
+   "id": "L47",
+   "step_id": "practical",
+   "type": "mistake",
+   "text": "Guide: waiting for weekend lesson slots stretches the course.",
+   "do_instead": "Take weekday slots where you can.",
+   "cost_claim": null,
+   "creators": 0,
+   "views": 0,
+   "newest": null,
+   "languages": [],
+   "source": "guide",
+   "fail_reason": null,
+   "also_steps": [],
+   "flags": {
+    "stale": false,
+    "single_source": true,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": null,
+   "proof": []
+  },
+  {
+   "id": "L48",
+   "step_id": "yard-test",
+   "type": "worked",
+   "text": "Creators say the yard test is parallel and reverse parking, with hill start and sudden braking practised.",
+   "do_instead": "Practise all of them in lessons before booking.",
+   "cost_claim": {
+    "aed": null,
+    "for": "AED 250-350 parking test registration",
+    "creator_handle": "iamroshan_rj",
+    "post_id": "cnt_188597b7010e5c43738d4da973b1",
+    "quote": "यू विल हैव टू पे 250 350 दिहम फॉर रजिस्टरिंग द पार्किंग टेस्ट"
+   },
+   "creators": 4,
+   "views": 3586,
+   "newest": "2026-12-05",
+   "languages": [
+    "en",
+    "hi"
+   ],
+   "source": "creators",
+   "fail_reason": null,
+   "also_steps": [],
+   "flags": {
+    "stale": false,
+    "single_source": false,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": null,
+   "proof": [
+    {
+     "post_id": "cnt_188597b7010e5c43738d4da973b1",
+     "creator_handle": "iamroshan_rj",
+     "quote": "यू विल गेट थ्री चांसेस। यू विल हैव टू क्लियर इट इन दोज़ थ्री चांसेस। ओनली द रिवर्स एंड द पैरेलल पार्किंग टेस्ट यू नीड टू डू।",
+     "quote_en": "You will get three chances and have to clear it in those three chances; only the reverse and parallel parking test you need to do.",
+     "timestamp": 440.4,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_87c4b6005c2b526ff8287399958a",
+     "creator_handle": "anamikasapekshuae",
+     "quote": "थिंग अबाउट नॉर्मल चांसेस कि पार्किंग टेस्ट में भी दो चांस हमें मिलता है।",
+     "quote_en": "A good thing about Normal Chance is that we get two chances in the parking test too.",
+     "timestamp": 571.36,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_458bd5659223be4fcbfd4494e83b",
+     "creator_handle": "dubailens-qurat",
+     "quote": "एक्चुअली वहां पे सेंसर सिस्टम नहीं है। और क्योंकि तुम्हारा पुराना ड्राइविंग लाइसेंस है तुम्हारे होम कंट्री से",
+     "quote_en": "Actually there is no sensor system there, and since you have an old driving licence from your home country.",
+     "timestamp": 233.68,
+     "source": "speech"
+    }
+   ]
+  },
+  {
+   "id": "L49",
+   "step_id": "yard-test",
+   "type": "worked",
+   "text": "Creators say book the parking test for a lesson day, and take a refresher after any long wait.",
+   "do_instead": "Book parking slots early; they are scarce.",
+   "cost_claim": null,
+   "creators": 3,
+   "views": 16527,
+   "newest": "2026-10-30",
+   "languages": [
+    "en",
+    "hi",
+    "ml"
+   ],
+   "source": "creators",
+   "fail_reason": null,
+   "also_steps": [],
+   "flags": {
+    "stale": false,
+    "single_source": false,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": null,
+   "proof": [
+    {
+     "post_id": "cnt_82868dbf1980d0b7b88da46591f2",
+     "creator_handle": "dilna_john",
+     "quote": "എനിക്ക് ഈ സെപ്റ്റംബറിലെ തിയറി കഴിഞ്ഞിട്ട് പിന്നെ എനിക്ക് സ്ലോട്ട് കിട്ടണേ ില്ല.",
+     "quote_en": "After my September theory I did not get a slot.",
+     "timestamp": 315.12,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_a5b6a55700c80e4bd47321a1cb87",
+     "creator_handle": "travelwithbalnur",
+     "quote": "So I booked three more classes to practice parallel and the garage parking.",
+     "quote_en": "So I booked three more classes to practice parallel and the garage parking.",
+     "timestamp": 106.86,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_87c4b6005c2b526ff8287399958a",
+     "creator_handle": "anamikasapekshuae",
+     "quote": "वो मैं रेकमेंड करूंगा कि जिस दिन तुम्हारा क्लास है ना उसी दिन पार्किंग टेस्ट का स्लॉट ढूंढो",
+     "quote_en": "I would recommend finding the parking test slot on the same day as your class.",
+     "timestamp": 530.88,
+     "source": "speech"
+    }
+   ]
+  },
+  {
+   "id": "L50",
+   "step_id": "yard-test",
+   "type": "worked",
+   "text": "Creators say parking training is sold in packages; one paid AED 3,200 for eight classes.",
+   "do_instead": "Pick the shorter package only if you already park well.",
+   "cost_claim": {
+    "aed": 1000,
+    "for": "saved by choosing the three-day option",
+    "creator_handle": "iamroshan_rj",
+    "post_id": "cnt_188597b7010e5c43738d4da973b1",
+    "quote": "आई वुड रेकमेंड थ्री डेज इज़ ओके बिकॉज़ यू विल सेव 1000 दिम।"
+   },
+   "creators": 2,
+   "views": 10673,
+   "newest": "2026-10-28",
+   "languages": [
+    "hi",
+    "ml"
+   ],
+   "source": "creators",
+   "fail_reason": null,
+   "also_steps": [],
+   "flags": {
+    "stale": false,
+    "single_source": false,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": null,
+   "proof": [
+    {
+     "post_id": "cnt_82868dbf1980d0b7b88da46591f2",
+     "creator_handle": "dilna_john",
+     "quote": "പാർക്കിങ്ങിന് വേണ്ടിയിട്ട് നമ്മൾ 3200 ദിറംസ് ആണ് നമ്മൾ പേ ചെയ്യേണ്ടത് പാർക്കിം ഫീ ആയിട്ട്",
+     "quote_en": "For parking we have to pay 3200 dirhams as parking fee.",
+     "timestamp": 335.759,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_188597b7010e5c43738d4da973b1",
+     "creator_handle": "iamroshan_rj",
+     "quote": "अदरवाइज़ आई वुड रेकमेंड थ्री डेज इज़ ओके बिकॉज़ यू विल सेव 1000 दिम।",
+     "quote_en": "Otherwise I would recommend three days is okay because you will save 1000 dirhams.",
+     "timestamp": 309.199,
+     "source": "speech"
+    }
+   ]
+  },
+  {
+   "id": "L51",
+   "step_id": "yard-test",
+   "type": "mistake",
+   "text": "Creators say a failed parking test means a paid refresher class before the retake.",
+   "do_instead": "Practise parallel and 90 degree parking until it is routine.",
+   "cost_claim": null,
+   "creators": 1,
+   "views": 8057,
+   "newest": "2024-12-20",
+   "languages": [
+    "en"
+   ],
+   "source": "creators",
+   "fail_reason": null,
+   "also_steps": [],
+   "flags": {
+    "stale": true,
+    "single_source": true,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": null,
+   "proof": [
+    {
+     "post_id": "cnt_58c7b1501963cadb4586b325d7f9",
+     "creator_handle": "rakeshraushanofficial",
+     "quote": "have to do a one refresh parking class and for that you have to pay extra and then again you have",
+     "quote_en": "have to do a one refresh parking class and for that you have to pay extra and then again you have",
+     "timestamp": 434.84,
+     "source": "speech"
+    }
+   ]
+  },
+  {
+   "id": "L52",
+   "step_id": "yard-test",
+   "type": "mistake",
+   "text": "Creators say pulling forward to correct your position in the parking test is an instant fail.",
+   "do_instead": "Get the reverse right in one move; practise until you do not need to adjust.",
+   "cost_claim": null,
+   "creators": 1,
+   "views": 674,
+   "newest": "2026-09-25",
+   "languages": [
+    "hi"
+   ],
+   "source": "creators",
+   "fail_reason": "other",
+   "also_steps": [],
+   "flags": {
+    "stale": false,
+    "single_source": true,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": null,
+   "proof": [
+    {
+     "post_id": "cnt_87c4b6005c2b526ff8287399958a",
+     "creator_handle": "anamikasapekshuae",
+     "quote": "एक बार अगर पीछे का गियर लगा दिया तो पीछे में ही लगाना है। आगे जैसे ही किए वो फेल है।",
+     "quote_en": "Once you engage reverse gear you must park going backwards; the moment you go forward it is a fail.",
+     "timestamp": 617.519,
+     "source": "speech"
+    }
+   ]
+  },
+  {
+   "id": "L53",
+   "step_id": "gc-road-test",
+   "type": "worked",
+   "text": "Creators say arrive early with training card and Emirates ID; candidates ride a bus and drive in turn.",
+   "do_instead": "Pack the training card, Emirates ID and a payment card the night before.",
+   "cost_claim": null,
+   "creators": 4,
+   "views": 288248,
+   "newest": "2026-04-10",
+   "languages": [
+    "ar",
+    "en",
+    "hi",
+    "ur"
+   ],
+   "source": "creators",
+   "fail_reason": null,
+   "also_steps": [
+    "road-test"
+   ],
+   "flags": {
+    "stale": false,
+    "single_source": false,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": null,
+   "proof": [
+    {
+     "post_id": "cnt_598d46ebb837fce221cf06bc571b",
+     "creator_handle": "khan_adventures",
+     "quote": "آپ کو جب ٹیسٹ کے وقت گاڑی دو جگہ پہ ملیں گے",
+     "quote_en": "At test time you get the car at two places.",
+     "timestamp": 4.98,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_dda1d2e27a51f4cba31be1d79501",
+     "creator_handle": "abdelrhmanbadr",
+     "quote": "تطلع بتركب الاتوبيس بيقع معك كل الناس اللي هتمتحن والعربية قدامك العربية اللي هتمتحن فيها",
+     "quote_en": "You board the bus with all the people being tested, with the car you will test in ahead of you.",
+     "timestamp": 336.036,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_b2953fc6d5c4dfc4b38bfac36612",
+     "creator_handle": "bhramantik",
+     "quote": "arrive 30 minutes early to the Emirates driving school and don't forget to carry your training card, Emirates ID and payment card",
+     "quote_en": "arrive 30 minutes early to the Emirates driving school and don't forget to carry your training card, Emirates ID and payment card",
+     "timestamp": 249.84,
+     "source": "speech"
+    }
+   ]
+  },
+  {
+   "id": "L54",
+   "step_id": "gc-road-test",
+   "type": "mistake",
+   "text": "Creators say Golden Chance is one attempt; failing put them on a longer, costlier route.",
+   "do_instead": "Only book the single attempt when your instructor says you are ready.",
+   "cost_claim": {
+    "aed": 4000,
+    "for": "extra cost of failing Golden Chance",
+    "creator_handle": "anamikasapekshuae",
+    "post_id": "cnt_87c4b6005c2b526ff8287399958a",
+    "quote": "टोटल अराउंड 4000 दहम मेरा एक्स्ट्रा लगा"
+   },
+   "creators": 4,
+   "views": 25951,
+   "newest": "2026-09-25",
+   "languages": [
+    "en",
+    "hi"
+   ],
+   "source": "creators",
+   "fail_reason": null,
+   "also_steps": [],
+   "flags": {
+    "stale": false,
+    "single_source": false,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": "Guide: one road test attempt; a fail means the full course, plus 1-2 months.",
+   "proof": [
+    {
+     "post_id": "cnt_dd6c1ded1d1c0b578d01f779291a",
+     "creator_handle": "uaeupdates2.0",
+     "quote": "Fail and you restart the regular long way.",
+     "quote_en": "Fail and you restart the regular long way.",
+     "timestamp": 24.32,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_59749c238817c2b6f92fcb0bb7e7",
+     "creator_handle": "iamroshan_rj",
+     "quote": "hours training and I spent 2,900 dirham total wherein for the second class again you will have to pay roughly about 3,000 that will be your expenses.",
+     "quote_en": "hours training and I spent 2,900 dirham total wherein for the second class again you will have to pay roughly about 3,000 that will be your expenses.",
+     "timestamp": 235.2,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_757400e74777fb5a0aa638183da6",
+     "creator_handle": "sahilxvlogss",
+     "quote": "गोल्डन चांस में एक ही बार चांस मिलेगा। सेकंड टाइम चांस नहीं मिलता है।",
+     "quote_en": "In Golden Chance you get only one chance; there is no second-time chance.",
+     "timestamp": 337.36,
+     "source": "speech"
+    }
+   ]
+  },
+  {
+   "id": "L55",
+   "step_id": "gc-road-test",
+   "type": "mistake",
+   "text": "Creators say after a Golden Chance fail they did parking training, then got more road test attempts.",
+   "do_instead": "Ask the school exactly what a fail triggers before you sit the test.",
+   "cost_claim": {
+    "aed": 1550,
+    "for": "parking training package after failing Golden Chance",
+    "creator_handle": "iamroshan_rj",
+    "post_id": "cnt_59749c238817c2b6f92fcb0bb7e7",
+    "quote": "so like I took this option of 1,550"
+   },
+   "creators": 3,
+   "views": 89910,
+   "newest": "2026-09-25",
+   "languages": [
+    "ar",
+    "en",
+    "hi"
+   ],
+   "source": "creators",
+   "fail_reason": null,
+   "also_steps": [],
+   "flags": {
+    "stale": false,
+    "single_source": false,
+    "sponsored": false,
+    "contradicts_guide": true
+   },
+   "guide_note": "Guide: a fail means the full course, plus 1-2 months. Creators describe a shorter 'normal chance' (parking training, six road hours, two or three attempts); one says it added four months.",
+   "proof": [
+    {
+     "post_id": "cnt_dda1d2e27a51f4cba31be1d79501",
+     "creator_handle": "abdelrhmanbadr",
+     "quote": "حصص العملي دول كانت على 8 يام كل يوم تقريبا حصتين.",
+     "quote_en": "These practical sessions were over eight days, roughly two sessions each day.",
+     "timestamp": 426.484,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_59749c238817c2b6f92fcb0bb7e7",
+     "creator_handle": "iamroshan_rj",
+     "quote": "you will have to uh book uh this parking session uh which will give you three",
+     "quote_en": "you will have to uh book uh this parking session uh which will give you three",
+     "timestamp": 67.52,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_87c4b6005c2b526ff8287399958a",
+     "creator_handle": "anamikasapekshuae",
+     "quote": "इसमें दो चांस मिलता है तो ये एक फायदा है नॉर्मल चांस का",
+     "quote_en": "In this you get two chances, so that is one advantage of Normal Chance.",
+     "timestamp": 1086.48,
+     "source": "speech"
+    }
+   ]
+  },
+  {
+   "id": "L56",
+   "step_id": "road-test",
+   "type": "mistake",
+   "text": "Creators say roundabouts catch people: wrong lane, entering in front of traffic, or slowing inside.",
+   "do_instead": "Pick the lane early, wait for a clear gap, stay in lane and keep moving.",
+   "cost_claim": null,
+   "creators": 6,
+   "views": 286820,
+   "newest": "2026-12-09",
+   "languages": [
+    "ar",
+    "en",
+    "hi",
+    "ur"
+   ],
+   "source": "creators",
+   "fail_reason": "roundabouts",
+   "also_steps": [
+    "gc-road-test"
+   ],
+   "flags": {
+    "stale": false,
+    "single_source": false,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": null,
+   "proof": [
+    {
+     "post_id": "cnt_598d46ebb837fce221cf06bc571b",
+     "creator_handle": "khan_adventures",
+     "quote": "اسی ٹریک میں جا کے اسی ٹریک میں باہر نکلنا ہے",
+     "quote_en": "Go into the same track and come out in the same track.",
+     "timestamp": 300.352,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_dda1d2e27a51f4cba31be1d79501",
+     "creator_handle": "abdelrhmanbadr",
+     "quote": "المكان اللي تخش منه تطلع منه ما تغيرش حارتك في الدوار لان انا سقطت في سوى الموضوع دوت",
+     "quote_en": "Where you enter, exit from there; do not change your lane in the roundabout, because I failed for exactly this.",
+     "timestamp": 366.108,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_c24077427b856dfd1e92cecde7d4",
+     "creator_handle": "atifawan495",
+     "quote": "Straight you can go any line, same line enter, same line out.",
+     "quote_en": "Straight you can go any line, same line enter, same line out.",
+     "timestamp": 399.995,
+     "source": "speech"
+    }
+   ]
+  },
+  {
+   "id": "L57",
+   "step_id": "road-test",
+   "type": "mistake",
+   "text": "Creators say do seat, mirrors, seat belt before moving; the examiner watches from the first second.",
+   "do_instead": "Seat, mirror, seat belt, every time, before you touch the gear.",
+   "cost_claim": null,
+   "creators": 5,
+   "views": 226315,
+   "newest": "2026-11-13",
+   "languages": [
+    "en",
+    "hi",
+    "ml",
+    "ur"
+   ],
+   "source": "creators",
+   "fail_reason": "seatbelt_setup",
+   "also_steps": [
+    "gc-road-test"
+   ],
+   "flags": {
+    "stale": false,
+    "single_source": false,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": null,
+   "proof": [
+    {
+     "post_id": "cnt_598d46ebb837fce221cf06bc571b",
+     "creator_handle": "khan_adventures",
+     "quote": "گاڑی کا حصہ اپنے گاڑی کا جو ہے وہ پیس پرسنٹ اس میں آنا چاہیے اور ایٹی پرسنٹ بار روڈ",
+     "quote_en": "Your car's part should be twenty percent in it and eighty percent the outside road.",
+     "timestamp": 144.576,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_38cef81ea212cfebafb686b458a5",
+     "creator_handle": "mrmohibdrivinginstructor7357",
+     "quote": "जब आप एग्जामिनर के साथ आओगे तो सबसे पहले सीट सब कुछ आपने एडजस्ट कर देना है।",
+     "quote_en": "when you come with the examiner, first of all you have to adjust the seat and everything",
+     "timestamp": 5.04,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_58c7b1501963cadb4586b325d7f9",
+     "creator_handle": "rakeshraushanofficial",
+     "quote": "will see you how you are doing the sms process now seat mirror and seat belt right so these are the",
+     "quote_en": "will see you how you are doing the sms process now seat mirror and seat belt right so these are the",
+     "timestamp": 472.472,
+     "source": "speech"
+    }
+   ]
+  },
+  {
+   "id": "L58",
+   "step_id": "road-test",
+   "type": "mistake",
+   "text": "Creators say every failed road test means paying again for extra training and a new test.",
+   "do_instead": "Budget for one retake so a fail does not stop you.",
+   "cost_claim": {
+    "aed": 250,
+    "for": "rebooking after a failed road test",
+    "creator_handle": "iamroshan_rj",
+    "post_id": "cnt_188597b7010e5c43738d4da973b1",
+    "quote": "यू जस्ट नीड टू पे 250 दिम।"
+   },
+   "creators": 5,
+   "views": 17202,
+   "newest": "2026-12-09",
+   "languages": [
+    "en",
+    "hi",
+    "ml"
+   ],
+   "source": "creators",
+   "fail_reason": null,
+   "also_steps": [
+    "gc-road-test"
+   ],
+   "flags": {
+    "stale": false,
+    "single_source": false,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": null,
+   "proof": [
+    {
+     "post_id": "cnt_82868dbf1980d0b7b88da46591f2",
+     "creator_handle": "dilna_john",
+     "quote": "ഞാൻ എടുത്തത് 65 ഇ അവിടെ ഒരു 325 ദിറംസ് നമുക്ക് ചിലവായി അതുകൂടാതെ എക്സാമിന് അപ്പിയർ ചെയ്യാൻ 250 ദിറംസും",
+     "quote_en": "For the second attempt I took classes at 65 so 325 dirhams there, plus 250 dirhams to appear for the exam.",
+     "timestamp": 977.199,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_1a5a29f7ef05b9964d93dc695bc7",
+     "creator_handle": "christinadasilva19",
+     "quote": "In case if you fail in the driving test, you will have to take extra training hours before",
+     "quote_en": "In case if you fail in the driving test, you will have to take extra training hours before",
+     "timestamp": 146.4,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_e98647fed27d99ff3b11775123be",
+     "creator_handle": "jaycuteofficial_",
+     "quote": "again you pay a new rta test you pay for a new training so you are spending more money the more",
+     "quote_en": "again you pay a new rta test you pay for a new training so you are spending more money the more",
+     "timestamp": 704.652,
+     "source": "speech"
+    }
+   ]
+  },
+  {
+   "id": "L59",
+   "step_id": "road-test",
+   "type": "mistake",
+   "text": "Creators say hesitating or crawling fails you; drive at a confident, normal speed.",
+   "do_instead": "Decide promptly and keep up with the road's normal speed.",
+   "cost_claim": null,
+   "creators": 4,
+   "views": 212287,
+   "newest": "2026-09-25",
+   "languages": [
+    "bn",
+    "en",
+    "hi",
+    "ur"
+   ],
+   "source": "creators",
+   "fail_reason": "hesitation",
+   "also_steps": [
+    "gc-road-test",
+    "practical"
+   ],
+   "flags": {
+    "stale": false,
+    "single_source": false,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": null,
+   "proof": [
+    {
+     "post_id": "cnt_598d46ebb837fce221cf06bc571b",
+     "creator_handle": "khan_adventures",
+     "quote": "مصفحہ میں جو سمارٹ ڈرائیونگ ٹیسٹ ہوتا ہے یہاں پر سپیڈ لیمٹ جو ہے وہ سکسٹی ہے",
+     "quote_en": "In the smart driving test held in Mussafah, the speed limit here is sixty.",
+     "timestamp": 230.004,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_59d1cb25aa98a3d5d83e540a7520",
+     "creator_handle": "misspopsasa",
+     "quote": "silly mistake of mine being hesitant caused me to fail",
+     "quote_en": "silly mistake of mine being hesitant caused me to fail",
+     "timestamp": 15.226,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_87c4b6005c2b526ff8287399958a",
+     "creator_handle": "anamikasapekshuae",
+     "quote": "मैं फुल अपना स्पीड में चला रहा हूं। स्पीड में लेन चेंज लेन चेंज",
+     "quote_en": "I drove at my full speed, doing lane changes at speed.",
+     "timestamp": 862.56,
+     "source": "speech"
+    }
+   ]
+  },
+  {
+   "id": "L60",
+   "step_id": "road-test",
+   "type": "mistake",
+   "text": "Creators say examiners must see your mirror checks: move your head so it is obvious.",
+   "do_instead": "Check centre and side mirrors every few seconds and before every move.",
+   "cost_claim": null,
+   "creators": 4,
+   "views": 20283,
+   "newest": "2026-11-13",
+   "languages": [
+    "bn",
+    "en"
+   ],
+   "source": "creators",
+   "fail_reason": "mirrors",
+   "also_steps": [
+    "gc-road-test"
+   ],
+   "flags": {
+    "stale": false,
+    "single_source": false,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": null,
+   "proof": [
+    {
+     "post_id": "cnt_b2953fc6d5c4dfc4b38bfac36612",
+     "creator_handle": "bhramantik",
+     "quote": "Use the correct indicators and use the side and center mirrors before changing the lens.",
+     "quote_en": "Use the correct indicators and use the side and center mirrors before changing the lens.",
+     "timestamp": 279.68,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_c24077427b856dfd1e92cecde7d4",
+     "creator_handle": "atifawan495",
+     "quote": "Head movement means you need to scan the mirror",
+     "quote_en": "Head movement means you need to scan the mirror",
+     "timestamp": 235.292,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_bd7e4f59eda9ca0e92a7daf6602f",
+     "creator_handle": "aidanaassylbekova",
+     "quote": "careful about how you enter the car and how you sit down and checking your mirrors doing everything that a responsible driver would be doing",
+     "quote_en": "careful about how you enter the car and how you sit down and checking your mirrors doing everything that a responsible driver would be doing",
+     "timestamp": 392.479,
+     "source": "speech"
+    }
+   ]
+  },
+  {
+   "id": "L61",
+   "step_id": "road-test",
+   "type": "mistake",
+   "text": "Creators say bringing a test date forward costs about AED 300; postponing is free.",
+   "do_instead": "Choose a realistic date first time.",
+   "cost_claim": {
+    "aed": 300,
+    "for": "official test-date change (400 via private instructor)",
+    "creator_handle": "dubaistanrachitvlogs",
+    "post_id": "cnt_1d0f12737687df6850a1b90dd5d9",
+    "quote": "बोल रहे हैं अगर आपको डेट चेंज करानी है ना तो 300 दम लगेंगे।"
+   },
+   "creators": 4,
+   "views": 10675,
+   "newest": "2026-01-02",
+   "languages": [
+    "en",
+    "hi"
+   ],
+   "source": "creators",
+   "fail_reason": null,
+   "also_steps": [
+    "gc-road-test"
+   ],
+   "flags": {
+    "stale": false,
+    "single_source": false,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": null,
+   "proof": [
+    {
+     "post_id": "cnt_757400e74777fb5a0aa638183da6",
+     "creator_handle": "sahilxvlogss",
+     "quote": "तो प्री बुकिंग आपका 300 दरहम लगता है। जिसमें आपको करीबन-करीबन वन हफ्ते",
+     "quote_en": "So pre-booking costs you 300 dirhams, in which you get roughly a one-week date.",
+     "timestamp": 424.08,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_1a5a29f7ef05b9964d93dc695bc7",
+     "creator_handle": "christinadasilva19",
+     "quote": "The fee is applicable only if you are preponing your driving test.",
+     "quote_en": "The fee is applicable only if you are preponing your driving test.",
+     "timestamp": 257.759,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_bd7e4f59eda9ca0e92a7daf6602f",
+     "creator_handle": "aidanaassylbekova",
+     "quote": "so to pre-phone the test i paid 300 dirhams",
+     "quote_en": "so to pre-phone the test i paid 300 dirhams",
+     "timestamp": 361.44,
+     "source": "speech"
+    }
+   ]
+  },
+  {
+   "id": "L62",
+   "step_id": "road-test",
+   "type": "worked",
+   "text": "Creators say road test dates run one to two months out, so book the day you are allowed.",
+   "do_instead": "Book straight after the parking test or theory, then train towards the date.",
+   "cost_claim": {
+    "aed": 350,
+    "for": "final road test registration",
+    "creator_handle": "iamroshan_rj",
+    "post_id": "cnt_188597b7010e5c43738d4da973b1",
+    "quote": "यू विल रजिस्टर अगेन यू विल पे 350 दिहम"
+   },
+   "creators": 4,
+   "views": 10664,
+   "newest": "2026-10-28",
+   "languages": [
+    "ar",
+    "hi"
+   ],
+   "source": "creators",
+   "fail_reason": null,
+   "also_steps": [
+    "gc-road-test"
+   ],
+   "flags": {
+    "stale": false,
+    "single_source": false,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": "Guide estimate for the road test is AED 200; one creator paid AED 350 to register.",
+   "proof": [
+    {
+     "post_id": "cnt_757400e74777fb5a0aa638183da6",
+     "creator_handle": "sahilxvlogss",
+     "quote": "मुझे वन मंथ बाद की थ्यरी क्लास मिली और थ्यरी के बाद वन मंथ बाद मुझे फाइनल टेस्ट का मिला।",
+     "quote_en": "I got the theory class a month later, and a month after theory I got the final test.",
+     "timestamp": 367.6,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_188597b7010e5c43738d4da973b1",
+     "creator_handle": "iamroshan_rj",
+     "quote": "यू गेट दीज़ स्लॉट्स मे बी आफ्टर अ मंथ ऑर 15 डेज ओर 250 डेज़।",
+     "quote_en": "You get these slots maybe after a month or 15 days or 50 days.",
+     "timestamp": 481.28,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_87c4b6005c2b526ff8287399958a",
+     "creator_handle": "anamikasapekshuae",
+     "quote": "जो प्रैक्टिकल टेस्ट है ना वो जिस दिन तुमने पार्किंग टेस्ट पास किया है उसी दिन शेड्यूल कर दो क्योंकि उसका डेट मिलता है 2 महीने बाद का",
+     "quote_en": "Schedule the practical test the same day you pass the parking test, because its date comes at least two months later.",
+     "timestamp": 708.399,
+     "source": "speech"
+    }
+   ]
+  },
+  {
+   "id": "L63",
+   "step_id": "road-test",
+   "type": "mistake",
+   "text": "Creators say skipping the blind-spot check before a lane change is a classic road test mistake.",
+   "do_instead": "Centre mirror, side mirror, shoulder check, indicator, then move.",
+   "cost_claim": null,
+   "creators": 3,
+   "views": 210260,
+   "newest": "2026-11-13",
+   "languages": [
+    "en",
+    "hi",
+    "ur"
+   ],
+   "source": "creators",
+   "fail_reason": "shoulder_checks",
+   "also_steps": [
+    "gc-road-test"
+   ],
+   "flags": {
+    "stale": false,
+    "single_source": false,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": null,
+   "proof": [
+    {
+     "post_id": "cnt_598d46ebb837fce221cf06bc571b",
+     "creator_handle": "khan_adventures",
+     "quote": "سب سے پہلے سنٹر میرر پھر لیفٹ میرر اس کے بعد شولڈر بلینڈ سپارٹ",
+     "quote_en": "First centre mirror, then left mirror, after that shoulder blind spot.",
+     "timestamp": 271.592,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_38cef81ea212cfebafb686b458a5",
+     "creator_handle": "mrmohibdrivinginstructor7357",
+     "quote": "जो आप लाइन चेंज कर रहा था ना जैसे ब्लाइंड स्पॉट में देखना चाहिए",
+     "quote_en": "when you were changing lane, you should have looked in the blind spot",
+     "timestamp": 165.92,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_c24077427b856dfd1e92cecde7d4",
+     "creator_handle": "atifawan495",
+     "quote": "then you will see left mirror and then you will check shoulder or blind spot no car so you will put indicator and then you will change line",
+     "quote_en": "then you will see left mirror and then you will check shoulder or blind spot no car so you will put indicator and then you will change line",
+     "timestamp": 341.894,
+     "source": "speech"
+    }
+   ]
+  },
+  {
+   "id": "L64",
+   "step_id": "road-test",
+   "type": "mistake",
+   "text": "Creators say the emergency stop is tested: stop at once when told, in a safe, legal spot.",
+   "do_instead": "Move right, hazards on, brake gently, and never stop near a junction or crossing.",
+   "cost_claim": null,
+   "creators": 3,
+   "views": 202600,
+   "newest": "2026-11-13",
+   "languages": [
+    "en",
+    "hi",
+    "ur"
+   ],
+   "source": "creators",
+   "fail_reason": "stopping",
+   "also_steps": [
+    "gc-road-test"
+   ],
+   "flags": {
+    "stale": false,
+    "single_source": false,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": null,
+   "proof": [
+    {
+     "post_id": "cnt_598d46ebb837fce221cf06bc571b",
+     "creator_handle": "khan_adventures",
+     "quote": "اسے آنے جانے کا اگزیٹ انٹرنس کو بن نہیں کرنا ہے",
+     "quote_en": "You must not block the exit or entrance where vehicles come and go.",
+     "timestamp": 326.432,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_c24077427b856dfd1e92cecde7d4",
+     "creator_handle": "atifawan495",
+     "quote": "Some area you will not do emergency stop like close to the water drainage near the junction on the roundabout like 100 m range of roundabout you will not stop.",
+     "quote_en": "Some area you will not do emergency stop like close to the water drainage near the junction on the roundabout like 100 m range of roundabout you will not stop.",
+     "timestamp": 748.999,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_87c4b6005c2b526ff8287399958a",
+     "creator_handle": "anamikasapekshuae",
+     "quote": "ये बोला है स्टॉप। मैंने भैया ब्रेक लगाया धाम से फट से रोक दिया।",
+     "quote_en": "He said stop; I hit the brake hard and stopped immediately.",
+     "timestamp": 918.88,
+     "source": "speech"
+    }
+   ]
+  },
+  {
+   "id": "L65",
+   "step_id": "road-test",
+   "type": "mistake",
+   "text": "Creators say panic fails more tests than skill: stalling at the start, blanking, rushing.",
+   "do_instead": "Slow down for the first thirty seconds: set up, breathe, then move.",
+   "cost_claim": null,
+   "creators": 3,
+   "views": 73979,
+   "newest": "2026-12-09",
+   "languages": [
+    "en",
+    "ml"
+   ],
+   "source": "creators",
+   "fail_reason": "nerves",
+   "also_steps": [
+    "gc-road-test"
+   ],
+   "flags": {
+    "stale": false,
+    "single_source": false,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": null,
+   "proof": [
+    {
+     "post_id": "cnt_883d953ee044fecb9d03076b8e13",
+     "creator_handle": "jacklynne",
+     "quote": "But I failed 28 times already.",
+     "quote_en": "But I failed 28 times already.",
+     "timestamp": 8.966,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_82868dbf1980d0b7b88da46591f2",
+     "creator_handle": "dilna_john",
+     "quote": "ആദ്യത്തെ ആള ആവാതിരിക്കാൻ ശ്രദ്ധിക്കുക കാരണം ആദ്യമായിട്ട് നമ്മൾ വണ്ടി ഓടിക്കുമ്പോൾ നമുക്ക് അതൊരു കൺഫ്യൂഷൻ ആണ് പാനിക് ആയി",
+     "quote_en": "Be careful not to be the first person, because when we drive first it is confusing and we panic.",
+     "timestamp": 817.839,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_e98647fed27d99ff3b11775123be",
+     "creator_handle": "jaycuteofficial_",
+     "quote": "it was over excitement and panic that made me fail",
+     "quote_en": "it was over excitement and panic that made me fail",
+     "timestamp": 756.984,
+     "source": "speech"
+    }
+   ]
+  },
+  {
+   "id": "L66",
+   "step_id": "road-test",
+   "type": "worked",
+   "text": "Creators say steady yourself before the test: breathe, stay calm, stick to the basics.",
+   "do_instead": "Find a routine that settles you and use it on test morning.",
+   "cost_claim": null,
+   "creators": 3,
+   "views": 23113,
+   "newest": "2026-10-22",
+   "languages": [
+    "en",
+    "ml"
+   ],
+   "source": "creators",
+   "fail_reason": null,
+   "also_steps": [
+    "gc-road-test"
+   ],
+   "flags": {
+    "stale": false,
+    "single_source": false,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": null,
+   "proof": [
+    {
+     "post_id": "cnt_58c7b1501963cadb4586b325d7f9",
+     "creator_handle": "rakeshraushanofficial",
+     "quote": "very difficult you will get failed be you know relax during the final load test follow the basic",
+     "quote_en": "very difficult you will get failed be you know relax during the final load test follow the basic",
+     "timestamp": 582.172,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_82868dbf1980d0b7b88da46591f2",
+     "creator_handle": "dilna_john",
+     "quote": "ഡീപ് ബ്രീത്ത് എടുത്തെടുത്ത് ഞാൻ മടുത്ത് 91ആം സങ്കീർത്തനം ഞാനൊരു 20 തവണ അല്ല ചൊല്ലിയത്",
+     "quote_en": "I kept taking deep breaths and recited the 91st hymn no less than twenty times.",
+     "timestamp": 943.44,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_6387d56e692ae62d00d7a29ede8f",
+     "creator_handle": "misspopsasa",
+     "quote": "The important part is not to allow the assessor to smell your fear.",
+     "quote_en": "The important part is not to allow the assessor to smell your fear.",
+     "timestamp": 32.06,
+     "source": "speech"
+    }
+   ]
+  },
+  {
+   "id": "L67",
+   "step_id": "road-test",
+   "type": "worked",
+   "text": "Creators say practise on the actual test roads and ask your instructor what examiners look for.",
+   "do_instead": "Spend your last sessions on the routes around the test centre.",
+   "cost_claim": {
+    "aed": 150,
+    "for": "two hours of road classes with an outside trainer",
+    "creator_handle": "rakeshraushanofficial",
+    "post_id": "cnt_58c7b1501963cadb4586b325d7f9",
+    "quote": "paying around 150 drhams for two hours classes outside"
+   },
+   "creators": 3,
+   "views": 16269,
+   "newest": "2026-10-30",
+   "languages": [
+    "en"
+   ],
+   "source": "creators",
+   "fail_reason": null,
+   "also_steps": [
+    "gc-road-test"
+   ],
+   "flags": {
+    "stale": false,
+    "single_source": false,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": null,
+   "proof": [
+    {
+     "post_id": "cnt_58c7b1501963cadb4586b325d7f9",
+     "creator_handle": "rakeshraushanofficial",
+     "quote": "and everyone passed in same time because they have taken a outside class and all those things",
+     "quote_en": "and everyone passed in same time because they have taken a outside class and all those things",
+     "timestamp": 504.912,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_a5b6a55700c80e4bd47321a1cb87",
+     "creator_handle": "travelwithbalnur",
+     "quote": "I wanted to understand what the examiner would be looking for and which kind of mistakes I absolutely needed to avoid.",
+     "quote_en": "I wanted to understand what the examiner would be looking for and which kind of mistakes I absolutely needed to avoid.",
+     "timestamp": 135.82,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_bd7e4f59eda9ca0e92a7daf6602f",
+     "creator_handle": "aidanaassylbekova",
+     "quote": "also with your instructor you can go through the same routes and ask for advice on how to successfully pass the driving test",
+     "quote_en": "also with your instructor you can go through the same routes and ask for advice on how to successfully pass the driving test",
+     "timestamp": 402.96,
+     "source": "speech"
+    }
+   ]
+  },
+  {
+   "id": "L68",
+   "step_id": "road-test",
+   "type": "mistake",
+   "text": "Creators say stay in the right lane and move back yourself; the examiner will not prompt you.",
+   "do_instead": "Return to the right lane, one lane at a time, after every overtake or roundabout.",
+   "cost_claim": null,
+   "creators": 2,
+   "views": 201926,
+   "newest": "2026-11-13",
+   "languages": [
+    "en",
+    "ur"
+   ],
+   "source": "creators",
+   "fail_reason": "lane_discipline",
+   "also_steps": [
+    "gc-road-test"
+   ],
+   "flags": {
+    "stale": false,
+    "single_source": false,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": null,
+   "proof": [
+    {
+     "post_id": "cnt_598d46ebb837fce221cf06bc571b",
+     "creator_handle": "khan_adventures",
+     "quote": "اپنی لائن میں رائٹ لائن میں زیادہ تر رکھیں",
+     "quote_en": "Keep mostly in the right lane within your lane.",
+     "timestamp": 258.992,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_c24077427b856dfd1e92cecde7d4",
+     "creator_handle": "atifawan495",
+     "quote": "Examiner will not tell you you need to change line by yourself.",
+     "quote_en": "Examiner will not tell you you need to change line by yourself.",
+     "timestamp": 302.094,
+     "source": "speech"
+    }
+   ]
+  },
+  {
+   "id": "L69",
+   "step_id": "road-test",
+   "type": "mistake",
+   "text": "Creators say stop fully for anyone at a crossing, hazards on, until they have crossed.",
+   "do_instead": "Stop, hazards on, and wait until the crossing is completely clear.",
+   "cost_claim": null,
+   "creators": 2,
+   "views": 201926,
+   "newest": "2026-11-13",
+   "languages": [
+    "en",
+    "ur"
+   ],
+   "source": "creators",
+   "fail_reason": "pedestrian_priority",
+   "also_steps": [
+    "gc-road-test"
+   ],
+   "flags": {
+    "stale": false,
+    "single_source": false,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": null,
+   "proof": [
+    {
+     "post_id": "cnt_598d46ebb837fce221cf06bc571b",
+     "creator_handle": "khan_adventures",
+     "quote": "اگر کوئی ہے تو سب سے پہلے حق اس کا ہے ان کے لئے سٹاپ کرنا ہے",
+     "quote_en": "If someone is there they have the first right; you have to stop for them.",
+     "timestamp": 253.132,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_c24077427b856dfd1e92cecde7d4",
+     "creator_handle": "atifawan495",
+     "quote": "if you find a pedestrian crossing and someone is crossing or waiting you need to put hazard light and you need to wait until",
+     "quote_en": "if you find a pedestrian crossing and someone is crossing or waiting you need to put hazard light and you need to wait until",
+     "timestamp": 307.394,
+     "source": "speech"
+    }
+   ]
+  },
+  {
+   "id": "L70",
+   "step_id": "road-test",
+   "type": "worked",
+   "text": "Creators say greet the examiner, hand over your Emirates ID and wait to be told to start.",
+   "do_instead": "Have your Emirates ID in your hand before you open the door.",
+   "cost_claim": null,
+   "creators": 2,
+   "views": 201926,
+   "newest": "2026-11-13",
+   "languages": [
+    "en",
+    "ur"
+   ],
+   "source": "creators",
+   "fail_reason": null,
+   "also_steps": [
+    "gc-road-test"
+   ],
+   "flags": {
+    "stale": false,
+    "single_source": false,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": null,
+   "proof": [
+    {
+     "post_id": "cnt_598d46ebb837fce221cf06bc571b",
+     "creator_handle": "khan_adventures",
+     "quote": "تو آپ کے پاس امرٹس ایڈی اپنے ہاتھ میں رکھے",
+     "quote_en": "So keep your Emirates ID in your hand.",
+     "timestamp": 20.188,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_c24077427b856dfd1e92cecde7d4",
+     "creator_handle": "atifawan495",
+     "quote": "When you enter in the car first of all you need to say greeting to examiner and you give your ID to him.",
+     "quote_en": "When you enter in the car first of all you need to say greeting to examiner and you give your ID to him.",
+     "timestamp": 51.5,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_598d46ebb837fce221cf06bc571b",
+     "creator_handle": "khan_adventures",
+     "quote": "ابھی اگزامینر کا ویٹ کریں",
+     "quote_en": "After doing all this, now wait for the examiner.",
+     "timestamp": 176.196,
+     "source": "speech"
+    }
+   ]
+  },
+  {
+   "id": "L71",
+   "step_id": "road-test",
+   "type": "mistake",
+   "text": "Creators say forgetting to switch the hazards off when pulling out is a marked mistake.",
+   "do_instead": "Hazards off, mirrors, shoulder check, then pull out.",
+   "cost_claim": null,
+   "creators": 2,
+   "views": 194934,
+   "newest": "2026-11-25",
+   "languages": [
+    "hi",
+    "ur"
+   ],
+   "source": "creators",
+   "fail_reason": "signals",
+   "also_steps": [
+    "gc-road-test"
+   ],
+   "flags": {
+    "stale": false,
+    "single_source": false,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": null,
+   "proof": [
+    {
+     "post_id": "cnt_598d46ebb837fce221cf06bc571b",
+     "creator_handle": "khan_adventures",
+     "quote": "میررہ لفٹ میرر انڈیکیٹر حضر بن کر کے یہاں سے ہم موف کرتے ہیں آگے",
+     "quote_en": "When moving, first both mirrors, centre mirror, left mirror, indicator, hazard off.",
+     "timestamp": 210.264,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_03f8a40d380b6da20fa066e940ff",
+     "creator_handle": "mrmohibdrivinginstructor7357",
+     "quote": "एक हजार्ड जब हम पार्किंग से निकल रहे थे, हजार्ड ऑफ कर देना है।",
+     "quote_en": "one, when we were leaving the parking, the hazard has to be switched off",
+     "timestamp": 182.492,
+     "source": "speech"
+    }
+   ]
+  },
+  {
+   "id": "L72",
+   "step_id": "road-test",
+   "type": "worked",
+   "text": "Creators say after a fail, name the exact mistake and fix it, instead of blaming the examiner.",
+   "do_instead": "Go through your last test's mistakes with your instructor before rebooking.",
+   "cost_claim": null,
+   "creators": 2,
+   "views": 27351,
+   "newest": "2026-12-09",
+   "languages": [
+    "en"
+   ],
+   "source": "creators",
+   "fail_reason": null,
+   "also_steps": [
+    "gc-road-test"
+   ],
+   "flags": {
+    "stale": false,
+    "single_source": false,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": null,
+   "proof": [
+    {
+     "post_id": "cnt_a9214a81b6b18f1470a5829ef6a0",
+     "creator_handle": "city1016",
+     "quote": "If you are making any mistake and you are not meeting the required criteria of the standard, definitely you will fail.",
+     "quote_en": "If you are making any mistake and you are not meeting the required criteria of the standard, definitely you will fail.",
+     "timestamp": 38.123,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_e98647fed27d99ff3b11775123be",
+     "creator_handle": "jaycuteofficial_",
+     "quote": "take note of all those mistakes that you make or that you made in the previous uh tests",
+     "quote_en": "take note of all those mistakes that you make or that you made in the previous uh tests",
+     "timestamp": 742.888,
+     "source": "speech"
+    }
+   ]
+  },
+  {
+   "id": "L73",
+   "step_id": "road-test",
+   "type": "worked",
+   "text": "Creators say examiners judge a few things: control, observation and how you react to others.",
+   "do_instead": "Show control and observation clearly rather than chasing a perfect drive.",
+   "cost_claim": null,
+   "creators": 2,
+   "views": 24445,
+   "newest": "2026-09-28",
+   "languages": [
+    "bn",
+    "en"
+   ],
+   "source": "both",
+   "fail_reason": null,
+   "also_steps": [
+    "gc-road-test"
+   ],
+   "flags": {
+    "stale": false,
+    "single_source": false,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": "Guide: examiners mark mirrors, lane discipline, shoulder checks, roundabouts, speed control and pedestrian priority.",
+   "proof": [
+    {
+     "post_id": "cnt_a9214a81b6b18f1470a5829ef6a0",
+     "creator_handle": "city1016",
+     "quote": "As I said, your car control, your vehicle control, your hand control, your foot control.",
+     "quote_en": "As I said, your car control, your vehicle control, your hand control, your foot control.",
+     "timestamp": 54.123,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_3849f451e5e73af9050f3569da58",
+     "creator_handle": "drivinginstructorarfat",
+     "quote": "বেশি তাকালে কেউ সামনে গাড়ি কন্ট্রোল করতে পারবে না একদিকে চলে যাবে",
+     "quote_en": "If you look more than one second nobody can control the car ahead; it goes to one side.",
+     "timestamp": 129.84,
+     "source": "speech"
+    }
+   ]
+  },
+  {
+   "id": "L74",
+   "step_id": "road-test",
+   "type": "mistake",
+   "text": "Creators say brake and accelerate smoothly and keep a safe gap; abrupt braking is marked.",
+   "do_instead": "Leave about three seconds to the car ahead and brake early and gently.",
+   "cost_claim": null,
+   "creators": 2,
+   "views": 7571,
+   "newest": "2026-11-13",
+   "languages": [
+    "bn",
+    "en"
+   ],
+   "source": "creators",
+   "fail_reason": "speed_control",
+   "also_steps": [
+    "gc-road-test"
+   ],
+   "flags": {
+    "stale": false,
+    "single_source": false,
+    "sponsored": true,
+    "contradicts_guide": false
+   },
+   "guide_note": null,
+   "proof": [
+    {
+     "post_id": "cnt_c24077427b856dfd1e92cecde7d4",
+     "creator_handle": "atifawan495",
+     "quote": "you need to keep a safe distance from the front vehicle like as in the theory you learn like three second distance",
+     "quote_en": "you need to keep a safe distance from the front vehicle like as in the theory you learn like three second distance",
+     "timestamp": 205.492,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_3849f451e5e73af9050f3569da58",
+     "creator_handle": "drivinginstructorarfat",
+     "quote": "মেন্টেন করে গাড়ি চালাতে হবে টেস্টে।",
+     "quote_en": "You have to drive maintaining RPM in the test.",
+     "timestamp": 72.4,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_3849f451e5e73af9050f3569da58",
+     "creator_handle": "drivinginstructorarfat",
+     "quote": "এমজেন্সি স্টাপ আগে ডবল শার্ট",
+     "quote_en": "For an emergency stop, first the double signal",
+     "timestamp": 109.52,
+     "source": "speech"
+    }
+   ]
+  },
+  {
+   "id": "L75",
+   "step_id": "road-test",
+   "type": "worked",
+   "text": "Creators say the road test drive lasts only a few minutes, so the start and exit matter.",
+   "do_instead": "Make the first and last minute your cleanest.",
+   "cost_claim": null,
+   "creators": 2,
+   "views": 6910,
+   "newest": "2026-06-26",
+   "languages": [
+    "bn",
+    "hi"
+   ],
+   "source": "creators",
+   "fail_reason": null,
+   "also_steps": [
+    "gc-road-test"
+   ],
+   "flags": {
+    "stale": false,
+    "single_source": false,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": null,
+   "proof": [
+    {
+     "post_id": "cnt_757400e74777fb5a0aa638183da6",
+     "creator_handle": "sahilxvlogss",
+     "quote": "मिनिमम 1 मिनट आपको गाड़ी चलाना है फाइनल रोड टेस्ट के अंदर।",
+     "quote_en": "You have to drive a minimum of one minute in the final road test.",
+     "timestamp": 452.8,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_3849f451e5e73af9050f3569da58",
+     "creator_handle": "drivinginstructorarfat",
+     "quote": "দুই থেকে তিন মিনিটের পরীক্ষা নিবেন।",
+     "quote_en": "They take a test of two to three minutes.",
+     "timestamp": 52.079,
+     "source": "speech"
+    }
+   ]
+  },
+  {
+   "id": "L76",
+   "step_id": "road-test",
+   "type": "worked",
+   "text": "Creators say check for earlier slots each week and pay the moment registration opens.",
+   "do_instead": "Check on Monday mornings for released slots.",
+   "cost_claim": {
+    "aed": 200,
+    "for": "road test registration",
+    "creator_handle": "anamikasapekshuae",
+    "post_id": "cnt_87c4b6005c2b526ff8287399958a",
+    "quote": "उस रजिस्ट्रेशन में भी पैसे लगते हैं मेरे ख्याल से 200 दहम लगता है वो"
+   },
+   "creators": 2,
+   "views": 3349,
+   "newest": "2026-10-28",
+   "languages": [
+    "hi"
+   ],
+   "source": "creators",
+   "fail_reason": null,
+   "also_steps": [
+    "gc-road-test"
+   ],
+   "flags": {
+    "stale": false,
+    "single_source": false,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": null,
+   "proof": [
+    {
+     "post_id": "cnt_188597b7010e5c43738d4da973b1",
+     "creator_handle": "iamroshan_rj",
+     "quote": "आई वुड रेकमेंड यू कैन कीप मॉनिटरिंग एव्री मंडे मॉर्निंग एंड देयर आर स्लॉट्स ओपन वेयर यू कैन प्रीपोन इट",
+     "quote_en": "I would recommend you keep monitoring every Monday morning; there are slots open where you can prepone it.",
+     "timestamp": 491.36,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_87c4b6005c2b526ff8287399958a",
+     "creator_handle": "anamikasapekshuae",
+     "quote": "पेमेंट कर दो ठीक है ये मत करना कि ड्राइविंग स्कूल में जाके मैनुअली जाके तुम पेमेंट करना",
+     "quote_en": "Pay online; do not go to the driving school and pay manually.",
+     "timestamp": 811.839,
+     "source": "speech"
+    }
+   ]
+  },
+  {
+   "id": "L77",
+   "step_id": "road-test",
+   "type": "mistake",
+   "text": "Creators say selecting the wrong gear when moving off stalled the car and failed the test.",
+   "do_instead": "Check the gear before you release the brake.",
+   "cost_claim": null,
+   "creators": 1,
+   "views": 3035,
+   "newest": "2026-12-09",
+   "languages": [
+    "en"
+   ],
+   "source": "creators",
+   "fail_reason": "gear_error",
+   "also_steps": [
+    "gc-road-test"
+   ],
+   "flags": {
+    "stale": false,
+    "single_source": true,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": null,
+   "proof": [
+    {
+     "post_id": "cnt_e98647fed27d99ff3b11775123be",
+     "creator_handle": "jaycuteofficial_",
+     "quote": "of gear one i went and put it to gear three",
+     "quote_en": "of gear one i went and put it to gear three",
+     "timestamp": 796.056,
+     "source": "speech"
+    }
+   ]
+  },
+  {
+   "id": "L78",
+   "step_id": "road-test",
+   "type": "mistake",
+   "text": "Creators say stay silent while another candidate drives; one was told off for calling out.",
+   "do_instead": "Say nothing from the back seat, whatever you see.",
+   "cost_claim": null,
+   "creators": 1,
+   "views": 3035,
+   "newest": "2026-12-09",
+   "languages": [
+    "en"
+   ],
+   "source": "creators",
+   "fail_reason": null,
+   "also_steps": [
+    "gc-road-test"
+   ],
+   "flags": {
+    "stale": false,
+    "single_source": true,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": null,
+   "proof": [
+    {
+     "post_id": "cnt_e98647fed27d99ff3b11775123be",
+     "creator_handle": "jaycuteofficial_",
+     "quote": "Next time, I will never correct anybody while doing final RTA test.",
+     "quote_en": "Next time, I will never correct anybody while doing final RTA test.",
+     "timestamp": 628.908,
+     "source": "speech"
+    }
+   ]
+  },
+  {
+   "id": "L79",
+   "step_id": "road-test",
+   "type": "mistake",
+   "text": "Creators say: federal rule from 1 Jan 2027 makes dangerous mistakes automatic fails; Abu Dhabi procedures to be confirmed.",
+   "do_instead": "Never lose control, ignore a signal or make the examiner step in.",
+   "cost_claim": null,
+   "creators": 1,
+   "views": 530,
+   "newest": "2026-10-27",
+   "languages": [
+    "en"
+   ],
+   "source": "both",
+   "fail_reason": "examiner_intervention",
+   "also_steps": [
+    "gc-road-test",
+    "yard-test"
+   ],
+   "flags": {
+    "stale": false,
+    "single_source": true,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": "Cabinet Resolution 174/2026: automatic fail for touching boundaries, rolling back, gear error, not stopping where told, breaking signals, examiner intervention.",
+   "proof": [
+    {
+     "post_id": "cnt_d5c06c48782ef250ed159ef46a6e",
+     "creator_handle": "nuktadubai",
+     "quote": "Losing control of the car, ignoring traffic signals or requiring the examiner to intervene to prevent danger could cost you the test.",
+     "quote_en": "Losing control of the car, ignoring traffic signals or requiring the examiner to intervene to prevent danger could cost you the test.",
+     "timestamp": null,
+     "source": "caption"
+    }
+   ]
+  },
+  {
+   "id": "L80",
+   "step_id": "road-test",
+   "type": "mistake",
+   "text": "Creators say mishearing the examiner's instruction nearly cost one learner the test.",
+   "do_instead": "Ask the examiner to repeat anything you did not catch.",
+   "cost_claim": null,
+   "creators": 1,
+   "views": 151,
+   "newest": "2026-04-10",
+   "languages": [
+    "hi"
+   ],
+   "source": "creators",
+   "fail_reason": null,
+   "also_steps": [
+    "gc-road-test"
+   ],
+   "flags": {
+    "stale": false,
+    "single_source": true,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": null,
+   "proof": [
+    {
+     "post_id": "cnt_458bd5659223be4fcbfd4494e83b",
+     "creator_handle": "dubailens-qurat",
+     "quote": "मुझे कहती है ऐसी आंखें घूर के ना थोड़ी सी जैसे नाराज होते हैं कि मैं तुम्हें क्या लग रहा है मैं अरबी बोल रही हूं मैं इंग्लिश बोल रही हूं",
+     "quote_en": "She stares at me a little angrily: what do you think, I am speaking Arabic? I am speaking English.",
+     "timestamp": 504.16,
+     "source": "speech"
+    }
+   ]
+  },
+  {
+   "id": "L81",
+   "step_id": "road-test",
+   "type": "mistake",
+   "text": "Guide: booking the road test before you are ready wastes the attempt.",
+   "do_instead": "Book when your instructor says you are ready.",
+   "cost_claim": null,
+   "creators": 0,
+   "views": 0,
+   "newest": null,
+   "languages": [],
+   "source": "guide",
+   "fail_reason": null,
+   "also_steps": [
+    "gc-road-test"
+   ],
+   "flags": {
+    "stale": false,
+    "single_source": true,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": null,
+   "proof": []
+  },
+  {
+   "id": "L82",
+   "step_id": "licence-issue",
+   "type": "worked",
+   "text": "Creators say request the licence in TAMM after passing; it cost them about AED 315 with delivery.",
+   "do_instead": "Request it in TAMM the same day; it arrives in a few days.",
+   "cost_claim": {
+    "aed": 315,
+    "for": "licence issuance",
+    "creator_handle": "uaeupdates2.0",
+    "post_id": "cnt_dd6c1ded1d1c0b578d01f779291a",
+    "quote": "Road test is 200 dirhams, license issuance is 315 dirhams."
+   },
+   "creators": 5,
+   "views": 27226,
+   "newest": "2026-06-04",
+   "languages": [
+    "ar",
+    "en",
+    "ur"
+   ],
+   "source": "creators",
+   "fail_reason": null,
+   "also_steps": [],
+   "flags": {
+    "stale": false,
+    "single_source": false,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": "Guide estimate is AED 300 (21+) or 100 (under 21); creators add about AED 15 for delivery.",
+   "proof": [
+    {
+     "post_id": "cnt_b2953fc6d5c4dfc4b38bfac36612",
+     "creator_handle": "bhramantik",
+     "quote": "request your driving license through the TUM app for 316 DS and the license will be in your hand in a 4 to 5",
+     "quote_en": "request your driving license through the TUM app for 316 DS and the license will be in your hand in a 4 to 5",
+     "timestamp": 292.08,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_dd6c1ded1d1c0b578d01f779291a",
+     "creator_handle": "uaeupdates2.0",
+     "quote": "Road test is 200 dirhams, license issuance is 315 dirhams.",
+     "quote_en": "Road test is 200 dirhams, license issuance is 315 dirhams.",
+     "timestamp": 78.12,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_1a5a29f7ef05b9964d93dc695bc7",
+     "creator_handle": "christinadasilva19",
+     "quote": "300 were the license charges and 15 dirhams were the delivery charges.",
+     "quote_en": "300 were the license charges and 15 dirhams were the delivery charges.",
+     "timestamp": 272.88,
+     "source": "speech"
+    }
+   ]
+  },
+  {
+   "id": "L83",
+   "step_id": "licence-issue",
+   "type": "worked",
+   "text": "Creators say the pass SMS can take up to an hour; you may drive once the fee is paid.",
+   "do_instead": "Do not assume a fail if the message is not instant.",
+   "cost_claim": null,
+   "creators": 4,
+   "views": 96571,
+   "newest": "2026-05-17",
+   "languages": [
+    "ar",
+    "hi",
+    "ml"
+   ],
+   "source": "creators",
+   "fail_reason": null,
+   "also_steps": [],
+   "flags": {
+    "stale": false,
+    "single_source": false,
+    "sponsored": false,
+    "contradicts_guide": false
+   },
+   "guide_note": null,
+   "proof": [
+    {
+     "post_id": "cnt_dda1d2e27a51f4cba31be1d79501",
+     "creator_handle": "abdelrhmanbadr",
+     "quote": "لو نجحت بيدي لك الرسالة بعدها خلال نص ساعة بيدي لك ناجح.",
+     "quote_en": "If you pass they send you the message within half an hour saying passed.",
+     "timestamp": 396.484,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_82868dbf1980d0b7b88da46591f2",
+     "creator_handle": "dilna_john",
+     "quote": "എനിക്ക് മെസ്സേജ് വരുന്നില്ല ഓൾമോസ്റ്റ് ഒരു വൺ ഹവറിനു ശേഷമാണ് എനിക്ക് മെസ്സേജ് വരുന്നത്.",
+     "quote_en": "My message did not come; it arrived almost an hour later.",
+     "timestamp": 1043.28,
+     "source": "speech"
+    },
+    {
+     "post_id": "cnt_757400e74777fb5a0aa638183da6",
+     "creator_handle": "sahilxvlogss",
+     "quote": "आप जैसे ही पास होते हो, आपको 10 से 15 मिनट में मैसेज आ जाता है।",
+     "quote_en": "As soon as you pass, the message comes within ten to fifteen minutes.",
+     "timestamp": 624.72,
+     "source": "speech"
+    }
+   ]
+  }
+ ],
+ "why_people_fail": [
+  {
+   "lesson_id": "L56",
+   "rank": 1
+  },
+  {
+   "lesson_id": "L57",
+   "rank": 2
+  },
+  {
+   "lesson_id": "L59",
+   "rank": 3
+  },
+  {
+   "lesson_id": "L60",
+   "rank": 4
+  },
+  {
+   "lesson_id": "L63",
+   "rank": 5
+  },
+  {
+   "lesson_id": "L64",
+   "rank": 6
+  },
+  {
+   "lesson_id": "L65",
+   "rank": 7
+  },
+  {
+   "lesson_id": "L68",
+   "rank": 8
+  },
+  {
+   "lesson_id": "L69",
+   "rank": 9
+  },
+  {
+   "lesson_id": "L71",
+   "rank": 10
+  },
+  {
+   "lesson_id": "L74",
+   "rank": 11
+  },
+  {
+   "lesson_id": "L77",
+   "rank": 12
+  },
+  {
+   "lesson_id": "L52",
+   "rank": 13
+  },
+  {
+   "lesson_id": "L79",
+   "rank": 14
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "post_id": "cnt_ac5010e085344ce15aa6b72c8e5c",
+ "read_all_chunks": true,
+ "transcript_quality": "good",
+ "spoken_language": "en",
+ "kind": "tips",
+ "kind_why": "A narrated six-step explainer with a fictional learner; no personal journey",
+ "emirate": "abu dhabi",
+ "emirate_proof": {
+  "src": "c0",
+  "quote": "Kumar just moved to Abu Dhabi"
+ },
+ "route": "full-course",
+ "school": "none",
+ "school_proof": [],
+ "sponsor_quotes": [],
+ "lessons": [
+  {
+   "step_id": "eye-test",
+   "type": "worked",
+   "text": "Take your Emirates ID to an approved optician for the eye test.",
+   "do_instead": "Bring your Emirates ID; nothing else is asked for.",
+   "cost_claim": null,
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c3",
+    "quote": "Just bring your Emirates ID.",
+    "quote_en": "Just bring your Emirates ID."
+   }
+  },
+  {
+   "step_id": "traffic-file",
+   "type": "worked",
+   "text": "Open the traffic file in the TAMM app with UAE Pass, upload documents and pay there.",
+   "do_instead": "Set up UAE Pass before you start the file.",
+   "cost_claim": null,
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c4",
+    "quote": "Step two, open a traffic file on the TAM app with UAE pass.",
+    "quote_en": "Step two, open a traffic file on the TAM app with UAE pass."
+   }
+  },
+  {
+   "step_id": "yard-test",
+   "type": "worked",
+   "text": "The yard test covers parking, hill starts and sudden braking.",
+   "do_instead": "Practise all three in your lessons before booking the yard test.",
+   "cost_claim": null,
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c9",
+    "quote": "Kumar practices parking, hill starts, and sudden braking, then passes the yard test.",
+    "quote_en": "Kumar practices parking, hill starts, and sudden braking, then passes the yard test."
+   }
+  }
+ ]
+}

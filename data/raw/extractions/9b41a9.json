@@ -1,0 +1,122 @@
+{
+ "post_id": "cnt_67a708d0c2d0f31d17ee879b41a9",
+ "read_all_chunks": true,
+ "transcript_quality": "noisy",
+ "spoken_language": "ur",
+ "kind": "tips",
+ "kind_why": "Step-by-step screen walkthrough of opening a driving licence file on TAMM; no personal journey.",
+ "emirate": "abu dhabi",
+ "emirate_proof": {
+  "src": "c3",
+  "quote": "اپنے ابودابی ڈریونگ لیسنس کے فائل اوپننگ کا مکمل اور آسان طریقہ دکھاؤں گا"
+ },
+ "school": "edc",
+ "school_proof": [
+  {
+   "src": "caption",
+   "quote": "you can register with an authorized driving school such as Emirates Driving Company"
+  }
+ ],
+ "route": "unclear",
+ "sponsor_quotes": [],
+ "lessons": [
+  {
+   "step_id": "traffic-file",
+   "type": "worked",
+   "text": "You can open the driving licence file online on TAMM from your phone.",
+   "do_instead": "Search TAMM open driving licence file in a browser instead of visiting offices.",
+   "cost_claim": null,
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c2",
+    "quote": "لیکن حقیقت یہ ہے کہ اب آپ صرف چند منٹوں میں اپنے موبائل سے آن لائن کر سکتے ہیں",
+    "quote_en": "But the truth is you can now do it online from your mobile in a few minutes."
+   }
+  },
+  {
+   "step_id": "traffic-file",
+   "type": "worked",
+   "text": "Log in on TAMM through your UAE Pass account to start the request.",
+   "do_instead": null,
+   "cost_claim": null,
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c10",
+    "quote": "اور یو اے ای پاس کے تھرہ اس میں اپنا ایکونٹ لاغن کریں",
+    "quote_en": "And log in to your account in it through UAE Pass."
+   }
+  },
+  {
+   "step_id": "traffic-file",
+   "type": "worked",
+   "text": "Enter address, mobile and email, upload a passport photo, then pay by card.",
+   "do_instead": null,
+   "cost_claim": null,
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c17",
+    "quote": "اپنا ہوم ایڈریس موبائل نمبر اور ای میل ایڈریس انٹر کرنے کے بعد اپنا پاسپورٹ سائز پوٹو اپلوڈ کریں",
+    "quote_en": "After entering your home address, mobile number and email, upload your passport-size photo."
+   }
+  },
+  {
+   "step_id": "traffic-file",
+   "type": "worked",
+   "text": "Choose assessment centre, assessment type, vehicle type and auto or manual.",
+   "do_instead": null,
+   "cost_claim": null,
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c13",
+    "quote": "اس لیسنس ڈیٹیل میں ہم نے اپنے لئے اسسمنٹ سنٹر اور اسسمنٹ ٹائپ سلٹ کرنا ہے",
+    "quote_en": "In licence details we have to select our assessment centre and assessment type."
+   }
+  },
+  {
+   "step_id": "traffic-file",
+   "type": "mistake",
+   "text": "The eye test is mandatory before opening the file, so do it first.",
+   "do_instead": "Take the eye test before opening the file.",
+   "cost_claim": null,
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c23",
+    "quote": "یاد رکھیں پائل اوپننگ سے پہلے آپ کو اپنا آئی ٹسک لازمی کرنا چاہیے",
+    "quote_en": "Remember, before file opening you must do your eye test."
+   }
+  },
+  {
+   "step_id": "traffic-file",
+   "type": "worked",
+   "text": "After the file opens, contact your chosen assessment centre to continue.",
+   "do_instead": null,
+   "cost_claim": null,
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c23",
+    "quote": "اب اپنے کنسرن اسسمنٹ سنٹر سے رابطہ کریں",
+    "quote_en": "Now contact your chosen assessment centre."
+   }
+  },
+  {
+   "step_id": "licence-issue",
+   "type": "worked",
+   "text": "After theory, parking and road tests you can apply for the licence.",
+   "do_instead": null,
+   "cost_claim": null,
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c24",
+    "quote": "کیوری ٹسک، پارکنگ ٹسک اور روڈ ٹسک پاس کرنے کے بعد پائنلی آپ اپنے لیے ڈریونگ لیسنس کے لیے اپلائی کر سکتے ہیں",
+    "quote_en": "After passing theory test, parking test and road test you can finally apply for the driving licence."
+   }
+  }
+ ]
+}

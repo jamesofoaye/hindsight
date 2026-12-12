@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T08:16:20+00:00",
+ "generated_at": "2026-12-12T08:38:09+00:00",
  "source": "Oriane (connect.oriane.xyz), full projection",
  "notes": [
   "Only posts published from 2026-01-01 with a view count are here; the rest are in data/archive-posts.json.",
@@ -321,7 +321,7 @@
     }
    ],
    "emirate": null,
-   "emirate_evidence": "caption says UAE; no emirate in the caption, and the transcript is unreliable (Malayalam speech labelled Tamil)",
+   "emirate_evidence": "never stated in the title, caption or transcript",
    "applies_in_abu_dhabi": null,
    "school": "none",
    "school_evidence": null,
@@ -329,6 +329,7 @@
    "sponsored_why": "news feature, no brand promoted",
    "self_promotion": false,
    "kind": "other",
+   "tags_from": "full transcript",
    "topics": [
     "motivation",
     "why_get_a_licence"
@@ -455,8 +456,8 @@
      "en"
     ],
     "primary": "en",
-    "primary_source": "oriane",
-    "review_note": null
+    "primary_source": "review",
+    "review_note": "spoken language from the full-transcript read"
    },
    "duration_seconds": 47.936,
    "thumbnail_url": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/Dfcj_g5R-sQ/thumbnail.webp",
@@ -542,7 +543,7 @@
     }
    ],
    "emirate": "dubai",
-   "emirate_evidence": "says 'moving to Dubai' and 'RTA-approved driving schools'",
+   "emirate_evidence": "you're moving to Dubai",
    "applies_in_abu_dhabi": "the first question in Abu Dhabi is the same: can my licence be swapped, or do I need lessons and tests",
    "school": "none",
    "school_evidence": null,
@@ -550,6 +551,7 @@
    "sponsored_why": "no brand tagged or promoted",
    "self_promotion": false,
    "kind": "tips",
+   "tags_from": "full transcript",
    "topics": [
     "foreign_licence_exchange",
     "process"
@@ -619,8 +621,8 @@
      "hi"
     ],
     "primary": "hi",
-    "primary_source": "oriane",
-    "review_note": null
+    "primary_source": "review",
+    "review_note": "spoken language from the full-transcript read"
    },
    "duration_seconds": 75.776,
    "thumbnail_url": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DbNRKYJJWDA/thumbnail.webp",
@@ -724,7 +726,7 @@
     }
    ],
    "emirate": "dubai",
-   "emirate_evidence": "says 'Dubai ka driving licence'",
+   "emirate_evidence": "दुबई का ड्राइविंग लाशेस",
    "applies_in_abu_dhabi": "shows how retakes push the cost and time up",
    "school": "none",
    "school_evidence": null,
@@ -732,6 +734,7 @@
    "sponsored_why": "no brand tagged or promoted",
    "self_promotion": false,
    "kind": "story",
+   "tags_from": "full transcript",
    "topics": [
     "total_cost",
     "timeline",
@@ -869,8 +872,8 @@
      "en"
     ],
     "primary": "en",
-    "primary_source": "oriane",
-    "review_note": null
+    "primary_source": "review",
+    "review_note": "spoken language from the full-transcript read"
    },
    "duration_seconds": 56.853,
    "thumbnail_url": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DfXaiUFhp4o/thumbnail.webp",
@@ -956,7 +959,7 @@
     }
    ],
    "emirate": "dubai",
-   "emirate_evidence": "says 'moving to Dubai' and 'RTA approved driving school'",
+   "emirate_evidence": "you're moving to Dubai",
    "applies_in_abu_dhabi": "the first question in Abu Dhabi is the same: can my licence be swapped, or do I need lessons and tests",
    "school": "none",
    "school_evidence": null,
@@ -964,6 +967,7 @@
    "sponsored_why": "no brand tagged or promoted",
    "self_promotion": false,
    "kind": "tips",
+   "tags_from": "full transcript",
    "topics": [
     "foreign_licence_exchange",
     "process"
@@ -1044,7 +1048,7 @@
    },
    "top_comments": [],
    "emirate": "abu dhabi",
-   "emirate_evidence": "caption 'I'm an Abu Dhabi Golden Chance winner'",
+   "emirate_evidence": "Abu Dhabi Golden Chance winner",
    "applies_in_abu_dhabi": null,
    "school": "none",
    "school_evidence": null,
@@ -1052,6 +1056,7 @@
    "sponsored_why": "no brand tagged and no offer in the title, caption or mentions",
    "self_promotion": false,
    "kind": "story",
+   "tags_from": "full transcript",
    "topics": [
     "golden_chance",
     "parking_test"
@@ -1735,8 +1740,8 @@
      "en"
     ],
     "primary": "en",
-    "primary_source": "oriane",
-    "review_note": null
+    "primary_source": "review",
+    "review_note": "spoken language from the full-transcript read"
    },
    "duration_seconds": 142.615,
    "thumbnail_url": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/Dc4ZYh_ISjr/thumbnail.webp",
@@ -1762,7 +1767,7 @@
     }
    ],
    "emirate": "dubai",
-   "emirate_evidence": "#RTAtest, Oriane location city Dubai",
+   "emirate_evidence": "RTA road test",
    "applies_in_abu_dhabi": "the driving mistakes behind repeated fails carry over, even if the test stages are named differently",
    "school": "none",
    "school_evidence": null,
@@ -1770,6 +1775,7 @@
    "sponsored_why": "no brand tagged or promoted",
    "self_promotion": false,
    "kind": "story",
+   "tags_from": "full transcript",
    "topics": [
     "road_test",
     "fail",
@@ -1825,9 +1831,9 @@
     "transcript": [
      "en"
     ],
-    "primary": "en",
-    "primary_source": "oriane",
-    "review_note": null
+    "primary": "ml",
+    "primary_source": "review",
+    "review_note": "spoken language from the full-transcript read"
    },
    "duration_seconds": 178,
    "thumbnail_url": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7618656652505533716/thumbnail.webp",
@@ -1931,7 +1937,7 @@
     }
    ],
    "emirate": "dubai",
-   "emirate_evidence": "caption 'Got My Dubai Driving License'",
+   "emirate_evidence": "Got My Dubai Driving License",
    "applies_in_abu_dhabi": "shows how short the exchange route is for an eligible licence",
    "school": "none",
    "school_evidence": null,
@@ -1939,6 +1945,7 @@
    "sponsored_why": "tags @dubber_gadi; no offer or price stated",
    "self_promotion": false,
    "kind": "story",
+   "tags_from": "full transcript",
    "topics": [
     "foreign_licence_exchange"
    ],
@@ -2073,8 +2080,8 @@
      "en"
     ],
     "primary": "en",
-    "primary_source": "oriane",
-    "review_note": null
+    "primary_source": "review",
+    "review_note": "spoken language from the full-transcript read"
    },
    "duration_seconds": 49,
    "thumbnail_url": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7655745117449424148/thumbnail.webp",
@@ -2178,14 +2185,15 @@
     }
    ],
    "emirate": null,
-   "emirate_evidence": "UAE only ('Africans in UAE'); no emirate named in the part reviewed",
+   "emirate_evidence": "never stated in the title, caption or transcript",
    "applies_in_abu_dhabi": null,
    "school": "none",
    "school_evidence": null,
    "sponsored": "false",
    "sponsored_why": "no brand tagged or promoted",
    "self_promotion": false,
-   "kind": "story",
+   "kind": "other",
+   "tags_from": "full transcript",
    "topics": [
     "motivation",
     "fear_of_driving"
@@ -2500,8 +2508,8 @@
      "en"
     ],
     "primary": "en",
-    "primary_source": "oriane",
-    "review_note": null
+    "primary_source": "review",
+    "review_note": "spoken language from the full-transcript read"
    },
    "duration_seconds": 79.735,
    "thumbnail_url": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/Dd1PkN2v7Qc/thumbnail.webp",
@@ -2514,7 +2522,7 @@
    },
    "top_comments": [],
    "emirate": "dubai",
-   "emirate_evidence": "Oriane location city Dubai; Excellence Driving School is a Dubai school",
+   "emirate_evidence": "www.excellencedriving.com",
    "applies_in_abu_dhabi": "what a road-test examiner looks for is not specific to one emirate",
    "school": "none",
    "school_evidence": null,
@@ -2522,6 +2530,7 @@
    "sponsored_why": "radio page interviewing a tagged driving school; no offer or price, but could be a paid feature",
    "self_promotion": false,
    "kind": "tips",
+   "tags_from": "full transcript",
    "topics": [
     "road_test",
     "why_people_fail"
@@ -2631,7 +2640,7 @@
     }
    ],
    "emirate": "abu dhabi",
-   "emirate_evidence": "title 'Abu Dhabi Driving License Theory Test 2026'",
+   "emirate_evidence": "Abu Dhabi",
    "applies_in_abu_dhabi": null,
    "school": "none",
    "school_evidence": null,
@@ -2639,6 +2648,7 @@
    "sponsored_why": "an instructor's or channel's own content with their contact or product in it; no third-party sponsor seen",
    "self_promotion": true,
    "kind": "tips",
+   "tags_from": "full transcript",
    "topics": [
     "theory_test"
    ],
@@ -2738,8 +2748,8 @@
      "en"
     ],
     "primary": "en",
-    "primary_source": "oriane",
-    "review_note": null
+    "primary_source": "review",
+    "review_note": "spoken language from the full-transcript read"
    },
    "duration_seconds": 62,
    "thumbnail_url": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7688637127751421204/thumbnail.webp",
@@ -2843,7 +2853,7 @@
     }
    ],
    "emirate": "dubai",
-   "emirate_evidence": "says 'here in Dubai'",
+   "emirate_evidence": "here in Dubai",
    "applies_in_abu_dhabi": "failing for hesitating is a road-test lesson anywhere",
    "school": "none",
    "school_evidence": null,
@@ -2851,6 +2861,7 @@
    "sponsored_why": "no brand tagged or promoted",
    "self_promotion": false,
    "kind": "story",
+   "tags_from": "full transcript",
    "topics": [
     "assessment",
     "fail",
@@ -3278,8 +3289,8 @@
      "en"
     ],
     "primary": "en",
-    "primary_source": "oriane",
-    "review_note": null
+    "primary_source": "review",
+    "review_note": "spoken language from the full-transcript read"
    },
    "duration_seconds": 103,
    "thumbnail_url": "https://social-catalog-static.oriane.xyz/oriane-contents/youtube/KWdLX2bFTYc/thumbnail.webp",
@@ -3341,14 +3352,15 @@
     }
    ],
    "emirate": "abu dhabi",
-   "emirate_evidence": "title 'Abu Dhabi Golden Chance Driving License 2026'",
+   "emirate_evidence": "Want an Abu Dhabi driving license fast?",
    "applies_in_abu_dhabi": null,
    "school": "both",
-   "school_evidence": "license translation, file opening fees, Emirates Driving Company (EDC) or Yas Driving Academy (YDA) theo; fees, Emirates Driving Company (EDC) or Yas Driving Academy (YDA) theory costs, and license",
+   "school_evidence": "golden package at Emirates Driving Company; Emirates Driving Company (EDC) or Yas Driving Academy (YDA)",
    "sponsored": "false",
    "sponsored_why": "no brand tagged and no offer in the title, caption or mentions",
    "self_promotion": false,
    "kind": "tips",
+   "tags_from": "full transcript",
    "topics": [
     "golden_chance",
     "total_cost",
@@ -3468,7 +3480,7 @@
     }
    ],
    "emirate": "abu dhabi",
-   "emirate_evidence": "title 'Abu Dhabi Driving License Test 2026'",
+   "emirate_evidence": "Abu Dhabi",
    "applies_in_abu_dhabi": null,
    "school": "none",
    "school_evidence": null,
@@ -3476,6 +3488,7 @@
    "sponsored_why": "an instructor's or channel's own content with their contact or product in it; no third-party sponsor seen",
    "self_promotion": true,
    "kind": "tips",
+   "tags_from": "full transcript",
    "topics": [
     "theory_test"
    ],
@@ -3651,14 +3664,15 @@
     }
    ],
    "emirate": "abu dhabi",
-   "emirate_evidence": "title 'Abu Dhabi Driving Test Questions 2026'",
+   "emirate_evidence": "Abu Dhabi",
    "applies_in_abu_dhabi": null,
    "school": "none",
-   "school_evidence": "only names EDC in a 'not affiliated with' disclaimer",
+   "school_evidence": "ially affiliated with Abu Dhabi Police, Emirates Driving Company, or any official UAE government testing",
    "sponsored": "false",
    "sponsored_why": "an instructor's or channel's own content with their contact or product in it; no third-party sponsor seen",
    "self_promotion": true,
    "kind": "tips",
+   "tags_from": "full transcript",
    "topics": [
     "theory_test"
    ],
@@ -3835,8 +3849,8 @@
      "hi"
     ],
     "primary": "hi",
-    "primary_source": "oriane",
-    "review_note": null
+    "primary_source": "review",
+    "review_note": "spoken language from the full-transcript read"
    },
    "duration_seconds": 265,
    "thumbnail_url": "https://social-catalog-static.oriane.xyz/oriane-contents/youtube/W06C1-pVY1o/thumbnail.webp",
@@ -3880,7 +3894,7 @@
     }
    ],
    "emirate": "abu dhabi",
-   "emirate_evidence": "title 'Abu Dhabi Road Test/1st Mock Test'",
+   "emirate_evidence": "Abu Dhabi Road Test",
    "applies_in_abu_dhabi": null,
    "school": "none",
    "school_evidence": null,
@@ -3888,6 +3902,7 @@
    "sponsored_why": "an instructor's or channel's own content with their contact or product in it; no third-party sponsor seen",
    "self_promotion": true,
    "kind": "tips",
+   "tags_from": "full transcript",
    "topics": [
     "road_test",
     "mock_test"
@@ -5098,8 +5113,8 @@
      "ml"
     ],
     "primary": "ml",
-    "primary_source": "oriane",
-    "review_note": null
+    "primary_source": "review",
+    "review_note": "spoken language from the full-transcript read"
    },
    "duration_seconds": 1180,
    "thumbnail_url": "https://social-catalog-static.oriane.xyz/oriane-contents/youtube/oz8WSE_Kzj0/thumbnail.webp",
@@ -5203,14 +5218,15 @@
     }
    ],
    "emirate": "abu dhabi",
-   "emirate_evidence": "title names ABUDHABI",
+   "emirate_evidence": "Step By Step Explanation/ABUDHABI/UAE DRIVING LICENSE JOURNEY",
    "applies_in_abu_dhabi": null,
-   "school": "none",
-   "school_evidence": null,
+   "school": "edc",
+   "school_evidence": "എമിറേറ്റ്സ് ഡ്രൈവിങ് സ്കൂളിലാണ് മുസഫ ഉള്ളത്",
    "sponsored": "false",
    "sponsored_why": "no brand tagged and no offer in the title, caption or mentions",
    "self_promotion": false,
    "kind": "story",
+   "tags_from": "full transcript",
    "topics": [
     "process",
     "timeline"
@@ -5488,8 +5504,8 @@
      "en"
     ],
     "primary": "en",
-    "primary_source": "oriane",
-    "review_note": null
+    "primary_source": "review",
+    "review_note": "spoken language from the full-transcript read"
    },
    "duration_seconds": 190.832,
    "thumbnail_url": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DfHriLEMFXX/thumbnail.webp",
@@ -5569,7 +5585,7 @@
     }
    ],
    "emirate": "ras al khaimah",
-   "emirate_evidence": "says 'getting driving license in Ras Al Khaimah'",
+   "emirate_evidence": "getting driving license in Rasal Haima",
    "applies_in_abu_dhabi": null,
    "school": "none",
    "school_evidence": null,
@@ -5577,6 +5593,7 @@
    "sponsored_why": "names Belhasa Driving Center as her school; no offer or tag seen",
    "self_promotion": false,
    "kind": "story",
+   "tags_from": "full transcript",
    "topics": [
     "total_cost",
     "process",
@@ -7431,8 +7448,8 @@
      "en"
     ],
     "primary": "en",
-    "primary_source": "oriane",
-    "review_note": null
+    "primary_source": "review",
+    "review_note": "spoken language from the full-transcript read"
    },
    "duration_seconds": 1039,
    "thumbnail_url": "https://social-catalog-static.oriane.xyz/oriane-contents/youtube/y8vLxwfQLjw/thumbnail.webp",
@@ -7452,14 +7469,15 @@
     }
    ],
    "emirate": "abu dhabi",
-   "emirate_evidence": "title 'October 2026 Abu Dhabi Driving Theory Test'",
+   "emirate_evidence": "Abu Dhabi",
    "applies_in_abu_dhabi": null,
    "school": "none",
-   "school_evidence": "only names EDC in a 'not affiliated with' disclaimer",
+   "school_evidence": "ed by, or endorsed by Abu Dhabi Police, Emirates Driving Comp MCQ Lean Question Number 1. Here's a si",
    "sponsored": "false",
    "sponsored_why": "an instructor's or channel's own content with their contact or product in it; no third-party sponsor seen",
    "self_promotion": true,
    "kind": "tips",
+   "tags_from": "full transcript",
    "topics": [
     "theory_test"
    ],
@@ -8542,8 +8560,8 @@
      "en"
     ],
     "primary": "en",
-    "primary_source": "oriane",
-    "review_note": null
+    "primary_source": "review",
+    "review_note": "spoken language from the full-transcript read"
    },
    "duration_seconds": 862,
    "thumbnail_url": "https://social-catalog-static.oriane.xyz/oriane-contents/youtube/nOAqx_yN5ho/thumbnail.webp",
@@ -8563,14 +8581,15 @@
     }
    ],
    "emirate": "abu dhabi",
-   "emirate_evidence": "title 'Abu Dhabi Driving Test PASSED First Attempt'",
+   "emirate_evidence": "driving instructor in Abu Dhabi",
    "applies_in_abu_dhabi": null,
-   "school": "none",
-   "school_evidence": null,
+   "school": "edc",
+   "school_evidence": "if you're driving in Muzaffar during test",
    "sponsored": "false",
    "sponsored_why": "an instructor's or channel's own content with their contact or product in it; no third-party sponsor seen",
    "self_promotion": true,
    "kind": "tips",
+   "tags_from": "full transcript",
    "topics": [
     "road_test",
     "mock_test"
@@ -8728,8 +8747,8 @@
      "en"
     ],
     "primary": "en",
-    "primary_source": "oriane",
-    "review_note": null
+    "primary_source": "review",
+    "review_note": "spoken language from the full-transcript read"
    },
    "duration_seconds": 59,
    "thumbnail_url": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7705022111110171925/thumbnail.webp",
@@ -8755,7 +8774,7 @@
     }
    ],
    "emirate": "uae-wide",
-   "emirate_evidence": "title 'UAE Announces New Driving Licence Rules'",
+   "emirate_evidence": "updated federal traffic regulations",
    "applies_in_abu_dhabi": null,
    "school": "none",
    "school_evidence": null,
@@ -8763,6 +8782,7 @@
    "sponsored_why": "news page, no brand promoted",
    "self_promotion": false,
    "kind": "other",
+   "tags_from": "full transcript",
    "topics": [
     "rule_change_2027"
    ],
@@ -8908,8 +8928,8 @@
      "en"
     ],
     "primary": "en",
-    "primary_source": "oriane",
-    "review_note": null
+    "primary_source": "review",
+    "review_note": "spoken language from the full-transcript read"
    },
    "duration_seconds": 55,
    "thumbnail_url": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7699425032296271125/thumbnail.webp",
@@ -8929,7 +8949,7 @@
     }
    ],
    "emirate": "dubai",
-   "emirate_evidence": "says 'final driving test here in Dubai'",
+   "emirate_evidence": "my final driving test here in Dubai",
    "applies_in_abu_dhabi": "test-day nerves before the final road test",
    "school": "none",
    "school_evidence": null,
@@ -8937,6 +8957,7 @@
    "sponsored_why": "no brand tagged or promoted",
    "self_promotion": false,
    "kind": "story",
+   "tags_from": "full transcript",
    "topics": [
     "road_test",
     "nerves"
@@ -9092,7 +9113,7 @@
     }
    ],
    "emirate": "dubai",
-   "emirate_evidence": "on-screen DriveDubai and RTA",
+   "emirate_evidence": "www.drivedubai.ae DUBAI 8363",
    "applies_in_abu_dhabi": "stopping and restarting stretched the licence past a year",
    "school": "none",
    "school_evidence": null,
@@ -9100,6 +9121,7 @@
    "sponsored_why": "Drive Dubai branding is on screen; no offer or tag",
    "self_promotion": false,
    "kind": "story",
+   "tags_from": "full transcript",
    "topics": [
     "timeline",
     "fail",
@@ -10070,8 +10092,8 @@
      "en"
     ],
     "primary": "en",
-    "primary_source": "oriane",
-    "review_note": null
+    "primary_source": "review",
+    "review_note": "spoken language from the full-transcript read"
    },
    "duration_seconds": 944,
    "thumbnail_url": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7717285500914076946/thumbnail.webp",
@@ -10174,8 +10196,8 @@
      "published_at": "2026-12-10T04:11:23.000Z"
     }
    ],
-   "emirate": null,
-   "emirate_evidence": "speech names RTA 12 times, Dubai 3 and Ajman 3; not Abu Dhabi",
+   "emirate": "sharjah",
+   "emirate_evidence": "I will now take scooter from Ajman to Shaja, inside Shaja",
    "applies_in_abu_dhabi": "stage-by-stage account of theory, parking and road test fails",
    "school": "none",
    "school_evidence": null,
@@ -10183,6 +10205,7 @@
    "sponsored_why": "no brand tagged or promoted",
    "self_promotion": false,
    "kind": "story",
+   "tags_from": "full transcript",
    "topics": [
     "theory_test",
     "parking_test",
@@ -10613,8 +10636,8 @@
      "hi"
     ],
     "primary": "hi",
-    "primary_source": "oriane",
-    "review_note": null
+    "primary_source": "review",
+    "review_note": "spoken language from the full-transcript read"
    },
    "duration_seconds": 610,
    "thumbnail_url": "https://social-catalog-static.oriane.xyz/oriane-contents/youtube/OU_NsMLbefI/thumbnail.webp",
@@ -10640,7 +10663,7 @@
     }
    ],
    "emirate": "abu dhabi",
-   "emirate_evidence": "title 'Failed Golden Chance Driving Test in Abu Dhabi'",
+   "emirate_evidence": "Failed Golden Chance Driving Test in Abu Dhabi?",
    "applies_in_abu_dhabi": null,
    "school": "none",
    "school_evidence": null,
@@ -10648,6 +10671,7 @@
    "sponsored_why": "no brand tagged and no offer in the title, caption or mentions",
    "self_promotion": false,
    "kind": "story",
+   "tags_from": "full transcript",
    "topics": [
     "golden_chance",
     "fail",
@@ -10732,7 +10756,7 @@
     }
    ],
    "emirate": "dubai",
-   "emirate_evidence": "caption 'Dubai allows eligible residents to exchange'",
+   "emirate_evidence": "Dubai allows eligible residents to exchange their foreign licence",
    "applies_in_abu_dhabi": "foreign-licence exchange decides the route in Abu Dhabi too",
    "school": "none",
    "school_evidence": null,
@@ -10740,6 +10764,7 @@
    "sponsored_why": "no brand tagged or promoted",
    "self_promotion": false,
    "kind": "tips",
+   "tags_from": "full transcript",
    "topics": [
     "foreign_licence_exchange"
    ],
@@ -11647,8 +11672,8 @@
      "hi"
     ],
     "primary": "hi",
-    "primary_source": "oriane",
-    "review_note": null
+    "primary_source": "review",
+    "review_note": "spoken language from the full-transcript read"
    },
    "duration_seconds": 1172,
    "thumbnail_url": "https://social-catalog-static.oriane.xyz/oriane-contents/youtube/BL76-HbdaJ4/thumbnail.webp",
@@ -11686,14 +11711,15 @@
     }
    ],
    "emirate": "abu dhabi",
-   "emirate_evidence": "title 'After You Fail Golden Chance in Abu Dhabi'",
+   "emirate_evidence": "What Happens After You Fail Golden Chance in Abu Dhabi",
    "applies_in_abu_dhabi": null,
-   "school": "none",
-   "school_evidence": null,
+   "school": "edc",
+   "school_evidence": "रीम आइलैंड से मुझे वो मुसफा जो ड्राइविंग स्कूल है वही जाने में",
    "sponsored": "false",
    "sponsored_why": "no brand tagged and no offer in the title, caption or mentions",
    "self_promotion": false,
    "kind": "story",
+   "tags_from": "full transcript",
    "topics": [
     "golden_chance",
     "fail",
@@ -12217,8 +12243,8 @@
      "ar"
     ],
     "primary": "ar",
-    "primary_source": "oriane",
-    "review_note": null
+    "primary_source": "review",
+    "review_note": "spoken language from the full-transcript read"
    },
    "duration_seconds": 283,
    "thumbnail_url": "https://social-catalog-static.oriane.xyz/oriane-contents/youtube/0ABzL71_Kck/thumbnail.webp",
@@ -12231,7 +12257,7 @@
    },
    "top_comments": [],
    "emirate": "abu dhabi",
-   "emirate_evidence": "title names Abu Dhabi emirate",
+   "emirate_evidence": "إزاي بتطلع رخصة في دولة الإمارات العربية المتحدة وتحديداً في أبو ظبي.",
    "applies_in_abu_dhabi": null,
    "school": "none",
    "school_evidence": null,
@@ -12239,6 +12265,7 @@
    "sponsored_why": "no brand tagged and no offer in the title, caption or mentions",
    "self_promotion": false,
    "kind": "story",
+   "tags_from": "full transcript",
    "topics": [
     "process",
     "foreign_licence_exchange"
@@ -12299,7 +12326,7 @@
    },
    "top_comments": [],
    "emirate": "uae-wide",
-   "emirate_evidence": "caption 'your UAE driving test'",
+   "emirate_evidence": "UAE driving test",
    "applies_in_abu_dhabi": null,
    "school": "none",
    "school_evidence": null,
@@ -12307,6 +12334,7 @@
    "sponsored_why": "no brand tagged and no offer in the title, caption or mentions",
    "self_promotion": false,
    "kind": "other",
+   "tags_from": "full transcript",
    "topics": [
     "rule_change_2027",
     "road_test"
@@ -12495,8 +12523,8 @@
      "hi"
     ],
     "primary": "hi",
-    "primary_source": "oriane",
-    "review_note": null
+    "primary_source": "review",
+    "review_note": "spoken language from the full-transcript read"
    },
    "duration_seconds": 227,
    "thumbnail_url": "https://social-catalog-static.oriane.xyz/oriane-contents/youtube/-1TDkHFo5vQ/thumbnail.webp",
@@ -12509,7 +12537,7 @@
    },
    "top_comments": [],
    "emirate": "abu dhabi",
-   "emirate_evidence": "title 'Abu Dhabi Driving Test 2026 | Real Mock Test'",
+   "emirate_evidence": "Abu Dhabi Driving Test 2026",
    "applies_in_abu_dhabi": null,
    "school": "none",
    "school_evidence": null,
@@ -12517,6 +12545,7 @@
    "sponsored_why": "an instructor's or channel's own content with their contact or product in it; no third-party sponsor seen",
    "self_promotion": true,
    "kind": "tips",
+   "tags_from": "full transcript",
    "topics": [
     "road_test",
     "mock_test"
@@ -13008,8 +13037,8 @@
      "ur"
     ],
     "primary": "ur",
-    "primary_source": "oriane",
-    "review_note": null
+    "primary_source": "review",
+    "review_note": "spoken language from the full-transcript read"
    },
    "duration_seconds": 185,
    "thumbnail_url": "https://social-catalog-static.oriane.xyz/oriane-contents/youtube/1-H6fBRBmeo/thumbnail.webp",
@@ -13041,14 +13070,15 @@
     }
    ],
    "emirate": "abu dhabi",
-   "emirate_evidence": "title 'Abu Dhabi Driving License Without Visiting Traffic Office'",
+   "emirate_evidence": "اپنے ابودابی ڈریونگ لیسنس کے فائل اوپننگ کا مکمل اور آسان طریقہ دکھاؤں گا",
    "applies_in_abu_dhabi": null,
    "school": "edc",
-   "school_evidence": "th an authorized driving school such as Emirates Driving Company to start your theory classes, driving l",
+   "school_evidence": "you can register with an authorized driving school such as Emirates Driving Company",
    "sponsored": "false",
    "sponsored_why": "no brand tagged and no offer in the title, caption or mentions",
    "self_promotion": false,
    "kind": "tips",
+   "tags_from": "full transcript",
    "topics": [
     "traffic_file",
     "tamm"
@@ -13532,9 +13562,9 @@
     "transcript": [
      "en"
     ],
-    "primary": "en",
-    "primary_source": "oriane",
-    "review_note": null
+    "primary": "ta",
+    "primary_source": "review",
+    "review_note": "spoken language from the full-transcript read"
    },
    "duration_seconds": 582,
    "thumbnail_url": "https://social-catalog-static.oriane.xyz/oriane-contents/youtube/iB07X6vI4IQ/thumbnail.webp",
@@ -13566,14 +13596,15 @@
     }
    ],
    "emirate": "abu dhabi",
-   "emirate_evidence": "title 'My Driving License experience Abu Dhabi'",
+   "emirate_evidence": "I am in a mall in Musafa Abu Dhabi",
    "applies_in_abu_dhabi": null,
    "school": "edc",
-   "school_evidence": "u Dhabi, and I'm in the USA. I'm in the Emirates driving company. I'm in the area of my training and the",
+   "school_evidence": "I'm in the Emirates driving company; Emirates Driving Compeany",
    "sponsored": "false",
    "sponsored_why": "no brand tagged and no offer in the title, caption or mentions",
    "self_promotion": false,
    "kind": "story",
+   "tags_from": "full transcript",
    "topics": [
     "process",
     "pass",
@@ -13830,8 +13861,8 @@
      "en"
     ],
     "primary": "en",
-    "primary_source": "oriane",
-    "review_note": null
+    "primary_source": "review",
+    "review_note": "spoken language from the full-transcript read"
    },
    "duration_seconds": 165,
    "thumbnail_url": "https://social-catalog-static.oriane.xyz/oriane-contents/youtube/xmV2T6WGyko/thumbnail.webp",
@@ -13868,15 +13899,16 @@
      "published_at": "2026-01-16T08:13:08.974Z"
     }
    ],
-   "emirate": null,
-   "emirate_evidence": "title 'Got My Driving License Dubai..Abu Dhabi, UAE'; emirate not confirmed in the part reviewed",
+   "emirate": "abu dhabi",
+   "emirate_evidence": "First time I'm driving in Abu Dhabi, UAE.",
    "applies_in_abu_dhabi": null,
-   "school": "none",
-   "school_evidence": null,
+   "school": "edc",
+   "school_evidence": "Musaffah; Emirates Driving",
    "sponsored": "false",
    "sponsored_why": "no brand tagged and no offer in the title, caption or mentions",
    "self_promotion": false,
    "kind": "story",
+   "tags_from": "full transcript",
    "topics": [
     "lessons",
     "pass"
@@ -14801,8 +14833,8 @@
      "hi"
     ],
     "primary": "hi",
-    "primary_source": "oriane",
-    "review_note": null
+    "primary_source": "review",
+    "review_note": "spoken language from the full-transcript read"
    },
    "duration_seconds": 971,
    "thumbnail_url": "https://social-catalog-static.oriane.xyz/oriane-contents/youtube/FQ5DTenzK8I/thumbnail.webp",
@@ -14822,14 +14854,15 @@
     }
    ],
    "emirate": "abu dhabi",
-   "emirate_evidence": "title 'Abu Dhabi Driving school'",
+   "emirate_evidence": "Abu Dhabi Driving school",
    "applies_in_abu_dhabi": null,
-   "school": "none",
-   "school_evidence": null,
+   "school": "edc",
+   "school_evidence": "मैं मुसाफा में उतर चुका हूं जो केएम हाइपर मार्केट है",
    "sponsored": "false",
    "sponsored_why": "no brand tagged and no offer in the title, caption or mentions",
    "self_promotion": false,
    "kind": "story",
+   "tags_from": "full transcript",
    "topics": [
     "driving_school",
     "lessons"
@@ -15449,8 +15482,8 @@
      "hi"
     ],
     "primary": "hi",
-    "primary_source": "oriane",
-    "review_note": null
+    "primary_source": "review",
+    "review_note": "spoken language from the full-transcript read"
    },
    "duration_seconds": 624,
    "thumbnail_url": "https://social-catalog-static.oriane.xyz/oriane-contents/youtube/Dt87IubLUAA/thumbnail.webp",
@@ -15469,8 +15502,8 @@
      "published_at": "2026-04-16T08:13:12.294Z"
     }
    ],
-   "emirate": null,
-   "emirate_evidence": "title compares Dubai and Abu Dhabi; which one she tested in was not confirmed in the part reviewed",
+   "emirate": "abu dhabi",
+   "emirate_evidence": "अबू धाबी में। वो क्यों?",
    "applies_in_abu_dhabi": null,
    "school": "none",
    "school_evidence": null,
@@ -15478,6 +15511,7 @@
    "sponsored_why": "no brand tagged and no offer in the title, caption or mentions",
    "self_promotion": false,
    "kind": "story",
+   "tags_from": "full transcript",
    "topics": [
     "process",
     "abu_dhabi_vs_dubai"
@@ -15636,8 +15670,8 @@
      "bn"
     ],
     "primary": "bn",
-    "primary_source": "oriane",
-    "review_note": null
+    "primary_source": "review",
+    "review_note": "spoken language from the full-transcript read"
    },
    "duration_seconds": 147,
    "thumbnail_url": "https://social-catalog-static.oriane.xyz/oriane-contents/youtube/iOSQDhLJaZ8/thumbnail.webp",
@@ -15650,14 +15684,15 @@
    },
    "top_comments": [],
    "emirate": "abu dhabi",
-   "emirate_evidence": "title 'Abu Dhabi Driving Test Tips'",
+   "emirate_evidence": "Location: Musaffah, Abu Dhabi, UAE",
    "applies_in_abu_dhabi": null,
-   "school": "none",
-   "school_evidence": null,
+   "school": "edc",
+   "school_evidence": "Location: Musaffah, Abu Dhabi, UAE",
    "sponsored": "false",
    "sponsored_why": "an instructor's or channel's own content with their contact or product in it; no third-party sponsor seen",
    "self_promotion": true,
    "kind": "tips",
+   "tags_from": "full transcript",
    "topics": [
     "road_test"
    ],
@@ -15836,8 +15871,8 @@
      "hi"
     ],
     "primary": "hi",
-    "primary_source": "oriane",
-    "review_note": null
+    "primary_source": "review",
+    "review_note": "spoken language from the full-transcript read"
    },
    "duration_seconds": 175,
    "thumbnail_url": "https://social-catalog-static.oriane.xyz/oriane-contents/youtube/Y7AKD_p15-c/thumbnail.webp",
@@ -15863,7 +15898,7 @@
     }
    ],
    "emirate": "abu dhabi",
-   "emirate_evidence": "title 'Driving License in Abu Dhabi: Complete Guide'",
+   "emirate_evidence": "अभी अबू धाबी में दो तीन तरह ड्राइविंग लाइसेंस है ना",
    "applies_in_abu_dhabi": null,
    "school": "none",
    "school_evidence": null,
@@ -15871,6 +15906,7 @@
    "sponsored_why": "no brand tagged and no offer in the title, caption or mentions",
    "self_promotion": false,
    "kind": "tips",
+   "tags_from": "full transcript",
    "topics": [
     "process"
    ],
@@ -16066,8 +16102,8 @@
      "en"
     ],
     "primary": "en",
-    "primary_source": "oriane",
-    "review_note": null
+    "primary_source": "review",
+    "review_note": "spoken language from the full-transcript read"
    },
    "duration_seconds": 55,
    "thumbnail_url": "https://social-catalog-static.oriane.xyz/oriane-contents/youtube/91VM286JEEo/thumbnail.webp",
@@ -16080,7 +16116,7 @@
    },
    "top_comments": [],
    "emirate": "abu dhabi",
-   "emirate_evidence": "title 'Driving Licence in Abu Dhabi (6 Easy Steps)'",
+   "emirate_evidence": "Kumar just moved to Abu Dhabi",
    "applies_in_abu_dhabi": null,
    "school": "none",
    "school_evidence": null,
@@ -16088,6 +16124,7 @@
    "sponsored_why": "no brand tagged and no offer in the title, caption or mentions",
    "self_promotion": false,
    "kind": "tips",
+   "tags_from": "full transcript",
    "topics": [
     "process"
    ],
@@ -16235,8 +16272,8 @@
      "hi"
     ],
     "primary": "hi",
-    "primary_source": "oriane",
-    "review_note": null
+    "primary_source": "review",
+    "review_note": "spoken language from the full-transcript read"
    },
    "duration_seconds": 111,
    "thumbnail_url": "https://social-catalog-static.oriane.xyz/oriane-contents/youtube/2Gra7EAJpQk/thumbnail.webp",
@@ -16249,7 +16286,7 @@
    },
    "top_comments": [],
    "emirate": "abu dhabi",
-   "emirate_evidence": "title 'open driving licence file in Abu Dhabi'",
+   "emirate_evidence": "अबू धाबी आरटीए मुसाफा में जाना चाहिए",
    "applies_in_abu_dhabi": null,
    "school": "none",
    "school_evidence": null,
@@ -16257,6 +16294,7 @@
    "sponsored_why": "no brand tagged and no offer in the title, caption or mentions",
    "self_promotion": false,
    "kind": "story",
+   "tags_from": "full transcript",
    "topics": [
     "traffic_file",
     "total_cost",

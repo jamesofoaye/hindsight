@@ -1,0 +1,178 @@
+{
+ "post_id": "cnt_598d46ebb837fce221cf06bc571b",
+ "read_all_chunks": true,
+ "transcript_quality": "noisy",
+ "spoken_language": "ur",
+ "kind": "tips",
+ "kind_why": "Instructor narrates the Smart Driving Test procedure step by step; no personal journey.",
+ "emirate": "abu dhabi",
+ "emirate_proof": {
+  "src": "c58",
+  "quote": "مصفحہ میں جو سمارٹ ڈرائیونگ ٹیسٹ ہوتا ہے"
+ },
+ "school": "edc",
+ "school_proof": [
+  {
+   "src": "c58",
+   "quote": "مصفحہ میں جو سمارٹ ڈرائیونگ ٹیسٹ ہوتا ہے"
+  }
+ ],
+ "route": "golden-chance",
+ "sponsor_quotes": [],
+ "lessons": [
+  {
+   "step_id": "gc-road-test",
+   "type": "worked",
+   "text": "At test time you receive the car at one of two spots: a bus stop or an emergency stop.",
+   "do_instead": null,
+   "cost_claim": null,
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c1",
+    "quote": "آپ کو جب ٹیسٹ کے وقت گاڑی دو جگہ پہ ملیں گے",
+    "quote_en": "At test time you get the car at two places."
+   }
+  },
+  {
+   "step_id": "gc-road-test",
+   "type": "worked",
+   "text": "Keep your Emirates ID in your hand to give the examiner on entering.",
+   "do_instead": null,
+   "cost_claim": null,
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c5",
+    "quote": "تو آپ کے پاس امرٹس ایڈی اپنے ہاتھ میں رکھے",
+    "quote_en": "So keep your Emirates ID in your hand."
+   }
+  },
+  {
+   "step_id": "gc-road-test",
+   "type": "worked",
+   "text": "Set side mirrors to show twenty percent car body and eighty percent road.",
+   "do_instead": null,
+   "cost_claim": null,
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c35",
+    "quote": "گاڑی کا حصہ اپنے گاڑی کا جو ہے وہ پیس پرسنٹ اس میں آنا چاہیے اور ایٹی پرسنٹ بار روڈ",
+    "quote_en": "Your car's part should be twenty percent in it and eighty percent the outside road."
+   }
+  },
+  {
+   "step_id": "gc-road-test",
+   "type": "worked",
+   "text": "After adjusting everything, wait for the examiner's instruction before moving.",
+   "do_instead": null,
+   "cost_claim": null,
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c42",
+    "quote": "ابھی اگزامینر کا ویٹ کریں",
+    "quote_en": "After doing all this, now wait for the examiner."
+   }
+  },
+  {
+   "step_id": "gc-road-test",
+   "type": "worked",
+   "text": "Before moving off check both mirrors and indicator, and switch the hazard off.",
+   "do_instead": null,
+   "cost_claim": null,
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c55",
+    "quote": "میررہ لفٹ میرر انڈیکیٹر حضر بن کر کے یہاں سے ہم موف کرتے ہیں آگے",
+    "quote_en": "When moving, first both mirrors, centre mirror, left mirror, indicator, hazard off."
+   }
+  },
+  {
+   "step_id": "gc-road-test",
+   "type": "worked",
+   "text": "The Mussafah smart test speed limit is sixty; on a clear road reach sixty.",
+   "do_instead": "Do not drive too slow or too fast; keep near sixty.",
+   "cost_claim": null,
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c58",
+    "quote": "مصفحہ میں جو سمارٹ ڈرائیونگ ٹیسٹ ہوتا ہے یہاں پر سپیڈ لیمٹ جو ہے وہ سکسٹی ہے",
+    "quote_en": "In the smart driving test held in Mussafah, the speed limit here is sixty."
+   }
+  },
+  {
+   "step_id": "gc-road-test",
+   "type": "worked",
+   "text": "At the pedestrian crossing check both sides and give pedestrians right of way.",
+   "do_instead": "Stop for anyone on the crossing before moving.",
+   "cost_claim": null,
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c62",
+    "quote": "اگر کوئی ہے تو سب سے پہلے حق اس کا ہے ان کے لئے سٹاپ کرنا ہے",
+    "quote_en": "If someone is there they have the first right; you have to stop for them."
+   }
+  },
+  {
+   "step_id": "gc-road-test",
+   "type": "worked",
+   "text": "Keep mostly to the right lane so stopping is easy when instructed.",
+   "do_instead": null,
+   "cost_claim": null,
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c63",
+    "quote": "اپنی لائن میں رائٹ لائن میں زیادہ تر رکھیں",
+    "quote_en": "Keep mostly in the right lane within your lane."
+   }
+  },
+  {
+   "step_id": "gc-road-test",
+   "type": "worked",
+   "text": "Before each lane change check centre mirror, side mirror, then the blind spot.",
+   "do_instead": null,
+   "cost_claim": null,
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c65",
+    "quote": "سب سے پہلے سنٹر میرر پھر لیفٹ میرر اس کے بعد شولڈر بلینڈ سپارٹ",
+    "quote_en": "First centre mirror, then left mirror, after that shoulder blind spot."
+   }
+  },
+  {
+   "step_id": "gc-road-test",
+   "type": "worked",
+   "text": "Enter the roundabout only when clear and exit in the same lane you entered.",
+   "do_instead": null,
+   "cost_claim": null,
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c73",
+    "quote": "اسی ٹریک میں جا کے اسی ٹریک میں باہر نکلنا ہے",
+    "quote_en": "Go into the same track and come out in the same track."
+   }
+  },
+  {
+   "step_id": "gc-road-test",
+   "type": "mistake",
+   "text": "On the emergency stop do not block a road entrance or exit.",
+   "do_instead": "Check centre mirror, right mirror and blind spot, then pull over clear of junctions.",
+   "cost_claim": null,
+   "fail_reason": "stopping",
+   "guide_conflict": null,
+   "proof": {
+    "src": "c78",
+    "quote": "اسے آنے جانے کا اگزیٹ انٹرنس کو بن نہیں کرنا ہے",
+    "quote_en": "You must not block the exit or entrance where vehicles come and go."
+   }
+  }
+ ]
+}

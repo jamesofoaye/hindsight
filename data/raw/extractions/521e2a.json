@@ -1,0 +1,47 @@
+{
+ "post_id": "cnt_33d3d194459dc950ee71d4521e2a",
+ "read_all_chunks": true,
+ "transcript_quality": "none",
+ "spoken_language": null,
+ "kind": "tips",
+ "kind_why": "Caption explainer on licence exchange; the audio is a song",
+ "emirate": "dubai",
+ "emirate_proof": {
+  "src": "caption",
+  "quote": "Dubai allows eligible residents to exchange their foreign licence"
+ },
+ "route": "exchange",
+ "school": "none",
+ "school_proof": [],
+ "sponsor_quotes": [],
+ "lessons": [
+  {
+   "step_id": "ex-check-country",
+   "type": "worked",
+   "text": "A licence from one of 50+ approved countries can be exchanged without school or a road test.",
+   "do_instead": "Check the approved list before you pay for any lessons.",
+   "cost_claim": null,
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "caption",
+    "quote": "If your driving licence was issued in one of 50+ approved countries, the answer could be yes.",
+    "quote_en": "If your driving licence was issued in one of 50+ approved countries, the answer could be yes."
+   }
+  },
+  {
+   "step_id": "ex-translation",
+   "type": "worked",
+   "text": "For an exchange you still need a valid licence, an eye test and sometimes translated documents.",
+   "do_instead": "Ask whether your licence needs translation or embassy verification before you go.",
+   "cost_claim": null,
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "caption",
+    "quote": "still need a valid licence, an eye test and, in some cases, embassy verification or translated documents before applying",
+    "quote_en": "still need a valid licence, an eye test and, in some cases, embassy verification or translated documents before applying"
+   }
+  }
+ ]
+}

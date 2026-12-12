@@ -1,0 +1,33 @@
+{
+ "post_id": "cnt_e874bb470cf129ad094642425d44",
+ "read_all_chunks": true,
+ "transcript_quality": "none",
+ "spoken_language": null,
+ "kind": "story",
+ "kind_why": "First-person caption listing her fails and how long it took; no speech",
+ "emirate": "dubai",
+ "emirate_proof": {
+  "src": "os",
+  "quote": "www.drivedubai.ae DUBAI 8363"
+ },
+ "route": "full-course",
+ "school": "none",
+ "school_proof": [],
+ "sponsor_quotes": [],
+ "lessons": [
+  {
+   "step_id": "practical",
+   "type": "mistake",
+   "text": "Being on and off with many reschedules stretched her licence past a year.",
+   "do_instead": null,
+   "cost_claim": null,
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "caption",
+    "quote": "After being on and off, so many reschedules, stress, tears, failures, and a LOT of effort",
+    "quote_en": "After being on and off, so many reschedules, stress, tears, failures, and a LOT of effort"
+   }
+  }
+ ]
+}

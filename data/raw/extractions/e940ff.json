@@ -1,0 +1,52 @@
+{
+ "post_id": "cnt_03f8a40d380b6da20fa066e940ff",
+ "read_all_chunks": true,
+ "transcript_quality": "good",
+ "spoken_language": "hi",
+ "kind": "tips",
+ "kind_why": "An instructor runs a learner through a mock road test and names the two mistakes made",
+ "emirate": "abu dhabi",
+ "emirate_proof": {
+  "src": "title",
+  "quote": "Abu Dhabi Driving Test 2026"
+ },
+ "route": "unclear",
+ "school": "none",
+ "school_proof": [],
+ "sponsor_quotes": [
+  {
+   "src": "os",
+   "quote": "Contact For Road Training 056 7868565"
+  }
+ ],
+ "lessons": [
+  {
+   "step_id": "road-test",
+   "type": "mistake",
+   "text": "The learner left the hazard lights on when pulling out of the parking spot.",
+   "do_instead": "Switch the hazards off, check, then move out to the left.",
+   "cost_claim": null,
+   "fail_reason": "signals",
+   "guide_conflict": null,
+   "proof": {
+    "src": "c11",
+    "quote": "एक हजार्ड जब हम पार्किंग से निकल रहे थे, हजार्ड ऑफ कर देना है।",
+    "quote_en": "one, when we were leaving the parking, the hazard has to be switched off"
+   }
+  },
+  {
+   "step_id": "road-test",
+   "type": "mistake",
+   "text": "The learner entered a roundabout in front of a truck that was already in it.",
+   "do_instead": "Check the right, middle and left lanes before you enter a roundabout.",
+   "cost_claim": null,
+   "fail_reason": "roundabouts",
+   "guide_conflict": null,
+   "proof": {
+    "src": "c15",
+    "quote": "राउंड बोर्ड में जब एंट्री करते हो, वहां से अपनी राइट लेन, मिड लेन, लेफ्ट लेन सारे लेन चेक करो",
+    "quote_en": "when you enter the roundabout, check your right lane, mid lane, left lane, all lanes"
+   }
+  }
+ ]
+}

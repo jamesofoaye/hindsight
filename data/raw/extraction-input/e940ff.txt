@@ -1,0 +1,36 @@
+POST cnt_03f8a40d380b6da20fa066e940ff | set=current | youtube | @mrmohibdrivinginstructor7357 | published 2026-11-25 | views 450 | Oriane speech label ['hi']
+CURRENT TAGS: kind=tips school=none emirate=abu dhabi
+TITLE: Abu Dhabi Driving Test 2026 🚗 | Real Mock Test | Pass First Attempt | UAE   056 7868565
+CAPTION: 🚗 Abu Dhabi Driving Mock Test | Real Driving Test Practice 2026 Want to pass your Abu Dhabi driving test on the first attempt? Watch this Abu Dhabi mock driving test and learn important driving skills, road rules, parking techniques and common mistakes to avoid. ✅ Abu Dhabi Driving Mock Test ✅ Real Road Test Practice ✅ Parking Tips ✅ Common Driving Test Mistakes ✅ Final Driving Test Preparation ✅ Driving Training in Abu Dhabi 📞 CONTACT FOR DRIVING TRAINING Mr Mohib – Driving Instructor 📱 056 7868565 Subscribe to Mr Mohib Driving Instructor for more Abu Dhabi driving test videos and helpful tips. #AbuDhabiDrivingTest #AbuDhabiMockTest #DrivingTestUAE #DrivingInstructor #UAE
+ON-SCREEN TEXT (10 lines, first 70 of 4+ characters shown):
+os: 1st Mock Test
+os: Contact For Road Training 056 7868565
+os: Mr MOHIB DRIVING INSTRUCTOR
+os: 1stMock Test
+os: Contact For Road Training 056 7863565
+os: CAUTION
+os: TOYOTA
+os: lections while driving can lead to
+os: e camera images are displayed.
+os: mer's manual
+TRANSCRIPT CHUNKS (20):
+c0 [0.899-3.4] यहां से मॉक टेस्ट शुरू करते हैं, ठीक है?
+c1 [3.4-13.699] जी सर। जब आप यहां से आपको गाड़ी मिलेगा, तो यहां पे आपने स्टार्ट करना है। सबसे पहले सीट मिरर ये तो हो जाएगा। उसके बाद आपको एग्जामिनर बता देंगे कि स्टार्ट द ड्राइव,
+c2 [13.699-14.1] ओके?
+c3 [14.1-19.705] जी सर। चलो, अभी स्टार्ट करो।
+c4 [31.299-34.7] अब मिड लाइन चेंज कर दो।
+c5 [49.5-55.2] इट्स ओके, अगर आप नहीं जा सकते हो, रह गया, तो आप राइट से ही स्ट्रेट जाओ।
+c6 [82.699-84.4] अब हमने लाइन चेंज करना है, ओके?
+c7 [84.4-87.599] मिड लाइन में चेंज करना है।
+c8 [147.692-150.092] अब राइट पे पार्किंग करना है, ओके?
+c9 [150.092-152.692] चेक करो।
+c10 [177.692-182.492] अच्छा, ठीक है। हमने कुछ मिस्टेक किया, याद है?
+c11 [182.492-192.692] मिस्टेक मेरे ख्याल से वैसे तो नहीं लगी कोई। एक हजार्ड जब हम पार्किंग से निकल रहे थे, हजार्ड ऑफ कर देना है। देख के लेफ्ट पे निकलना
+c12 [192.692-193.792] है, ठीक है?
+c13 [193.792-204.092] एक राउंड बोर्ड में हम जब एंट्री करते थे हम्म उसी टाइम उधर हम्म तो वहां पे एक ट्रक था। हम्म वो राइट लाइन में कंप्लीटली एंटर हो चुका था।
+c14 [204.092-208.692] तो उसके सामने हमने भी एंट्री किया। अच्छा डबल मिस्टेक थी, ठीक है?
+c15 [208.692-218.992] सही हजार्ड ऑफ कर देना है, याद रखना है पार्किंग से। और राउंड बोर्ड में जब एंट्री करते हो, वहां से अपनी राइट लेन, मिड लेन, लेफ्ट लेन सारे लेन चेक करो क्योंकि
+c16 [218.992-220.492] आप स्ट्रेट जा रहे हो, ठीक है?
+c17 [220.492-222.192] सही याद हो गया?
+c18 [222.192-224.992] जी तो ये दो है, इस पे फोकस करो, हां?
+c19 [224.992-228.292] सही चलो, गुड।

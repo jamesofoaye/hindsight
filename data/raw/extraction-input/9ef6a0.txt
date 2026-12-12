@@ -1,0 +1,104 @@
+POST cnt_a9214a81b6b18f1470a5829ef6a0 | set=current | instagram | @city1016 | published 2026-09-28 | views 24316 | Oriane speech label ['en']
+CURRENT TAGS: kind=tips school=none emirate=dubai
+TITLE: 
+CAPTION: Failed your driving test? The head of operations at Excellence Driving School says the problem usually isn’t the instructor. 🚗 We sat down with Mr. Khalid Javed, Head of Operations at @excellence.driving , to ask why so many learners blame their instructors after failing the final test. His answer might sting a little 😅 Watch till the end for what actually separates the people who pass from the people who retake. Be honest: did you blame your instructor after a fail? 👇
+ON-SCREEN TEXT (92 lines, first 70 of 4+ characters shown):
+os: can see
+os: Passing in first attempt
+os: because
+os: Examiner
+os: He is not looking
+os: He's just focusing on
+os: As I said
+os: GEDI
+os: MAARO
+os: GEDI MAARO
+os: Kai log hote hai
+os: Jab wo fail ho jate hai
+os: DRIVING TEST
+os: CENTER
+os: FAILED
+os: they say ke
+os: Inspector
+os: He is not
+os: Maybe that is
+os: Is that
+os: 19.9
+os: actually a fact?
+os: It is a common concept
+os: STOP
+os: 600515154
+os: 10343
+os: www.excellencedriving.com
+os: from the learner's
+os: and point of view,
+os: So basically,
+os: if you drive
+os: EXICELLENC
+os: and you take
+os: the right action
+os: on the road
+os: as per the
+os: WE CARE
+os: you deserve to
+os: If you are making
+os: definitely
+os: Of course,
+os: I can see many people
+os: can see many people
+os: in the first attempt.
+os: So why do they pass?
+os: Because.
+os: is just focusing
+os: As I said,
+os: your car control
+os: 600315154
+os: 0600515154
+os: 9999
+os: B600515104
+os: EXCELLENCE ONE JPG
+os: your vehicle control
+os: your hand control
+os: 00221 10343
+os: your foot control
+os: 600515154 EL ENGCE DRIVING
+os: on the road?
+os: 002810 10
+os: VING
+os: Do you anticipate
+os: what other might do
+os: and what is the right
+os: you should
+os: You are responsible
+os: for other road users
+os: that, okay
+os: you are capable
+TRANSCRIPT CHUNKS (28):
+c0 [0.123-2.123] I can see many people pass in the first attempt.
+c1 [2.123-5.723] Because examiner, he is not looking your entire driving.
+c2 [5.723-8.123] He is just focusing on few most important things.
+c3 [8.123-9.123] As I said...
+c4 [14.123-18.123] Many people, when they fail, they say that it's the fault of the instructor.
+c5 [18.123-21.123] The inspector, who was there, is not in a good mood.
+c6 [21.123-22.123] Maybe that is the reason.
+c7 [22.123-24.123] Is that actually a fact?
+c8 [24.123-29.123] It is a common concept from the learner's perspective and point of view, but it is not fact.
+c9 [29.123-35.123] Basically, if you drive with confidence, you drive responsibly, and you take the right action on the road,
+c10 [35.123-38.123] as per the driving situation in your surroundings, you deserve to pass the test.
+c11 [38.123-44.123] If you are making any mistake and you are not meeting the required criteria of the standard, definitely you will fail.
+c12 [44.123-45.123] Of course.
+c13 [45.123-47.123] I can see many people pass in the first attempt.
+c14 [47.123-48.123] So why do they pass?
+c15 [48.123-51.123] Because examiner, he is not looking your entire driving.
+c16 [51.123-54.123] He is just focusing on few most important things.
+c17 [54.123-59.123] As I said, your car control, your vehicle control, your hand control, your foot control.
+c18 [59.123-61.123] How do you observe the traffic on the road?
+c19 [61.123-63.123] How do you anticipate what others might do?
+c20 [63.123-65.123] And what is the right action you should take?
+c21 [65.123-66.123] You are responsible for yourself.
+c22 [66.123-68.123] You are responsible for the other road users.
+c23 [68.123-74.123] If the examiners determine or identify that, okay, you are capable to drive alone on the road independently,
+c24 [74.123-76.123] you will definitely pass in the test.
+c25 [76.123-77.123] City.
+c26 [77.123-78.123] City.
+c27 [78.123-79.123] 1016.

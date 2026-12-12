@@ -1,0 +1,54 @@
+POST cnt_e1fdf5569cc155f53663c6dc8f42 | set=current | tiktok | @lovindubai | published 2026-11-06 | views 7305 | Oriane speech label ['en']
+CURRENT TAGS: kind=other school=none emirate=uae-wide
+TITLE: 
+CAPTION: UAE Announces New Driving Licence Rules Taking Effect In 2027
+ON-SCREEN TEXT (41 lines, first 70 of 4+ characters shown):
+os: lovin dubai
+os: Peig
+os: LICENSE HAS BEEN EXPIRED
+os: pudy
+os: AND JUST TO CLARIFY,
+os: اوفي
+os: Spuly
+os: WHOSE LICENSES EXPIRED
+os: United Arab Emirates
+os: الأمارات العربية المتحدة
+os: Driving License
+os: رخصة قيادة
+os: رقم الرخصة
+os: LICENSE NUMBER
+os: الاسم
+os: FULL NAME NATIONALITY DATE OF BIRTH ISSUE DATE SURVIVAL DATE
+os: جنسية
+os: تاريخ اميلاد
+os: تاريخ الاصدار
+os: EXPIRY DATE
+os: تاريخ الانتهاء
+os: CODE
+os: PLACE OF ISSUE
+os: جهة الاصدار
+os: TRAFFIC CODE NO.
+os: PERMITTED VEHICLES
+os: AUTOMATIC
+os: LIGHT
+os: GEAR
+os: VEHICLE
+os: •This license should be with you when you are driving and
+os: - Give way to ambulance, civil defence, VIP escort and police vehicles
+os: Poly
+os: EXPIRED LICENSES
+os: 02/09/1905
+os: 18/02/2026
+os: 18/02/2028
+TRANSCRIPT CHUNKS (11):
+c0 [0-8.18] Anyone whose driving license has been expired for more than 10 years will need to pass theory and practical tests before they can renew it.
+c1 [8.44-12.22] And just to clarify, this doesn't apply to everyone renewing their license.
+c2 [12.4-16.9] It's specifically for people who have left their license expired for over a decade.
+c3 [17.34-21.26] The 10 years are counted from the expiry date, not from when the license was first issued.
+c4 [21.42-27.52] The RTA currently asks drivers whose licenses expired more than 10 years ago to take an evaluation test.
+c5 [27.52-35.94] But the new federal regulation specifically introduces theory and practical assessments with the exact requirements determined by the relevant authorities.
+c6 [36.22-41.76] The new rules don't say that people with long-expired licenses have to start driving lessons all over again.
+c7 [42.16-45.14] They just need to meet the required testing and renewal conditions.
+c8 [45.44-47.64] But there is no mandatory beginner course specified.
+c9 [48.08-54.64] And all of these changes come under the updated federal traffic regulations taking effect at the start of the 2027.
+c10 [57.52-58.52] Thank you.

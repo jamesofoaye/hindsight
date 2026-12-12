@@ -1,0 +1,42 @@
+{
+ "post_id": "cnt_80303c1a49a9a1e6c1f18cb265a9",
+ "read_all_chunks": true,
+ "transcript_quality": "good",
+ "spoken_language": "en",
+ "kind": "story",
+ "kind_why": "Short first-person vlog from first lessons to receiving the licence",
+ "emirate": "abu dhabi",
+ "emirate_proof": {
+  "src": "c16",
+  "quote": "First time I'm driving in Abu Dhabi, UAE."
+ },
+ "school": "edc",
+ "school_proof": [
+  {
+   "src": "os",
+   "quote": "Musaffah"
+  },
+  {
+   "src": "os",
+   "quote": "Emirates Driving"
+  }
+ ],
+ "sponsor_quotes": [],
+ "route": "full-course",
+ "lessons": [
+  {
+   "step_id": "eye-test",
+   "type": "worked",
+   "text": "The order is eye test, open the file, theory class, then practical after passing theory.",
+   "do_instead": "Do the eye test first; nothing else can start without it.",
+   "cost_claim": null,
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c13",
+    "quote": "First of all, you need to check your I test and then file open after you can start your theory class.",
+    "quote_en": "First of all, you need to check your I test and then file open after you can start your theory class."
+   }
+  }
+ ]
+}

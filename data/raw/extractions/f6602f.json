@@ -1,0 +1,165 @@
+{
+ "post_id": "cnt_bd7e4f59eda9ca0e92a7daf6602f",
+ "read_all_chunks": true,
+ "transcript_quality": "good",
+ "spoken_language": "en",
+ "kind": "story",
+ "kind_why": "First-person account of Golden Chance with a Kazakhstan licence, step by step with costs",
+ "emirate": "abu dhabi",
+ "emirate_proof": {
+  "src": "c31",
+  "quote": "that can be also done through abu dhabi police"
+ },
+ "school": "edc",
+ "school_proof": [
+  {
+   "src": "c22",
+   "quote": "and musafa on the set date and time"
+  }
+ ],
+ "route": "golden-chance",
+ "sponsor_quotes": [],
+ "lessons": [
+  {
+   "step_id": "traffic-file",
+   "type": "worked",
+   "text": "Her Kazakhstan licence could not be exchanged but still qualified for Golden Chance.",
+   "do_instead": "If your country is not on the exchange list, ask for Golden Chance.",
+   "cost_claim": null,
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c3",
+    "quote": "however that's not the case for kazakhstan but we are eligible for golden chance",
+    "quote_en": "however that's not the case for kazakhstan but we are eligible for golden chance"
+   }
+  },
+  {
+   "step_id": "traffic-file",
+   "type": "worked",
+   "text": "The Arabic translation of her licence needed the eye test result first.",
+   "do_instead": "Do the eye test before you go for the translation.",
+   "cost_claim": {
+    "aed": 100,
+    "for": "Arabic translation of the licence at a typing centre",
+    "src": "c11",
+    "quote": "it costs around 100 dirhams as well"
+   },
+   "fail_reason": null,
+   "guide_conflict": "says translation cost around 100 dirhams; guide says 150-200",
+   "proof": {
+    "src": "c12",
+    "quote": "the translation they needed my paper from the eye test center which says that i'm okay to drive",
+    "quote_en": "the translation they needed my paper from the eye test center which says that i'm okay to drive"
+   }
+  },
+  {
+   "step_id": "gc-theory",
+   "type": "mistake",
+   "text": "With online theory she procrastinated and it took far longer than it needed to.",
+   "do_instead": "Set yourself a date to finish the online classes and book the exam.",
+   "cost_claim": null,
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c19",
+    "quote": "so since it was online i had all the time in the world to procrastinate and not actually study so it took me a while",
+    "quote_en": "so since it was online i had all the time in the world to procrastinate and not actually study so it took me a while"
+   }
+  },
+  {
+   "step_id": "gc-theory",
+   "type": "worked",
+   "text": "Practice questions on YouTube helped her pass the 45-question theory test, which needs 36 right.",
+   "do_instead": "Drill practice questions as well as the school material.",
+   "cost_claim": null,
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c25",
+    "quote": "similar questions that drill you on the theory exam so that helped me a lot as well",
+    "quote_en": "similar questions that drill you on the theory exam so that helped me a lot as well"
+   }
+  },
+  {
+   "step_id": "gc-road-sessions",
+   "type": "worked",
+   "text": "On Golden Chance you find your own instructor for the minimum hours and can negotiate the rate.",
+   "do_instead": "Ask friends for an instructor and agree the hourly rate up front.",
+   "cost_claim": null,
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c28",
+    "quote": "have to complete minimum of six hours if i'm not mistaken of driving and you have to find an instructor on your own",
+    "quote_en": "have to complete minimum of six hours if i'm not mistaken of driving and you have to find an instructor on your own"
+   }
+  },
+  {
+   "step_id": "gc-road-test",
+   "type": "mistake",
+   "text": "Her road test date came a month out; moving it earlier cost 300 dirhams.",
+   "do_instead": "Book the test as soon as you can, so you do not pay to bring it forward.",
+   "cost_claim": {
+    "aed": 300,
+    "for": "moving the road test to an earlier date",
+    "src": "c35",
+    "quote": "so to pre-phone the test i paid 300 dirhams"
+   },
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c35",
+    "quote": "so to pre-phone the test i paid 300 dirhams",
+    "quote_en": "so to pre-phone the test i paid 300 dirhams"
+   }
+  },
+  {
+   "step_id": "gc-road-test",
+   "type": "worked",
+   "text": "The examiner watches how you get in, sit down and check your mirrors; the route has many roundabouts.",
+   "do_instead": "Set up carefully and show mirror checks from the first second.",
+   "cost_claim": null,
+   "fail_reason": "mirrors",
+   "guide_conflict": null,
+   "proof": {
+    "src": "c38",
+    "quote": "careful about how you enter the car and how you sit down and checking your mirrors doing everything that a responsible driver would be doing",
+    "quote_en": "careful about how you enter the car and how you sit down and checking your mirrors doing everything that a responsible driver would be doing"
+   }
+  },
+  {
+   "step_id": "gc-road-test",
+   "type": "worked",
+   "text": "Drive the test routes with your instructor beforehand and ask what examiners want there.",
+   "do_instead": "Spend your sessions on the actual test roads.",
+   "cost_claim": null,
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c39",
+    "quote": "also with your instructor you can go through the same routes and ask for advice on how to successfully pass the driving test",
+    "quote_en": "also with your instructor you can go through the same routes and ask for advice on how to successfully pass the driving test"
+   }
+  },
+  {
+   "step_id": "traffic-file",
+   "type": "worked",
+   "text": "Her whole Golden Chance licence, taxis included, came to about 2,500 dirhams.",
+   "do_instead": null,
+   "cost_claim": {
+    "aed": 2500,
+    "for": "whole Golden Chance licence including taxis",
+    "src": "c43",
+    "quote": "i spent around 2500 durhams on obtaining the license"
+   },
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c43",
+    "quote": "fees and everything i spent around 2500 durhams on obtaining the license",
+    "quote_en": "fees and everything i spent around 2500 durhams on obtaining the license"
+   }
+  }
+ ]
+}

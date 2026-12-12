@@ -1,0 +1,33 @@
+{
+ "post_id": "cnt_6387d56e692ae62d00d7a29ede8f",
+ "read_all_chunks": true,
+ "transcript_quality": "good",
+ "spoken_language": "en",
+ "kind": "story",
+ "kind_why": "First-person diary an hour before her final road test",
+ "emirate": "dubai",
+ "emirate_proof": {
+  "src": "c0",
+  "quote": "my final driving test here in Dubai"
+ },
+ "route": "full-course",
+ "school": "none",
+ "school_proof": [],
+ "sponsor_quotes": [],
+ "lessons": [
+  {
+   "step_id": "road-test",
+   "type": "worked",
+   "text": "Stay calm and focused on the points you learned; do not let the examiner see nerves.",
+   "do_instead": "Find something that settles you before the test and go in composed.",
+   "cost_claim": null,
+   "fail_reason": "nerves",
+   "guide_conflict": null,
+   "proof": {
+    "src": "c7",
+    "quote": "The important part is not to allow the assessor to smell your fear.",
+    "quote_en": "The important part is not to allow the assessor to smell your fear."
+   }
+  }
+ ]
+}

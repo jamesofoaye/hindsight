@@ -1,0 +1,66 @@
+{
+ "post_id": "cnt_b754815b2516ddb35cab47cd3734",
+ "read_all_chunks": true,
+ "transcript_quality": "noisy",
+ "spoken_language": "ta",
+ "kind": "story",
+ "kind_why": "First-person, part one of his own licence journey (eye test, file, theory); Tamil speech rendered as broken English",
+ "emirate": "abu dhabi",
+ "emirate_proof": {
+  "src": "c30",
+  "quote": "I am in a mall in Musafa Abu Dhabi"
+ },
+ "school": "edc",
+ "school_proof": [
+  {
+   "src": "c20",
+   "quote": "I'm in the Emirates driving company"
+  },
+  {
+   "src": "os",
+   "quote": "Emirates Driving Compeany"
+  }
+ ],
+ "sponsor_quotes": [],
+ "route": "full-course",
+ "lessons": [
+  {
+   "step_id": "eye-test",
+   "type": "worked",
+   "text": "He did the eye test at an optician in a Mussafah mall for 100 dirhams.",
+   "do_instead": "Any approved optician in a mall can do it in minutes.",
+   "cost_claim": {
+    "aed": 100,
+    "for": "eye test",
+    "src": "c30",
+    "quote": "I was 100 dirhams"
+   },
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c30",
+    "quote": "I did my first step to test the eye test. I was 100 dirhams.",
+    "quote_en": "I did my first step to test the eye test. I was 100 dirhams."
+   }
+  },
+  {
+   "step_id": "traffic-file",
+   "type": "worked",
+   "text": "Opening his traffic file cost 203 dirhams.",
+   "do_instead": null,
+   "cost_claim": {
+    "aed": 203,
+    "for": "opening the traffic file",
+    "src": "c35",
+    "quote": "the file is opened by 203 dirhams"
+   },
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c35",
+    "quote": "Now, the file is opened by 203 dirhams.",
+    "quote_en": "Now, the file is opened by 203 dirhams."
+   }
+  }
+ ]
+}

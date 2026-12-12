@@ -1,0 +1,16 @@
+POST cnt_59d1cb25aa98a3d5d83e540a7520 | set=current | tiktok | @misspopsasa | published 2026-09-23 | views 17000 | Oriane speech label ['en']
+CURRENT TAGS: kind=story school=none emirate=dubai
+TITLE: 
+CAPTION: WISH ME LUCK ON THE NEXT ONE 🥲 -btw this was the internal assessment only! #drivinglessons #drivingtest #drivinglicense #dubaidrivinglicense
+ON-SCREEN TEXT (3 lines, first 70 of 4+ characters shown):
+os: so basically
+os: of 17 till
+os: Okay,
+TRANSCRIPT CHUNKS (7):
+c0 [0.186-6.826] Guys, it's such a sad day here in Dubai for me because I just failed my driving test.
+c1 [8.906-15.226] I was so confident at the start. I was not nervous. I was super chill. And then just that one
+c2 [15.226-24.666] silly mistake of mine being hesitant caused me to fail. So basically, I need to do an extra four
+c3 [24.666-34.026] hours of lessons again and then go for the test. Yup. Thankfully, I got the unlimited package.
+c4 [34.026-44.106] So crazy how I've been driving from at the age of 17 to now and I still could fail a driving test.
+c5 [44.106-51.146] It sucks. It sucks. It hurts me. Okay. I feel like sharing this with you guys makes me feel a whole
+c6 [51.146-59.786] lot better now. And yeah, more lessons. Yay. And hopefully I pass the next test.

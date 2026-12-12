@@ -1,0 +1,129 @@
+POST cnt_883d953ee044fecb9d03076b8e13 | set=current | instagram | @jacklynne | published 2026-09-04 | views 62946 | Oriane speech label ['en']
+CURRENT TAGS: kind=story school=none emirate=dubai
+TITLE: 
+CAPTION: Dubai (worst) passenger Princess 💀😭 #dubai #driving #RTAtest
+ON-SCREEN TEXT (23 lines, first 70 of 4+ characters shown):
+os: DRIVING IN DUBAI
+os: here in Dubai
+os: passing your driver's
+os: license exam is not just
+os: like
+os: passing your driver's license exam is not just like
+os: getting your license it's
+os: like a Master's (degree)
+os: I don't know girl
+os: I don't know
+os: I'm just nervous
+os: oh my god I think this is
+os: like Guinness World
+os: Records anyway
+os: and then I went back to the Philippines like
+os: GO BACK TO YOUR
+os: COUNTRY!
+os: anyway that's what
+os: happened
+os: because it's just like hihi-
+os: haha
+os: it's just me I'm turning 32
+TRANSCRIPT CHUNKS (101):
+c0 [0.006-3.126] Here in the bypassing your driver's license exam is not just like getting your license.
+c1 [3.206-5.286] It's like a master's, you know?
+c2 [5.426-6.526] It's so hard to get it.
+c3 [6.646-7.446] Or maybe it's just me.
+c4 [7.646-8.066] I don't know.
+c5 [8.126-8.806] I'm not dumb.
+c6 [8.966-10.206] But I failed 28 times already.
+c7 [10.386-13.206] Like assessment, internal test, everything combined, right?
+c8 [13.286-13.826] 28 times.
+c9 [13.886-16.886] And I know people who are dumber than me who are driving freely on the road.
+c10 [17.106-17.466] I don't know.
+c11 [17.606-18.106] I'm just nervous.
+c12 [18.486-21.606] But, you know, I first enrolled 2019.
+c13 [21.906-22.346] Oh my God.
+c14 [22.346-24.246] I think this is like Guinness World Records.
+c15 [24.406-24.586] Anyway.
+c16 [25.166-27.846] And then I failed a bunch of times.
+c17 [28.046-29.026] And then pandemic happened.
+c18 [29.026-31.126] And then I got pregnant.
+c19 [31.306-32.106] Became a single mom.
+c20 [32.226-33.226] And then I went back to the Philippines.
+c21 [33.306-34.086] Like go back to your country.
+c22 [34.346-34.546] Anyway.
+c23 [34.706-35.406] That's what happened.
+c24 [35.526-36.586] And then I forgot how to drive.
+c25 [36.806-38.706] I only went back like this.
+c26 [39.106-40.266] Like 2025, right?
+c27 [40.426-44.726] The last time that I ever held like a steering wheel was 2025.
+c28 [44.866-45.366] November 2025.
+c29 [45.966-48.626] At this point, I feel like driver's license.
+c30 [48.786-51.066] Like, you know, not getting my driver's license has now become my personality.
+c31 [51.206-52.226] Because it's just like hee hee ha.
+c32 [52.366-53.606] But it's not funny anymore, right?
+c33 [53.886-54.146] Anyway.
+c34 [54.386-56.226] I'm on my last test.
+c35 [56.346-57.146] RTA road test.
+c36 [57.486-58.366] And I need your advice.
+c37 [58.366-59.746] Do I really need to get a car?
+c38 [60.346-60.606] Girl.
+c39 [61.066-63.106] I currently spend like around $1,400.
+c40 [63.466-64.586] We say $1,400.
+c41 [64.806-64.946] One?
+c42 [65.086-65.526] $1,400.
+c43 [65.866-66.186] But anyway.
+c44 [66.266-66.626] $1,400.
+c45 [67.266-67.546] Anyway.
+c46 [68.206-71.666] I spend $1,400 on Karim.
+c47 [71.786-72.286] Not sponsored.
+c48 [72.366-72.626] By the way.
+c49 [72.646-73.226] Can you sponsor me?
+c50 [73.286-74.446] Because I spend a lot already.
+c51 [74.946-75.126] Anyway.
+c52 [75.786-77.426] I spend $1,400 on a car.
+c53 [77.726-80.106] And then like $400 by Metro.
+c54 [80.346-80.666] Gold.
+c55 [80.826-82.486] That's the only gold that I can afford right now.
+c56 [82.486-84.006] And it's not always convenient.
+c57 [84.246-85.086] But it works.
+c58 [85.386-85.626] I like.
+c59 [85.706-86.506] I go to work.
+c60 [87.026-87.386] Pilates.
+c61 [87.606-88.226] Strength training.
+c62 [88.666-88.946] Everywhere.
+c63 [89.346-89.986] And then, you know.
+c64 [90.066-90.506] I commute.
+c65 [90.926-91.866] Plus taxi.
+c66 [92.266-94.406] And then I get my $12,000 to $15,000 steps a day.
+c67 [94.486-94.926] So that's fine.
+c68 [95.306-97.626] The only reason that I wanted to get a car was because.
+c69 [98.126-98.566] This was.
+c70 [98.786-99.066] Oh my god.
+c71 [99.086-99.766] My English is not English.
+c72 [100.146-101.286] Of societal status.
+c73 [101.406-101.766] Societal.
+c74 [102.146-102.906] Social status.
+c75 [103.226-103.466] Girl.
+c76 [103.586-104.446] It's 2 a.m.
+c77 [104.446-104.766] Whatever.
+c78 [105.326-105.566] Anyway.
+c79 [106.446-107.866] Nobody's pressuring me to get a car.
+c80 [108.006-108.506] It's just me.
+c81 [108.786-109.986] I'm turning 32.
+c82 [110.346-111.206] I'm a single mom.
+c83 [111.306-112.186] And I feel shitty.
+c84 [112.826-113.106] Girl.
+c85 [113.146-114.886] Whenever I go to these places without a car.
+c86 [114.966-116.506] I feel like a fucking loser.
+c87 [117.186-117.366] Like.
+c88 [117.446-118.066] Oh my god.
+c89 [118.126-118.786] You're going to an event.
+c90 [118.826-119.306] You don't have a car.
+c91 [119.386-119.586] Whatever.
+c92 [120.006-125.246] And then like whenever my friends and I plan something, I'm always like, can you please pick me from the nearest Metro loser behavior?
+c93 [125.526-127.166] I don't want to owe anyone shit.
+c94 [127.266-130.566] Not that they're asking me for anything, but I don't want to feel that I owe someone a favor.
+c95 [130.786-131.526] You get what I mean?
+c96 [132.146-133.106] You know, whatever.
+c97 [133.506-137.246] But now I'm thinking, should I just get like the, I know that I will pass if I wanted to.
+c98 [137.746-139.346] I feel it in my clit, right?
+c99 [139.526-140.246] That I will pass.
+c100 [140.806-142.386] But do I need to get the car?

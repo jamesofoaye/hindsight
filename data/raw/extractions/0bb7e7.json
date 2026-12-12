@@ -1,0 +1,73 @@
+{
+ "post_id": "cnt_59749c238817c2b6f92fcb0bb7e7",
+ "read_all_chunks": true,
+ "transcript_quality": "good",
+ "spoken_language": "en",
+ "kind": "story",
+ "kind_why": "First-person account of failing the Golden Chance test and what the next steps and costs were",
+ "emirate": null,
+ "emirate_proof": null,
+ "school": "none",
+ "school_proof": [],
+ "route": "golden-chance",
+ "sponsor_quotes": [],
+ "lessons": [
+  {
+   "step_id": "gc-road-test",
+   "type": "mistake",
+   "text": "After failing Golden Chance he had to buy a parking training package and pass the parking test.",
+   "do_instead": "Prepare for the single attempt as if there is no second one.",
+   "cost_claim": {
+    "aed": 1550,
+    "for": "parking training package after failing Golden Chance",
+    "src": "c19",
+    "quote": "so like I took this option of 1,550"
+   },
+   "fail_reason": null,
+   "guide_conflict": "describes a parking package, six hours of road training and three more attempts after a Golden Chance fail; guide says a fail means the full course",
+   "proof": {
+    "src": "c11",
+    "quote": "you will have to uh book uh this parking session uh which will give you three",
+    "quote_en": "you will have to uh book uh this parking session uh which will give you three"
+   }
+  },
+  {
+   "step_id": "gc-road-test",
+   "type": "mistake",
+   "text": "Failing Golden Chance roughly doubled his spend: about 2,900 dirhams first time, about 3,000 more after.",
+   "do_instead": "Take more than the minimum road hours before the single attempt.",
+   "cost_claim": {
+    "aed": 2900,
+    "for": "Golden Chance first attempt including eight hours of training",
+    "src": "c34",
+    "quote": "I spent 2,900 dirham total"
+   },
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c34",
+    "quote": "hours training and I spent 2,900 dirham total wherein for the second class again you will have to pay roughly about 3,000 that will be your expenses.",
+    "quote_en": "hours training and I spent 2,900 dirham total wherein for the second class again you will have to pay roughly about 3,000 that will be your expenses."
+   }
+  },
+  {
+   "step_id": "gc-road-test",
+   "type": "worked",
+   "text": "After the first fail he says you get three more road test attempts, each needing fresh training.",
+   "do_instead": "Renew the training certificate and rebook after each failed attempt.",
+   "cost_claim": {
+    "aed": 206,
+    "for": "rebooking the road test (bus booking and exam)",
+    "src": "c39",
+    "quote": "you just need to pay 206 dirham which is the bus booking exam uh price"
+   },
+   "fail_reason": null,
+   "guide_conflict": "says there are three further road test attempts after a Golden Chance fail; guide says a fail means the full course",
+   "proof": {
+    "src": "c39",
+    "quote": "you just need to pay 206 dirham which is the bus booking exam uh price",
+    "quote_en": "you just need to pay 206 dirham which is the bus booking exam uh price"
+   }
+  }
+ ]
+}

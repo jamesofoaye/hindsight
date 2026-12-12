@@ -1,0 +1,9 @@
+POST cnt_35570cd6369b526e6e7b6f9339df | set=current | instagram | @dr.shijina_dentist | published 2026-10-07 | views 86342 | Oriane speech label ['hi']
+CURRENT TAGS: kind=story school=none emirate=abu dhabi
+TITLE: 
+CAPTION: Yes, I’m an Abu Dhabi Golden Chance winner 😂 I literally learned parking by watching YouTube videos! 🚗🤣 .. after getting multiple scratches 🥺 #car #parking #uaecars #uaefines #driving
+ON-SCREEN TEXT (2 lines, first 70 of 4+ characters shown):
+os: Going back to home .. because
+os: I can't parallel park
+TRANSCRIPT CHUNKS (1):
+c0 [0-7.176] ओ रप्प भायंगरिया बेन्न भायंगरिया, कंडालो प्रियंगरिया बेन्न प्रियंगरिया,

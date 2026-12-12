@@ -1,0 +1,33 @@
+{
+ "post_id": "cnt_d5c06c48782ef250ed159ef46a6e",
+ "read_all_chunks": true,
+ "transcript_quality": "none",
+ "spoken_language": null,
+ "kind": "other",
+ "kind_why": "News explainer on the 2027 test rules; no speech",
+ "emirate": "uae-wide",
+ "emirate_proof": {
+  "src": "caption",
+  "quote": "UAE driving test"
+ },
+ "route": "unclear",
+ "school": "none",
+ "school_proof": [],
+ "sponsor_quotes": [],
+ "lessons": [
+  {
+   "step_id": "road-test",
+   "type": "mistake",
+   "text": "From 1 January 2027 a dangerous mistake can fail the test even with a 75% score.",
+   "do_instead": "Avoid losing control, ignoring signals or forcing the examiner to step in.",
+   "cost_claim": null,
+   "fail_reason": "examiner_intervention",
+   "guide_conflict": null,
+   "proof": {
+    "src": "caption",
+    "quote": "Losing control of the car, ignoring traffic signals or requiring the examiner to intervene to prevent danger could cost you the test.",
+    "quote_en": "Losing control of the car, ignoring traffic signals or requiring the examiner to intervene to prevent danger could cost you the test."
+   }
+  }
+ ]
+}

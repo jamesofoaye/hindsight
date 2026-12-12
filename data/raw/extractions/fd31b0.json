@@ -1,0 +1,38 @@
+{
+ "post_id": "cnt_4102480c32e6be48be0668fd31b0",
+ "read_all_chunks": true,
+ "transcript_quality": "noisy",
+ "spoken_language": "hi",
+ "kind": "story",
+ "kind_why": "First-person: what her Dubai licence cost her in money and months",
+ "emirate": "dubai",
+ "emirate_proof": {
+  "src": "c0",
+  "quote": "दुबई का ड्राइविंग लाशेस"
+ },
+ "route": "full-course",
+ "school": "none",
+ "school_proof": [],
+ "sponsor_quotes": [],
+ "lessons": [
+  {
+   "step_id": "enrol-school",
+   "type": "mistake",
+   "text": "Her licence took more than five months and about 2.5 lakh rupees, far more than she expected.",
+   "do_instead": null,
+   "cost_claim": {
+    "aed": null,
+    "for": "2.5 lakh rupees for the whole licence (Dubai)",
+    "src": "c0",
+    "quote": "मैंने धाई लाक रुपे स्पेंड करें हैं"
+   },
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c0",
+    "quote": "इस काल्ड को पाने में मैंने धाई लाक रुपे स्पेंड करें हैं और पांच महिनी से जादा",
+    "quote_en": "to get this card I spent two and a half lakh rupees and more than five months"
+   }
+  }
+ ]
+}

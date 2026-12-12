@@ -1,0 +1,52 @@
+{
+ "post_id": "cnt_883d953ee044fecb9d03076b8e13",
+ "read_all_chunks": true,
+ "transcript_quality": "good",
+ "spoken_language": "en",
+ "kind": "story",
+ "kind_why": "First-person account of failing assessments and tests 28 times since enrolling in 2019",
+ "emirate": "dubai",
+ "emirate_proof": {
+  "src": "c35",
+  "quote": "RTA road test"
+ },
+ "school": "none",
+ "school_proof": [],
+ "route": "full-course",
+ "sponsor_quotes": [
+  {
+   "src": "c47",
+   "quote": "Not sponsored."
+  }
+ ],
+ "lessons": [
+  {
+   "step_id": "practical",
+   "type": "mistake",
+   "text": "Long breaks in training made her forget how to drive and start over.",
+   "do_instead": null,
+   "cost_claim": null,
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c24",
+    "quote": "And then I forgot how to drive.",
+    "quote_en": "And then I forgot how to drive."
+   }
+  },
+  {
+   "step_id": "road-test",
+   "type": "mistake",
+   "text": "She has failed assessments and tests 28 times combined and puts it down to nerves.",
+   "do_instead": null,
+   "cost_claim": null,
+   "fail_reason": "nerves",
+   "guide_conflict": null,
+   "proof": {
+    "src": "c6",
+    "quote": "But I failed 28 times already.",
+    "quote_en": "But I failed 28 times already."
+   }
+  }
+ ]
+}

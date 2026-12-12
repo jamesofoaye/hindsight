@@ -1,0 +1,127 @@
+{
+ "post_id": "cnt_3849f451e5e73af9050f3569da58",
+ "read_all_chunks": true,
+ "transcript_quality": "noisy",
+ "spoken_language": "bn",
+ "kind": "tips",
+ "kind_why": "A Musaffah driving instructor coaches students on how to behave during the road test.",
+ "emirate": "abu dhabi",
+ "emirate_proof": {
+  "src": "caption",
+  "quote": "Location: Musaffah, Abu Dhabi, UAE"
+ },
+ "school": "edc",
+ "school_proof": [
+  {
+   "src": "caption",
+   "quote": "Location: Musaffah, Abu Dhabi, UAE"
+  }
+ ],
+ "route": "unclear",
+ "sponsor_quotes": [
+  {
+   "src": "caption",
+   "quote": "Book your Automatic Driving Classes Instructor: Mohammed Arfat"
+  }
+ ],
+ "lessons": [
+  {
+   "step_id": "road-test",
+   "type": "worked",
+   "text": "Exaggerate head movement so the examiner sees you checking; they like it.",
+   "do_instead": "Turn your head and neck visibly when observing.",
+   "cost_claim": null,
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c1",
+    "quote": "সবচেয়ে বেশি রাখবেন মাথা সুন্দর করে ঘুরাবেন ঘাড় ঘুরাবেন",
+    "quote_en": "Keep the most head movement; turn your head and neck nicely."
+   }
+  },
+  {
+   "step_id": "road-test",
+   "type": "worked",
+   "text": "Stay brisk: leave parking quickly and accelerate after the speed breaker.",
+   "do_instead": null,
+   "cost_claim": null,
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c3",
+    "quote": "একটু দ্রুত বের হবেন। স্পিড ব্যাকার থেকে পার হবেন। স্পিড ব্যাকারটা পার হওয়ার সাথে একটু দ্রুত টান দিবেন।",
+    "quote_en": "Come out a bit fast, pass the speed breaker, and pull a bit fast right after it."
+   }
+  },
+  {
+   "step_id": "road-test",
+   "type": "worked",
+   "text": "The road test lasts only two to three minutes, so make a strong exit.",
+   "do_instead": null,
+   "cost_claim": null,
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c5",
+    "quote": "দুই থেকে তিন মিনিটের পরীক্ষা নিবেন।",
+    "quote_en": "They take a test of two to three minutes."
+   }
+  },
+  {
+   "step_id": "road-test",
+   "type": "worked",
+   "text": "New test cars need smooth revs; keep RPM steady rather than flooring it.",
+   "do_instead": "Pick up revs smoothly and maintain RPM.",
+   "cost_claim": null,
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c7",
+    "quote": "মেন্টেন করে গাড়ি চালাতে হবে টেস্টে।",
+    "quote_en": "You have to drive maintaining RPM in the test."
+   }
+  },
+  {
+   "step_id": "road-test",
+   "type": "mistake",
+   "text": "Staring at one thing over a second loses control of the car.",
+   "do_instead": "Glance quickly and look ahead again.",
+   "cost_claim": null,
+   "fail_reason": "other",
+   "guide_conflict": null,
+   "proof": {
+    "src": "c14",
+    "quote": "বেশি তাকালে কেউ সামনে গাড়ি কন্ট্রোল করতে পারবে না একদিকে চলে যাবে",
+    "quote_en": "If you look more than one second nobody can control the car ahead; it goes to one side."
+   }
+  },
+  {
+   "step_id": "road-test",
+   "type": "mistake",
+   "text": "Braking suddenly without warning signals confuses the car behind.",
+   "do_instead": "Give the double signal first, then brake for an emergency stop.",
+   "cost_claim": null,
+   "fail_reason": "stopping",
+   "guide_conflict": null,
+   "proof": {
+    "src": "c12",
+    "quote": "এমজেন্সি স্টাপ আগে ডবল শার্ট",
+    "quote_en": "For an emergency stop, first the double signal"
+   }
+  },
+  {
+   "step_id": "road-test",
+   "type": "worked",
+   "text": "Brake smoothly; abrupt braking is marked wrong in the test.",
+   "do_instead": null,
+   "cost_claim": null,
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c9",
+    "quote": "স্মুথলি ব্রেক করবেন। ব্রেক রেস সুন্দর হতে হবে।",
+    "quote_en": "Brake smoothly when braking; the brake release should be nice."
+   }
+  }
+ ]
+}

@@ -1,0 +1,118 @@
+{
+ "post_id": "cnt_6cd3b18ac00f3c8e88015b2a92b8",
+ "read_all_chunks": true,
+ "transcript_quality": "noisy",
+ "spoken_language": "hi",
+ "kind": "tips",
+ "kind_why": "An Abu Dhabi driving inspector explains the three licence routes and their costs; no personal journey.",
+ "emirate": "abu dhabi",
+ "emirate_proof": {
+  "src": "c1",
+  "quote": "अभी अबू धाबी में दो तीन तरह ड्राइविंग लाइसेंस है ना"
+ },
+ "school": "none",
+ "school_proof": [],
+ "route": "unclear",
+ "sponsor_quotes": [],
+ "lessons": [
+  {
+   "step_id": "gc-road-test",
+   "type": "worked",
+   "text": "Golden Chance gives a direct road test with your home-country licence, about AED 3,500.",
+   "do_instead": null,
+   "cost_claim": {
+    "aed": 3500,
+    "for": "golden chance licence",
+    "src": "c9",
+    "quote": "गोल्डन चांस निकालने के लिए आपको कम से कम 3500 का आता है।"
+   },
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c5",
+    "quote": "वो कंट्री का लाइसेंस के साथ आपको अप्लाई करके डायरेक्ट टोट टेस्ट मिलता है।",
+    "quote_en": "With that country's licence you apply and get a direct test."
+   }
+  },
+  {
+   "step_id": "traffic-file",
+   "type": "worked",
+   "text": "A GCC licence holder gets eye test, file opening, then a direct road test.",
+   "do_instead": "Practise two or three times with a trainer before going.",
+   "cost_claim": {
+    "aed": null,
+    "for": "GCC licence route: says 1500, shown with a rupee sign in the transcript although he is quoting UAE prices",
+    "src": "c10",
+    "quote": "इसमें आपको कम से कम ₹1500"
+   },
+   "fail_reason": null,
+   "guide_conflict": "says GCC licence route about 1,500; guide exchange estimate is 700-900",
+   "proof": {
+    "src": "c11",
+    "quote": "हाई टेस्ट करेगा। हाई टेस्ट फाइल ओपन सीधा रोड टेस्ट।",
+    "quote_en": "He does the eye test, file open, then a direct road test."
+   }
+  },
+  {
+   "step_id": "traffic-file",
+   "type": "mistake",
+   "text": "Only the original hard-copy home licence is accepted; it is checked on test morning.",
+   "do_instead": "Bring the original licence, not a copy.",
+   "cost_claim": null,
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c8",
+    "quote": "अगर वो लाइसेंस ओरिजिनल नहीं है तो फिर वो निकाल देते हैं।",
+    "quote_en": "If that licence is not original they throw you out."
+   }
+  },
+  {
+   "step_id": "road-test",
+   "type": "worked",
+   "text": "The full beginner course costs roughly AED 6,500 and includes three test chances.",
+   "do_instead": null,
+   "cost_claim": {
+    "aed": 6500,
+    "for": "full course licence",
+    "src": "c16",
+    "quote": "अगर नॉर्मल है तो तकरीबन 6500 ऐसा आता है।"
+   },
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c15",
+    "quote": "इसमें आपको तीन चांस भी मिल जाता है।",
+    "quote_en": "In this you also get three chances."
+   }
+  },
+  {
+   "step_id": "road-test",
+   "type": "worked",
+   "text": "The full course runs theory, driving course, parking test, then road test.",
+   "do_instead": null,
+   "cost_claim": null,
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c14",
+    "quote": "उसमें पार्किंग टेस्ट सब वगैरह मिलता है। उसके बाद आपको रोड",
+    "quote_en": "It includes the parking test and everything; after that you get the road test."
+   }
+  },
+  {
+   "step_id": "practical",
+   "type": "worked",
+   "text": "Failed candidates get ten to fifteen extra classes before retesting.",
+   "do_instead": null,
+   "cost_claim": null,
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c17",
+    "quote": "आप लोग कभी-कभी 10 क्लास देता है कभी 15 क्लास देता है",
+    "quote_en": "They sometimes give you ten classes, sometimes fifteen classes."
+   }
+  }
+ ]
+}

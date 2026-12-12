@@ -1,0 +1,8 @@
+POST cnt_33d3d194459dc950ee71d4521e2a | set=current | tiktok | @nuktadubai | published 2026-05-30 | views 2244 | Oriane speech label ['hi']
+CURRENT TAGS: kind=tips school=none emirate=dubai
+TITLE: 
+CAPTION: Could you get a UAE driving licence without taking a test? If your driving licence was issued in one of 50+ approved countries, the answer could be yes. Dubai allows eligible residents to exchange their foreign licence without attending driving school or taking a road test. You’ll still need a valid licence, an eye test and, in some cases, embassy verification or translated documents before applying. Not on the approved list? The standard RTA driving process, including training and tests, still applies. Follow us for more UAE transport updates and Dubai expat guides. Video source: abdulla_dubai UAE driving licence | Dubai RTA | UAE expats | Driving licence exchange | Dubai roads
+ON-SCREEN TEXT (0 lines, first 70 of 4+ characters shown):
+TRANSCRIPT CHUNKS (2):
+c0 [0.023-7.463] प्यार हुआ हमें भे प्यार हुआ
+c1 [7.463-10.783] मुलाकात की है भड़ी और तो

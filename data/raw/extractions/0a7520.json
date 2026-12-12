@@ -1,0 +1,33 @@
+{
+ "post_id": "cnt_59d1cb25aa98a3d5d83e540a7520",
+ "read_all_chunks": true,
+ "transcript_quality": "good",
+ "spoken_language": "en",
+ "kind": "story",
+ "kind_why": "First-person account of failing her internal assessment",
+ "emirate": "dubai",
+ "emirate_proof": {
+  "src": "c0",
+  "quote": "here in Dubai"
+ },
+ "route": "full-course",
+ "school": "none",
+ "school_proof": [],
+ "sponsor_quotes": [],
+ "lessons": [
+  {
+   "step_id": "practical",
+   "type": "mistake",
+   "text": "Hesitating once failed her assessment, even after years of driving elsewhere.",
+   "do_instead": "Make decisions promptly; hesitation is marked as a fault.",
+   "cost_claim": null,
+   "fail_reason": "hesitation",
+   "guide_conflict": null,
+   "proof": {
+    "src": "c2",
+    "quote": "silly mistake of mine being hesitant caused me to fail",
+    "quote_en": "silly mistake of mine being hesitant caused me to fail"
+   }
+  }
+ ]
+}

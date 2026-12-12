@@ -1,0 +1,51 @@
+POST cnt_38cef81ea212cfebafb686b458a5 | set=current | youtube | @mrmohibdrivinginstructor7357 | published 2026-09-03 | views 8334 | Oriane speech label ['hi']
+CURRENT TAGS: kind=tips school=none emirate=abu dhabi
+TITLE: Abu Dhabi Driving Test 2026/UAE Driving License/Abu Dhabi Road Test/1st Mock Test/ Road Test Tips/
+CAPTION: Abu Dhabi Driving Test 2026/UAE Driving License/Abu Dhabi Road Test/1st Mock Test/ Road Test Tips/ Contact For Driving classes Automatic car 056 7868565
+ON-SCREEN TEXT (31 lines, first 70 of 4+ characters shown):
+os: Mr MOHIB DRIVING INSTRUCTOR
+os: 1st Mock Test
+os: Contact For Road Training 056 7868565
+os: CAUTION safety and obey traffic rules. using bin screen and making selections while driving can lead to accident.
+os: pndr f a ufr y wh c aer a magys ae donle ad
+os: Lhyctiom i you Owmer's manual
+os: Final Driving Test Car
+os: CAUTION
+os: Paylat
+os: Onine.1
+os: Anywhe
+os: tabb
+os: 1 st Mock Test
+os: مديدة أبوخبي التعد
+os: مصفح التجارية
+os: دلما مول
+os: Industrial City 1 Commercial
+os: Dalma Mall
+os: Mr MOHIB DRIVING INSTRUCTOR usaffah Commercial Dalma Mall 200m
+os: EXIT
+os: سيارات
+os: Multi- Ste
+os: دخل رئيسي
+os: Main Entrance
+os: Grocerie
+os: nestyle
+os: t mkng w ha ynle dog in lead to
+os: chegp for atet able amec e iroges ar dsplayed.
+os: C LUNIC
+TRANSCRIPT CHUNKS (16):
+c0 [1.439-5.04] अच्छा चलो यहां से हमें गाड़ी मिलेगा। ठीक है?
+c1 [5.04-12.8] इमरजेंसी स्टॉप में तो यहां पे हम खड़े होंगे। जब आप एग्जामिनर के साथ आओगे तो सबसे पहले सीट सब कुछ आपने एडजस्ट कर देना है। ठीक है?
+c2 [12.8-19.199] उसके बाद जब आपकी सब कुछ एडजस्ट हो जाएंगे उसके बाद वो आपको बोलेंगे कि स्टार्ट करो। ठीक है?
+c3 [19.199-20] आप रेडी हो?
+c4 [20-29.56] हम चलो अब स्टार्ट ले लो। ओके
+c5 [66.4-69.56] यू टर्न
+c6 [109.84-113.24] यहां से राइट
+c7 [146.64-151] यहां पे इमरजेंसी स्टॉप लगाओ।
+c8 [165.92-176.16] ठीक है। ओके। वो जो गाड़ी आ रहा था उस पे थोड़ा सा ध्यान रखना है। जो आप लाइन चेंज कर रहा था ना जैसे ब्लाइंड स्पॉट में देखना चाहिए क्योंकि वो पास में था ना तो ब्लाइंड
+c9 [176.16-178.16] स्पॉट में ही देखेगा। ठीक है?
+c10 [178.16-183.84] चलो अब यहां से दोबारा स्टार्ट लेंगे। यहां पे हार्ट शोल्डर में खड़े होंगे तो स्टूडेंट यहां पे चेंज हो जाएगा। ठीक है?
+c11 [183.84-186.319] फिर दूसरा स्टेटमेंट आ जाएगा। ठीक है?
+c12 [186.319-190.28] चलो स्टार्ट ले लो।
+c13 [221.92-225.4] यहां से राइट
+c14 [238.48-250.12] अगेन राइट अब यहां पे स्टॉप लगाओ
+c15 [262.4-265.72] ठीक है। गुड।

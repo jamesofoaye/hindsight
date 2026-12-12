@@ -1,0 +1,9 @@
+POST cnt_4102480c32e6be48be0668fd31b0 | set=current | instagram | @dubaiculture.in | published 2026-07-25 | views 293838 | Oriane speech label ['hi']
+CURRENT TAGS: kind=story school=none emirate=dubai
+TITLE: 
+CAPTION: Getting a Dubai driving license is far from easy. 🚗🇦🇪 From theory tests and parking assessments to strict road exams, the process requires patience, confidence, and disciplined driving skills. Many learners go through multiple attempts before finally earning their license. The experience serves as a reality check for anyone planning to drive in the UAE, where road safety standards are taken seriously.
+ON-SCREEN TEXT (0 lines, first 70 of 4+ characters shown):
+TRANSCRIPT CHUNKS (3):
+c0 [0.137-30.137] ये काल्ड को मारा दुबई का बीजा तो नहीं है लेकिन उससे भी बढ़कर है ये है दुबई का ड्राइविंग लाशेस यकिन नहीं करोगी इस काल्ड को पाने में मैंने धाई लाक रुपे स्पेंड करें हैं और पांच महिनी से जादा धाई लाक की तो चलो इंडियन की की
+c1 [30.137-60.137] अंदरा क्लासे आपको रोड पर सिखाएंगे उसका टेस्ट होगा उसके बाद गवर्मेंट एक टेस्ट लेगी यहां की फिर उसको पास करो उसके पार्किंग के पांच टेस्ट होते हैं पांच टेस्ट उसको पास करो फिर आपको टेस्ट के पांच और टेस्ट लेती है उ
+c2 [60.137-75.637] नॉट लक्जरी यह नीड हो चुकी है फिर मैट्रो में और बसो के वह ऐसे सिस्टम को अबे काफी अच्छ है प्रिंग कितना भी वह टाइम कंजूमी कितना हो जाता ना कि आपकी परस्नल लाइट कुछ रही नहीं जाती है मतलब यह डिसाइड करेगा आपकी लाइफ इस्

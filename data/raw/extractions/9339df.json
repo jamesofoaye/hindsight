@@ -1,0 +1,33 @@
+{
+ "post_id": "cnt_35570cd6369b526e6e7b6f9339df",
+ "read_all_chunks": true,
+ "transcript_quality": "none",
+ "spoken_language": null,
+ "kind": "story",
+ "kind_why": "First-person: passed on Golden Chance, then could not parallel park (caption and on-screen text; audio is a song)",
+ "emirate": "abu dhabi",
+ "emirate_proof": {
+  "src": "caption",
+  "quote": "Abu Dhabi Golden Chance winner"
+ },
+ "route": "golden-chance",
+ "school": "none",
+ "school_proof": [],
+ "sponsor_quotes": [],
+ "lessons": [
+  {
+   "step_id": "gc-road-sessions",
+   "type": "mistake",
+   "text": "She passed on Golden Chance but could not parallel park and had to learn it from YouTube.",
+   "do_instead": null,
+   "cost_claim": null,
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "caption",
+    "quote": "I literally learned parking by watching YouTube videos!",
+    "quote_en": "I literally learned parking by watching YouTube videos!"
+   }
+  }
+ ]
+}

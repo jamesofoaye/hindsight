@@ -1,0 +1,23 @@
+POST cnt_3849f451e5e73af9050f3569da58 | set=current | youtube | @drivinginstructorarfat | published 2026-06-26 | views 129 | Oriane speech label ['bn']
+CURRENT TAGS: kind=tips school=none emirate=abu dhabi
+TITLE: Abu Dhabi Driving Test Tips | Pass Your Driving Test First Time | Automatic Driving Test UAE
+CAPTION: Are you preparing for your Abu Dhabi Driving Test? In this video, I will share the most important driving test tips that every learner should know before the final road test. These practical tips are based on real driving test experience and will help you avoid common mistakes that many students make during the exam. ✅ Proper Observation ✅ Mirror Checking Technique ✅ Correct Signal Timing ✅ Lane Discipline ✅ Speed Control ✅ Examiner Expectations ✅ Common Reasons Students Fail If you are planning to get your UAE driving licence, this video will help you become more confident before your test. 📍 Location: Musaffah, Abu Dhabi, UAE 👨‍🏫 Book your Automatic Driving Classes Instructor: Mohammed Arfat 👍 If this video helps you, don’t forget to: • Like 👍 • Comment 💬 • Share 📤 • Subscribe 🔔 Thank you for watching. Drive safely and best of luck with your driving test! #AbuDhabiDrivingTest #DrivingTips #UAEDrivingLicense #AutomaticDriving #DrivingInstructor #Musaffah #AbuDhabi #RoadTest #DrivingLessons #MohammedArfat
+ON-SCREEN TEXT (1 lines, first 70 of 4+ characters shown):
+os: Driving Instructor Arfat | Abu Dhabi
+TRANSCRIPT CHUNKS (16):
+c0 [0.16-10.8] টেস্টের মধ্যে পাশ করা একদমই ইজি যদি আপনি বুঝেন আসলে টেস্টের পরিবেশটা কিরকম হয় টেস্টের মধ্যে শুধু আপনি মাথায় রাখবেন আমাকে পুলিশ আমাকে
+c1 [10.8-21.119] পুলিশটাকে ইম্প্রেস করতে হবে যে এক্সামিনার থাকবে ওকে ইম্প্রেস করতে হবে ইমপ্রেস হবে কয়েকটা জিনিসের মধ্যে যেমন আপনার হেড মুভমেন্ট হেড মুভমেন্ট সবচেয়ে বেশি রাখবেন মাথা সুন্দর করে ঘুরাবেন ঘাড় ঘুরাবেন
+c2 [21.119-31.519] গাড়ি ঘোড়া থাকার জন্য এটা পুলিশে বেশি পছন্দ করে যদি হেড মুভমেন্ট করবে তাকে কি প্লাস পয়েন্ট একটু আরেকটা হচ্ছে হুম একটু একটিভ হতে হবে। সকালে
+c3 [31.519-41.84] আপনি পার্কিং থেকে বের হবেন। একটু দ্রুত বের হবেন। স্পিড ব্যাকার থেকে পার হবেন। স্পিড ব্যাকারটা পার হওয়ার সাথে একটু দ্রুত টান দিবেন। যে আপনার ক্রসিং এর পরে পরে একটু দ্রুত টান দিবেন। এরপর হচ্ছে আপনাকে
+c4 [41.84-52.079] দাওয়ার ঢুকার সময় দাওয়ার থেকে বের সময় একটু দ্রুত টানবেন। এরপর হচ্ছে লাইন চেঞ্জ। লাইন চেঞ্জ করার সময় সোল্ডার টোলার থেকে রেস্টটা একটু দ্রুত রাখবেন। এসব জেনারেশন একটু একটিভ থাকলে লাইসেন্স জেলে দিয়ে দিবেন।
+c5 [52.079-62.32] আর এতে কঠিনের কিছু নাই। দুই থেকে তিন মিনিটের পরীক্ষা নিবেন। এই দুই তিন মিনিট আপনি পার্টনার থেকে বের হওয়াটা একটু সুন্দর করে বের হবেন। একটু স্ট্রং করে বের হবেন। ডিসটেন্স ভালো করে বুঝে বের হবেন। ডেন্টাল ল্যাব
+c6 [62.32-72.4] থেকে। একটু স্পিডে বের হলে ইনশাল্লাহ করে দিবে। পিকআপ স্মুথলি তুলতে হবে। আর এখন যেগুলো টেস্টের গাড়ি আছে এগুলো তো নতুন গাড়ি। এগুলোতে রেস দেওয়ার
+c7 [72.4-82.479] সময় সব রেস দিতে হবে। স্মুথলি রেস না তুললে এটার জন্য গলপ ধরে। ইঞ্জিন আওয়াজ করতে পারবে না। আরপিএম বাড়তে পারবে না। আরপিএম মেন্টেন করে গাড়ি চালাতে হবে টেস্টে। নতুন নতুন গাড়ি একদম জোরে
+c8 [82.479-84.159] রেস দিলে সাউন্ড আসবে। তো এটা কি করবেন?
+c9 [84.159-94.24] দুই এর মধ্যে রেখে শিখাইছি নাগুলাকে স্মুথ রেস তুলবেন। এবার ব্রেক ধরার সময় স্মুথলি ব্রেক করবেন। ব্রেক রেস সুন্দর হতে হবে। এখানে
+c10 [94.24-104.32] গলত করছে। এটা বলেন তো দেখি কি গলত করছে। যান। আপনার স্মার্টফোন আপনি ধরতে পারবেন। সামনে
+c11 [104.32-109.52] গাড়িটা আগে ব্যাক করছে। কাপড় হেজার ইউজ করছে। তাইলে কল। সমস্যা কি হইছে আমাদের?
+c12 [109.52-119.68] এটার কারণে কন্ট্রোল করতে সমস্যা হইছে আমি তাড়াতাড়ি ব্রেক মারি দিতে আমি দেখে যাইতে পারতেছি না ও স্লো হয়ে গেছে আপনিও সেম ভাবে স্লো হবেন না কখনো এমজেন্সি স্টাপ আগে ডবল শার্ট
+c13 [119.68-129.84] দিবেন তারপর ব্রেক করবেন নাহলে পিছনে গাড়ির জন্য কাটে দিতে অসুবিধা হবে এক সেকেন্ডের বেশি তাকাবেন না একটা জিনিস হচ্ছে এক সেকেন্ডের
+c14 [129.84-140.879] বেশি তাকালে কেউ সামনে গাড়ি কন্ট্রোল করতে পারবে না একদিকে চলে যাবে তো দেখবেন দ্রুত সামনে তাকাবেন দেখবেন সামনে তাকাবেন দেখবেন সামনে তাকাবেন দিবে
+c15 [141.44-148.959] মাশাল্লাহ সব মোটামুটি ঠিক আছে একটু ভয় না পলে নার্ভাস না হলে ইনশল্লাহ নার্ভাস হওয়া যাবে না টেস্টটা

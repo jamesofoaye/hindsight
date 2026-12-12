@@ -1,0 +1,68 @@
+POST cnt_80303c1a49a9a1e6c1f18cb265a9 | set=current | youtube | @sanukanchhaofficial98 | published 2026-01-05 | views 166 | Oriane speech label ['en']
+CURRENT TAGS: kind=story school=none emirate=None
+TITLE: Finally I Got My Driving License  Dubai..Abu Dhabi, UAE. #hilights #happymoments #keepsupporting
+CAPTION: Finally I Got My Driving License Dubai..Abu Dhabi, UAE. #hilights #happymoments #keepsupporting
+ON-SCREEN TEXT (51 lines, first 70 of 4+ characters shown):
+os: 78471
+os: SPORTS PALACE WLL MarcMadden GNL MP MUSCLETECH
+os: BLACK
+os: THE PA
+os: MARKET & OUTFIT
+os: choices
+os: TIEND GENANX PRODUCTION GENANXAR
+os: htusthe
+os: ENAN
+os: Riq'at Az Zallaqi
+os: 个土窗窗
+os: Zayed Port els ali
+os: Zayed Port wl a
+os: Emirates Driving
+os: EmiratesDriving
+os: TOYOTA
+os: KILAN
+os: 75754
+os: DCP-114
+os: Abu Dhabi
+os: Musaffah
+os: as tusina
+os: ent：10元
+os: NEPA
+os: AONTS
+os: LEFT 70 RIGHT 70 UNDER 90
+os: Foxxu
+os: 1991 13 VANHALL LANE PARKING 1991
+os: 1361
+os: ONTAVAY
+os: 2140
+os: ONNNNO
+os: Thank you so much. For wait
+os: Don't forget to Subscribe....
+os: Thank you so much
+os: For watching my Video.
+os: Don't forget to Subscribe...
+TRANSCRIPT CHUNKS (25):
+c0 [0.719-1.76] Hello everyone.
+c1 [1.76-4.319] Welcome back to my another vlog.
+c2 [4.319-7.6] Today I'm going to start my new journey.
+c3 [7.6-11.2] So I'm very excited.
+c4 [11.2-14.2] Hey
+c5 [30-36.76] So my coaches is continue.
+c6 [37.12-40.079] I'm going to driving school.
+c7 [40.079-43.68] It's not easy for license.
+c8 [43.68-46.48] But nothing is impossible.
+c9 [46.48-49.68] So believe in yourself.
+c10 [49.68-53.8] You can do anything.
+c11 [54-56.8] So everything will be fine.
+c12 [56.8-60.36] Let's see.
+c13 [73.92-84.32] First of all, you need to check your I test and then file open after you can start your theory class.
+c14 [84.32-94.92] When you pass your theory exam, after you can start for your practical training class,
+c15 [111.84-114.399] This is my training car.
+c16 [114.399-118.64] First time I'm driving in Abu Dhabi, UAE.
+c17 [118.64-122.6] So, I'm very excited.
+c18 [123.28-128.319] Finally, my driving test result is pass.
+c19 [128.319-132.119] Happy happy happy.
+c20 [133.04-137.52] So if you need more information you can contact me.
+c21 [137.52-142.92] Hey finally license
+c22 [147.92-149.599] moment.
+c23 [149.599-152.239] I got my driving license.
+c24 [152.239-155.879] Thank you so much.

@@ -1,0 +1,175 @@
+{
+ "post_id": "cnt_1a5a29f7ef05b9964d93dc695bc7",
+ "read_all_chunks": true,
+ "transcript_quality": "good",
+ "spoken_language": "en",
+ "kind": "story",
+ "kind_why": "A step guide built on her own full course at Emirates Driving Company, with what each step cost her",
+ "emirate": "abu dhabi",
+ "emirate_proof": {
+  "src": "c2",
+  "quote": "how you can get your driving license in Abu Dhabi"
+ },
+ "school": "edc",
+ "school_proof": [
+  {
+   "src": "c16",
+   "quote": "opening an account in Emirates driving company"
+  }
+ ],
+ "route": "full-course",
+ "sponsor_quotes": [],
+ "lessons": [
+  {
+   "step_id": "traffic-file",
+   "type": "worked",
+   "text": "Open the traffic file yourself in the TAMM app; typing centres charge more.",
+   "do_instead": "Do it online in TAMM for the official fee.",
+   "cost_claim": {
+    "aed": 203,
+    "for": "opening the traffic file online in TAMM",
+    "src": "c30",
+    "quote": "Traffic file opening fee will be 203 dirhams if you do it online on the TAM app."
+   },
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c31",
+    "quote": "But in case if you get your file opening done in any typing center, they will charge you more than 203 G.",
+    "quote_en": "But in case if you get your file opening done in any typing center, they will charge you more than 203 G."
+   }
+  },
+  {
+   "step_id": "theory",
+   "type": "worked",
+   "text": "The theory test is computer-based multiple choice and offered in several languages.",
+   "do_instead": "Choose the language you read fastest.",
+   "cost_claim": null,
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c18",
+    "quote": "It's a computer-based exam, multiplechoice questions, and it's available in different languages.",
+    "quote_en": "It's a computer-based exam, multiplechoice questions, and it's available in different languages."
+   }
+  },
+  {
+   "step_id": "practical",
+   "type": "worked",
+   "text": "Her practical lessons at Emirates Driving Company cost 3,192 dirhams.",
+   "do_instead": null,
+   "cost_claim": {
+    "aed": 3192,
+    "for": "practical lessons at Emirates Driving Company",
+    "src": "c33",
+    "quote": "The practical lessons costed me 3,192 dirhams"
+   },
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c33",
+    "quote": "The practical lessons costed me 3,192 dirhams",
+    "quote_en": "The practical lessons costed me 3,192 dirhams"
+   }
+  },
+  {
+   "step_id": "road-test",
+   "type": "mistake",
+   "text": "Bringing the road test date forward cost her 303 dirhams; postponing is free.",
+   "do_instead": "Pick a realistic test date first time; only moving it earlier is charged.",
+   "cost_claim": {
+    "aed": 303,
+    "for": "moving the smart driving test to an earlier date",
+    "src": "c41",
+    "quote": "I had to pay 303 dirhams in order to prep my smart driving test."
+   },
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c43",
+    "quote": "The fee is applicable only if you are preponing your driving test.",
+    "quote_en": "The fee is applicable only if you are preponing your driving test."
+   }
+  },
+  {
+   "step_id": "road-test",
+   "type": "mistake",
+   "text": "Failing the road test means extra training hours before you can reapply.",
+   "do_instead": "Book the test only when your instructor says you are ready.",
+   "cost_claim": null,
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c25",
+    "quote": "In case if you fail in the driving test, you will have to take extra training hours before",
+    "quote_en": "In case if you fail in the driving test, you will have to take extra training hours before"
+   }
+  },
+  {
+   "step_id": "licence-issue",
+   "type": "worked",
+   "text": "The licence cost 300 dirhams plus 15 for delivery.",
+   "do_instead": null,
+   "cost_claim": {
+    "aed": 315,
+    "for": "licence issue including delivery",
+    "src": "c45",
+    "quote": "Issuance of the license costed me 315 dirhams."
+   },
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c46",
+    "quote": "300 were the license charges and 15 dirhams were the delivery charges.",
+    "quote_en": "300 were the license charges and 15 dirhams were the delivery charges."
+   }
+  },
+  {
+   "step_id": "enrol-school",
+   "type": "worked",
+   "text": "Her full course came to 6,250 dirhams excluding transport and took a month and a half.",
+   "do_instead": "How fast you finish depends on the class slots you can get.",
+   "cost_claim": {
+    "aed": 6250,
+    "for": "whole full-course licence, excluding transport",
+    "src": "c49",
+    "quote": "For me, the total cost came up to 6,250 dirhams, which is excluding the transport."
+   },
+   "fail_reason": null,
+   "guide_conflict": "says the full course took one and a half months; guide says 3-6 months",
+   "proof": {
+    "src": "c49",
+    "quote": "For me, the total cost came up to 6,250 dirhams, which is excluding the transport.",
+    "quote_en": "For me, the total cost came up to 6,250 dirhams, which is excluding the transport."
+   }
+  },
+  {
+   "step_id": "traffic-file",
+   "type": "worked",
+   "text": "If you hold a home-country licence that cannot be exchanged, choose Golden Chance over the full course.",
+   "do_instead": "Ask for Golden Chance when you open the file; it saves money and time.",
+   "cost_claim": null,
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c55",
+    "quote": "I would recommend you to opt for the golden chance instead of taking the practical lessons in the Emirates driving company.",
+    "quote_en": "I would recommend you to opt for the golden chance instead of taking the practical lessons in the Emirates driving company."
+   }
+  },
+  {
+   "step_id": "ex-check-country",
+   "type": "worked",
+   "text": "Licences from countries such as the UK, US, Canada or Europe may convert directly with no classes or test.",
+   "do_instead": "Check whether your licence converts before enrolling.",
+   "cost_claim": null,
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c50",
+    "quote": "If you're from countries like the UK, US, Canada, or any European countries, you might be eligible for a direct driving license",
+    "quote_en": "If you're from countries like the UK, US, Canada, or any European countries, you might be eligible for a direct driving license"
+   }
+  }
+ ]
+}

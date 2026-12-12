@@ -1,0 +1,72 @@
+POST cnt_a5b6a55700c80e4bd47321a1cb87 | set=current | instagram | @travelwithbalnur | published 2026-10-30 | views 7855 | Oriane speech label ['en']
+CURRENT TAGS: kind=story school=none emirate=ras al khaimah
+TITLE: 
+CAPTION: Before starting my UAE driving journey, I heard stories of people taking up to two years and repeatedly failing exams! Despite these warnings, I stayed calm, prepared thoroughly, and passed all 4 exams on my first attempt! 🎉 3 months, AED 3,300 for training and exams, plus AED 322 for my digital and physical driving licence! Alhamdulillah! Another milestone achieved in Ras Al Khaimah! 🇦🇪❤️ #rasalkhaimah #uaedrivinglicense #travelwithbalnur
+ON-SCREEN TEXT (43 lines, first 70 of 4+ characters shown):
+os: I honestly
+os: couldn't believe it
+os: FOUR FIRST ATTEMPT PASSES
+os: Customer Service
+os: Counter Number
+os: Count
+os: BELLASA DRIVING CENTER
+os: I CHOOSE BELHASA DRIVING
+os: CENTER
+os: POSITIVE FEEDBACK ABOUT THEM
+os: OCIA
+os: AED1000
+os: FT36
+os: FOR REGISTRATION
+os: OCIAL
+os: AND THE THEORY TRAINING
+os: I HAD TO VISIT BELHASA SCHOOL
+os: BELHASA DRIVING CENTER
+os: Drive Safely
+os: Drive Safely www.bdc.ae B00 BELHASA 2354272
+os: AED787
+os: RAK 23
+os: 072361099
+os: WHICH COST ME
+os: BELHASA
+os: 07 2351099
+os: INITIALLY I WAS TRAINING WITH FEMALE INSTRUCTORS
+os: GB DRIVING CENTER 2361089
+os: BUT EVEN AFTER COMPLETING ALL 15 CLASSES
+os: AND I MUST SAY THEIR GUIDANCE MADE A HUGE DIFFERENCE 07 2361 01
+os: AND I MUST SAY THEIR GUIDANCE MADE A HUGE DIFFERENCE
+os: 36401
+os: THEY HELPED ME TO IMPROVE MY
+os: DRIVING SKILLS
+os: TO BUILD MY CONFIDENCE
+os: THE GRA DRIVING ASSESSMENT AND HONESTLY
+TRANSCRIPT CHUNKS (30):
+c0 [0-8.1] I honestly couldn't believe it. Four exams, four first attempt passes and my UAE driving license in just three months.
+c1 [8.3-14.32] And the best part, I spent a total of just 3,300 dirhams including my extra driving classes.
+c2 [14.32-23.26] Today I'm sharing my entire experience of getting driving license in Rasal Haima including the costs, exams and a few tips that genuinely helped me pass.
+c3 [23.36-28.2] I chose Belhasa Driving Center in Rasal Haima after hearing many positive feedback about them.
+c4 [28.2-55.74] First I paid around 1000 dirhams for registration and the theory training and then came 7 interactive online lectures covering everything from basic driving, principles of road signs, traffic rules and the real life road situations. And after completing all the 7 lectures I had to take online practice test to check my knowledge. Once I was ready I had to visit Belhassa school for my actual official theory test. And alhamdulillah I passed it on my first attempt.
+c5 [55.74-84.68] Now came the most exciting part, actually learning how to drive. I booked 15 mandatory driving classes which cost me 787 dirhams including taxes. Initially I was training with female instructors but even after completing all 15 classes honestly I didn't feel confident enough to take my next exam. So instead of rushing I decided to book 5 extra driving classes but this time with male instructors. And I must say their guidance made a huge difference.
+c6 [84.68-89.5] They helped me to improve my driving skills and importantly to build my confidence.
+c7 [89.7-97.24] Then came my second exam, the GRA driving assessment and honestly I was nervous but alhamdulillah I passed it on my first attempt.
+c8 [97.54-106.86] Next was my parking exam but I had to wait almost 20-25 days for the test date and believe me after such a long break I didn't want to take any chances.
+c9 [106.86-110.88] So I booked three more classes to practice parallel and the garage parking.
+c10 [111.32-115] And finally, I took parking exam with Russell Hema police.
+c11 [115.34-116.12] And guess what?
+c12 [116.18-119.22] I passed both parking maneuvers on my first attempt.
+c13 [119.38-120.94] Exam fee was 200 dirhams.
+c14 [121.14-126] Now, only one exam was standing between me and my UAE driving license.
+c15 [126.34-127.9] It's the final road test.
+c16 [128.06-131.24] And just before exam, I booked another three extra classes.
+c17 [131.56-135.82] And specifically, I asked my instructor to prepare me for the road test.
+c18 [135.82-142.9] I wanted to understand what the examiner would be looking for and which kind of mistakes I absolutely needed to avoid.
+c19 [143.06-153.32] Then came the big day. I got into the car with police examiner, focused on the road, followed the instructions and tried to stay as calm and confident as possible.
+c20 [153.42-158.28] And Alhamdulillah, I passed my final road test on my first attempt.
+c21 [158.46-160.26] Let me share two important tips.
+c22 [160.56-162.74] First, choose your instructor wisely.
+c23 [162.74-166.68] If their teaching style doesn't help, then request another instructor.
+c24 [167.1-172.74] Second, take 3 or 5 extra driving classes if you are not confident before your exam,
+c25 [173.12-174.62] because safety comes first.
+c26 [174.92-179.46] And to everyone currently learning to drive, I wish you the very best, be patient,
+c27 [179.78-182.3] practice consistently and prioritize safety.
+c28 [182.56-187.48] And now it's time for me to build confidence driving independently, inshallah.
+c29 [187.76-190.68] Follow me for more real-life experiences in the UAE.

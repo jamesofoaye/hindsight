@@ -1,0 +1,52 @@
+POST cnt_bd7e4f59eda9ca0e92a7daf6602f | set=archive | youtube | @aidanaassylbekova | published 2021-09-12 | views 357 | Oriane speech label ['en']
+CURRENT TAGS: kind=story school=edc emirate=abu dhabi
+TITLE: How to get driving license in UAE: my experience in Abu Dhabi
+CAPTION: In this video I'm sharing my experience of applying for UAE driving license in Abu Dhabi. Below are the time codes for your convenience and I hope the video will help you in any way. If you have any questions, please leave a comment below :) 00:00 intro 01:26 - step 1: eye test 01:50 - step 2: translate license 02:46 - step 3: open traffic file 02:56 - step 4: theory classes - https://www.edcad.ae/Default 03:34 - step 5: theory test 04:26 - step 6: driving permit 04:44 - step 7: certificate of completion 05:21 - step 8: driving test Driving license eligible to be converted - http://www.dubaifaqs.com/driving-licence-exchange-uae.php
+ON-SCREEN TEXT (2 lines, first 70 of 4+ characters shown):
+TRANSCRIPT CHUNKS (46):
+c0 [0.399-10.559] hi everyone doing this video in english today in hopes that it will be helpful for more people and that my russian speaking viewers would be able to understand since they are
+c1 [10.559-20.8] looking into getting uae driving license so today i'll be talking about my experience of getting the license with my background which is i'm from kazakhstan
+c2 [20.8-30.96] i had driving license from kazakhstan and the driving license for my country are not transferable and i'll link here a list of countries from
+c3 [30.96-41.52] where we can you can just translate your license and start driving however that's not the case for kazakhstan but we are eligible for golden chance
+c4 [41.52-52.239] which means that we still have to take theory apart no matter how many years of experience you had driving a car you still have to take the theory part
+c5 [52.239-62.399] and then we get exempted from driving classes so we are on our own and i will explain this a little more later but
+c6 [62.399-72.56] we all have to do some minimum hours of driving and then get certificate of completion and then we are eligible to go on a road test right away
+c7 [72.56-82.72] so and after that if you successfully pass both of those then you'll get your license before i start talking more about the theory apart there are some logistical things that
+c8 [82.72-92.96] we have to complete and first of them is an eye test so it costs around 100 dirhams and you can get it done in many optics
+c9 [92.96-103.28] shops around uae so you go in you give them your mrs id and then you get your eye checked and if everything is okay they give you a paper that you're eligible
+c10 [103.28-113.52] to drive and with that paper further on you go on the next step and if as in my case you have driving license from your home country which is eligible
+c11 [113.52-123.68] for a golden chance then you would have to translate them into arabic which can be done in any typing center in the city and it costs around 100 dirhams as well and to do
+c12 [123.68-133.76] the translation they needed my paper from the eye test center which says that i'm okay to drive and with that paper they applied for the
+c13 [133.76-143.92] eligibility of the license and i did it in the evening of one day and the next day in the morning i got the approval from the transport authority if
+c14 [143.92-154.64] i'm not mistaken was able to open a file you can open the file inside that typing center as well where they scan your passport your photo your license
+c15 [154.64-164.959] and all the documents you need so it's very hassle free if you don't have access to the scanners etc however you can do it on your own online on the police
+c16 [164.959-175.36] website as well so with my traffic file open through the typing center which costed me around 50 dirhams as well i went to the driving
+c17 [175.36-186] school website and purchased the theory classes so because of covet the theory classes were held online so i didn't have to drive all the way to the sapphire at the time
+c18 [186-196.959] and i purchased the package for 800 dura and it had eight classes and a pdf file in it which you are supposed to finish before you go on to your exam
+c19 [196.959-207.12] so since it was online i had all the time in the world to procrastinate and not actually study so it took me a while however if you are in a hurry to
+c20 [207.12-217.36] get your license you can do it so much faster since you are in privilege of managing your own time and your own study pace once you complete the eight classes on the platform you will be able to
+c21 [217.36-227.519] book a date for your theory exam and you can do that through emailing the school and then they'll set you a date and time you have to take the test
+c22 [227.519-238.159] and musafa on the set date and time and you are set in a classroom and your table is your tablet so
+c23 [238.159-248.319] all of your questions are in there and there is a person that you can ask questions if something is unclear to you and there are 45 questions and in order to pass the
+c24 [248.319-258.959] theory exam you have to answer 36 of them right the questions are pretty straightforward and there are a lot of resources on the internet as well especially youtube there are a lot of
+c25 [258.959-269.04] similar questions that drill you on the theory exam so that helped me a lot as well once you've successfully passed your theory test you can go on abu dhabi police
+c26 [269.04-279.44] app and from there you can request your driving permit which will help you in your driving lessons and the driving permit costs
+c27 [279.44-289.6] 100 dirhams and there is a 12 to 15 direct fee for the delivery so with golden chest you don't have to buy driving lesson packages however you still
+c28 [289.6-299.919] have to complete minimum of six hours if i'm not mistaken of driving and you have to find an instructor on your own there might be resources from the driving
+c29 [299.919-310.32] school however i was asking a lot of my friends and their instructors referring to other instructors and like that i found one with whom i trained the hourly
+c30 [310.32-320.639] rate of the instructor really depends so you can negotiate it with them and upon completion the minimum training time you receive the certificate
+c31 [320.639-330.72] of completion as a next step you'll have to find a date and time for your driving test and that can be also done through abu dhabi police
+c32 [330.72-340.8] app and i was given a date which was a month in advance and as i said i was procrastinating with my theory part so i didn't want to wait any longer on
+c33 [340.8-351.039] this one and i decided to pre-pwn the date so i noticed that the app allows you to propound the date only to the next one so for example if i
+c34 [351.039-361.44] wanted to propone it today then tomorrow i will have my test already so that's why i managed it in the way that i knew that my certificate of completion
+c35 [361.44-371.759] is going to be in order so i will be eligible to go on my driving test so to pre-phone the test i paid 300 dirhams and i went on my
+c36 [371.759-382.16] driving exam on the date of the test i also had to pay 200 for the test itself and then i got my number of the bus that i would be riding and just was waiting for everyone
+c37 [382.16-392.479] to gather on that bus they were calling us in alphabetical order and each of us had a distance that we had to drive so there were a lot of roundabouts and you have to be very
+c38 [392.479-402.96] careful about how you enter the car and how you sit down and checking your mirrors doing everything that a responsible driver would be doing and then
+c39 [402.96-413.199] also with your instructor you can go through the same routes and ask for advice on how to successfully pass the driving test the police officer
+c40 [413.199-423.28] that sits next to you in the car also tells you if you've passed or failed the test and if you've successfully passed you can again
+c41 [423.28-433.36] log in on your abu dhabi police app and from there you can request your driving license which also costs 300 dirhams and with a fee
+c42 [433.36-443.52] of 12 to 15 dirhams for the delivery so all in all with taxi fees to go to masafa and back and with all the class fees license
+c43 [443.52-453.759] fees and everything i spent around 2500 durhams on obtaining the license but it is worth for the freedom to have to be driving around and
+c44 [453.759-463.84] seeing more of ue i hope this video was helpful for you and if you have any questions you can just leave them below and i'll try to respond thank you for watching
+c45 [463.84-469.199] and i wish you good luck on your driving exams

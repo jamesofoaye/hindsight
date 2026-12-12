@@ -1,0 +1,28 @@
+POST cnt_305b4e1bc58f4f9a7226fec1e00c | set=current | instagram | @ahmad.alteneiji | published 2026-11-07 | views 319569 | Oriane speech label ['en']
+CURRENT TAGS: kind=tips school=none emirate=dubai
+TITLE: 
+CAPTION: Moving from India to Dubai? A little preparation can make settling in much easier! From getting your UAE driving license to using UPI for payments and finding your Indian community, these tips will help you feel more at home. Comment "INDIA" and I will send you a link to everything I mentioned. #IndiansInDubai #MovingToDubai #DubaiLife #UAEExpats #DubaiGuide
+ON-SCREEN TEXT (13 lines, first 70 of 4+ characters shown):
+os: here are three things
+os: INDIAN?
+os: MOVING TO DUBAI?
+os: 3 THINGS TO KNOW
+os: be swapped directly here.
+os: which means lessons and
+os: ONE. YOUR LICENCE
+os: CAN'T BE
+os: SWAPPED DIRECTLY
+os: YOU'LL NEED A
+os: UAE LICENCE
+os: LESSONS + A TEST AT AN
+os: RTA-APPROVED DRIVING SCHOOL
+TRANSCRIPT CHUNKS (9):
+c0 [0-4.1] If you're Indian and you're moving to Dubai, here are three things you'll want to know and this is
+c1 [4.1-9.56] exactly how to do them. One, your license. An Indian license can't be swapped directly here.
+c2 [9.68-14.94] You'll need to get a UAE one, which means lessons and a test at RTA-approved driving schools. I
+c3 [14.94-20.08] explained the full process in my Q&A video, so go check that out. Two, good news, your UPI works
+c4 [20.08-26.72] here. How? Open GPay, Phone PE, or PayTM. Go to settings and turn on UPI International. Then look
+c5 [26.72-32.12] for the UPI logo at the counter, scan and pay for your Indian account. Your bank adds a small
+c6 [32.12-37.98] conversion chart. Not every shop has it yet, so keep a card on YouTube. 3. Your people. India club
+c7 [37.98-43.08] in Ood Meitha. You just walk in and ask about family membership, sports, events, and a community
+c8 [43.08-47.76] that's been there for years. Comment India and I'll send you a link to everything I just mentioned.

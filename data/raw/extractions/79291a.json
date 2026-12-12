@@ -1,0 +1,170 @@
+{
+ "post_id": "cnt_dd6c1ded1d1c0b578d01f779291a",
+ "read_all_chunks": true,
+ "transcript_quality": "good",
+ "spoken_language": "en",
+ "kind": "tips",
+ "kind_why": "A narrated step-by-step guide to the Abu Dhabi Golden Chance with costs; no personal journey",
+ "emirate": "abu dhabi",
+ "emirate_proof": {
+  "src": "c0",
+  "quote": "Want an Abu Dhabi driving license fast?"
+ },
+ "school": "both",
+ "school_proof": [
+  {
+   "src": "c18",
+   "quote": "golden package at Emirates Driving Company"
+  },
+  {
+   "src": "caption",
+   "quote": "Emirates Driving Company (EDC) or Yas Driving Academy (YDA)"
+  }
+ ],
+ "route": "golden-chance",
+ "sponsor_quotes": [],
+ "lessons": [
+  {
+   "step_id": "gc-road-test",
+   "type": "mistake",
+   "text": "Golden Chance gives one road test attempt; fail and you go back to the full course.",
+   "do_instead": "Treat the single attempt as final and only book it when ready.",
+   "cost_claim": null,
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c4",
+    "quote": "Fail and you restart the regular long way.",
+    "quote_en": "Fail and you restart the regular long way."
+   }
+  },
+  {
+   "step_id": "traffic-file",
+   "type": "worked",
+   "text": "Golden Chance needs a valid foreign licence and UAE residency.",
+   "do_instead": "Check your licence is still valid before you open the file.",
+   "cost_claim": null,
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c6",
+    "quote": "You must have a valid foreign license and residency.",
+    "quote_en": "You must have a valid foreign license and residency."
+   }
+  },
+  {
+   "step_id": "eye-test",
+   "type": "worked",
+   "text": "The eye test takes about five minutes at an approved optical centre and uploads automatically.",
+   "do_instead": "Do the eye test first at an approved optician.",
+   "cost_claim": {
+    "aed": 100,
+    "for": "eye test",
+    "src": "c9",
+    "quote": "Pay 100 dirhams at an approved optical center."
+   },
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c9",
+    "quote": "Pay 100 dirhams at an approved optical center.",
+    "quote_en": "Pay 100 dirhams at an approved optical center."
+   }
+  },
+  {
+   "step_id": "traffic-file",
+   "type": "worked",
+   "text": "Translate your licence at a certified legal centre so the traffic department accepts it.",
+   "do_instead": "Use a certified legal translation centre, not an informal translation.",
+   "cost_claim": {
+    "aed": 70,
+    "for": "licence translation",
+    "src": "c13",
+    "quote": "This costs around 70 dirhams."
+   },
+   "fail_reason": null,
+   "guide_conflict": "says licence translation costs around 70 dirhams; guide says 150-200",
+   "proof": {
+    "src": "c12",
+    "quote": "Use a certified legal center so the traffic department accepts it.",
+    "quote_en": "Use a certified legal center so the traffic department accepts it."
+   }
+  },
+  {
+   "step_id": "traffic-file",
+   "type": "worked",
+   "text": "Open the traffic file on TAMM with your Emirates ID and translated licence.",
+   "do_instead": "Have the Emirates ID and translated licence ready before starting in TAMM.",
+   "cost_claim": {
+    "aed": 200,
+    "for": "opening the traffic file",
+    "src": "c16",
+    "quote": "This official government record is 200 dirhams."
+   },
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c15",
+    "quote": "Use your Emirates ID and translated license.",
+    "quote_en": "Use your Emirates ID and translated license."
+   }
+  },
+  {
+   "step_id": "gc-theory",
+   "type": "worked",
+   "text": "Study the official app before the Golden Chance theory test instead of skipping it.",
+   "do_instead": "Go through the school's official app before the theory test.",
+   "cost_claim": {
+    "aed": 1300,
+    "for": "Golden Chance package at Emirates Driving Company (theory step)",
+    "src": "c18",
+    "quote": "Pay around 1,300 dirhams for the golden package at Emirates Driving Company."
+   },
+   "fail_reason": null,
+   "guide_conflict": "says the EDC Golden Chance package at the theory step is around 1,300 dirhams; guide lists EDC theory at 1,019",
+   "proof": {
+    "src": "c19",
+    "quote": "Do not skip studying the official app.",
+    "quote_en": "Do not skip studying the official app."
+   }
+  },
+  {
+   "step_id": "gc-road-sessions",
+   "type": "worked",
+   "text": "Golden Chance includes six road training sessions before the test.",
+   "do_instead": "Use all six sessions to learn local driving habits before the single test.",
+   "cost_claim": {
+    "aed": 595,
+    "for": "permit and six road sessions",
+    "src": "c22",
+    "quote": "The permit and sessions cost about approximately 595 dirhams."
+   },
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c20",
+    "quote": "Step five, six road training sessions.",
+    "quote_en": "Step five, six road training sessions."
+   }
+  },
+  {
+   "step_id": "licence-issue",
+   "type": "worked",
+   "text": "After passing, the licence is issued for a separate fee.",
+   "do_instead": "Keep money aside for the road test and the licence fee.",
+   "cost_claim": {
+    "aed": 315,
+    "for": "licence issuance",
+    "src": "c25",
+    "quote": "Road test is 200 dirhams, license issuance is 315 dirhams."
+   },
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c25",
+    "quote": "Road test is 200 dirhams, license issuance is 315 dirhams.",
+    "quote_en": "Road test is 200 dirhams, license issuance is 315 dirhams."
+   }
+  }
+ ]
+}

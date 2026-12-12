@@ -1,0 +1,52 @@
+{
+ "post_id": "cnt_a9214a81b6b18f1470a5829ef6a0",
+ "read_all_chunks": true,
+ "transcript_quality": "good",
+ "spoken_language": "en",
+ "kind": "tips",
+ "kind_why": "A driving school's head of operations explains why learners pass or fail the final test",
+ "emirate": "dubai",
+ "emirate_proof": {
+  "src": "os",
+  "quote": "www.excellencedriving.com"
+ },
+ "school": "none",
+ "school_proof": [],
+ "route": "unclear",
+ "sponsor_quotes": [
+  {
+   "src": "caption",
+   "quote": "Head of Operations at @excellence.driving"
+  }
+ ],
+ "lessons": [
+  {
+   "step_id": "road-test",
+   "type": "worked",
+   "text": "The examiner watches a few things: vehicle control, observing traffic and anticipating other road users.",
+   "do_instead": "Show control and observation clearly rather than trying to drive perfectly.",
+   "cost_claim": null,
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c17",
+    "quote": "As I said, your car control, your vehicle control, your hand control, your foot control.",
+    "quote_en": "As I said, your car control, your vehicle control, your hand control, your foot control."
+   }
+  },
+  {
+   "step_id": "road-test",
+   "type": "mistake",
+   "text": "Blaming the instructor or the examiner's mood hides the real reason for a fail.",
+   "do_instead": "Find the mistake that did not meet the standard and fix it.",
+   "cost_claim": null,
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c11",
+    "quote": "If you are making any mistake and you are not meeting the required criteria of the standard, definitely you will fail.",
+    "quote_en": "If you are making any mistake and you are not meeting the required criteria of the standard, definitely you will fail."
+   }
+  }
+ ]
+}

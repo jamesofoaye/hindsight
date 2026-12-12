@@ -1,0 +1,17 @@
+POST cnt_e874bb470cf129ad094642425d44 | set=current | tiktok | @itsyourgeneva | published 2026-09-01 | views 4550 | Oriane speech label []
+CURRENT TAGS: kind=story school=none emirate=dubai
+TITLE: 
+CAPTION: Hello, September 1st! ✨ It took me more than a year! 😭 It’s been a long journey, but I finally made it to the finish line. After being on and off, so many reschedules, stress, tears, failures, and a LOT of effort… I finally got my driving license! 🥳🚗🇦🇪 Now I really understand why getting a driving license in the UAE is such a BIG achievement. It’s not easy, definitely NOT CHEAP, and you won’t know how hard it is until you actually go through it especially here in Dubai. 🥳 Initial driving — failed 3x Parking — failed 2x RTA parking — failed 2x Final road test — failed 1x Student permit renewed — 3x 😭😂 And yes, I’m gonna flex this because I WORKED HARD FOR IT! 😎 TYL! Driving School : @drivedubai
+ON-SCREEN TEXT (12 lines, first 70 of 4+ characters shown):
+os: POV: You finally got your UAE
+os: driving license
+os: DriveDubai
+os: درايف ديي
+os: درايق دبي
+os: www.drivedubai.ae DUBAI 8363
+os: New Driver
+os: سانق جديد
+os: e w iler
+os: Bye Drive Dubaiiiiiiii
+os: Bye Darive Dubaiiii
+TRANSCRIPT (no timestamped chunks):

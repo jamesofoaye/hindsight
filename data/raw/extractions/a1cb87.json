@@ -1,0 +1,75 @@
+{
+ "post_id": "cnt_a5b6a55700c80e4bd47321a1cb87",
+ "read_all_chunks": true,
+ "transcript_quality": "good",
+ "spoken_language": "en",
+ "kind": "story",
+ "kind_why": "First-person account of four first-attempt passes, with costs and what she did before each exam",
+ "emirate": "ras al khaimah",
+ "emirate_proof": {
+  "src": "c2",
+  "quote": "getting driving license in Rasal Haima"
+ },
+ "school": "none",
+ "school_proof": [],
+ "route": "full-course",
+ "sponsor_quotes": [],
+ "lessons": [
+  {
+   "step_id": "practical",
+   "type": "worked",
+   "text": "If an instructor's teaching style is not helping, ask for a different instructor.",
+   "do_instead": "Request another instructor early instead of finishing the package unsure.",
+   "cost_claim": null,
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c23",
+    "quote": "If their teaching style doesn't help, then request another instructor.",
+    "quote_en": "If their teaching style doesn't help, then request another instructor."
+   }
+  },
+  {
+   "step_id": "practical",
+   "type": "worked",
+   "text": "Take three to five extra classes before an exam if you do not feel confident.",
+   "do_instead": "Book extra lessons before the test rather than rushing into it.",
+   "cost_claim": null,
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c24",
+    "quote": "Second, take 3 or 5 extra driving classes if you are not confident before your exam,",
+    "quote_en": "Second, take 3 or 5 extra driving classes if you are not confident before your exam,"
+   }
+  },
+  {
+   "step_id": "yard-test",
+   "type": "worked",
+   "text": "After a long wait for the parking test date, she booked refresher classes first.",
+   "do_instead": "Book a few practice sessions close to the test date if the wait was long.",
+   "cost_claim": null,
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c9",
+    "quote": "So I booked three more classes to practice parallel and the garage parking.",
+    "quote_en": "So I booked three more classes to practice parallel and the garage parking."
+   }
+  },
+  {
+   "step_id": "road-test",
+   "type": "worked",
+   "text": "Ask your instructor to train you on what the examiner looks for and which mistakes fail you.",
+   "do_instead": "Use the last lessons before the road test as test preparation.",
+   "cost_claim": null,
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c18",
+    "quote": "I wanted to understand what the examiner would be looking for and which kind of mistakes I absolutely needed to avoid.",
+    "quote_en": "I wanted to understand what the examiner would be looking for and which kind of mistakes I absolutely needed to avoid."
+   }
+  }
+ ]
+}

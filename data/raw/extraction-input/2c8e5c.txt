@@ -1,0 +1,65 @@
+POST cnt_ac5010e085344ce15aa6b72c8e5c | set=current | youtube | @uaeupdates2.0 | published 2026-12-05 | views 86 | Oriane speech label ['en']
+CURRENT TAGS: kind=tips school=none emirate=abu dhabi
+TITLE: How to Get a Driving Licence in Abu Dhabi 🚗 (6 Easy Steps)
+CAPTION: Want to drive in Abu Dhabi? 🚗 Follow Kumar as he gets his driving licence, step by step! ⏱️ Timestamps 0:00 Kumar wants to drive in Abu Dhabi 0:07 Step 1: Eye test at an approved optician 0:12 Step 2: Open a traffic file on the TAMM app (UAE PASS) 0:19 Step 3: Register at an approved driving school 0:23 Step 4: Theory classes + theory test 0:28 Step 5: Practical lessons + yard test (parking, hill start, sudden braking) 0:36 Step 6: Final road test with an examiner 0:39 Licence validity: 2 years (21+) / 1 year (under 21) 0:47 Never drive without a licence! 📌 Key facts ✅ Bring your Emirates ID for the eye test ✅ Open your traffic file on TAMM using UAE PASS, upload documents and pay the fee ✅ Yard test covers parking, hill starts and sudden braking ✅ First licence: valid for 2 years if you're 21 or older, 1 year if you're under 21 💡 Costs vary by driving school and the number of lessons you need. Check with your school. 📚 Sources • u.ae – Get a driving licence • TAMM – Driving licence services • Gulf News / Bayut / Emirates 24|7 Abu Dhabi licence guides Which step was hardest for you? Tell us in the comments 👇 🔔 Subscribe to UAE UPDATES 2.0 for more UAE tips & guides! Independent channel – not affiliated with any UAE government entity. #AbuDhabi #DrivingLicence #UAE
+ON-SCREEN TEXT (46 lines, first 70 of 4+ characters shown):
+os: Abu Dhabi
+os: CUAE2.0
+os: KUMAR
+os: AND HE WANTS
+os: ① Eye test
+os: UAE 2.0
+os: approved optician
+os: T O Z
+os: LPE D
+os: Bring your Emirates ID JUST BRING YOUR
+os: ② Traffic file
+os: UAE20 updates
+os: TAMM app Open traffic file Log in: UAE PASS Upload documents
+os: Pay the fee
+os: ILLUSTRATION
+os: AND PAY THE
+os: 3 Driving school
+os: UAE2.0
+os: DRIVING SCHOOL
+os: approved · Abu Dhabi ✔
+os: APPROVED DRIVING
+os: SCHOOL
+os: Practice + yard test
+os: practical lessons P parking
+os: KUMAR PRACTISES PARKING,
+os: 6 Road test
+os: UA E 2.0
+os: examiner
+os: TEST WITH AN
+os: Kumar passed!
+os: First licence
+os: 2 YEARS
+os: if you're 21+
+os: HIS FIRST LICENCE
+os: Remember!
+os: NO LICENCE
+os: = NO DRIVING X
+os: NEVER DRIVE
+os: BEFORE
+os: SAVE THIS
+os: SEND TO A FRIEND
+os: FOLLOW UAE UPDATES 2.0
+os: UPDATES 2.0 FOR
+TRANSCRIPT CHUNKS (16):
+c0 [0-3.7] Kumar just moved to Abu Dhabi, and he wants to drive.
+c1 [3.7-7.699] Here's exactly how he gets his license, step by step.
+c2 [7.699-10.8] Step one, an eye test at an approved optician.
+c3 [10.8-12.699] Just bring your Emirates ID.
+c4 [12.699-17.2] Step two, open a traffic file on the TAM app with UAE pass.
+c5 [17.2-19.5] Upload your documents and pay the fee.
+c6 [19.5-23.799] Step three, register at an approved driving school in Abu Dhabi.
+c7 [23.799-28.2] Step four, theory classes, then the theory test on a computer.
+c8 [28.2-30.5] Step five, practical lessons.
+c9 [30.5-36.2] Kumar practices parking, hill starts, and sudden braking, then passes the yard test.
+c10 [36.2-39.599] Step six, the final road test with an examiner.
+c11 [39.599-40.9] Kumar passed.
+c12 [40.9-44.9] His first license is valid for two years because he's over 21.
+c13 [44.9-46.9] Under 21, it's one year.
+c14 [46.9-50.5] And remember, never drive before you get your license.
+c15 [50.5-56.299] Save this video and follow UAE updates 2.0 for more.

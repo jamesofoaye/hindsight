@@ -20,6 +20,7 @@ CANDIDATES = oriane.ROOT / "data/raw/candidates.json"
 DISCOVERED = oriane.ROOT / "data/raw/discovered-urls.json"
 OUT = oriane.ROOT / "data/raw-posts.json"
 ARCHIVE = oriane.ROOT / "data/archive-posts.json"
+EXTRACTIONS = oriane.ROOT / "data/raw/extractions"
 
 # Rules and fees change yearly, so only posts from this date on are current.
 FRESH_FROM = "2026-01-01"
@@ -61,8 +62,26 @@ def creator_url(p: dict) -> str:
     return f"https://www.youtube.com/channel/{p['profilePlatformId']}"
 
 
+def full_read(post_id: str):
+    """Tags from the full-transcript read in step 2, when the post has had one."""
+    path = EXTRACTIONS / f"{post_id[-6:]}.json"
+    return json.loads(path.read_text()) if path.exists() else None
+
+
 def normalise(saved: dict, decision: dict, searches: list, found_via) -> dict:
     p = saved["post"]
+    read = full_read(p["id"])
+    if read:
+        # The full transcript outranks the title-and-caption judgement from step 1.
+        proofs = read.get("school_proof") or []
+        decision = {**decision, "kind": read["kind"], "emirate": read["emirate"],
+                    "emirate_evidence": (read.get("emirate_proof") or {}).get("quote")
+                                        or "never stated in the title, caption or transcript",
+                    "school_override": read["school"],
+                    "school_override_why": "; ".join(pr["quote"] for pr in proofs) or None}
+        if read.get("spoken_language"):
+            decision["language_reviewed"] = read["spoken_language"]
+            decision.setdefault("language_note", "spoken language from the full-transcript read")
     media = p.get("media") or []
     transcripts = [m["transcript"] for m in media if m.get("transcript")]
     spoken_languages = list(dict.fromkeys(m["transcriptLanguage"] for m in media if m.get("transcriptLanguage")))
@@ -130,6 +149,7 @@ def normalise(saved: dict, decision: dict, searches: list, found_via) -> dict:
         # True when the creator sells their own lessons or product in the post.
         "self_promotion": decision.get("self_promotion", False),
         "kind": KIND.get(decision.get("kind"), decision.get("kind")),  # story / tips / other
+        "tags_from": "full transcript" if read else "title, caption and opening of the transcript",
         "topics": decision.get("topics") or [],
         "why_kept": decision.get("why"),
         "oriane": {

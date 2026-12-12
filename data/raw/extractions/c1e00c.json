@@ -1,0 +1,33 @@
+{
+ "post_id": "cnt_305b4e1bc58f4f9a7226fec1e00c",
+ "read_all_chunks": true,
+ "transcript_quality": "good",
+ "spoken_language": "en",
+ "kind": "tips",
+ "kind_why": "A guide for Indians moving to Dubai; the licence is one of three points",
+ "emirate": "dubai",
+ "emirate_proof": {
+  "src": "c0",
+  "quote": "you're moving to Dubai"
+ },
+ "route": "full-course",
+ "school": "none",
+ "school_proof": [],
+ "sponsor_quotes": [],
+ "lessons": [
+  {
+   "step_id": "ex-check-country",
+   "type": "mistake",
+   "text": "Assuming an Indian licence can be swapped; it cannot, so you need lessons and a test.",
+   "do_instead": "Check the exchange list first; if your country is not on it, plan for lessons and tests.",
+   "cost_claim": null,
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c1",
+    "quote": "An Indian license can't be swapped directly here.",
+    "quote_en": "An Indian license can't be swapped directly here."
+   }
+  }
+ ]
+}

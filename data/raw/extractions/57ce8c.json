@@ -1,0 +1,43 @@
+{
+ "post_id": "cnt_d6c5975a36eca3ce818c2f57ce8c",
+ "read_all_chunks": true,
+ "transcript_quality": "unusable",
+ "spoken_language": null,
+ "kind": "tips",
+ "kind_why": "A how-to told through on-screen step captions over music; the speech track is not about the licence",
+ "emirate": "abu dhabi",
+ "emirate_proof": {
+  "src": "title",
+  "quote": "How to Get an Abu Dhabi Driving License"
+ },
+ "school": "edc",
+ "school_proof": [
+  {
+   "src": "os",
+   "quote": "Edcstudentapp"
+  }
+ ],
+ "route": "full-course",
+ "sponsor_quotes": [],
+ "lessons": [
+  {
+   "step_id": "eye-test",
+   "type": "worked",
+   "text": "The eye test receipt shown is valid for six months from the test date.",
+   "do_instead": null,
+   "cost_claim": {
+    "aed": 100,
+    "for": "eye test, as printed on the receipt shown",
+    "src": "os",
+    "quote": "100-AED"
+   },
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "os",
+    "quote": "This eye test valid for six months from the test date.",
+    "quote_en": "This eye test valid for six months from the test date."
+   }
+  }
+ ]
+}

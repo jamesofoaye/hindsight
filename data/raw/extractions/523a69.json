@@ -1,0 +1,33 @@
+{
+ "post_id": "cnt_500713d6e35b1514ba24c0523a69",
+ "read_all_chunks": true,
+ "transcript_quality": "good",
+ "spoken_language": "en",
+ "kind": "tips",
+ "kind_why": "A guide for Pakistanis moving to Dubai; the licence is one of three points",
+ "emirate": "dubai",
+ "emirate_proof": {
+  "src": "c0",
+  "quote": "you're moving to Dubai"
+ },
+ "route": "full-course",
+ "school": "none",
+ "school_proof": [],
+ "sponsor_quotes": [],
+ "lessons": [
+  {
+   "step_id": "ex-check-country",
+   "type": "mistake",
+   "text": "Assuming a Pakistani licence can be swapped; it cannot, so you need lessons and a test.",
+   "do_instead": "Check the exchange list first; if your country is not on it, plan for lessons and tests.",
+   "cost_claim": null,
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c1",
+    "quote": "A Pakistani license can't be swapped",
+    "quote_en": "A Pakistani license can't be swapped"
+   }
+  }
+ ]
+}

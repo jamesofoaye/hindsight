@@ -1,0 +1,236 @@
+{
+ "post_id": "cnt_82868dbf1980d0b7b88da46591f2",
+ "read_all_chunks": true,
+ "transcript_quality": "noisy",
+ "spoken_language": "ml",
+ "kind": "story",
+ "kind_why": "Creator recounts her own licence journey in Abu Dhabi from a fearful non-driver to passing on a retake.",
+ "emirate": "abu dhabi",
+ "emirate_proof": {
+  "src": "title",
+  "quote": "Step By Step Explanation/ABUDHABI/UAE DRIVING LICENSE JOURNEY"
+ },
+ "school": "edc",
+ "school_proof": [
+  {
+   "src": "c14",
+   "quote": "എമിറേറ്റ്സ് ഡ്രൈവിങ് സ്കൂളിലാണ് മുസഫ ഉള്ളത്"
+  }
+ ],
+ "route": "full-course",
+ "sponsor_quotes": [],
+ "lessons": [
+  {
+   "step_id": "eye-test",
+   "type": "worked",
+   "text": "The first step is the eye test, which cost her AED 100.",
+   "do_instead": null,
+   "cost_claim": {
+    "aed": 100,
+    "for": "eye test",
+    "src": "c15",
+    "quote": "ഫസ്റ്റ് ചെയ്യേണ്ടത് ഐ ടെസ്റ്റ് ആണ് അതിനു വേണ്ടിയിട്ട് നമുക്ക് 100 ദ"
+   },
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c15",
+    "quote": "ഫസ്റ്റ് ചെയ്യേണ്ടത് ഐ ടെസ്റ്റ് ആണ് അതിനു വേണ്ടിയിട്ട് നമുക്ക് 100 ദ",
+    "quote_en": "The first thing to do is the eye test; for that we need 100 dirhams."
+   }
+  },
+  {
+   "step_id": "traffic-file",
+   "type": "worked",
+   "text": "Opening her file cost almost AED 1,300 and books the theory class date too.",
+   "do_instead": null,
+   "cost_claim": {
+    "aed": 1300,
+    "for": "file opening",
+    "src": "c16",
+    "quote": "അതിന് ഓൾമോസ്റ്റ് 1300 ദിറംസ് ആണ് വേണ്ടത് ഫയൽ ഓപ്പണിങ്ങിന്"
+   },
+   "fail_reason": null,
+   "guide_conflict": "says ~AED 1,300 for file opening; guide says traffic file AED 200 (her figure may bundle school fees)",
+   "proof": {
+    "src": "c16",
+    "quote": "ഫയൽ ഓപ്പണിങ്ങിന് വേണ്ടിയിട്ടുള്ളതാണ് അതിന് ഓൾമോസ്റ്റ് 1300 ദിറംസ് ആണ് വേണ്ടത്",
+    "quote_en": "For the file opening, almost 1300 dirhams is needed."
+   }
+  },
+  {
+   "step_id": "theory",
+   "type": "worked",
+   "text": "The two-hour theory class only briefs eight modules you must study yourself.",
+   "do_instead": "Download and study the modules; the test questions come from them.",
+   "cost_claim": null,
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c21",
+    "quote": "നിങ്ങൾ ഈ മൊഡ്യൂൾ നിങ്ങൾ ഡൗൺലോഡ് ചെയ്തിട്ട് പ്രിന്റ് എടുത്തിട്ട് പഠിക്കണം എന്നിട്ട് അതിൽ നിന്നുള്ള ക്വസ്റ്റ്യൻസ് ആണ് വരു",
+    "quote_en": "You download these modules, print them and study; the questions that come are from them."
+   }
+  },
+  {
+   "step_id": "yard-test",
+   "type": "worked",
+   "text": "Parking class slots were scarce, so book them as soon as the theory test passes.",
+   "do_instead": "Hunt for parking slots immediately after theory; hers took weeks.",
+   "cost_claim": null,
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c53",
+    "quote": "എനിക്ക് ഈ സെപ്റ്റംബറിലെ തിയറി കഴിഞ്ഞിട്ട് പിന്നെ എനിക്ക് സ്ലോട്ട് കിട്ടണേ ില്ല.",
+    "quote_en": "After my September theory I did not get a slot."
+   }
+  },
+  {
+   "step_id": "yard-test",
+   "type": "worked",
+   "text": "Parking training cost AED 3,200 for eight classes plus a refresh class and exam.",
+   "do_instead": null,
+   "cost_claim": {
+    "aed": 3200,
+    "for": "parking training and exam",
+    "src": "c59",
+    "quote": "പാർക്കിങ്ങിന് വേണ്ടിയിട്ട് നമ്മൾ 3200 ദിറംസ് ആണ് നമ്മൾ പേ ചെയ്യേണ്ടത്"
+   },
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c59",
+    "quote": "പാർക്കിങ്ങിന് വേണ്ടിയിട്ട് നമ്മൾ 3200 ദിറംസ് ആണ് നമ്മൾ പേ ചെയ്യേണ്ടത് പാർക്കിം ഫീ ആയിട്ട്",
+    "quote_en": "For parking we have to pay 3200 dirhams as parking fee."
+   }
+  },
+  {
+   "step_id": "practical",
+   "type": "mistake",
+   "text": "Some instructors were insulting and demotivating enough that she nearly quit.",
+   "do_instead": null,
+   "cost_claim": null,
+   "fail_reason": "other",
+   "guide_conflict": null,
+   "proof": {
+    "src": "c63",
+    "quote": "രണ്ടാമത്തെ ദിവസത്തിലേക്ക് വന്ന സമയത്ത് നമ്മുടെ ആ ഇൻസ്ട്രക്ടർ നമ്മളെ തീരെ ഒന്ന് ഭയങ്കര ഡീമോട്ടിവേറ്റ് ചെയ്യുന്ന രീതിയിൽ",
+    "quote_en": "When I came for the second class, our instructor spoke in a very demotivating way."
+   }
+  },
+  {
+   "step_id": "practical",
+   "type": "worked",
+   "text": "Road classes cost AED 65 each; she took about 24 before her first attempt.",
+   "do_instead": "Take extra classes until confident; more classes hurt nothing.",
+   "cost_claim": {
+    "aed": 65,
+    "for": "per road class",
+    "src": "c112",
+    "quote": "ഓരോ ക്ലാസ്സിലും നമുക്ക് 65 ദിറംസ് ആണ് വേണ്ടിവന്നത്"
+   },
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c112",
+    "quote": "ഓരോ ക്ലാസ്സിലും നമുക്ക് 65 ദിറംസ് ആണ് വേണ്ടിവന്നത് അങ്ങനെ ഞാൻ ഓൾമോസ്റ്റ് 24 ക്ലാസ്സ് എടുത്തു എന്റെ ഫസ്റ്റ് അറ്റെംറ്റിന് മുന്നേ",
+    "quote_en": "Each class cost us 65 dirhams; I took almost 24 classes before my first attempt."
+   }
+  },
+  {
+   "step_id": "road-test",
+   "type": "mistake",
+   "text": "Being called first in the test queue panicked her and she failed.",
+   "do_instead": "Try not to be first; driving first in front of everyone rattled her.",
+   "cost_claim": null,
+   "fail_reason": "nerves",
+   "guide_conflict": null,
+   "proof": {
+    "src": "c117",
+    "quote": "ആദ്യത്തെ ആള ആവാതിരിക്കാൻ ശ്രദ്ധിക്കുക കാരണം ആദ്യമായിട്ട് നമ്മൾ വണ്ടി ഓടിക്കുമ്പോൾ നമുക്ക് അതൊരു കൺഫ്യൂഷൻ ആണ് പാനിക് ആയി",
+    "quote_en": "Be careful not to be the first person, because when we drive first it is confusing and we panic."
+   }
+  },
+  {
+   "step_id": "road-test",
+   "type": "worked",
+   "text": "Deep breaths and a repeated prayer steadied her nerves on the retake.",
+   "do_instead": "Use a calming routine before the test rather than postponing it.",
+   "cost_claim": null,
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c139",
+    "quote": "ഡീപ് ബ്രീത്ത് എടുത്തെടുത്ത് ഞാൻ മടുത്ത് 91ആം സങ്കീർത്തനം ഞാനൊരു 20 തവണ അല്ല ചൊല്ലിയത്",
+    "quote_en": "I kept taking deep breaths and recited the 91st hymn no less than twenty times."
+   }
+  },
+  {
+   "step_id": "road-test",
+   "type": "worked",
+   "text": "Do seat, mirrors and seatbelt first, in that order, before moving off.",
+   "do_instead": null,
+   "cost_claim": null,
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c146",
+    "quote": "സീറ്റ് മിറർ സീറ്റ് ബെൽറ്റ് ഈ മൂന്ന് കാര്യമാണ് ഏറ്റവും ആദ്യം ചെയ്യേണ്ടത് അത് ആ ഓർഡറിൽ തന്നെ",
+    "quote_en": "Seat, mirror, seatbelt — these three things must be done first, in that order."
+   }
+  },
+  {
+   "step_id": "road-test",
+   "type": "mistake",
+   "text": "One failed road test added about AED 600 in retake classes, exam and certificate fees.",
+   "do_instead": null,
+   "cost_claim": {
+    "aed": 600,
+    "for": "extra cost of one failed attempt",
+    "src": "c179",
+    "quote": "അഡീഷണലി ഒരു 600 ദിറംസോളം ചെലവും വന്നു"
+   },
+   "fail_reason": "nerves",
+   "guide_conflict": null,
+   "proof": {
+    "src": "c144",
+    "quote": "ഞാൻ എടുത്തത് 65 ഇ അവിടെ ഒരു 325 ദിറംസ് നമുക്ക് ചിലവായി അതുകൂടാതെ എക്സാമിന് അപ്പിയർ ചെയ്യാൻ 250 ദിറംസും",
+    "quote_en": "For the second attempt I took classes at 65 so 325 dirhams there, plus 250 dirhams to appear for the exam."
+   }
+  },
+  {
+   "step_id": "licence-issue",
+   "type": "worked",
+   "text": "The pass SMS took about an hour; no instant message does not mean a fail.",
+   "do_instead": "Wait patiently for the SMS with the licence application link.",
+   "cost_claim": null,
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c160",
+    "quote": "എനിക്ക് മെസ്സേജ് വരുന്നില്ല ഓൾമോസ്റ്റ് ഒരു വൺ ഹവറിനു ശേഷമാണ് എനിക്ക് മെസ്സേജ് വരുന്നത്.",
+    "quote_en": "My message did not come; it arrived almost an hour later."
+   }
+  },
+  {
+   "step_id": "enrol-school",
+   "type": "worked",
+   "text": "The whole licence cost her AED 7,200 with no home licence and one failed attempt.",
+   "do_instead": null,
+   "cost_claim": {
+    "aed": 7200,
+    "for": "whole licence",
+    "src": "c175",
+    "quote": "ടോട്ടൽ എനിക്ക് 7200 ദിർഹംസ് ആണ് ചെലവ് വന്നത്."
+   },
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c180",
+    "quote": "അതർവൈസ് ഒരു 10 5000 ഒരു 10 4000 ദിർഹംസിന്റെ ഉള്ളിൽ ഇത് നിൽക്കേണ്ടതാണ്",
+    "quote_en": "Otherwise this should stay within four to five thousand dirhams."
+   }
+  }
+ ]
+}

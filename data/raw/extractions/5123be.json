@@ -1,0 +1,27 @@
+{
+ "post_id": "cnt_e98647fed27d99ff3b11775123be",
+ "read_all_chunks": true,
+ "transcript_quality": "good",
+ "spoken_language": "en",
+ "kind": "story", "kind_why": "First-person account of failing the road test twice in a manual car and passing on the third try",
+ "emirate": "sharjah", "emirate_proof": {"src": "c49", "quote": "I will now take scooter from Ajman to Shaja, inside Shaja"},
+ "school": "none", "school_proof": [],
+ "route": "full-course",
+ "sponsor_quotes": [],
+ "lessons": [
+  {"step_id": "road-test", "type": "mistake", "text": "Panic and over-excitement made him stall the car at the start and fail his first road test.", "do_instead": "Slow down at the start: right gear, gentle accelerator, then move.", "cost_claim": null, "fail_reason": "nerves", "guide_conflict": null,
+   "proof": {"src": "c123", "quote": "it was over excitement and panic that made me fail", "quote_en": "it was over excitement and panic that made me fail"}},
+  {"step_id": "road-test", "type": "mistake", "text": "He selected third gear instead of first when moving off, and the car stalled.", "do_instead": "Check the gear before releasing the brake.", "cost_claim": null, "fail_reason": "gear_error", "guide_conflict": null,
+   "proof": {"src": "c128", "quote": "of gear one i went and put it to gear three", "quote_en": "of gear one i went and put it to gear three"}},
+  {"step_id": "enrol-school", "type": "mistake", "text": "He chose a manual licence without ever having driven manual, and thinks automatic would have passed.", "do_instead": "Pick automatic unless you really need a manual licence.", "cost_claim": null, "fail_reason": null, "guide_conflict": null,
+   "proof": {"src": "c7", "quote": "but maybe i would not have failed if i took automatic i actually did manual", "quote_en": "but maybe i would not have failed if i took automatic i actually did manual"}},
+  {"step_id": "road-test", "type": "mistake", "text": "Slowing down inside a roundabout in the wrong gear nearly cost him the third test.", "do_instead": "Set speed and gear before the roundabout, then keep moving through it.", "cost_claim": null, "fail_reason": "roundabouts", "guide_conflict": null,
+   "proof": {"src": "c64", "quote": "but i slowed down in the roundabout right and when i slowed down in the roundabout", "quote_en": "but i slowed down in the roundabout right and when i slowed down in the roundabout"}},
+  {"step_id": "road-test", "type": "mistake", "text": "He called out to correct another candidate during their turn and was told off by the examiner.", "do_instead": "Stay silent in the back seat while others are being tested.", "cost_claim": null, "fail_reason": "other", "guide_conflict": null,
+   "proof": {"src": "c93", "quote": "Next time, I will never correct anybody while doing final RTA test.", "quote_en": "Next time, I will never correct anybody while doing final RTA test."}},
+  {"step_id": "road-test", "type": "mistake", "text": "Every failed road test means paying again for extra training and a new test.", "do_instead": "Budget for a retake, and fix the exact mistakes from the last attempt before rebooking.", "cost_claim": {"aed": null, "for": "says 'extra 1500' for each failed attempt, currency not stated", "src": "c118", "quote": "will not spend extra 1500 again"}, "fail_reason": null, "guide_conflict": null,
+   "proof": {"src": "c116", "quote": "again you pay a new rta test you pay for a new training so you are spending more money the more", "quote_en": "again you pay a new rta test you pay for a new training so you are spending more money the more"}},
+  {"step_id": "road-test", "type": "worked", "text": "After a fail, write down the mistakes and work on those before the next test.", "do_instead": "Go through your last test's mistakes with your instructor before retaking.", "cost_claim": null, "fail_reason": null, "guide_conflict": null,
+   "proof": {"src": "c121", "quote": "take note of all those mistakes that you make or that you made in the previous uh tests", "quote_en": "take note of all those mistakes that you make or that you made in the previous uh tests"}}
+ ]
+}

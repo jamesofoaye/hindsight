@@ -1,0 +1,194 @@
+{
+ "post_id": "cnt_b2953fc6d5c4dfc4b38bfac36612",
+ "read_all_chunks": true,
+ "transcript_quality": "good",
+ "spoken_language": "en",
+ "kind": "story",
+ "kind_why": "She got her licence first attempt on Golden Chance and walks through each step with what she paid",
+ "emirate": "abu dhabi",
+ "emirate_proof": {
+  "src": "c1",
+  "quote": "how I got my driving license in Abu Dhabi"
+ },
+ "school": "edc",
+ "school_proof": [
+  {
+   "src": "c19",
+   "quote": "building number three in Mustafa, Abu Dhabi"
+  }
+ ],
+ "route": "golden-chance",
+ "sponsor_quotes": [],
+ "lessons": [
+  {
+   "step_id": "eye-test",
+   "type": "worked",
+   "text": "The eye test is a basic vision check and the result goes to the authority automatically.",
+   "do_instead": "Go to an authorised eye test centre with your Emirates ID and wait for the SMS.",
+   "cost_claim": {
+    "aed": 100,
+    "for": "eye test",
+    "src": "c9",
+    "quote": "It will cost you around 100 dirham for the itis"
+   },
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c9",
+    "quote": "It will cost you around 100 dirham for the itis and the test result will be automatically submitted to the authority against your emirates",
+    "quote_en": "It will cost you around 100 dirham for the itis and the test result will be automatically submitted to the authority against your emirates"
+   }
+  },
+  {
+   "step_id": "traffic-file",
+   "type": "worked",
+   "text": "For Golden Chance, translate your home licence into Arabic before opening the traffic file.",
+   "do_instead": "Get the Arabic translation first, at a typing centre or at the school.",
+   "cost_claim": null,
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c17",
+    "quote": "So for the golden chance, you need to translate your driving license into Arabic language.",
+    "quote_en": "So for the golden chance, you need to translate your driving license into Arabic language."
+   }
+  },
+  {
+   "step_id": "traffic-file",
+   "type": "worked",
+   "text": "She paid about 400 dirhams to open the traffic file through a typing centre or the school.",
+   "do_instead": "Ask what the centre charges on top of the official fee.",
+   "cost_claim": {
+    "aed": 400,
+    "for": "opening the traffic file",
+    "src": "c20",
+    "quote": "You will need 400 dirham for opening the traffic file"
+   },
+   "fail_reason": null,
+   "guide_conflict": "says opening the traffic file cost 400 dirhams; guide says 200",
+   "proof": {
+    "src": "c20",
+    "quote": "You will need 400 dirham for opening the traffic file",
+    "quote_en": "You will need 400 dirham for opening the traffic file"
+   }
+  },
+  {
+   "step_id": "gc-theory",
+   "type": "mistake",
+   "text": "Online theory lessons cannot be rewatched once submitted, and the test is based on them.",
+   "do_instead": "Pay attention the first time and screenshot the practice questions.",
+   "cost_claim": {
+    "aed": 1400,
+    "for": "online theory lessons",
+    "src": "c25",
+    "quote": "I went with the online lessons which cost me around 1,400 dirhams."
+   },
+   "fail_reason": null,
+   "guide_conflict": "says online theory lessons cost around 1,400 dirhams; guide lists EDC theory at 1,019",
+   "proof": {
+    "src": "c27",
+    "quote": "once you watch all the slides and submit the lesson, you can't watch them again",
+    "quote_en": "once you watch all the slides and submit the lesson, you can't watch them again"
+   }
+  },
+  {
+   "step_id": "gc-theory",
+   "type": "worked",
+   "text": "Revise from the school's own PDF for the theory test, not other apps or Google.",
+   "do_instead": "Study the school PDF: traffic rules, signs and road markings.",
+   "cost_claim": null,
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c35",
+    "quote": "Do not go for any other app or references from Google.",
+    "quote_en": "Do not go for any other app or references from Google."
+   }
+  },
+  {
+   "step_id": "gc-road-sessions",
+   "type": "worked",
+   "text": "Golden Chance needs at least six road classes, logged on your training card, before the test.",
+   "do_instead": "Schedule the classes with your trainer as soon as the theory is passed.",
+   "cost_claim": {
+    "aed": 60,
+    "for": "each road class, 60 to 75 dirhams",
+    "src": "c43",
+    "quote": "Each class will cost you around 60 to 75 dirhams."
+   },
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c44",
+    "quote": "And for the golden chance, you will need at least six classes.",
+    "quote_en": "And for the golden chance, you will need at least six classes."
+   }
+  },
+  {
+   "step_id": "gc-road-test",
+   "type": "worked",
+   "text": "Arrive 30 minutes early with your training card, Emirates ID and a payment card.",
+   "do_instead": "Pack the training card, Emirates ID and payment card the night before.",
+   "cost_claim": null,
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c47",
+    "quote": "arrive 30 minutes early to the Emirates driving school and don't forget to carry your training card, Emirates ID and payment card",
+    "quote_en": "arrive 30 minutes early to the Emirates driving school and don't forget to carry your training card, Emirates ID and payment card"
+   }
+  },
+  {
+   "step_id": "gc-road-test",
+   "type": "worked",
+   "text": "The road test is a five to six minute drive: stay calm, indicate, and check mirrors before lane changes.",
+   "do_instead": "Indicate correctly and check side and centre mirrors before every lane change.",
+   "cost_claim": null,
+   "fail_reason": "mirrors",
+   "guide_conflict": null,
+   "proof": {
+    "src": "c53",
+    "quote": "Use the correct indicators and use the side and center mirrors before changing the lens.",
+    "quote_en": "Use the correct indicators and use the side and center mirrors before changing the lens."
+   }
+  },
+  {
+   "step_id": "licence-issue",
+   "type": "worked",
+   "text": "After passing, request the licence in the TAMM app; it arrived in four to five days.",
+   "do_instead": "Request the licence in TAMM straight after the result.",
+   "cost_claim": {
+    "aed": 316,
+    "for": "licence issue",
+    "src": "c55",
+    "quote": "request your driving license through the TUM app for 316 DS"
+   },
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c55",
+    "quote": "request your driving license through the TUM app for 316 DS and the license will be in your hand in a 4 to 5",
+    "quote_en": "request your driving license through the TUM app for 316 DS and the license will be in your hand in a 4 to 5"
+   }
+  },
+  {
+   "step_id": "traffic-file",
+   "type": "worked",
+   "text": "Her whole Golden Chance licence came to about 3,200 dirhams.",
+   "do_instead": "Budget around that, knowing amounts differ per person.",
+   "cost_claim": {
+    "aed": 3200,
+    "for": "whole Golden Chance licence",
+    "src": "c59",
+    "quote": "It took me around 3200 dirham till I get the driving license in hand."
+   },
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c59",
+    "quote": "It took me around 3200 dirham till I get the driving license in hand.",
+    "quote_en": "It took me around 3200 dirham till I get the driving license in hand."
+   }
+  }
+ ]
+}

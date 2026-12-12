@@ -1,0 +1,103 @@
+{
+ "post_id": "cnt_458bd5659223be4fcbfd4494e83b",
+ "read_all_chunks": true,
+ "transcript_quality": "noisy",
+ "spoken_language": "hi",
+ "kind": "story",
+ "kind_why": "Creator recounts failing repeatedly in Dubai then passing via Golden Try in Abu Dhabi, including a trip home to renew her licence.",
+ "emirate": "abu dhabi",
+ "emirate_proof": {
+  "src": "c5",
+  "quote": "अबू धाबी में। वो क्यों?"
+ },
+ "school": "none",
+ "school_proof": [],
+ "route": "golden-chance",
+ "sponsor_quotes": [],
+ "lessons": [
+  {
+   "step_id": "gc-road-test",
+   "type": "mistake",
+   "text": "An expired home-country licence cannot be used for a Golden Chance application.",
+   "do_instead": "Renew the home licence first, even if it means travelling home to do it.",
+   "cost_claim": null,
+   "fail_reason": "other",
+   "guide_conflict": null,
+   "proof": {
+    "src": "c30",
+    "quote": "अगर यह एक्सपायर है तो इसके साथ हम आपका यहां पे गोल्डन ट्राई अप्लाई नहीं कर सकते।",
+    "quote_en": "If this is expired then we cannot apply for your Golden Try here with it."
+   }
+  },
+  {
+   "step_id": "gc-theory",
+   "type": "worked",
+   "text": "The theory test must be passed before the Golden Chance road test day.",
+   "do_instead": null,
+   "cost_claim": null,
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c33",
+    "quote": "मेरा जो है थ्यरी टेस्ट हुआ। थरी टेस्ट पास करना जरूरी है पहले।",
+    "quote_en": "Then my theory test happened; passing the theory test is necessary first."
+   }
+  },
+  {
+   "step_id": "yard-test",
+   "type": "worked",
+   "text": "Abu Dhabi's test has no sensor system in the ground, unlike Dubai's parking test.",
+   "do_instead": null,
+   "cost_claim": null,
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c27",
+    "quote": "एक्चुअली वहां पे सेंसर सिस्टम नहीं है। और क्योंकि तुम्हारा पुराना ड्राइविंग लाइसेंस है तुम्हारे होम कंट्री से",
+    "quote_en": "Actually there is no sensor system there, and since you have an old driving licence from your home country."
+   }
+  },
+  {
+   "step_id": "road-test",
+   "type": "worked",
+   "text": "A bus takes all candidates to the main road; they enter the test car one by one.",
+   "do_instead": null,
+   "cost_claim": null,
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c46",
+    "quote": "इन्होंने हमें बस पे लेके जाना है और जहां पे लेके जा रहे हैं रोड पे लेके जा रहे हैं ये मेन रोड पे",
+    "quote_en": "They take us by bus, and where they take us is the main road."
+   }
+  },
+  {
+   "step_id": "practical",
+   "type": "worked",
+   "text": "A picture-based explanation of roundabout rules finally made them stick for her.",
+   "do_instead": "Learn the roundabout rules visually before the test.",
+   "cost_claim": null,
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c39",
+    "quote": "मुझे पहली दफा उसने राउंड अबाउट का जो रूल्स है ना यहां पे उसने पिक्चर रखी हुई थी। उसके ऊपर क्लियरली समझाया",
+    "quote_en": "For the first time he kept a picture of the roundabout rules and explained them clearly on it."
+   }
+  },
+  {
+   "step_id": "road-test",
+   "type": "mistake",
+   "text": "Mishearing the examiner's English as Arabic nearly cost her the test.",
+   "do_instead": "Tell the examiner plainly which language you understand.",
+   "cost_claim": null,
+   "fail_reason": "other",
+   "guide_conflict": null,
+   "proof": {
+    "src": "c55",
+    "quote": "मुझे कहती है ऐसी आंखें घूर के ना थोड़ी सी जैसे नाराज होते हैं कि मैं तुम्हें क्या लग रहा है मैं अरबी बोल रही हूं मैं इंग्लिश बोल रही हूं",
+    "quote_en": "She stares at me a little angrily: what do you think, I am speaking Arabic? I am speaking English."
+   }
+  }
+ ]
+}

@@ -1,0 +1,146 @@
+{
+ "post_id": "cnt_58c7b1501963cadb4586b325d7f9",
+ "read_all_chunks": true,
+ "transcript_quality": "good",
+ "spoken_language": "en",
+ "kind": "story",
+ "kind_why": "First-person account of the full course with no home licence, passed first attempt, with total cost",
+ "emirate": "abu dhabi",
+ "emirate_proof": {
+  "src": "c0",
+  "quote": "I got a driving license in Abu Dhabi"
+ },
+ "school": "edc",
+ "school_proof": [
+  {
+   "src": "c13",
+   "quote": "I have to go Mustafa for M-Def driving"
+  }
+ ],
+ "route": "full-course",
+ "sponsor_quotes": [],
+ "lessons": [
+  {
+   "step_id": "traffic-file",
+   "type": "mistake",
+   "text": "Arriving without a home-country licence meant no Golden Chance, only the full course.",
+   "do_instead": "If you can, get your home licence before you move.",
+   "cost_claim": null,
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c4",
+    "quote": "And I didn't get a golden chance because I don't have an India license.",
+    "quote_en": "And I didn't get a golden chance because I don't have an India license."
+   }
+  },
+  {
+   "step_id": "theory",
+   "type": "mistake",
+   "text": "Treating theory as common sense: signs and rules differ from your home country.",
+   "do_instead": "Study the rules, signs and markings in depth; do not rely on what you know from home.",
+   "cost_claim": null,
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c20",
+    "quote": "sign and symbol it's not similar to India or your country might be different from your country so be",
+    "quote_en": "sign and symbol it's not similar to India or your country might be different from your country so be"
+   }
+  },
+  {
+   "step_id": "theory",
+   "type": "worked",
+   "text": "Going through the theory material two or three times got him 42 out of 45.",
+   "do_instead": "Read the whole PDF and rewatch the lessons two or three times before booking.",
+   "cost_claim": null,
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c24",
+    "quote": "So if you studied two three times you will definitely pass",
+    "quote_en": "So if you studied two three times you will definitely pass"
+   }
+  },
+  {
+   "step_id": "yard-test",
+   "type": "mistake",
+   "text": "Failing the parking test means a paid refresher class before you can retake it.",
+   "do_instead": "Practise parallel and 90 degree parking until it is routine before the test.",
+   "cost_claim": null,
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c35",
+    "quote": "have to do a one refresh parking class and for that you have to pay extra and then again you have",
+    "quote_en": "have to do a one refresh parking class and for that you have to pay extra and then again you have"
+   }
+  },
+  {
+   "step_id": "road-test",
+   "type": "worked",
+   "text": "Extra road classes with an outside trainer on the real test roads helped everyone he knew pass.",
+   "do_instead": "Take the mandatory outside hours, and more if you can, on the roads where the test runs.",
+   "cost_claim": {
+    "aed": 150,
+    "for": "two hours of road classes with an outside trainer",
+    "src": "c38",
+    "quote": "paying around 150 drhams for two hours classes outside"
+   },
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c47",
+    "quote": "and everyone passed in same time because they have taken a outside class and all those things",
+    "quote_en": "and everyone passed in same time because they have taken a outside class and all those things"
+   }
+  },
+  {
+   "step_id": "road-test",
+   "type": "worked",
+   "text": "The police examiner watches seat, mirror and seat belt first, then gears, indicators and hazard lights.",
+   "do_instead": "Do seat, mirror, seat belt before moving, and indicate then hazards on an emergency stop.",
+   "cost_claim": null,
+   "fail_reason": "seatbelt_setup",
+   "guide_conflict": null,
+   "proof": {
+    "src": "c41",
+    "quote": "will see you how you are doing the sms process now seat mirror and seat belt right so these are the",
+    "quote_en": "will see you how you are doing the sms process now seat mirror and seat belt right so these are the"
+   }
+  },
+  {
+   "step_id": "road-test",
+   "type": "worked",
+   "text": "Stay relaxed in the road test and follow the basic rules; examiners do not interrupt you.",
+   "do_instead": "Ignore people who say you will fail; keep to the basics you were taught.",
+   "cost_claim": null,
+   "fail_reason": "nerves",
+   "guide_conflict": null,
+   "proof": {
+    "src": "c59",
+    "quote": "very difficult you will get failed be you know relax during the final load test follow the basic",
+    "quote_en": "very difficult you will get failed be you know relax during the final load test follow the basic"
+   }
+  },
+  {
+   "step_id": "enrol-school",
+   "type": "worked",
+   "text": "His full course with no home licence came to about 7,500 dirhams.",
+   "do_instead": null,
+   "cost_claim": {
+    "aed": 7500,
+    "for": "whole full-course licence",
+    "src": "c56",
+    "quote": "spend around 7500 dirham"
+   },
+   "fail_reason": null,
+   "guide_conflict": null,
+   "proof": {
+    "src": "c56",
+    "quote": "spend around 7500 dirham which is uh around uh 180 000 imr i spent for a this driving license only",
+    "quote_en": "spend around 7500 dirham which is uh around uh 180 000 imr i spent for a this driving license only"
+   }
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+POST cnt_500713d6e35b1514ba24c0523a69 | set=current | instagram | @ahmad.alteneiji | published 2026-11-05 | views 230544 | Oriane speech label ['en']
+CURRENT TAGS: kind=tips school=none emirate=dubai
+TITLE: 
+CAPTION: Moving from Pakistan to Dubai comes with a few things you should prepare for before making the move. From getting your UAE driving licence to renewing your NICOP and finding your Pakistani community, a little preparation makes settling in much easier. Save this guide and share it with anyone planning to move to Dubai! Comment “Pakistan” and I will send you the link. #PakistanisInDubai #MovingToDubai #DubaiLife #PakistaniExpats #DubaiGuide
+ON-SCREEN TEXT (12 lines, first 70 of 4+ characters shown):
+os: If you're Pakistani and
+os: UAE LIFE | PAKISTAN PAKISTAN? MOVING TO DUBAI?
+os: 3 THINGS NOBODY TELLS YOU
+os: A Pakistani license can't
+os: ONE. YOUR LICENCE
+os: CAN'T BE
+os: SWAPPED DIRECTLY
+os: YOU'LL NEED A
+os: UAE LICENCE
+os: LESSONS + A TEST AT AN
+os: RTA-APPROVED DRIVING SCHOOL
+os: You'll need to get
+TRANSCRIPT CHUNKS (11):
+c0 [0-4.44] If you're Pakistani and you're moving to Dubai, here are three things nobody tells you and I'll
+c1 [4.44-9.36] tell you exactly how to sort them. One, your license. A Pakistani license can't be swapped
+c2 [9.36-15.28] directly. You'll need to get a UAE one. That means lessons and a test at the RTA approved
+c3 [15.28-21.2] driving school. I explained the full process in my Q&A video. It's on my page. Two, your NICOP.
+c4 [21.44-26.44] You do not need to fly home to renew it. Let me tell you how to do this. Download Nadra's
+c5 [26.44-32.56] pack ID app and create an account. Choose an ICO peer renewal. Fill in your details, take your photo
+c6 [32.56-37.52] and pay by card. If they need your fingerprints, they'll ask you to visit a registration center.
+c7 [37.68-43] But most of it is done from your phone. Three, your community. Start with Pakistan Association
+c8 [43-48.2] Dubai in Ood Meitha. How can you do this? Well, you can just walk in or follow their page for
+c9 [48.2-53.18] upcoming events, cultural nights, family days and help when you need it. If you like this video,
+c10 [53.18-56.48] comment Pakistan and I'll send you every link to everything I mentioned.
