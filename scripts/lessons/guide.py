@@ -5,7 +5,9 @@ that guide and are used exactly as given. Nothing here comes from a creator.
 The only links used are the two official pages below.
 """
 GUIDE_SOURCE = "DrivingInstructor.ae guide, February 2026"
-U_AE = "https://u.ae/en/information-and-services/transportation/get-a-driving-licence"
+# James gave .../transportation/get-a-driving-licence, which now returns 404. This
+# is the same page ("Getting a driving licence") at its current address on u.ae.
+U_AE = "https://u.ae/en/information-and-services/transportation/driving-and-licensing/get-a-driving-licence"
 AD_MOBILITY = "https://admobility.gov.ae/en/driver-licensing-services"
 RULE_2027 = "Federal rule from 1 Jan 2027 (Cabinet Resolution 174/2026); Abu Dhabi procedures to be confirmed"
 

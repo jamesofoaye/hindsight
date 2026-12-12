@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T09:00:52+00:00",
+ "generated_at": "2026-12-12T09:12:43+00:00",
  "totals": {
   "posts": 44,
   "creators": 38,
@@ -74,7 +74,7 @@
    "routes": [
     "exchange"
    ],
-   "official_url": "https://u.ae/en/information-and-services/transportation/get-a-driving-licence",
+   "official_url": "https://u.ae/en/information-and-services/transportation/driving-and-licensing/get-a-driving-licence",
    "status": "confirmed"
   },
   {
@@ -96,7 +96,7 @@
    "routes": [
     "exchange"
    ],
-   "official_url": "https://u.ae/en/information-and-services/transportation/get-a-driving-licence",
+   "official_url": "https://u.ae/en/information-and-services/transportation/driving-and-licensing/get-a-driving-licence",
    "status": "confirmed"
   },
   {
@@ -127,7 +127,7 @@
    "routes": [
     "full-course"
    ],
-   "official_url": "https://u.ae/en/information-and-services/transportation/get-a-driving-licence",
+   "official_url": "https://u.ae/en/information-and-services/transportation/driving-and-licensing/get-a-driving-licence",
    "status": "confirmed"
   },
   {
@@ -137,7 +137,7 @@
    "routes": [
     "golden-chance"
    ],
-   "official_url": "https://u.ae/en/information-and-services/transportation/get-a-driving-licence",
+   "official_url": "https://u.ae/en/information-and-services/transportation/driving-and-licensing/get-a-driving-licence",
    "status": "changes-2027"
   },
   {
@@ -147,7 +147,7 @@
    "routes": [
     "full-course"
    ],
-   "official_url": "https://u.ae/en/information-and-services/transportation/get-a-driving-licence",
+   "official_url": "https://u.ae/en/information-and-services/transportation/driving-and-licensing/get-a-driving-licence",
    "status": "changes-2027"
   },
   {
@@ -157,7 +157,7 @@
    "routes": [
     "golden-chance"
    ],
-   "official_url": "https://u.ae/en/information-and-services/transportation/get-a-driving-licence",
+   "official_url": "https://u.ae/en/information-and-services/transportation/driving-and-licensing/get-a-driving-licence",
    "status": "confirmed"
   },
   {
@@ -167,7 +167,7 @@
    "routes": [
     "full-course"
    ],
-   "official_url": "https://u.ae/en/information-and-services/transportation/get-a-driving-licence",
+   "official_url": "https://u.ae/en/information-and-services/transportation/driving-and-licensing/get-a-driving-licence",
    "status": "confirmed"
   },
   {
@@ -1219,7 +1219,7 @@
     "sponsored": false,
     "contradicts_guide": false
    },
-   "guide_note": "Guide: 55 listed countries, same day.",
+   "guide_note": "55 listed countries can exchange, the same day.",
    "proof": [
     {
      "post_id": "cnt_1a5a29f7ef05b9964d93dc695bc7",
@@ -1312,7 +1312,7 @@
     "sponsored": false,
     "contradicts_guide": false
    },
-   "guide_note": "Guide seed: turning up with no eye test.",
+   "guide_note": "Turning up with no eye test is a common mistake.",
    "proof": [
     {
      "post_id": "cnt_82868dbf1980d0b7b88da46591f2",
@@ -1471,7 +1471,7 @@
     "sponsored": false,
     "contradicts_guide": false
    },
-   "guide_note": "Guide seed: skipping the translation.",
+   "guide_note": "Skipping the translation is a common mistake.",
    "proof": [
     {
      "post_id": "cnt_33d3d194459dc950ee71d4521e2a",
@@ -1548,7 +1548,7 @@
     "sponsored": false,
     "contradicts_guide": true
    },
-   "guide_note": "Guide estimate for the traffic file is AED 200. These creators paid through a typing centre or the school, and one figure appears to include school fees.",
+   "guide_note": "The traffic file is estimated at AED 200. These creators paid through a typing centre or the school, and one figure appears to include school fees.",
    "proof": [
     {
      "post_id": "cnt_dda1d2e27a51f4cba31be1d79501",
@@ -1605,7 +1605,7 @@
     "sponsored": false,
     "contradicts_guide": false
    },
-   "guide_note": "Guide estimate for translation is AED 150-200; creators quote AED 70 to 150.",
+   "guide_note": "Translation is estimated at AED 150-200; creators quote AED 70 to 150.",
    "proof": [
     {
      "post_id": "cnt_b2953fc6d5c4dfc4b38bfac36612",
@@ -1721,7 +1721,7 @@
     "sponsored": false,
     "contradicts_guide": false
    },
-   "guide_note": "Guide estimate for Golden Chance is AED 2,500-4,500.",
+   "guide_note": "Golden Chance is estimated at AED 2,500-4,500 in total.",
    "proof": [
     {
      "post_id": "cnt_b2953fc6d5c4dfc4b38bfac36612",
@@ -1772,7 +1772,7 @@
     "sponsored": false,
     "contradicts_guide": false
    },
-   "guide_note": "Guide seed: missing documents.",
+   "guide_note": "Missing documents are a common mistake.",
    "proof": [
     {
      "post_id": "cnt_dd6c1ded1d1c0b578d01f779291a",
@@ -1823,7 +1823,7 @@
     "sponsored": false,
     "contradicts_guide": true
    },
-   "guide_note": "Guide: a listed licence is exchanged the same day with no road test. Two creators say GCC licence holders sit a road test. Not verified.",
+   "guide_note": "A listed licence is exchanged the same day with no road test. Two creators say GCC licence holders sit a road test. Not verified.",
    "proof": [
     {
      "post_id": "cnt_dda1d2e27a51f4cba31be1d79501",
@@ -1865,7 +1865,7 @@
     "sponsored": false,
     "contradicts_guide": false
    },
-   "guide_note": "Guide: Golden Chance is for any valid licence from a non-exchange country, not only 10 countries.",
+   "guide_note": "Golden Chance is for any valid licence from a non-exchange country, not only 10 countries.",
    "proof": [
     {
      "post_id": "cnt_1a5a29f7ef05b9964d93dc695bc7",
@@ -2130,7 +2130,7 @@
     "sponsored": false,
     "contradicts_guide": false
    },
-   "guide_note": "Guide estimate for the full course is AED 5,400-7,500 and 3-6 months. One creator finished in a month and a half.",
+   "guide_note": "The full course is estimated at AED 5,400-7,500 and 3-6 months. One creator finished in a month and a half.",
    "proof": [
     {
      "post_id": "cnt_58c7b1501963cadb4586b325d7f9",
@@ -2300,7 +2300,7 @@
     "sponsored": false,
     "contradicts_guide": true
    },
-   "guide_note": "Guide: practical minimum is 19 lessons at EDC and 13 at YDA.",
+   "guide_note": "The practical minimum is 19 lessons at EDC and 13 at YDA.",
    "proof": [
     {
      "post_id": "cnt_87c4b6005c2b526ff8287399958a",
@@ -2344,7 +2344,7 @@
     "sponsored": false,
     "contradicts_guide": false
    },
-   "guide_note": "Guide seed: underestimating theory.",
+   "guide_note": "Underestimating theory is a common mistake.",
    "proof": [
     {
      "post_id": "cnt_dda1d2e27a51f4cba31be1d79501",
@@ -2402,7 +2402,7 @@
     "sponsored": false,
     "contradicts_guide": true
    },
-   "guide_note": "Guide lists theory at AED 819 (YDA) or 1,019 (EDC). Creators quote about AED 1,300-1,400 for the Golden Chance package; one says that includes the simulator.",
+   "guide_note": "Theory is listed at AED 819 (YDA) or 1,019 (EDC). Creators quote about AED 1,300-1,400 for the Golden Chance package; one says that includes the simulator.",
    "proof": [
     {
      "post_id": "cnt_dd6c1ded1d1c0b578d01f779291a",
@@ -2584,7 +2584,7 @@
     "sponsored": false,
     "contradicts_guide": false
    },
-   "guide_note": "Guide seed: underestimating theory.",
+   "guide_note": "Underestimating theory is a common mistake.",
    "proof": [
     {
      "post_id": "cnt_58c7b1501963cadb4586b325d7f9",
@@ -2710,7 +2710,7 @@
     "sponsored": false,
     "contradicts_guide": false
    },
-   "guide_note": "Cabinet Resolution 174/2026.",
+   "guide_note": "This comes from Cabinet Resolution 174/2026.",
    "proof": []
   },
   {
@@ -2743,7 +2743,7 @@
     "sponsored": false,
     "contradicts_guide": false
    },
-   "guide_note": "Guide: six road sessions.",
+   "guide_note": "Golden Chance has six road sessions.",
    "proof": [
     {
      "post_id": "cnt_dda1d2e27a51f4cba31be1d79501",
@@ -2842,7 +2842,7 @@
     "sponsored": false,
     "contradicts_guide": false
    },
-   "guide_note": "Guide: Golden Chance has no yard training.",
+   "guide_note": "Golden Chance has no yard training.",
    "proof": [
     {
      "post_id": "cnt_35570cd6369b526e6e7b6f9339df",
@@ -3073,7 +3073,7 @@
     "sponsored": false,
     "contradicts_guide": false
    },
-   "guide_note": "Guide estimate for EDC practical is AED 2,982-4,032.",
+   "guide_note": "EDC practical is estimated at AED 2,982-4,032.",
    "proof": [
     {
      "post_id": "cnt_1a5a29f7ef05b9964d93dc695bc7",
@@ -3526,7 +3526,7 @@
     "sponsored": false,
     "contradicts_guide": false
    },
-   "guide_note": "Guide: one road test attempt; a fail means the full course, plus 1-2 months.",
+   "guide_note": "One road test attempt; a fail means the full course, plus 1-2 months.",
    "proof": [
     {
      "post_id": "cnt_dd6c1ded1d1c0b578d01f779291a",
@@ -3584,7 +3584,7 @@
     "sponsored": false,
     "contradicts_guide": true
    },
-   "guide_note": "Guide: a fail means the full course, plus 1-2 months. Creators describe a shorter 'normal chance' (parking training, six road hours, two or three attempts); one says it added four months.",
+   "guide_note": "A fail means the full course, plus 1-2 months. Creators describe a shorter 'normal chance' (parking training, six road hours, two or three attempts); one says it added four months.",
    "proof": [
     {
      "post_id": "cnt_dda1d2e27a51f4cba31be1d79501",
@@ -3981,7 +3981,7 @@
     "sponsored": false,
     "contradicts_guide": false
    },
-   "guide_note": "Guide estimate for the road test is AED 200; one creator paid AED 350 to register.",
+   "guide_note": "The road test is estimated at AED 200; one creator paid AED 350 to register.",
    "proof": [
     {
      "post_id": "cnt_757400e74777fb5a0aa638183da6",
@@ -4538,7 +4538,7 @@
     "sponsored": false,
     "contradicts_guide": false
    },
-   "guide_note": "Guide: examiners mark mirrors, lane discipline, shoulder checks, roundabouts, speed control and pedestrian priority.",
+   "guide_note": "Examiners mark mirrors, lane discipline, shoulder checks, roundabouts, speed control and pedestrian priority.",
    "proof": [
     {
      "post_id": "cnt_a9214a81b6b18f1470a5829ef6a0",
@@ -4803,7 +4803,7 @@
     "sponsored": false,
     "contradicts_guide": false
    },
-   "guide_note": "Cabinet Resolution 174/2026: automatic fail for touching boundaries, rolling back, gear error, not stopping where told, breaking signals, examiner intervention.",
+   "guide_note": "Under Cabinet Resolution 174/2026, an automatic fail for touching boundaries, rolling back, gear error, not stopping where told, breaking signals, examiner intervention.",
    "proof": [
     {
      "post_id": "cnt_d5c06c48782ef250ed159ef46a6e",
@@ -4906,7 +4906,7 @@
     "sponsored": false,
     "contradicts_guide": false
    },
-   "guide_note": "Guide estimate is AED 300 (21+) or 100 (under 21); creators add about AED 15 for delivery.",
+   "guide_note": "The licence is estimated at AED 300 (21+) or 100 (under 21); creators add about AED 15 for delivery.",
    "proof": [
     {
      "post_id": "cnt_b2953fc6d5c4dfc4b38bfac36612",

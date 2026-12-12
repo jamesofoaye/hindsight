@@ -55,3 +55,20 @@ python3 scripts/lessons/build_lessons.py        # data/lessons.json and a printe
 None of these spend Oriane credits.
 
 Python 3.9+, standard library only.
+
+## App (step 3 of 4: web)
+
+Next.js 16 (App Router, static export) + Tailwind v4 at the repo root. Every
+number comes from `data/lessons.json` / `data/transcripts.json` at build time;
+no client-side data fetching.
+
+```sh
+pnpm install
+pnpm dev          # dev server on :3210
+pnpm lint         # eslint
+pnpm typecheck    # tsc --noEmit
+pnpm build        # static export -> out/
+python3 -m http.server 3210 -d out &   # serve the export; the tests need it running
+pnpm test         # playwright click-through, axe and screenshots at 375 and 1440
+python3 scripts/check_links.py   # verify every post/creator/official link
+```
