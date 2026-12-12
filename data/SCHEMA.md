@@ -51,7 +51,7 @@ Every post that was read in full for lessons (theory-quiz videos excluded).
 - `kind`: `story` (own journey), `tips` or `other`.
 - `sponsored`: `"true"`, `"false"` or `"unknown"`. `self_promotion`: true when the creator sells their own lessons.
 - `set`: `current` (published 2026, primary) or `archive` (before 2026, supporting proof only).
-- `thumbnail_url`, `creator_picture_url`: image links on Oriane's static host (links only; nothing is downloaded). `duration_seconds`: video length or null. `platform_type`: e.g. `video`, `short`, `reel`.
+- `thumbnail_url`: for YouTube, YouTube's own thumbnail for the video (`embed.poster_url`); otherwise Oriane's thumbnail. `oriane_thumbnail_url`: Oriane's thumbnail (the first frame, often dark). `creator_picture_url`: on Oriane's static host. Links only; nothing is downloaded. `duration_seconds`: video length or null. `platform_type`: e.g. `video`, `short`, `reel`.
 - `embed`: `{url, allowed, reason, supports_start}` from `data/embeds.json` (`scripts/lessons/check_embeds.py`, then `check_instagram_embeds.mjs`). `url` is the platform's official embed address. `allowed` is false when the creator or platform does not permit playing in place; `reason` then says why, in words that can be shown. `supports_start`: true for YouTube, where `?start=<seconds>` opens the video at the quote.
 
 ## lessons[]
@@ -73,7 +73,7 @@ Every post that was read in full for lessons (theory-quiz videos excluded).
 - `flags.single_source`: one creator or none backs it.
 - `flags.sponsored`: every backing post is sponsored or self-promotion, so there is no independent voice.
 - `flags.contradicts_guide`: what creators say differs from the guide; `guide_note` says how.
-- `proof`: up to 3, different creators first, then most views, then newest: `{post_id, creator_handle, quote, quote_en, timestamp, source}`. `quote` is word for word in the original language; `quote_en` is the translation. `timestamp` is the start, in seconds, of the transcript chunk the quote is in, or null when the quote is from the caption, title or on-screen text (`source` says which).
+- `proof`: up to 3, chosen different creators first, then most views, then newest; within those three, posts that can be played in place (`embed.allowed`) are listed first: `{post_id, creator_handle, quote, quote_en, timestamp, source}`. `quote` is word for word in the original language; `quote_en` is the translation. `timestamp` is the start, in seconds, of the transcript chunk the quote is in, or null when the quote is from the caption, title or on-screen text (`source` says which).
 
 ## why_people_fail[]
 `{lesson_id, rank}`: lessons on the yard test, road test and Golden Chance road test that describe a test mistake, ranked by number of creators, then total views. Rank 1 is the most-backed reason.

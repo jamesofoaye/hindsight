@@ -107,3 +107,128 @@ export function chunkRange(
   const chunk = t.chunks.find((c) => c.start === timestamp);
   return chunk ? { start: chunk.start, end: chunk.end } : undefined;
 }
+
+export interface ProofView {
+  proof: import("./types").Proof;
+  post: Post;
+  /** End of the transcript chunk the quote sits in; null when no timestamp. */
+  end: number | null;
+}
+
+/** A lesson with its proofs joined to their posts, for the reader. */
+export interface ReaderLesson {
+  lesson: Lesson;
+  proofs: ProofView[];
+  /** The post a cost_claim quote came from, when present. */
+  costPost: Post | null;
+}
+
+const readerCache = new Map<string, ReaderLesson>();
+
+export function readerLesson(lessonId: string): ReaderLesson | undefined {
+  const cached = readerCache.get(lessonId);
+  if (cached) return cached;
+  const lesson = lessonById.get(lessonId);
+  if (!lesson) return undefined;
+  const rl: ReaderLesson = {
+    lesson,
+    costPost: lesson.cost_claim
+      ? (postById.get(lesson.cost_claim.post_id) ?? null)
+      : null,
+    proofs: lesson.proof
+      .map((pr) => {
+        const post = postById.get(pr.post_id);
+        if (!post) return null;
+        const range =
+          pr.timestamp !== null ? chunkRange(pr.post_id, pr.timestamp) : undefined;
+        return { proof: pr, post, end: range ? range.end : null };
+      })
+      .filter((x): x is ProofView => x !== null),
+  };
+  readerCache.set(lessonId, rl);
+  return rl;
+}
+
+/** Feed lessons: real creators, still current, newest first by views. */
+export function storyLessons(limit: number): Lesson[] {
+  return data.lessons
+    .filter((l) => l.source !== "guide" && !l.flags.stale && l.proof.length > 0)
+    .sort((a, b) => b.views - a.views)
+    .slice(0, limit);
+}
+
+/** The strongest "people got stuck here" lesson for a step, if any. */
+export function stuckLesson(stepId: string): Lesson | undefined {
+  return lessonsForStep(stepId).find(
+    (l) => l.type === "mistake" && l.source !== "guide" && l.creators >= 2,
+  );
+}
+
+/** The versus lesson that belongs to a step (own step_id only). */
+export function versusLessonForStep(stepId: string): Lesson | undefined {
+  return data.lessons.find((l) => l.versus !== null && l.step_id === stepId);
+}
+
+/** Lessons worth showing to someone who just failed a test. */
+export function afterFailLessons(): Lesson[] {
+  return data.lessons
+    .filter((l) => l.after_fail)
+    .sort((a, b) => b.creators - a.creators || b.views - a.views);
+}
+
+/** Top lesson on a step matching a predicate, by creators then views. */
+export function topLessonForStep(
+  stepId: string,
+  match: (l: Lesson) => boolean,
+): Lesson | undefined {
+  return data.lessons
+    .filter((l) => l.step_id === stepId && match(l))
+    .sort((a, b) => b.creators - a.creators || b.views - a.views)[0];
+}
+
+export function versusLessons(): Lesson[] {
+  return data.lessons
+    .filter((l) => l.versus !== null)
+    .sort((a, b) => b.creators - a.creators || b.views - a.views);
+}
+
+/** Every lesson joined to its proof posts; passed once to the reader. */
+export function allReaderLessons(): Record<string, ReaderLesson> {
+  const out: Record<string, ReaderLesson> = {};
+  for (const l of data.lessons) {
+    const rl = readerLesson(l.id);
+    if (rl) out[l.id] = rl;
+  }
+  return out;
+}
+
+/**
+ * Home feed: lessons with real, current proof, one card per creator.
+ * Walk lessons by views desc; for each take its first proof whose creator is
+ * not already shown (preferring posts from the current set); skip if none.
+ */
+export function storyPicks(
+  limit: number,
+): { rl: ReaderLesson; proofIdx: number }[] {
+  const seen = new Set<string>();
+  const out: { rl: ReaderLesson; proofIdx: number }[] = [];
+  const lessons = data.lessons
+    .filter((l) => l.source !== "guide" && !l.flags.stale && l.proof.length > 0)
+    .sort((a, b) => b.views - a.views);
+  for (const l of lessons) {
+    const rl = readerLesson(l.id);
+    if (!rl || rl.proofs.length === 0) continue;
+    let pick = rl.proofs.findIndex(
+      (pv) => !seen.has(pv.post.creator_handle) && pv.post.set === "current",
+    );
+    if (pick === -1)
+      pick = rl.proofs.findIndex(
+        (pv) => !seen.has(pv.post.creator_handle),
+      );
+    if (pick === -1) continue;
+    seen.add(rl.proofs[pick].post.creator_handle);
+    out.push({ rl, proofIdx: pick });
+    if (out.length >= limit) break;
+  }
+  return out;
+}

@@ -7,6 +7,10 @@ import { Geist, Instrument_Serif } from "next/font/google";
 import type { ReactNode } from "react";
 import { SiteFooter } from "@/components/ui/SiteFooter";
 import { SiteHeader } from "@/components/ui/SiteHeader";
+import { BottomTabs } from "@/components/ui/BottomTabs";
+import { ReaderProvider } from "@/features/reader/ReaderContext";
+import { ReaderOverlay } from "@/features/reader/ReaderOverlay";
+import { allReaderLessons } from "@/lib/data";
 import "./globals.css";
 
 const geist = Geist({
@@ -55,9 +59,14 @@ export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="en" className={`${geist.variable} ${instrument.variable}`}>
       <body className="flex min-h-dvh flex-col">
-        <SiteHeader />
-        <main className="flex-1">{children}</main>
-        <SiteFooter />
+        <ReaderProvider items={allReaderLessons()}>
+          <SiteHeader />
+          {/* pb-20 keeps content clear of the phone tab bar. */}
+          <main className="flex-1 pb-20 md:pb-0">{children}</main>
+          <SiteFooter />
+          <BottomTabs />
+          <ReaderOverlay />
+        </ReaderProvider>
       </body>
     </html>
   );

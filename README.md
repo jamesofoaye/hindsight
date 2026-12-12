@@ -34,6 +34,18 @@ python3 details.py    # posts in data/raw/selection.json at full detail, 48 cred
 python3 build.py
 ```
 
+## How the app is organised
+
+One question on the home page ("Where are you?") leads to a path (`/path/<id>/`): a journey with
+progress kept on the device. Every lesson opens a reader that plays the creator's video in place
+(YouTube at the quote's second, TikTok and Instagram through their official embeds): a bottom sheet
+on a phone, a sticky pane beside the journey on a desktop. `/why-people-fail/` and
+`/creators-vs-guide/` use the same reader. The reader lives in `features/reader/`.
+
+Embed data: `python3 scripts/lessons/check_embeds.py`, then
+`node scripts/lessons/check_instagram_embeds.mjs`, then `python3 scripts/lessons/build_lessons.py`.
+Run the tests against the live site with `BASE_URL=https://hindsight-green-one.vercel.app pnpm test`.
+
 ## Lessons (step 2 of 4)
 
 `data/lessons.json` turns the posts into lessons per step of the three routes

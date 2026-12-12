@@ -76,6 +76,20 @@ export interface Post {
   title: string | null;
   applies_in_abu_dhabi: string | null;
   proof_in_lessons: number;
+  thumbnail_url: string | null;
+  oriane_thumbnail_url: string | null;
+  creator_picture_url: string | null;
+  duration_seconds: number | null;
+  platform_type: string | null;
+  embed: Embed;
+}
+
+export interface Embed {
+  url: string;
+  allowed: boolean;
+  reason: string | null;
+  supports_start: boolean;
+  poster_url: string | null;
 }
 
 export interface Flags {
@@ -122,6 +136,14 @@ export interface Lesson {
   flags: Flags;
   guide_note: string | null;
   proof: Proof[];
+  after_fail: boolean;
+  versus: Versus | null;
+}
+
+export interface Versus {
+  topic: string;
+  creators: string;
+  guide: string;
 }
 
 export interface WhyFail {

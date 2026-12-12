@@ -95,6 +95,10 @@ def build(posts: dict, transcripts: dict, reads: dict) -> dict:
                 chosen.append(m)
                 seen.add(m["post"]["creator"]["handle"])
         chosen += [m for m in ranked if m not in chosen]
+        # Same three proofs, but ones that can be played in place come first, so
+        # the app never opens a lesson on a video its creator has blocked from embedding.
+        embeds_allowed = json.loads((ROOT / "data/embeds.json").read_text())["posts"]
+        chosen = sorted(chosen[:3], key=lambda m: not embeds_allowed[m["post"]["id"]]["allowed"])
         proof = [{"post_id": m["post"]["id"], "creator_handle": m["post"]["creator"]["handle"],
                   "quote": m["lesson"]["proof"]["quote"], "quote_en": m["lesson"]["proof"]["quote_en"],
                   "timestamp": timestamp_of(transcripts[m["post"]["id"]], m["lesson"]["proof"]["src"]),
@@ -166,7 +170,8 @@ def build(posts: dict, transcripts: dict, reads: dict) -> dict:
         "set": p["set"], "self_promotion": p.get("self_promotion", False), "title": p["title"],
         "applies_in_abu_dhabi": p.get("applies_in_abu_dhabi"), "proof_in_lessons": lesson_count.get(p["id"], 0),
         # For playing the video in place: links only, nothing is downloaded.
-        "thumbnail_url": p.get("thumbnail_url"), "creator_picture_url": p["creator"].get("picture_url"),
+        "thumbnail_url": embeds[p["id"]].get("poster_url") or p.get("thumbnail_url"),
+        "oriane_thumbnail_url": p.get("thumbnail_url"), "creator_picture_url": p["creator"].get("picture_url"),
         "duration_seconds": p.get("duration_seconds"), "platform_type": p.get("platform_type"),
         "embed": embeds[p["id"]],
     } for p in used_posts]

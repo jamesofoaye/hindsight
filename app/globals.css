@@ -10,6 +10,7 @@
   --color-accent: #0B6E5F;
   --color-accent-soft: #E6F2EF;
   --color-accent-ink: #084F45;
+  --color-night: #101214;
 
   --font-sans: var(--font-geist), ui-sans-serif, system-ui, sans-serif;
   --font-display: var(--font-instrument-serif), ui-serif, Georgia, serif;
@@ -44,4 +45,22 @@ details > summary {
 }
 details > summary::-webkit-details-marker {
   display: none;
+}
+
+/* Reader sheet / modal motion. All off under prefers-reduced-motion. */
+@keyframes sheet-up {
+  from { transform: translateY(24px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+.anim-sheet { animation: sheet-up 220ms ease-out; }
+.anim-fade { animation: fade-in 180ms ease-out; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .anim-sheet, .anim-fade { animation: none; }
+  *, *::before, *::after { transition-duration: 0.01ms !important; }
 }

@@ -10,15 +10,22 @@ const PATHS: Record<Platform, string> = {
   tiktok: siTiktok.path,
 };
 
-
-
-export function PlatformIcon({ platform }: { platform: Platform }) {
+export function PlatformIcon({
+  platform,
+  className = "h-4 w-4",
+  label = false,
+}: {
+  platform: Platform;
+  className?: string;
+  /** Set when the icon is the only carrier of the platform name. */
+  label?: boolean;
+}) {
   return (
     <svg
-      role="img"
-      aria-label={copy.platforms[platform]}
+      role={label ? "img" : "presentation"}
+      aria-label={label ? copy.platforms[platform] : undefined}
       viewBox="0 0 24 24"
-      className="h-4 w-4 fill-current text-ink-soft"
+      className={`fill-current ${className}`}
     >
       <path d={PATHS[platform]} />
     </svg>

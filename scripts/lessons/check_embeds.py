@@ -37,21 +37,24 @@ def check(post: dict) -> dict:
         allowed = bool(flag) and flag.group(1) == "true"
         reason = None if allowed else ("The creator has turned off playing this video on other sites."
                                        if flag else f"Could not confirm (HTTP {status}).")
+        # YouTube's own thumbnail for the post: Oriane's is the first frame, which is often black.
+        big = f"https://i.ytimg.com/vi/{pid}/maxresdefault.jpg"
+        poster = big if get(big)[0] == 200 else f"https://i.ytimg.com/vi/{pid}/hqdefault.jpg"
         return {"url": f"https://www.youtube-nocookie.com/embed/{pid}", "allowed": allowed, "reason": reason,
-                "supports_start": True}
+                "supports_start": True, "poster_url": poster}
     if platform == "tiktok":
         status, body = get(f"https://www.tiktok.com/oembed?url={post['url']}")
         allowed = status == 200 and '"type":"video"' in body.replace(" ", "")
         return {"url": f"https://www.tiktok.com/player/v1/{pid}", "allowed": allowed,
                 "reason": None if allowed else f"TikTok did not offer an embed for this post (HTTP {status}).",
-                "supports_start": False}
+                "supports_start": False, "poster_url": None}
     kind = "reel" if post.get("platform_type") == "reel" else "p"
     url = f"https://www.instagram.com/{kind}/{pid}/embed/"
     status, html = get(url)
     allowed = status == 200 and "EmbeddedMedia" in html
     return {"url": url, "allowed": allowed,
             "reason": None if allowed else f"Instagram did not offer an embed for this post (HTTP {status}).",
-            "supports_start": False}
+            "supports_start": False, "poster_url": None}
 
 
 if __name__ == "__main__":
