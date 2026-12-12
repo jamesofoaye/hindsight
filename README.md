@@ -1,10 +1,47 @@
 # Hindsight
 
-Their hindsight, your foresight. A mobile-first app that turns real TikTok,
-Instagram and YouTube posts about getting an Abu Dhabi driving licence into a
-plan: your route, the steps, the lessons people learned, and proof clips.
+**Their hindsight, your foresight.**
 
-Built for Gather the Feeds (Cognition x Oriane x Mobbin, Dubai), Open track.
+Live: **https://hindsight-uae.vercel.app**
+
+Hindsight turns real TikTok, Instagram and YouTube posts from people who got an Abu Dhabi driving
+licence into a plan for you. Answer three questions (do you have a licence, have you driven, have you
+failed a test) and get your route, steps, guide cost and time ranges, and the mistakes people like you
+made. Every lesson is backed by the creator's own words, and the video plays inside the app, cued to
+the second they say it.
+
+- **Personal plan:** three taps, shareable as a link, with the guide's list of 55 exchange countries.
+- **Watch the moments:** a vertical, Reels-style feed of the exact clips behind each lesson.
+- **Search:** every word people said, across lessons and transcripts, opening the video at that moment.
+- **Where people fail** and **What the guide gets wrong:** ranked mistakes and creator vs guide disagreements.
+
+Built for Gather the Feeds (Cognition x Oriane x Mobbin, Dubai). Not official advice; check TAMM and your school.
+
+## How the data was collected
+
+All content comes from [Oriane](https://www.oriane.xyz)'s API: semantic searches over TikTok and
+Instagram posts, plus Abu Dhabi YouTube videos fetched through Oriane by link. Oriane returned each
+post's creator, views, date, full transcript with timestamps, and on-screen text.
+
+From 44 posts by 38 creators (1.96M views) we pulled 83 lessons across 14 steps. Every creator quote is
+machine-checked word for word against its transcript, lessons are worded as "creators say", and each
+one carries honest flags (older story, single creator, sponsored, disagrees with the guide). Routes and
+cost estimates come from the DrivingInstructor.ae guide and are labelled "guide estimate". Nothing is
+typed in by hand. The raw Oriane responses are saved in `data/raw/`, so the app rebuilds without
+spending credits.
+
+## Run it locally
+
+Needs Node 20+ and pnpm. No environment variables or API keys are needed to run the app.
+
+```sh
+pnpm install
+pnpm build                                  # static export to out/
+python3 -m http.server 3210 -d out          # open http://localhost:3210
+```
+
+Or `pnpm dev` for development. Checks: `pnpm lint`, `pnpm typecheck`, and with the server above running,
+`pnpm exec playwright test`.
 
 ## Data (step 1 of 4: collect)
 
@@ -36,7 +73,7 @@ python3 build.py
 
 ## How the app is organised
 
-One question on the home page ("Where are you?") leads to a path (`/path/<id>/`): a journey with
+Three questions on the home page lead to `/plan/`, which leads to a path (`/path/<id>/`): a journey with
 progress kept on the device. Every lesson opens a reader that plays the creator's video in place
 (YouTube at the quote's second, TikTok and Instagram through their official embeds): a bottom sheet
 on a phone, a sticky pane beside the journey on a desktop. `/why-people-fail/` and
