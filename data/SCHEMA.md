@@ -51,9 +51,11 @@ Every post that was read in full for lessons (theory-quiz videos excluded).
 - `kind`: `story` (own journey), `tips` or `other`.
 - `sponsored`: `"true"`, `"false"` or `"unknown"`. `self_promotion`: true when the creator sells their own lessons.
 - `set`: `current` (published 2026, primary) or `archive` (before 2026, supporting proof only).
+- `thumbnail_url`, `creator_picture_url`: image links on Oriane's static host (links only; nothing is downloaded). `duration_seconds`: video length or null. `platform_type`: e.g. `video`, `short`, `reel`.
+- `embed`: `{url, allowed, reason, supports_start}` from `data/embeds.json` (`scripts/lessons/check_embeds.py`, then `check_instagram_embeds.mjs`). `url` is the platform's official embed address. `allowed` is false when the creator or platform does not permit playing in place; `reason` then says why, in words that can be shown. `supports_start`: true for YouTube, where `?start=<seconds>` opens the video at the quote.
 
 ## lessons[]
-`{id, step_id, type, text, do_instead, cost_claim, creators, views, newest, languages[], flags, proof[]}` plus `source`, `fail_reason`, `also_steps`, `guide_note`.
+`{id, step_id, type, text, do_instead, cost_claim, creators, views, newest, languages[], flags, proof[]}` plus `source`, `fail_reason`, `also_steps`, `guide_note`, `after_fail`, `versus`.
 - `id`: `L01`, `L02`, ... stable for one build.
 - `step_id`: the step the lesson belongs to. General lessons sit on the closest step (totals on `enrol-school` or `traffic-file`, nerves on the road test).
 - `type`: `mistake` (went wrong, or a warning) or `worked` (did work, or is recommended).
@@ -64,6 +66,8 @@ Every post that was read in full for lessons (theory-quiz videos excluded).
 - `languages`: spoken languages of the backing posts.
 - `source`: `creators`, `guide` or `both`.
 - `also_steps`: other step ids the lesson also applies to (road test conduct holds for the Golden Chance road test too). Show the lesson on `step_id` and on each of these.
+- `after_fail`: true for lessons worth showing to someone who has just failed a test.
+- `versus`: only on lessons that contradict the guide: `{topic, creators, guide}`, the disagreement in a few words per side (e.g. "AED 350 to 1,300" against "AED 200").
 - `fail_reason`: for test mistakes, one of `mirrors`, `lane_discipline`, `shoulder_checks`, `roundabouts`, `speed_control`, `pedestrian_priority`, `hesitation`, `signals`, `stopping`, `parking_boundary`, `rolling_back`, `gear_error`, `examiner_intervention`, `seatbelt_setup`, `nerves`, `other`; else null.
 - `flags.stale`: the newest proof is older than 2026.
 - `flags.single_source`: one creator or none backs it.

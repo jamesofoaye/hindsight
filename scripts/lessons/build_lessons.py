@@ -117,6 +117,8 @@ def build(posts: dict, transcripts: dict, reads: dict) -> dict:
             problems.append(f"{merged['key']}: text must start with {prefix!r}")
         if len(text.split()) >= 20:
             problems.append(f"{merged['key']}: text has {len(text.split())} words (must be under 20)")
+        if bool(merged.get("contradicts_guide")) != bool(merged.get("versus")):
+            problems.append(f"{merged['key']}: versus must be set exactly when contradicts_guide is")
         if merged["step_id"] not in step_order or merged["type"] not in ("mistake", "worked"):
             problems.append(f"{merged['key']}: bad step_id or type")
         lessons.append({
@@ -127,6 +129,8 @@ def build(posts: dict, transcripts: dict, reads: dict) -> dict:
                                  for m in members} - {None}),
             "source": source, "fail_reason": merged.get("fail_reason"),
             "also_steps": merged.get("also_steps") or [],
+            "after_fail": bool(merged.get("after_fail")),
+            "versus": merged.get("versus"),
             "flags": {
                 "stale": bool(newest) and newest < FRESH_FROM,
                 "single_source": len(creators) <= 1,
@@ -151,6 +155,7 @@ def build(posts: dict, transcripts: dict, reads: dict) -> dict:
     for l in lessons:
         for pid in {p["post_id"] for p in l["proof"]}:
             lesson_count[pid] = lesson_count.get(pid, 0) + 1
+    embeds = json.loads((ROOT / "data/embeds.json").read_text())["posts"]
     used_posts = [posts[read["post_id"]] for read in reads.values()]
     used_posts.sort(key=lambda p: (p["set"] != "current", -(p["views"] or 0)))
     out_posts = [{
@@ -160,6 +165,10 @@ def build(posts: dict, transcripts: dict, reads: dict) -> dict:
         "emirate": p["emirate"], "school": p["school"], "kind": p["kind"], "sponsored": p["sponsored"],
         "set": p["set"], "self_promotion": p.get("self_promotion", False), "title": p["title"],
         "applies_in_abu_dhabi": p.get("applies_in_abu_dhabi"), "proof_in_lessons": lesson_count.get(p["id"], 0),
+        # For playing the video in place: links only, nothing is downloaded.
+        "thumbnail_url": p.get("thumbnail_url"), "creator_picture_url": p["creator"].get("picture_url"),
+        "duration_seconds": p.get("duration_seconds"), "platform_type": p.get("platform_type"),
+        "embed": embeds[p["id"]],
     } for p in used_posts]
     dates = sorted(p["published"] for p in out_posts)
     return {

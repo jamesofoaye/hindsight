@@ -6,6 +6,9 @@ marks a lesson the DrivingInstructor.ae guide also gives; a seed with no
 members is guide-only. `also_steps` lists other steps the lesson applies to
 (road test conduct holds for the Golden Chance road test too).
 `show_cost: False` hides a member's amount when it is about something else.
+`versus` (only on lessons that contradict the guide) is the disagreement in a
+few words per side, for the "Creators vs the guide" view. `after_fail` marks
+lessons shown to someone who has just failed a test.
 """
 GC_TEST = ["gc-road-test"]
 
@@ -47,7 +50,7 @@ MERGED = [
      "text": "Creators say open the traffic file yourself in TAMM with UAE Pass; typing centres charge more.",
      "do_instead": "Set up UAE Pass, then open the file in the TAMM app for the official fee.",
      "members": ["695bc7#0", "2c8e5c#1", "9b41a9#0", "9b41a9#1", "79291a#4", "0d465d#0", "cd3734#1"]},
-    {"key": "file-cost-more", "step_id": "traffic-file", "type": "mistake", "contradicts_guide": True,
+    {"key": "file-cost-more", "versus": {"topic": "Opening the traffic file", "creators": "AED 350 to 1,300", "guide": "AED 200"}, "step_id": "traffic-file", "type": "mistake", "contradicts_guide": True,
      "text": "Creators say opening the file cost them AED 350 to 1,300 through a centre or the school.",
      "do_instead": "Pay the official fee in TAMM, and ask what any extra covers before paying.",
      "guide_note": "The traffic file is estimated at AED 200. These creators paid through a typing centre or "
@@ -85,7 +88,7 @@ MERGED = [
     {"key": "gc-wait-a-day", "step_id": "traffic-file", "type": "worked",
      "text": "Creators say about a day passes after the file opens before the next step can start.",
      "do_instead": None, "members": ["9b49ea#2"]},
-    {"key": "gcc-licence-route", "step_id": "traffic-file", "type": "worked", "contradicts_guide": True,
+    {"key": "gcc-licence-route", "versus": {"topic": "GCC licence holders", "creators": "Sit a road test", "guide": "Exchange, no road test"}, "step_id": "traffic-file", "type": "worked", "contradicts_guide": True,
      "show_cost": False,
      "text": "Creators say GCC licence holders skip the classes and go straight to a road test.",
      "do_instead": "Confirm your own route with the licensing service before paying anyone.",
@@ -111,7 +114,7 @@ MERGED = [
     {"key": "mussafah-is-far", "step_id": "enrol-school", "type": "mistake",
      "text": "Creators say the Mussafah school is a long trip; one paid AED 140 per return taxi.",
      "do_instead": "Count travel to the school into your budget and your choice of school.", "members": ["99958a#3"]},
-    {"key": "fewer-lessons-if-experienced", "step_id": "enrol-school", "type": "worked", "contradicts_guide": True,
+    {"key": "fewer-lessons-if-experienced", "versus": {"topic": "Lessons for an experienced driver", "creators": "8 lessons", "guide": "19 at EDC, 13 at YDA"}, "step_id": "enrol-school", "type": "worked", "contradicts_guide": True,
      "text": "Creators say an experienced driver was given eight lessons, done in an intensive three-day package.",
      "do_instead": "Ask the school how many lessons your experience level requires.",
      "guide_note": "The practical minimum is 19 lessons at EDC and 13 at YDA.",
@@ -149,7 +152,7 @@ MERGED = [
     {"key": "gc-theory-online-drags", "step_id": "gc-theory", "type": "worked",
      "text": "Creators say online theory is convenient, but set a finish date or it drags on.",
      "do_instead": "Book the theory exam date as soon as the classes are done.", "members": ["0d465d#3", "f6602f#2"]},
-    {"key": "gc-theory-package-cost", "step_id": "gc-theory", "type": "worked", "contradicts_guide": True,
+    {"key": "gc-theory-package-cost", "versus": {"topic": "Golden Chance theory package", "creators": "AED 1,300 to 1,400", "guide": "AED 819 (YDA) or 1,019 (EDC)"}, "step_id": "gc-theory", "type": "worked", "contradicts_guide": True,
      "text": "Creators say the Golden Chance theory package cost them about AED 1,300 to 1,400.",
      "do_instead": "Study the official app; the fee is paid again if you fail.",
      "guide_note": "Theory is listed at AED 819 (YDA) or 1,019 (EDC). Creators quote about AED 1,300-1,400 for "
@@ -179,12 +182,12 @@ MERGED = [
      "do_instead": "Book all six as soon as theory is passed.", "members": []},
 
     # --- Golden Chance road test ---
-    {"key": "gc-one-attempt", "step_id": "gc-road-test", "type": "mistake",
+    {"key": "gc-one-attempt", "after_fail": True, "step_id": "gc-road-test", "type": "mistake",
      "text": "Creators say Golden Chance is one attempt; failing put them on a longer, costlier route.",
      "do_instead": "Only book the single attempt when your instructor says you are ready.",
      "guide_note": "One road test attempt; a fail means the full course, plus 1-2 months.",
      "members": ["79291a#0", "0bb7e7#1", "99958a#14", "183da6#7"]},
-    {"key": "gc-after-a-fail", "step_id": "gc-road-test", "type": "mistake", "contradicts_guide": True,
+    {"key": "gc-after-a-fail", "after_fail": True, "versus": {"topic": "After a Golden Chance fail", "creators": "Parking training, then 2 or 3 more attempts", "guide": "The full course, plus 1-2 months"}, "step_id": "gc-road-test", "type": "mistake", "contradicts_guide": True,
      "text": "Creators say after a Golden Chance fail they did parking training, then got more road test attempts.",
      "do_instead": "Ask the school exactly what a fail triggers before you sit the test.",
      "guide_note": "A fail means the full course, plus 1-2 months. Creators describe a shorter 'normal "
@@ -205,7 +208,7 @@ MERGED = [
     {"key": "change-instructor", "step_id": "practical", "type": "worked",
      "text": "Creators say change instructor if their style is not working; a harsh one nearly made a learner quit.",
      "do_instead": "Ask the school for a different instructor early.", "members": ["a1cb87#0", "6591f2#5"]},
-    {"key": "extra-lessons-before-test", "step_id": "practical", "type": "worked",
+    {"key": "extra-lessons-before-test", "after_fail": True, "step_id": "practical", "type": "worked",
      "text": "Creators say take a few extra lessons before a test if you do not feel ready.",
      "do_instead": "Book three to five extra classes rather than rushing the test.", "members": ["a1cb87#1", "6591f2#6"]},
     {"key": "road-lesson-price", "step_id": "practical", "type": "worked",
@@ -233,7 +236,7 @@ MERGED = [
      "text": "Creators say the yard test is parallel and reverse parking, with hill start and sudden braking practised.",
      "do_instead": "Practise all of them in lessons before booking.",
      "members": ["2c8e5c#2", "a973b1#3", "99958a#7", "94e83b#2"]},
-    {"key": "yard-fail-refresher", "step_id": "yard-test", "type": "mistake",
+    {"key": "yard-fail-refresher", "after_fail": True, "step_id": "yard-test", "type": "mistake",
      "text": "Creators say a failed parking test means a paid refresher class before the retake.",
      "do_instead": "Practise parallel and 90 degree parking until it is routine.", "members": ["25d7f9#3"]},
     {"key": "yard-training-packages", "step_id": "yard-test", "type": "worked",
@@ -327,11 +330,11 @@ MERGED = [
      "guide_note": "Examiners mark mirrors, lane discipline, shoulder checks, roundabouts, speed control and "
                    "pedestrian priority.",
      "members": ["9ef6a0#0", "69da58#4"]},
-    {"key": "practise-test-roads", "step_id": "road-test", "type": "worked", "also_steps": GC_TEST,
+    {"key": "practise-test-roads", "after_fail": True, "step_id": "road-test", "type": "worked", "also_steps": GC_TEST,
      "text": "Creators say practise on the actual test roads and ask your instructor what examiners look for.",
      "do_instead": "Spend your last sessions on the routes around the test centre.",
      "members": ["a1cb87#3", "f6602f#7", "25d7f9#4"]},
-    {"key": "stay-calm", "step_id": "road-test", "type": "worked", "also_steps": GC_TEST,
+    {"key": "stay-calm", "after_fail": True, "step_id": "road-test", "type": "worked", "also_steps": GC_TEST,
      "text": "Creators say steady yourself before the test: breathe, stay calm, stick to the basics.",
      "do_instead": "Find a routine that settles you and use it on test morning.",
      "members": ["9ede8f#0", "25d7f9#6", "6591f2#8"]},
@@ -345,11 +348,11 @@ MERGED = [
     {"key": "ask-examiner-to-repeat", "step_id": "road-test", "type": "mistake", "also_steps": GC_TEST,
      "text": "Creators say mishearing the examiner's instruction nearly cost one learner the test.",
      "do_instead": "Ask the examiner to repeat anything you did not catch.", "members": ["94e83b#5"]},
-    {"key": "learn-from-a-fail", "step_id": "road-test", "type": "worked", "also_steps": GC_TEST,
+    {"key": "learn-from-a-fail", "after_fail": True, "step_id": "road-test", "type": "worked", "also_steps": GC_TEST,
      "text": "Creators say after a fail, name the exact mistake and fix it, instead of blaming the examiner.",
      "do_instead": "Go through your last test's mistakes with your instructor before rebooking.",
      "members": ["9ef6a0#1", "5123be#6"]},
-    {"key": "every-fail-costs", "step_id": "road-test", "type": "mistake", "also_steps": GC_TEST,
+    {"key": "every-fail-costs", "after_fail": True, "step_id": "road-test", "type": "mistake", "also_steps": GC_TEST,
      "text": "Creators say every failed road test means paying again for extra training and a new test.",
      "do_instead": "Budget for one retake so a fail does not stop you.",
      "members": ["5123be#5", "695bc7#4", "6591f2#10", "a973b1#7", "2a92b8#5"]},
