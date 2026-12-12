@@ -22,6 +22,11 @@ Nothing is invented: every creator lesson has at least one quote copied from a p
 | `lessons` | array | merged lessons |
 | `why_people_fail` | array | `[{lesson_id, rank}]`, yard and road test mistakes, most-backed first |
 
+## guide
+`{source, costs_label, costs[], rule_2027, examiners_mark[]}`
+- `costs[]`: `{item, step_id, step_ids[], aed}`. `aed` is text as the guide gives it (it can be a range or two schools' prices). Show a cost on every step in `step_ids`, always with `costs_label` ("guide estimate").
+- `rule_2027`: `{label, pass_mark_percent, automatic_fails[]}`.
+
 ## totals
 `posts` = number of posts in `posts`; `creators` = distinct creators; `views` = sum of their views; `from` / `to` = oldest and newest `published` date (YYYY-MM-DD).
 

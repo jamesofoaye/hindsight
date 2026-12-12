@@ -6,3 +6,11 @@ __pycache__/
 CLAUDE.local.md
 AGENTS.local.md
 .DS_Store
+node_modules/
+.next/
+out/
+test-results/
+playwright-report/
+next-env.d.ts
+*.tsbuildinfo
+.vercel/

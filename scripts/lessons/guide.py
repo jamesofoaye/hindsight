@@ -45,17 +45,18 @@ STEPS = [
     {"id": "licence-issue", "order": 14, "title": "Licence issued", "official_url": AD_MOBILITY, "status": "confirmed"},
 ]
 
-# AED, all "guide estimate".
+# AED, all "guide estimate". step_ids lists every step the cost is shown on: the
+# Golden Chance steps share the guide's theory, permit and road test figures.
 COSTS = [
-    {"item": "Eye test", "step_id": "eye-test", "aed": "100"},
-    {"item": "Traffic file", "step_id": "traffic-file", "aed": "200"},
-    {"item": "Theory", "step_id": "theory", "aed": "819 (YDA) / 1,019 (EDC)"},
-    {"item": "Practical", "step_id": "practical", "aed": "from 1,774.50 (YDA) / 2,982-4,032 (EDC)"},
-    {"item": "Learner permit", "step_id": "practical", "aed": "100"},
-    {"item": "Road test", "step_id": "road-test", "aed": "200"},
-    {"item": "Licence", "step_id": "licence-issue", "aed": "100 (under 21) or 300 (21+)"},
-    {"item": "Exchange", "step_id": "ex-exchange", "aed": "600"},
-    {"item": "Translation", "step_id": "ex-translation", "aed": "150-200"},
+    {"item": "Eye test", "step_id": "eye-test", "step_ids": ["eye-test"], "aed": "100"},
+    {"item": "Traffic file", "step_id": "traffic-file", "step_ids": ["traffic-file"], "aed": "200"},
+    {"item": "Theory", "step_id": "theory", "step_ids": ["theory", "gc-theory"], "aed": "819 (YDA) / 1,019 (EDC)"},
+    {"item": "Practical", "step_id": "practical", "step_ids": ["practical"], "aed": "from 1,774.50 (YDA) / 2,982-4,032 (EDC)"},
+    {"item": "Learner permit", "step_id": "practical", "step_ids": ["practical", "gc-road-sessions"], "aed": "100"},
+    {"item": "Road test", "step_id": "road-test", "step_ids": ["road-test", "gc-road-test"], "aed": "200"},
+    {"item": "Licence", "step_id": "licence-issue", "step_ids": ["licence-issue"], "aed": "100 (under 21) or 300 (21+)"},
+    {"item": "Exchange", "step_id": "ex-exchange", "step_ids": ["ex-exchange"], "aed": "600"},
+    {"item": "Translation", "step_id": "ex-translation", "step_ids": ["ex-translation", "traffic-file"], "aed": "150-200"},
 ]
 
 RULE_2027_AUTOMATIC_FAILS = ["touching boundaries", "rolling back", "gear error", "not stopping where told",
