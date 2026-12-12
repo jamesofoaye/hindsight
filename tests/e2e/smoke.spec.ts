@@ -7,7 +7,9 @@ const data = createRequire(import.meta.url)("../../data/lessons.json") as typeof
 const posts = new Map(data.posts.map((p) => [p.id, p]));
 const lesson = (id: string) => data.lessons.find((l) => l.id === id)!;
 const gcRoute = data.routes.find((r) => r.id === "golden-chance")!;
+const route = (id: string) => data.routes.find((r) => r.id === id)!;
 const SHOT = ".context/redesign/after";
+const SHOT2 = ".context/redesign/r2";
 
 // Watch our own origin only; third-party iframe noise is out of scope.
 function watch(page: Page) {
@@ -33,23 +35,125 @@ async function calm(page: Page) {
   await page.evaluate(() => (document.activeElement as HTMLElement)?.blur());
 }
 
-test("home question flow lands on the right path", async ({ page }) => {
+async function pickCountry(page: Page, name: string) {
+  const box = page.getByRole("combobox");
+  await box.fill(name);
+  await page.getByRole("option", { name, exact: true }).first().click();
+}
+
+async function answerToPlan(page: Page) {
+  await page.getByRole("button", { name: "Next" }).click();
+  await page.getByRole("button", { name: "Yes", exact: true }).click();
+  await page.getByRole("button", { name: "No", exact: true }).click();
+  await expect(page).toHaveURL(/\/plan\//);
+}
+
+test("plan builder: India -> Golden Chance -> path", async ({ page }) => {
   const errs = watch(page);
   await page.goto("/");
   await expect(page).toHaveTitle(/Hindsight: Abu Dhabi driving licence/);
   await expect(
-    page.getByRole("heading", { name: "Where are you?" }),
+    page.getByRole("heading", { name: "Where is your driving licence from?" }),
   ).toBeVisible();
-  await page
-    .getByRole("button", { name: /I have a licence from another country/ })
-    .click();
-  await expect(page.getByText("Can it be swapped for a UAE licence?")).toBeVisible();
-  await page
-    .getByRole("link", { name: /No, or I'm not sure/ })
-    .click();
+  await pickCountry(page, "India");
+  // The answer card shows under the picker before Next.
+  await expect(
+    page.getByText(/A licence from India can't be swapped/),
+  ).toBeVisible();
+  await expect(page.getByText(/Golden Chance/)).toBeVisible();
+  await answerToPlan(page);
+  await expect(
+    page.getByRole("heading", { name: `Your plan: ${gcRoute.title}` }),
+  ).toBeVisible();
+  await expect(page.getByText(gcRoute.duration)).toBeVisible();
+  await expect(
+    page.getByText(
+      `${gcRoute.cost_estimate_aed.min.toLocaleString("en-US")}–${gcRoute.cost_estimate_aed.max.toLocaleString("en-US")}`,
+      { exact: true },
+    ),
+  ).toBeVisible();
+  await expect(page.getByText("AED · guide estimate")).toBeVisible();
+  await page.getByRole("link", { name: "Start my path" }).click();
   await expect(page).toHaveURL(/\/path\/golden-chance\//);
   await expect(
     page.getByRole("heading", { name: gcRoute.title }),
+  ).toBeVisible();
+  expect(errs).toEqual([]);
+});
+
+test("plan builder: United Kingdom -> exchange plan", async ({ page }) => {
+  const errs = watch(page);
+  await page.goto("/");
+  await pickCountry(page, "United Kingdom");
+  await expect(page.getByText(/can be swapped/)).toBeVisible();
+  await answerToPlan(page);
+  await expect(page).toHaveURL(/\/plan\//);
+  await expect(
+    page.getByRole("heading", { name: `Your plan: ${route("exchange").title}` }),
+  ).toBeVisible();
+  expect(errs).toEqual([]);
+});
+
+test("plan builder: no licence -> full course with Yas note", async ({
+  page,
+}) => {
+  const errs = watch(page);
+  await page.goto("/");
+  await page
+    .getByRole("button", { name: "I don't have a licence yet" })
+    .click();
+  await page.getByRole("button", { name: "Not yet" }).click();
+  await page.getByRole("button", { name: "No", exact: true }).click();
+  await expect(page).toHaveURL(/\/plan\//);
+  await expect(
+    page.getByRole("heading", {
+      name: `Your plan: ${route("full-course").title}`,
+    }),
+  ).toBeVisible();
+  await expect(page.getByText(/Yas Driving Academy/)).toBeVisible();
+  expect(errs).toEqual([]);
+});
+
+test("plan builder: India + failed Golden Chance -> full course", async ({
+  page,
+}) => {
+  const errs = watch(page);
+  await page.goto("/");
+  await pickCountry(page, "India");
+  await page.getByRole("button", { name: "Next" }).click();
+  await page.getByRole("button", { name: "Yes", exact: true }).click();
+  await page
+    .getByRole("button", { name: "Yes, the Golden Chance test" })
+    .click();
+  await expect(page).toHaveURL(/\/plan\//);
+  await expect(
+    page.getByRole("heading", {
+      name: `Your plan: ${route("full-course").title}`,
+    }),
+  ).toBeVisible();
+  expect(errs).toEqual([]);
+});
+
+test("country picker works keyboard-only", async ({ page }) => {
+  await page.goto("/");
+  const box = page.getByRole("combobox");
+  await box.focus();
+  await page.keyboard.type("indi");
+  await page.keyboard.press("ArrowDown");
+  await page.keyboard.press("Enter");
+  await expect(page.getByText(/India can't be swapped/)).toBeVisible();
+});
+
+test("shared plan URL reopens the same plan", async ({ page }) => {
+  const errs = watch(page);
+  await page.goto("/plan/?from=India&driven=yes&failed=no");
+  await expect(
+    page.getByRole("heading", { name: `Your plan: ${gcRoute.title}` }),
+  ).toBeVisible();
+  // Bad query -> honest empty state.
+  await page.goto("/plan/");
+  await expect(
+    page.getByText("Answer three questions to get your plan"),
   ).toBeVisible();
   expect(errs).toEqual([]);
 });
@@ -191,11 +295,20 @@ test("creators-vs-guide blocks carry the versus texts", async ({ page }) => {
 
 test("keyboard-only flow", async ({ page }) => {
   await page.goto("/");
-  // Tab to the licence answer, expand, reach "No, or I'm not sure".
-  await page.getByRole("button", { name: /I have a licence from another country/ }).focus();
+  // Answer the three questions with the keyboard, then Start my path.
+  const box = page.getByRole("combobox");
+  await box.focus();
+  await page.keyboard.type("india");
+  await page.keyboard.press("ArrowDown");
   await page.keyboard.press("Enter");
-  const noLink = page.getByRole("link", { name: /No, or I'm not sure/ });
-  await noLink.focus();
+  await page.getByRole("button", { name: "Next" }).focus();
+  await page.keyboard.press("Enter");
+  await page.getByRole("button", { name: "Yes", exact: true }).focus();
+  await page.keyboard.press("Enter");
+  await page.getByRole("button", { name: "No", exact: true }).focus();
+  await page.keyboard.press("Enter");
+  await expect(page).toHaveURL(/\/plan\//);
+  await page.getByRole("link", { name: "Start my path" }).focus();
   await page.keyboard.press("Enter");
   await expect(page).toHaveURL(/\/path\/golden-chance\//);
   // Open a story with Enter, page with the arrow key, close with Esc.
@@ -247,7 +360,13 @@ test("axe: no serious or critical violations", async ({ page }, testInfo) => {
     !["mobile-375", "desk-1280"].includes(testInfo.project.name),
     "axe runs on 375 and 1280",
   );
-  for (const path of ["/", "/path/golden-chance/", "/why-people-fail/", "/creators-vs-guide/"]) {
+  for (const path of [
+    "/",
+    "/plan/?from=India&driven=yes&failed=no",
+    "/path/golden-chance/",
+    "/why-people-fail/",
+    "/creators-vs-guide/",
+  ]) {
     await page.goto(path);
     const res = await new AxeBuilder({ page })
       .options({ iframes: false })
@@ -317,6 +436,21 @@ test("design screenshots", async ({ page }, testInfo) => {
   await page.goto("/");
   await calm(page);
   await page.screenshot({ path: `${SHOT}/home-${tag}.png`, fullPage: true });
+  // Round-2 plan shots.
+  if (tag === "375") {
+    await page.screenshot({ path: `${SHOT2}/plan-q1-375.png` });
+    await pickCountry(page, "India");
+    await calm(page);
+    await page.screenshot({ path: `${SHOT2}/plan-q1-answer-375.png` });
+    await answerToPlan(page);
+    await calm(page);
+    await page.screenshot({ path: `${SHOT2}/plan-result-375.png` });
+  } else {
+    await page.screenshot({ path: `${SHOT2}/home-1440.png`, fullPage: true });
+    await page.goto("/plan/?from=India&driven=yes&failed=no");
+    await calm(page);
+    await page.screenshot({ path: `${SHOT2}/plan-result-1440.png` });
+  }
   await page.goto("/path/golden-chance/");
   await calm(page);
   await page.screenshot({ path: `${SHOT}/path-${tag}.png`, fullPage: true });

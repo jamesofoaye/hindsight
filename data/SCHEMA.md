@@ -77,3 +77,11 @@ Every post that was read in full for lessons (theory-quiz videos excluded).
 
 ## why_people_fail[]
 `{lesson_id, rank}`: lessons on the yard test, road test and Golden Chance road test that describe a test mistake, ranked by number of creators, then total views. Rank 1 is the most-backed reason.
+
+# data/exchange-countries.json
+
+`{source, note, official_url, exchange[], exceptions{}, translation_required[], all[]}`. The 55 countries
+whose licence can be exchanged directly in Abu Dhabi, copied from the DrivingInstructor.ae guide (the
+same source as `guide`). `exceptions` maps a country to the guide's condition (for example "Chinese
+nationals only"); show it whenever that country is chosen. `all` is the country list for the picker.
+Always show these as the guide's list, with a link to `official_url`.

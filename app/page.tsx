@@ -1,11 +1,12 @@
 import Link from "next/link";
 import { Banner2027 } from "@/components/ui/Banner2027";
 import { StoryCard } from "@/features/story/StoryCard";
+import { PlanBuilder } from "@/features/plan/PlanBuilder";
 import { VersusBlock } from "@/features/versus/VersusBlock";
-import { AnswerLink, LicenceAnswers } from "@/features/home/LicenceAnswers";
+import countries from "@/data/exchange-countries.json";
 import { copy } from "@/lib/copy";
 import {
-  getStep,
+  allLessons,
   guide,
   postsBySet,
   readerLesson,
@@ -15,9 +16,8 @@ import {
   topLessonForStep,
   totals,
   versusLessons,
-  whyPeopleFail,
 } from "@/lib/data";
-import { compactViewsPrecise, fullNumber, monthYear } from "@/lib/format";
+import { compactViewsPrecise, monthYear } from "@/lib/format";
 
 export default function Home() {
   const t = totals();
@@ -28,13 +28,21 @@ export default function Home() {
   const diffCount = versusLessons().length;
   const current = postsBySet("current").length;
   const archive = postsBySet("archive").length;
-  const checkStep = getStep("ex-check-country");
   const hint = topLessonForStep(
     "ex-check-country",
     (l) => l.type === "mistake",
   );
-  const failCount = whyPeopleFail().length;
-  const zero = rs.find((r) => r.id === "full-course");
+  const planInput = {
+    exchange: countries.exchange,
+    routes: rs,
+    lessons: allLessons().map(
+      ({
+        id, type, source, creators, views, step_id, also_steps, after_fail, text,
+      }) => ({
+        id, type, source, creators, views, step_id, also_steps, after_fail, text,
+      }),
+    ),
+  };
 
   return (
     <div className="mx-auto max-w-6xl px-5 py-8 lg:py-12">
@@ -43,41 +51,15 @@ export default function Home() {
           <p className="text-xs font-semibold uppercase tracking-[0.14em] text-accent-ink">
             {copy.kicker}
           </p>
-          <h1 className="mt-3 font-display text-[40px] leading-[1.05] text-ink lg:text-[64px]">
-            {copy.home.question}
-          </h1>
-          <p className="mt-2 font-display text-xl text-ink-soft">
+          <p className="mt-3 font-display text-[40px] leading-[1.05] text-ink lg:text-[64px]">
             {copy.tagline}
           </p>
-          <p className="mt-3 max-w-md text-[15px] leading-7 text-ink-soft">
-            {copy.home.intro}
-          </p>
-          <div id="where" className="mt-6 scroll-mt-24 space-y-3">
-            {checkStep ? (
-              <LicenceAnswers
-                routes={rs}
-                checkStep={checkStep}
-                hintLessonId={hint?.id ?? null}
-                hintText={hint?.text ?? null}
-                costsLabel={guide().costs_label}
-              />
-            ) : null}
-            {zero ? (
-              <AnswerLink
-                href="/path/full-course/"
-                title={copy.home.answerZero}
-                sub={copy.path.durationCost(
-                  zero.duration,
-                  fullNumber(zero.cost_estimate_aed.min),
-                  fullNumber(zero.cost_estimate_aed.max),
-                  guide().costs_label,
-                )}
-              />
-            ) : null}
-            <AnswerLink
-              href="/why-people-fail/"
-              title={copy.home.answerFail}
-              sub={copy.home.answerFailSub(failCount)}
+          <div id="where" className="mt-6 scroll-mt-24">
+            <PlanBuilder
+              input={planInput}
+              countries={countries}
+              costsLabel={guide().costs_label}
+              countryLessonId={hint?.id ?? null}
             />
           </div>
         </div>

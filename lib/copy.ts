@@ -27,7 +27,7 @@ export const copy = {
     ogAlt: "Hindsight: lessons from people who have been through the Abu Dhabi driving licence",
     notFoundTitle: "Page not found",
     whyFailTitle: "Why people fail",
-    cvgTitle: "Creators vs the guide",
+    cvgTitle: "What the guide gets wrong",
   },
   external: {
     newTab: "(opens in a new tab)",
@@ -148,6 +148,47 @@ export const copy = {
     meta: (creators: number, views: string) =>
       `${creators} ${creators === 1 ? "creator" : "creators"} · ${views} views`,
   },
+  plan: {
+    q1: "Where is your driving licence from?",
+    q1Search: "Type a country",
+    q1None: "I don't have a licence yet",
+    q2: "Have you driven before?",
+    q2Yes: "Yes",
+    q2No: "Not yet",
+    q3: "Have you failed a driving test here?",
+    q3No: "No",
+    q3Gc: "Yes, the Golden Chance test",
+    q3Test: "Yes, a road or parking test",
+    back: "Back",
+    next: "Next",
+    pickEmpty: "No country matches.",
+    swapped: (country: string) =>
+      `Good news: a licence from ${country} can be swapped.`,
+    notSwapped: (country: string) =>
+      `A licence from ${country} can't be swapped, but you can skip most of the course.`,
+    guideAdds: (text: string) => `The guide adds: ${text}.`,
+    translationNeeded: "Translation needed",
+    fromList: (n: number) =>
+      `From the guide's list of ${n} countries. Check the official page.`,
+    progress: (k: number, n: number) => `Question ${k} of ${n}`,
+    listLabel: "Countries",
+    empty: "Answer three questions to get your plan",
+    emptyLink: "Start",
+    resultH1: (title: string) => `Your plan: ${title}`,
+    resultQ: "What do I do, what will it cost, how long?",
+    statTime: "Time",
+    statCost: "Cost",
+    statSteps: "Steps",
+    stuck: "People like you got stuck here",
+    stepsTitle: "The steps",
+    startPath: "Start my path",
+    share: "Share my plan",
+    copied: "Link copied",
+    yasNote:
+      "No creator in our data trained at Yas Driving Academy yet; every school story here is from Emirates Driving Company. Guide costs for both schools are shown.",
+    exchangeNote: (n: number) =>
+      `Few creators talk about swapping a licence: ${n} lessons so far.`,
+  },
   failReasons: {
     roundabouts: "Roundabouts",
     seatbelt_setup: "Getting set up",
@@ -167,8 +208,8 @@ export const copy = {
     other: "Other",
   } as Record<string, string>,
   cvg: {
-    heading: "Creators vs the guide",
-    sub: "Where creators and the guide disagree. Neither is official.",
+    heading: "What the guide gets wrong",
+    sub: "Where creators paid or did something different from the guide. Neither is official.",
     creatorsSay: "Creators say",
     guideSays: "The guide says",
     hearThem: "Hear them",
