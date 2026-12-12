@@ -77,10 +77,11 @@ def text_of(field):
     return None
 
 
-def search(query):
-    url = "https://www.youtube.com/results?" + urllib.parse.urlencode(
-        {"search_query": query}
-    )
+def search(query, sp=None):
+    params = {"search_query": query}
+    if sp:
+        params["sp"] = sp
+    url = "https://www.youtube.com/results?" + urllib.parse.urlencode(params)
     req = urllib.request.Request(
         url,
         headers={
@@ -120,22 +121,28 @@ def search(query):
                         handle = base[1:]
                         break
                 break
+        published = text_of(vr.get("publishedTimeText"))
         results.append(
             {
                 "videoId": vid,
                 "title": title,
                 "channel": channel,
                 "handle": handle,
+                "published_text": published,
             }
         )
     return results
 
 
 def main():
+    queries = QUERIES
+    if len(sys.argv) > 1 and sys.argv[1] != "-":
+        queries = json.load(open(sys.argv[1]))
+    sp = sys.argv[2] if len(sys.argv) > 2 else None
     seen = set()
-    for q in QUERIES:
+    for q in queries:
         try:
-            vids = search(q)
+            vids = search(q, sp)
         except Exception as e:
             print(json.dumps({"query": q, "error": str(e)}))
             continue
@@ -144,8 +151,10 @@ def main():
                 continue
             seen.add(v["videoId"])
             v["found_via"] = q
+            if sp:
+                v["sp"] = sp
             print(json.dumps(v, ensure_ascii=False))
-        time.sleep(0.8)
+        time.sleep(0.4)
     print(json.dumps({"total_unique": len(seen)}), file=sys.stderr)
 
 

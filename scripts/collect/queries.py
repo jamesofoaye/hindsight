@@ -143,3 +143,39 @@ QUERIES: dict[str, dict] = {
     ], UAE_SOUTH_ASIA),
     "29_tl_licence": by_field(["lisensya", "driving lisensya", "lisensya sa dubai"], UAE),
 }
+
+
+# --- Round 2: first-person Abu Dhabi stories from 2026, and anything on Yas ---
+ABU_DHABI = {"operator": "or", "filters": {
+    "caption": exact(["abu dhabi", "abudhabi", "mussafah", "musaffah", "al ain", "yas driving",
+                      "emirates driving company", "أبوظبي", "ابوظبي", "أبو ظبي", "ابو ظبي"]),
+    "transcript": exact(["abu dhabi", "mussafah", "al ain", "yas driving academy",
+                         "emirates driving company", "أبوظبي", "ابوظبي", "أبو ظبي", "ابو ظبي"]),
+    "onScreenText": exact(["abu dhabi", "abudhabi", "mussafah", "yas driving", "emirates driving company"]),
+    "hashtags": fuzzy(["abudhabi", "ابوظبي"]),
+    "locationCity": exact(["abu dhabi", "al ain"]),
+}}
+STORY_PHRASES = [
+    "passed my driving test", "failed my driving test", "passed my road test", "failed my road test",
+    "failed the road test", "passed the road test", "got my license", "got my licence",
+    "got my driving license", "got my driving licence", "my driving license", "my driving licence",
+    "license journey", "licence journey", "driving journey", "my driving test", "my road test",
+    "golden chance", "driving license", "driving licence", "road test", "parking test", "theory test",
+    "تجربتي", "رخصة القيادة", "رخصة السواقة", "الليسن", "الفرصة الذهبية", "اختبار الطريق",
+]
+
+
+def since_2026(query: dict) -> dict:
+    """Limit every named field group to posts published from 1 January 2026."""
+    for group in query["queries"]:
+        group["filters"]["publishedAt"] = {"after": "2026-01-01"}
+    return query
+
+
+QUERIES["30_abu_dhabi_stories_2026"] = since_2026(by_field(STORY_PHRASES, ABU_DHABI))
+QUERIES["31_yas_driving_academy"] = {"operator": "or", "filters": {
+    "caption": exact(["yas driving academy", "yas driving school", "yas driving", "yda.ae"]),
+    "transcript": exact(["yas driving academy", "yas driving school", "yas driving"]),
+    "onScreenText": exact(["yas driving academy", "yas driving school", "yas driving"]),
+    # No hashtag or mention filter: a fuzzy "yda_ae" matched 12,000 unrelated posts.
+}}

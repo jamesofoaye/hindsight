@@ -1,0 +1,156 @@
+{
+ "source": "search",
+ "projection": "full",
+ "post": {
+  "id": "cnt_35570cd6369b526e6e7b6f9339df",
+  "matchedQueries": [],
+  "platform": "instagram",
+  "profileId": "prf_fe0e5ae8ea19273660dfa6d42275",
+  "profileHandle": "dr.shijina_dentist",
+  "profileDisplayName": "Shijina Dentist",
+  "format": "video",
+  "platformType": "reel",
+  "title": null,
+  "caption": "Yes, I’m an Abu Dhabi Golden Chance winner 😂 I literally learned parking by watching YouTube videos! 🚗🤣 .. after getting multiple scratches 🥺\n\n#car #parking #uaecars #uaefines #driving",
+  "thumbnailMediaId": "med_7abfa4627a6e3a29d73271bbaa58",
+  "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DeMpSiLgzmZ/thumbnail.webp",
+  "publishedAt": "2026-10-07T15:11:08.000Z",
+  "viewsCount": 86342,
+  "likesCount": 491,
+  "sharesCount": 0,
+  "commentsCount": 46,
+  "interactionsCount": 537,
+  "profileFollowersCount": 22006,
+  "mediaCount": 1,
+  "hashtags": [
+   "#car",
+   "#parking",
+   "#uaecars",
+   "#uaefines",
+   "#driving"
+  ],
+  "mentions": [],
+  "platformId": "DeMpSiLgzmZ",
+  "profilePlatformId": "4214167659",
+  "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/dr.shijina_dentist/pfp.webp",
+  "media": [
+   {
+    "type": "video",
+    "duration": 7.172,
+    "caption": null,
+    "onScreenText": [
+     "Going back to home .. because",
+     "I can't parallel park"
+    ],
+    "transcript": "ओ रप्प भायंगरिया बेन्न भायंगरिया, कंडालो प्रियंगरिया बेन्न प्रियंगरिया,",
+    "transcriptSentimentPolarity": 0.5004882216453552,
+    "transcriptSentimentPolarityConfidence": 0.5567567944526672,
+    "tags": [],
+    "transcriptLanguage": "hi",
+    "transcriptChunks": [
+     {
+      "startSeconds": 0,
+      "endSeconds": 7.176,
+      "text": "ओ रप्प भायंगरिया बेन्न भायंगरिया, कंडालो प्रियंगरिया बेन्न प्रियंगरिया,"
+     }
+    ],
+    "frames": [
+     {
+      "id": "med_e40ae4353a7504dfa25022ff5a7d",
+      "position": 1,
+      "timestampSeconds": 2.8,
+      "onScreenTextRegions": [
+       {
+        "text": "Going back to home .. because",
+        "polygon": [
+         {
+          "x": 0.0875,
+          "y": 0.1359375
+         },
+         {
+          "x": 0.875,
+          "y": 0.1359375
+         },
+         {
+          "x": 0.875,
+          "y": 0.1640625
+         },
+         {
+          "x": 0.0875,
+          "y": 0.1640625
+         }
+        ]
+       },
+       {
+        "text": "I can't parallel park",
+        "polygon": [
+         {
+          "x": 0.0875,
+          "y": 0.171875
+         },
+         {
+          "x": 0.58194447,
+          "y": 0.171875
+         },
+         {
+          "x": 0.58194447,
+          "y": 0.2
+         },
+         {
+          "x": 0.0875,
+          "y": 0.2
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DeMpSiLgzmZ/1_2.80.webp"
+     }
+    ]
+   }
+  ],
+  "profileEmails": [],
+  "engagementRatePerViews": 0.6219452873456719,
+  "engagementRatePerFollowers": 1.8881192644421785,
+  "viewsRatePerFollowers": 303.58285573643684,
+  "profileFollowingCount": 2659,
+  "profilePostsCount": 334,
+  "coAuthors": [],
+  "profileBio": "Cosmetic dentist 🦷",
+  "profileVerified": false,
+  "locationPlatformId": "111070818917271",
+  "locationName": "Dubai, United Arab Emirates",
+  "locationAddress": null,
+  "locationCity": "Dubai",
+  "locationCitySource": "inferred",
+  "locationCityConfidence": 0.99,
+  "locationProvince": "Dubai",
+  "locationProvinceSource": "inferred",
+  "locationProvinceConfidence": 0.99,
+  "locationCountry": "United Arab Emirates",
+  "locationCountryCode": "AE",
+  "locationCountrySource": "inferred",
+  "locationCountryConfidence": 0.99,
+  "locationCompleteAddress": "Dubai, United Arab Emirates",
+  "locationCoordinates": {
+   "latitude": 25.12899032873837,
+   "longitude": 55.31816661125282
+  },
+  "locationCoordinatesSource": "inferred",
+  "locationCoordinatesConfidence": 0.99,
+  "profileLocationPlatformId": null,
+  "profileLocationCompleteAddress": null,
+  "profileLocationLatitude": null,
+  "profileLocationLongitude": null,
+  "audioPlatformId": "577536449320854",
+  "audioTitle": "Kaithola Paaya",
+  "audioAuthor": "Praseetha Chalakkudi",
+  "audioType": "licensed",
+  "audioCopyrighted": true,
+  "commentsGlobalSentimentPolarity": 0,
+  "commentsGlobalSentimentPolarityConfidence": 0,
+  "captionLanguage": "en",
+  "popularComments": [],
+  "createdAt": "2026-10-14T11:12:27.730Z",
+  "updatedAt": "2026-11-23T22:07:43.363Z"
+ }
+}

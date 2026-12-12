@@ -34,7 +34,9 @@
   "cnt_8feb96c1ea1fba8b4b3c9adbdad8",
   "cnt_e1fdf5569cc155f53663c6dc8f42",
   "cnt_f835a42311b61a4cdfcab6135c13",
-  "cnt_88791d5b6e6db203ba5d1240a42c"
+  "cnt_88791d5b6e6db203ba5d1240a42c",
+  "cnt_35570cd6369b526e6e7b6f9339df",
+  "cnt_d5c06c48782ef250ed159ef46a6e"
  ],
  "acquire": [
   {
@@ -200,6 +202,94 @@
   {
    "platform": "youtube",
    "platformId": "NOIxwqAGP7c"
+  },
+  {
+   "platform": "youtube",
+   "platformId": "iB07X6vI4IQ"
+  },
+  {
+   "platform": "youtube",
+   "platformId": "BL76-HbdaJ4"
+  },
+  {
+   "platform": "youtube",
+   "platformId": "Dt87IubLUAA"
+  },
+  {
+   "platform": "youtube",
+   "platformId": "xmV2T6WGyko"
+  },
+  {
+   "platform": "youtube",
+   "platformId": "RvOCiuuXNhU"
+  },
+  {
+   "platform": "youtube",
+   "platformId": "Y7AKD_p15-c"
+  },
+  {
+   "platform": "youtube",
+   "platformId": "91VM286JEEo"
+  },
+  {
+   "platform": "youtube",
+   "platformId": "2Gra7EAJpQk"
+  },
+  {
+   "platform": "youtube",
+   "platformId": "iOSQDhLJaZ8"
+  },
+  {
+   "platform": "youtube",
+   "platformId": "-1TDkHFo5vQ"
+  },
+  {
+   "platform": "youtube",
+   "platformId": "_VuKonzugm4"
+  },
+  {
+   "platform": "youtube",
+   "platformId": "pWgY_VgQioY"
+  },
+  {
+   "platform": "youtube",
+   "platformId": "y8vLxwfQLjw"
+  },
+  {
+   "platform": "youtube",
+   "platformId": "hotFzPKvHr0"
+  },
+  {
+   "platform": "youtube",
+   "platformId": "7RKI1-vCMqo"
+  },
+  {
+   "platform": "youtube",
+   "platformId": "cGAXaIrafAI"
+  },
+  {
+   "platform": "youtube",
+   "platformId": "W06C1-pVY1o"
+  },
+  {
+   "platform": "youtube",
+   "platformId": "nOAqx_yN5ho"
+  },
+  {
+   "platform": "youtube",
+   "platformId": "dMPJ1WhGHDo"
+  },
+  {
+   "platform": "youtube",
+   "platformId": "1-H6fBRBmeo"
+  },
+  {
+   "platform": "youtube",
+   "platformId": "FQ5DTenzK8I"
+  },
+  {
+   "platform": "youtube",
+   "platformId": "iB07X6vI4IQ"
   }
  ]
 }

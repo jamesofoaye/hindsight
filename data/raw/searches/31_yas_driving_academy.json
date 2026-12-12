@@ -1,0 +1,100 @@
+{
+ "name": "31_yas_driving_academy",
+ "request": {
+  "operator": "or",
+  "filters": {
+   "caption": {
+    "includesExactly": {
+     "values": [
+      "yas driving academy",
+      "yas driving school",
+      "yas driving",
+      "yda.ae"
+     ]
+    }
+   },
+   "transcript": {
+    "includesExactly": {
+     "values": [
+      "yas driving academy",
+      "yas driving school",
+      "yas driving"
+     ]
+    }
+   },
+   "onScreenText": {
+    "includesExactly": {
+     "values": [
+      "yas driving academy",
+      "yas driving school",
+      "yas driving"
+     ]
+    }
+   }
+  }
+ },
+ "projection": "basic",
+ "sort": "viewsCount:desc",
+ "totalCount": 1,
+ "pulled": 1,
+ "creditsConsumed": 2,
+ "pages": [
+  {
+   "data": {
+    "aggregations": {
+     "totalViewsCount": 12876,
+     "averageViewsCount": 12876,
+     "totalInteractionsCount": 436,
+     "averageInteractionsCount": 436
+    },
+    "results": [
+     {
+      "id": "cnt_544e67c04f28e4ad38ea1af2d9c6",
+      "matchedQueries": [],
+      "platform": "instagram",
+      "profileId": "prf_fa1340918bc6c422eb025f0ece47",
+      "profileHandle": "ymcofficial",
+      "profileDisplayName": "Yas Marina Circuit",
+      "format": "video",
+      "platformType": "reel",
+      "title": null,
+      "caption": "A new season of motorsport is coming with OpenYAS 🏁\n\nSee what’s happening via the link in bio or through the YMC app.",
+      "thumbnailMediaId": "med_bab011be5f5c45ce3c7abb27a3e1",
+      "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DdgiRP7BD6g/thumbnail.webp",
+      "publishedAt": "2026-09-20T12:01:28.000Z",
+      "viewsCount": 12876,
+      "likesCount": 352,
+      "sharesCount": 73,
+      "commentsCount": 11,
+      "interactionsCount": 436,
+      "profileFollowersCount": 246048,
+      "mediaCount": 1,
+      "hashtags": [],
+      "mentions": [],
+      "platformId": "DdgiRP7BD6g",
+      "profilePlatformId": "224233244",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/ymcofficial/pfp.webp",
+      "media": [
+       {
+        "type": "video",
+        "duration": 27.583,
+        "caption": null
+       }
+      ]
+     }
+    ]
+   },
+   "metadata": {
+    "requestId": "req_QtzCWOC0C9MAv7lyaJiVJVq1OaRi",
+    "executionTime": 491,
+    "timestamp": 1797063022359,
+    "creditsConsumed": 2,
+    "pagination": {
+     "offset": 0,
+     "limit": 100,
+     "totalCount": 1
+    }
+   }
+  }
+ ]
+}

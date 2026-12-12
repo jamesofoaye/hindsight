@@ -10,6 +10,7 @@ Anything Oriane did not return is null. Only links are stored, no media files.
 import collections
 import datetime
 import json
+import re
 
 import oriane
 
@@ -18,6 +19,29 @@ DECISIONS = oriane.ROOT / "data/raw/decisions.json"
 CANDIDATES = oriane.ROOT / "data/raw/candidates.json"
 DISCOVERED = oriane.ROOT / "data/raw/discovered-urls.json"
 OUT = oriane.ROOT / "data/raw-posts.json"
+ARCHIVE = oriane.ROOT / "data/archive-posts.json"
+
+# Rules and fees change yearly, so only posts from this date on are current.
+FRESH_FROM = "2026-01-01"
+
+# The two official Abu Dhabi schools. "Emirates Driving School/Institute" are
+# Dubai schools and must not match, so EDC needs "company" or the acronym.
+EDC = re.compile(r"emirates driving comp\w*|\bEDC\b|edcad|edcabudhabi|edc student|"
+                 r"الإمارات لتعليم قيادة|الامارات لتعليم قيادة|الإمارات لتعليم القيادة|الامارات لتعليم القيادة|"
+                 r"ई ?डी ?सी|एमिरेट्स ड्राइविंग कंपनी|अमीरात ड्राइविंग कंपनी|ای ڈی سی|امارات ڈرائیونگ کمپنی", re.I)
+YDA = re.compile(r"yas driving|\bYDA\b|أكاديمية ياس|اكاديمية ياس|ياس للقيادة|यास ड्राइविंग", re.I)
+KIND = {"experience": "story", "rules": "other"}
+
+
+def school_of(p: dict):
+    """edc / yda / both / none, from an explicit mention only, with the words that matched."""
+    text = " ".join(filter(None, [p.get("title"), p.get("caption"), p.get("profileDisplayName")]
+                           + [m.get("transcript") or "" for m in p.get("media") or []]
+                           + [t for m in p.get("media") or [] for t in (m.get("onScreenText") or [])]))
+    hits = {name: rx.search(text) for name, rx in (("edc", EDC), ("yda", YDA))}
+    found = [name for name, m in hits.items() if m]
+    evidence = "; ".join(" ".join(text[max(0, m.start() - 40): m.end() + 40].split()) for m in hits.values() if m)
+    return ("both" if len(found) == 2 else found[0] if found else "none"), (evidence or None)
 
 
 def post_url(p: dict) -> str:
@@ -94,13 +118,18 @@ def normalise(saved: dict, decision: dict, searches: list, found_via) -> dict:
         "top_comments": [
             {"handle": c.get("profileHandle"), "text": c.get("content"), "likes": c.get("likesCount"),
              "published_at": c.get("publishedAt")} for c in (p.get("popularComments") or [])],
-        "emirate": decision.get("emirate"),
+        "emirate": (decision.get("emirate") or "").lower() or None,
         "emirate_evidence": decision.get("emirate_evidence"),
+        # For posts outside Abu Dhabi: why the lesson still holds there.
+        "applies_in_abu_dhabi": decision.get("applies_in_abu_dhabi"),
+        # A review override wins where the match is not about the creator's school.
+        "school": decision.get("school_override") or school_of(p)[0],
+        "school_evidence": decision.get("school_override_why") or school_of(p)[1],
         "sponsored": decision["sponsored"],
         "sponsored_why": decision["sponsored_why"],
         # True when the creator sells their own lessons or product in the post.
         "self_promotion": decision.get("self_promotion", False),
-        "kind": decision.get("kind"),
+        "kind": KIND.get(decision.get("kind"), decision.get("kind")),  # story / tips / other
         "topics": decision.get("topics") or [],
         "why_kept": decision.get("why"),
         "oriane": {
@@ -130,40 +159,53 @@ if __name__ == "__main__":
             key = (saved["post"]["platform"], saved["post"]["platformId"])
             posts.append(normalise(saved, decision, searches, discovered.get(key)))
     posts.sort(key=lambda x: -(x["views"] or 0))
+    current, archived = [], []
+    for post in posts:
+        decision = decisions[post["id"][-6:]]
+        reason = (decision.get("archive_reason")
+                  or ("published before 2026" if (post["published_at"] or "") < FRESH_FROM else None)
+                  or ("Oriane returned no view count" if post["views"] is None else None))
+        if reason:
+            archived.append({**post, "archive_reason": reason})
+        else:
+            current.append(post)
     dropped = [{"id_suffix": k, "reason": v["drop_reason"]} for k, v in decisions.items() if not v["keep"]]
-    OUT.write_text(json.dumps({
-        "generated_at": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),
-        "source": "Oriane (connect.oriane.xyz), full projection",
-        "notes": [
-            "views is null where Oriane returned none (Instagram images and carousels).",
-            "url and creator.url are built from Oriane's platform IDs; Oriane returns no link.",
-            "emirate, sponsored, kind, topics and why_kept are review judgements, each with evidence.",
-            "language.transcript is Oriane's speech label and can be wrong for Malayalam and Hinglish.",
-            "Abu Dhabi posts were not in Oriane's search index: their links came from YouTube search "
-            "and every field was then fetched live through Oriane (oriane.found_by = acquire).",
-            "self_promotion marks instructors and channels selling their own lessons or product.",
-        ],
-        "total": len(posts),
-        "dropped_after_full_fetch": dropped,
-        "posts": posts,
-    }, ensure_ascii=False, indent=1))
+    generated = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")
+    notes = [
+        "Only posts published from 2026-01-01 with a view count are here; the rest are in data/archive-posts.json.",
+        "url and creator.url are built from Oriane's platform IDs; Oriane returns no link.",
+        "emirate, sponsored, kind (story / tips / other), topics and why_kept are review judgements, each with evidence.",
+        "school is edc / yda / both / none from an explicit mention; school_evidence holds the matched words.",
+        "Posts outside Abu Dhabi are kept only with applies_in_abu_dhabi filled in.",
+        "language.transcript is Oriane's speech label and can be wrong for Malayalam and Hinglish.",
+        "Abu Dhabi YouTube posts were not in Oriane's search index: their links came from YouTube search "
+        "and every field was then fetched live through Oriane (oriane.found_by = acquire).",
+        "self_promotion marks instructors and channels selling their own lessons or product.",
+    ]
+    OUT.write_text(json.dumps({"generated_at": generated, "source": "Oriane (connect.oriane.xyz), full projection",
+                               "notes": notes, "total": len(current), "dropped_after_full_fetch": dropped,
+                               "posts": current}, ensure_ascii=False, indent=1))
+    ARCHIVE.write_text(json.dumps({"generated_at": generated, "source": "Oriane (connect.oriane.xyz), full projection",
+                                   "notes": ["Reviewed and kept, but not current: see archive_reason on each post."],
+                                   "total": len(archived), "posts": archived}, ensure_ascii=False, indent=1))
 
+    posts = current
     count = lambda key: dict(collections.Counter(key(p) for p in posts).most_common())
-    dates = sorted(p["published_at"] for p in posts if p["published_at"])
-    print(f"total kept: {len(posts)}  (undecided, not written: {len(undecided)})")
+    dates = sorted(p["published_at"] for p in posts)
+    print(f"total: {len(posts)}  | archived: {len(archived)} {dict(collections.Counter(a['archive_reason'][:28] for a in archived))}  | undecided: {len(undecided)}")
+    print("2026 only:", sum(p["published_at"] >= FRESH_FROM for p in posts), "of", len(posts), "| date range:", dates[0][:10], "to", dates[-1][:10])
+    print("story vs tips:", count(lambda p: p["kind"]))
+    print("by school:", count(lambda p: p["school"]))
+    print("by emirate:", count(lambda p: p["emirate"] or "not stated"))
     print("by platform:", count(lambda p: p["platform"]))
     print("by language:", count(lambda p: p["language"]["primary"]))
-    print("by emirate:", count(lambda p: p["emirate"] or "not stated"))
-    print("by sponsored:", count(lambda p: p["sponsored"]))
-    print("by kind:", count(lambda p: p["kind"]))
-    print("found by:", count(lambda p: p["oriane"]["found_by"]))
-    print("self-promotion:", count(lambda p: p["self_promotion"]))
-    missing = lambda f: [p["id"][-6:] for p in posts if f(p) in (None, "")]
-    print("missing creator handle:", missing(lambda p: p["creator"]["handle"]), "| date:", missing(lambda p: p["published_at"]),
-          "| views:", missing(lambda p: p["views"]), "| transcript:", len(missing(lambda p: p["transcript"])),
-          "| language:", missing(lambda p: p["language"]["primary"]))
-    print("date range:", dates[0][:10], "to", dates[-1][:10])
+    print("abu dhabi stories:", sum(p["emirate"] == "abu dhabi" and p["kind"] == "story" for p in posts),
+          "| no transcript:", sum(not p["transcript"] for p in posts),
+          "| non-Abu Dhabi without applies_in_abu_dhabi:", [p["id"][-6:] for p in posts if p["emirate"] == "dubai" and not p["applies_in_abu_dhabi"]])
     print("top 5 by views:")
     for p in posts[:5]:
-        print(f"  {p['views']:>9,}  @{p['creator']['handle']} ({p['creator']['name']})  {p['platform']}  "
-              f"{p['published_at'][:10]}  {p['url']}")
+        print(f"  {p['views']:>9,}  @{p['creator']['handle']} ({' '.join(p['creator']['name'].split())})  {p['platform']}  {p['published_at'][:10]}  {p['kind']}  {p['emirate']}")
+    print("school evidence:")
+    for p in posts + archived:
+        if p["school"] != "none":
+            print(f"  {p['id'][-6:]} {p['school']:<4} {'ARCH' if p.get('archive_reason') else 'cur '} | {p['school_evidence'][:150]}")

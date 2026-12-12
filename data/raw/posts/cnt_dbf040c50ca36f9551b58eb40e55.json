@@ -1,0 +1,956 @@
+{
+ "source": "acquire",
+ "projection": "full",
+ "post": {
+  "id": "cnt_dbf040c50ca36f9551b58eb40e55",
+  "matchedQueries": [],
+  "platform": "youtube",
+  "profileId": "prf_b4dd2ebb0238cfe4a2026d3dd4a0",
+  "profileHandle": "atifawan495",
+  "profileDisplayName": "Driving Mentor in Abudhabi UAE",
+  "format": "video",
+  "platformType": "video",
+  "title": "How to pass bridge test Manual car English Hindi Abudhabi yas training Atif Driving instructor tips",
+  "caption": null,
+  "thumbnailMediaId": "med_abaafba5696cbc0d805d21f645db",
+  "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/youtube/_VuKonzugm4/thumbnail.webp",
+  "publishedAt": "2026-12-01T11:45:55.000Z",
+  "viewsCount": 57,
+  "likesCount": 1,
+  "sharesCount": null,
+  "commentsCount": 0,
+  "interactionsCount": 1,
+  "profileFollowersCount": 1740,
+  "mediaCount": 1,
+  "hashtags": [],
+  "mentions": [],
+  "platformId": "_VuKonzugm4",
+  "profilePlatformId": "UCcQxmpq6pZ48cegWNyHLhAQ",
+  "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/youtube/atifawan495/pfp.webp",
+  "media": [
+   {
+    "type": "video",
+    "duration": 62,
+    "caption": null,
+    "onScreenText": [
+     "0526321290",
+     "Get driving license Just 15 days",
+     "Driving training Abudhabi UAE",
+     "Atif",
+     "Manual bridge test",
+     "How to Start Driving Uphill",
+     "0526321290 Get driving license Just 15 days Driving training Abudhabi UAE the clutch and accelerator.",
+     "This technique is for experienced drivers only.",
+     "How to Stop Safely at High Speed",
+     "TikTok",
+     "smartdriver.01 Atif Manual bridge test",
+     "Q",
+     "smartdriver.01"
+    ],
+    "transcript": null,
+    "transcriptSentimentPolarity": null,
+    "transcriptSentimentPolarityConfidence": null,
+    "tags": [],
+    "transcriptLanguage": null,
+    "transcriptChunks": null,
+    "frames": [
+     {
+      "id": "med_5de796a8268cf1aacf6427aeb315",
+      "position": 1,
+      "timestampSeconds": 2.8,
+      "onScreenTextRegions": [
+       {
+        "text": "0526321290",
+        "polygon": [
+         {
+          "x": 0.23550725,
+          "y": 0.015350877
+         },
+         {
+          "x": 0.6195652,
+          "y": 0.015350877
+         },
+         {
+          "x": 0.6195652,
+          "y": 0.09429824
+         },
+         {
+          "x": 0.23550725,
+          "y": 0.09429824
+         }
+        ]
+       },
+       {
+        "text": "Get driving license Just 15 days",
+        "polygon": [
+         {
+          "x": 0.123188406,
+          "y": 0.13377193
+         },
+         {
+          "x": 0.817029,
+          "y": 0.13377193
+         },
+         {
+          "x": 0.817029,
+          "y": 0.19736843
+         },
+         {
+          "x": 0.123188406,
+          "y": 0.19736843
+         }
+        ]
+       },
+       {
+        "text": "Driving training Abudhabi UAE",
+        "polygon": [
+         {
+          "x": 0.061594203,
+          "y": 0.23464912
+         },
+         {
+          "x": 0.9365942,
+          "y": 0.23245615
+         },
+         {
+          "x": 0.9384058,
+          "y": 0.3114035
+         },
+         {
+          "x": 0.0634058,
+          "y": 0.31578946
+         }
+        ]
+       },
+       {
+        "text": "Atif",
+        "polygon": [
+         {
+          "x": 0.6666667,
+          "y": 0.8464912
+         },
+         {
+          "x": 0.7536232,
+          "y": 0.8464912
+         },
+         {
+          "x": 0.7536232,
+          "y": 0.9100877
+         },
+         {
+          "x": 0.6666667,
+          "y": 0.9100877
+         }
+        ]
+       },
+       {
+        "text": "Manual bridge test",
+        "polygon": [
+         {
+          "x": 0.46195653,
+          "y": 0.9232456
+         },
+         {
+          "x": 0.9836956,
+          "y": 0.9232456
+         },
+         {
+          "x": 0.9836956,
+          "y": 0.9934211
+         },
+         {
+          "x": 0.46195653,
+          "y": 0.9934211
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/_VuKonzugm4/1_2.80.d6bbcd9946494e4db1e7ea554bf677ec.0_19361.webp"
+     },
+     {
+      "id": "med_acc010725bc76549e7c12d18f900",
+      "position": 2,
+      "timestampSeconds": 7.2,
+      "onScreenTextRegions": [
+       {
+        "text": "0526321290",
+        "polygon": [
+         {
+          "x": 0.23550725,
+          "y": 0.015350877
+         },
+         {
+          "x": 0.6195652,
+          "y": 0.015350877
+         },
+         {
+          "x": 0.6195652,
+          "y": 0.09429824
+         },
+         {
+          "x": 0.23550725,
+          "y": 0.09429824
+         }
+        ]
+       },
+       {
+        "text": "Get driving license Just 15 days",
+        "polygon": [
+         {
+          "x": 0.11956522,
+          "y": 0.12719299
+         },
+         {
+          "x": 0.8206522,
+          "y": 0.12938596
+         },
+         {
+          "x": 0.8206522,
+          "y": 0.1995614
+         },
+         {
+          "x": 0.11956522,
+          "y": 0.19736843
+         }
+        ]
+       },
+       {
+        "text": "Driving training Abudhabi UAE",
+        "polygon": [
+         {
+          "x": 0.05978261,
+          "y": 0.23464912
+         },
+         {
+          "x": 0.9402174,
+          "y": 0.23026316
+         },
+         {
+          "x": 0.942029,
+          "y": 0.3135965
+         },
+         {
+          "x": 0.061594203,
+          "y": 0.32017544
+         }
+        ]
+       },
+       {
+        "text": "Atif",
+        "polygon": [
+         {
+          "x": 0.66485506,
+          "y": 0.8464912
+         },
+         {
+          "x": 0.7554348,
+          "y": 0.8464912
+         },
+         {
+          "x": 0.7554348,
+          "y": 0.9100877
+         },
+         {
+          "x": 0.66485506,
+          "y": 0.9100877
+         }
+        ]
+       },
+       {
+        "text": "Manual bridge test",
+        "polygon": [
+         {
+          "x": 0.46195653,
+          "y": 0.9232456
+         },
+         {
+          "x": 0.98550725,
+          "y": 0.9232456
+         },
+         {
+          "x": 0.98550725,
+          "y": 0.9934211
+         },
+         {
+          "x": 0.46195653,
+          "y": 0.9934211
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/_VuKonzugm4/2_7.20.d6bbcd9946494e4db1e7ea554bf677ec.19362_30101.webp"
+     },
+     {
+      "id": "med_ade14a3c60969f20cca28888cd7c",
+      "position": 3,
+      "timestampSeconds": 8.73,
+      "onScreenTextRegions": [
+       {
+        "text": "0526321290",
+        "polygon": [
+         {
+          "x": 0.23731884,
+          "y": 0.01754386
+         },
+         {
+          "x": 0.6177536,
+          "y": 0.01754386
+         },
+         {
+          "x": 0.6177536,
+          "y": 0.08991228
+         },
+         {
+          "x": 0.23731884,
+          "y": 0.08991228
+         }
+        ]
+       },
+       {
+        "text": "Get driving license Just 15 days",
+        "polygon": [
+         {
+          "x": 0.123188406,
+          "y": 0.13377193
+         },
+         {
+          "x": 0.817029,
+          "y": 0.13377193
+         },
+         {
+          "x": 0.817029,
+          "y": 0.19736843
+         },
+         {
+          "x": 0.123188406,
+          "y": 0.19736843
+         }
+        ]
+       },
+       {
+        "text": "Driving training Abudhabi UAE",
+        "polygon": [
+         {
+          "x": 0.061594203,
+          "y": 0.23464912
+         },
+         {
+          "x": 0.9365942,
+          "y": 0.23245615
+         },
+         {
+          "x": 0.9384058,
+          "y": 0.3114035
+         },
+         {
+          "x": 0.0634058,
+          "y": 0.31578946
+         }
+        ]
+       },
+       {
+        "text": "How to Start Driving Uphill",
+        "polygon": [
+         {
+          "x": 0.19927536,
+          "y": 0.4122807
+         },
+         {
+          "x": 0.8786232,
+          "y": 0.4122807
+         },
+         {
+          "x": 0.8786232,
+          "y": 0.4758772
+         },
+         {
+          "x": 0.19927536,
+          "y": 0.4758772
+         }
+        ]
+       },
+       {
+        "text": "Atif",
+        "polygon": [
+         {
+          "x": 0.6666667,
+          "y": 0.8464912
+         },
+         {
+          "x": 0.7554348,
+          "y": 0.8464912
+         },
+         {
+          "x": 0.7554348,
+          "y": 0.9100877
+         },
+         {
+          "x": 0.6666667,
+          "y": 0.9100877
+         }
+        ]
+       },
+       {
+        "text": "Manual bridge test",
+        "polygon": [
+         {
+          "x": 0.46376812,
+          "y": 0.92763156
+         },
+         {
+          "x": 0.98007244,
+          "y": 0.92763156
+         },
+         {
+          "x": 0.98007244,
+          "y": 0.99122804
+         },
+         {
+          "x": 0.46376812,
+          "y": 0.99122804
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/_VuKonzugm4/3_8.73.d6bbcd9946494e4db1e7ea554bf677ec.30102_52413.webp"
+     },
+     {
+      "id": "med_19199940201d18087c7285e485c5",
+      "position": 4,
+      "timestampSeconds": 27.47,
+      "onScreenTextRegions": [
+       {
+        "text": "0526321290 Get driving license Just 15 days Driving training Abudhabi UAE the clutch and accelerator.",
+        "polygon": [
+         {
+          "x": 0.06521739,
+          "y": 0.01754386
+         },
+         {
+          "x": 0.9402174,
+          "y": 0.01754386
+         },
+         {
+          "x": 0.9402174,
+          "y": 0.3859649
+         },
+         {
+          "x": 0.06521739,
+          "y": 0.3859649
+         }
+        ]
+       },
+       {
+        "text": "Atif",
+        "polygon": [
+         {
+          "x": 0.6702899,
+          "y": 0.85087717
+         },
+         {
+          "x": 0.7518116,
+          "y": 0.85087717
+         },
+         {
+          "x": 0.7518116,
+          "y": 0.90570176
+         },
+         {
+          "x": 0.6702899,
+          "y": 0.90570176
+         }
+        ]
+       },
+       {
+        "text": "Manual bridge test",
+        "polygon": [
+         {
+          "x": 0.46376812,
+          "y": 0.92763156
+         },
+         {
+          "x": 0.98007244,
+          "y": 0.92763156
+         },
+         {
+          "x": 0.98007244,
+          "y": 0.99122804
+         },
+         {
+          "x": 0.46376812,
+          "y": 0.99122804
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/_VuKonzugm4/4_27.47.d6bbcd9946494e4db1e7ea554bf677ec.52414_75279.webp"
+     },
+     {
+      "id": "med_b615912f60de046b16370a4e736d",
+      "position": 5,
+      "timestampSeconds": 52.87,
+      "onScreenTextRegions": [
+       {
+        "text": "0526321290",
+        "polygon": [
+         {
+          "x": 0.23731884,
+          "y": 0.01754386
+         },
+         {
+          "x": 0.6177536,
+          "y": 0.01754386
+         },
+         {
+          "x": 0.6177536,
+          "y": 0.08991228
+         },
+         {
+          "x": 0.23731884,
+          "y": 0.08991228
+         }
+        ]
+       },
+       {
+        "text": "Get driving license Just 15 days",
+        "polygon": [
+         {
+          "x": 0.123188406,
+          "y": 0.13377193
+         },
+         {
+          "x": 0.817029,
+          "y": 0.13377193
+         },
+         {
+          "x": 0.817029,
+          "y": 0.19736843
+         },
+         {
+          "x": 0.123188406,
+          "y": 0.19736843
+         }
+        ]
+       },
+       {
+        "text": "Driving training Abudhabi UAE",
+        "polygon": [
+         {
+          "x": 0.061594203,
+          "y": 0.23464912
+         },
+         {
+          "x": 0.9365942,
+          "y": 0.23245615
+         },
+         {
+          "x": 0.9384058,
+          "y": 0.3114035
+         },
+         {
+          "x": 0.0634058,
+          "y": 0.31578946
+         }
+        ]
+       },
+       {
+        "text": "This technique is for experienced drivers only.",
+        "polygon": [
+         {
+          "x": 0.25905797,
+          "y": 0.55921054
+         },
+         {
+          "x": 0.8731884,
+          "y": 0.55921054
+         },
+         {
+          "x": 0.8731884,
+          "y": 0.6600877
+         },
+         {
+          "x": 0.25905797,
+          "y": 0.6600877
+         }
+        ]
+       },
+       {
+        "text": "Atif",
+        "polygon": [
+         {
+          "x": 0.6666667,
+          "y": 0.8464912
+         },
+         {
+          "x": 0.7554348,
+          "y": 0.8464912
+         },
+         {
+          "x": 0.7554348,
+          "y": 0.9100877
+         },
+         {
+          "x": 0.6666667,
+          "y": 0.9100877
+         }
+        ]
+       },
+       {
+        "text": "Manual bridge test",
+        "polygon": [
+         {
+          "x": 0.46376812,
+          "y": 0.92763156
+         },
+         {
+          "x": 0.98188406,
+          "y": 0.92763156
+         },
+         {
+          "x": 0.98188406,
+          "y": 0.99122804
+         },
+         {
+          "x": 0.46376812,
+          "y": 0.99122804
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/_VuKonzugm4/5_52.87.d6bbcd9946494e4db1e7ea554bf677ec.75280_95783.webp"
+     },
+     {
+      "id": "med_df663ff2713f4b6c02eb1af8706b",
+      "position": 6,
+      "timestampSeconds": 56.07,
+      "onScreenTextRegions": [
+       {
+        "text": "0526321290",
+        "polygon": [
+         {
+          "x": 0.23550725,
+          "y": 0.015350877
+         },
+         {
+          "x": 0.6195652,
+          "y": 0.015350877
+         },
+         {
+          "x": 0.6195652,
+          "y": 0.09429824
+         },
+         {
+          "x": 0.23550725,
+          "y": 0.09429824
+         }
+        ]
+       },
+       {
+        "text": "Get driving license Just 15 days",
+        "polygon": [
+         {
+          "x": 0.123188406,
+          "y": 0.13377193
+         },
+         {
+          "x": 0.817029,
+          "y": 0.13377193
+         },
+         {
+          "x": 0.817029,
+          "y": 0.19736843
+         },
+         {
+          "x": 0.123188406,
+          "y": 0.19736843
+         }
+        ]
+       },
+       {
+        "text": "Driving training Abudhabi UAE",
+        "polygon": [
+         {
+          "x": 0.061594203,
+          "y": 0.23464912
+         },
+         {
+          "x": 0.9384058,
+          "y": 0.23245615
+         },
+         {
+          "x": 0.9402174,
+          "y": 0.3114035
+         },
+         {
+          "x": 0.0634058,
+          "y": 0.31578946
+         }
+        ]
+       },
+       {
+        "text": "How to Stop Safely at High Speed",
+        "polygon": [
+         {
+          "x": 0.13586956,
+          "y": 0.42543858
+         },
+         {
+          "x": 0.76449275,
+          "y": 0.42543858
+         },
+         {
+          "x": 0.76449275,
+          "y": 0.48026314
+         },
+         {
+          "x": 0.13586956,
+          "y": 0.48026314
+         }
+        ]
+       },
+       {
+        "text": "Atif",
+        "polygon": [
+         {
+          "x": 0.6666667,
+          "y": 0.8486842
+         },
+         {
+          "x": 0.7536232,
+          "y": 0.8486842
+         },
+         {
+          "x": 0.7536232,
+          "y": 0.9100877
+         },
+         {
+          "x": 0.6666667,
+          "y": 0.9100877
+         }
+        ]
+       },
+       {
+        "text": "Manual bridge test",
+        "polygon": [
+         {
+          "x": 0.46195653,
+          "y": 0.9232456
+         },
+         {
+          "x": 0.9836956,
+          "y": 0.9232456
+         },
+         {
+          "x": 0.9836956,
+          "y": 0.9934211
+         },
+         {
+          "x": 0.46195653,
+          "y": 0.9934211
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/_VuKonzugm4/6_56.07.d6bbcd9946494e4db1e7ea554bf677ec.95784_113445.webp"
+     },
+     {
+      "id": "med_d528ce9ff3e8c5e06b646502abfa",
+      "position": 7,
+      "timestampSeconds": 61.87,
+      "onScreenTextRegions": [
+       {
+        "text": "0526321290",
+        "polygon": [
+         {
+          "x": 0.23731884,
+          "y": 0.01754386
+         },
+         {
+          "x": 0.6177536,
+          "y": 0.01754386
+         },
+         {
+          "x": 0.6177536,
+          "y": 0.08991228
+         },
+         {
+          "x": 0.23731884,
+          "y": 0.08991228
+         }
+        ]
+       },
+       {
+        "text": "Get driving license Just 15 days",
+        "polygon": [
+         {
+          "x": 0.123188406,
+          "y": 0.13377193
+         },
+         {
+          "x": 0.817029,
+          "y": 0.13377193
+         },
+         {
+          "x": 0.817029,
+          "y": 0.19736843
+         },
+         {
+          "x": 0.123188406,
+          "y": 0.19736843
+         }
+        ]
+       },
+       {
+        "text": "Driving training Abudhabi UAE",
+        "polygon": [
+         {
+          "x": 0.061594203,
+          "y": 0.23464912
+         },
+         {
+          "x": 0.9384058,
+          "y": 0.23245615
+         },
+         {
+          "x": 0.9402174,
+          "y": 0.3114035
+         },
+         {
+          "x": 0.0634058,
+          "y": 0.31578946
+         }
+        ]
+       },
+       {
+        "text": "TikTok",
+        "polygon": [
+         {
+          "x": 0.42391303,
+          "y": 0.5548246
+         },
+         {
+          "x": 0.6268116,
+          "y": 0.5548246
+         },
+         {
+          "x": 0.6268116,
+          "y": 0.62938595
+         },
+         {
+          "x": 0.42391303,
+          "y": 0.62938595
+         }
+        ]
+       },
+       {
+        "text": "smartdriver.01 Atif Manual bridge test",
+        "polygon": [
+         {
+          "x": 0.46195653,
+          "y": 0.7697368
+         },
+         {
+          "x": 0.9836956,
+          "y": 0.7697368
+         },
+         {
+          "x": 0.9836956,
+          "y": 0.9934211
+         },
+         {
+          "x": 0.46195653,
+          "y": 0.9934211
+         }
+        ]
+       },
+       {
+        "text": "Q",
+        "polygon": [
+         {
+          "x": 0.3061594,
+          "y": 0.7763158
+         },
+         {
+          "x": 0.36050725,
+          "y": 0.7763158
+         },
+         {
+          "x": 0.36050725,
+          "y": 0.8399123
+         },
+         {
+          "x": 0.3061594,
+          "y": 0.8399123
+         }
+        ]
+       },
+       {
+        "text": "smartdriver.01",
+        "polygon": [
+         {
+          "x": 0.4293478,
+          "y": 0.7872807
+         },
+         {
+          "x": 0.6268116,
+          "y": 0.7872807
+         },
+         {
+          "x": 0.6268116,
+          "y": 0.82894737
+         },
+         {
+          "x": 0.4293478,
+          "y": 0.82894737
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/_VuKonzugm4/7_61.87.d6bbcd9946494e4db1e7ea554bf677ec.113446_126439.webp"
+     }
+    ]
+   }
+  ],
+  "profileEmails": [],
+  "engagementRatePerViews": 1.7543859649122806,
+  "engagementRatePerFollowers": 0.05747126436781609,
+  "viewsRatePerFollowers": 3.2758620689655173,
+  "profileFollowingCount": null,
+  "profilePostsCount": 61,
+  "coAuthors": [],
+  "profileBio": "Atif - Driving Instructor | Abu Dhabi\nLinda Car Auto Driving School - Mussafah-Yas Driving Academy \n\nServices:\n✅ Light Vehicle License\n✅ File Opening+ License translations\n✅ Theory $ practical classes booking \n✅ Road Training\n✅ Parking test Training \n✅ Test Booking - Normal & Urgent\n✅ English , Urdu, Hindi , Punjabi ,Arabic \n✅ Heavy Machinery 8 no License services \nFast Track: 15 to 20 Days\nWhatsApp: 0526321290\nWe helps to pass Road \nTest in 1st Attempt in very short time \nI trained my students with my best always \n",
+  "profileVerified": false,
+  "locationPlatformId": null,
+  "locationName": null,
+  "locationAddress": null,
+  "locationCity": null,
+  "locationCitySource": null,
+  "locationCityConfidence": null,
+  "locationProvince": null,
+  "locationProvinceSource": null,
+  "locationProvinceConfidence": null,
+  "locationCountry": null,
+  "locationCountryCode": null,
+  "locationCountrySource": null,
+  "locationCountryConfidence": null,
+  "locationCompleteAddress": null,
+  "locationCoordinates": null,
+  "locationCoordinatesSource": null,
+  "locationCoordinatesConfidence": null,
+  "profileLocationPlatformId": null,
+  "profileLocationCompleteAddress": "United Arab Emirates",
+  "profileLocationLatitude": null,
+  "profileLocationLongitude": null,
+  "audioPlatformId": null,
+  "audioTitle": null,
+  "audioAuthor": null,
+  "audioType": null,
+  "audioCopyrighted": null,
+  "commentsGlobalSentimentPolarity": 0,
+  "commentsGlobalSentimentPolarityConfidence": 0,
+  "captionLanguage": null,
+  "popularComments": [],
+  "createdAt": "2026-12-12T08:12:28.935Z",
+  "updatedAt": "2026-12-12T08:13:37.542Z"
+ }
+}

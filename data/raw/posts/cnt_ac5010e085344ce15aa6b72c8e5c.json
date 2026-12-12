@@ -1,0 +1,1426 @@
+{
+ "source": "acquire",
+ "projection": "full",
+ "post": {
+  "id": "cnt_ac5010e085344ce15aa6b72c8e5c",
+  "matchedQueries": [],
+  "platform": "youtube",
+  "profileId": "prf_fd65e99dc914c110b70fbee0b23d",
+  "profileHandle": "uaeupdates2.0",
+  "profileDisplayName": "UAE Updates 2.0",
+  "format": "video",
+  "platformType": "video",
+  "title": "How to Get a Driving Licence in Abu Dhabi 🚗 (6 Easy Steps)",
+  "caption": "Want to drive in Abu Dhabi? 🚗 Follow Kumar as he gets his driving licence, step by step!\n\n⏱️ Timestamps\n0:00 Kumar wants to drive in Abu Dhabi\n0:07 Step 1: Eye test at an approved optician\n0:12 Step 2: Open a traffic file on the TAMM app (UAE PASS)\n0:19 Step 3: Register at an approved driving school\n0:23 Step 4: Theory classes + theory test\n0:28 Step 5: Practical lessons + yard test (parking, hill start, sudden braking)\n0:36 Step 6: Final road test with an examiner\n0:39 Licence validity: 2 years (21+) / 1 year (under 21)\n0:47 Never drive without a licence!\n\n📌 Key facts\n✅ Bring your Emirates ID for the eye test\n✅ Open your traffic file on TAMM using UAE PASS, upload documents and pay the fee\n✅ Yard test covers parking, hill starts and sudden braking\n✅ First licence: valid for 2 years if you're 21 or older, 1 year if you're under 21\n💡 Costs vary by driving school and the number of lessons you need. Check with your school.\n\n📚 Sources\n• u.ae – Get a driving licence\n• TAMM – Driving licence services\n• Gulf News / Bayut / Emirates 24|7 Abu Dhabi licence guides\n\nWhich step was hardest for you? Tell us in the comments 👇\n🔔 Subscribe to UAE UPDATES 2.0 for more UAE tips & guides!\n\nIndependent channel – not affiliated with any UAE government entity.\n\n#AbuDhabi #DrivingLicence #UAE",
+  "thumbnailMediaId": "med_97c8a6a35611a5dcaea8c2d886ab",
+  "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/youtube/91VM286JEEo/thumbnail.webp",
+  "publishedAt": "2026-12-05T09:34:34.000Z",
+  "viewsCount": 86,
+  "likesCount": null,
+  "sharesCount": null,
+  "commentsCount": 0,
+  "interactionsCount": 0,
+  "profileFollowersCount": 7580,
+  "mediaCount": 1,
+  "hashtags": [
+   "#abudhabi",
+   "#drivinglicence",
+   "#uae"
+  ],
+  "mentions": [],
+  "platformId": "91VM286JEEo",
+  "profilePlatformId": "UCROibHWhwsNr6n9TooWCyQg",
+  "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/youtube/uaeupdates2.0/pfp.webp",
+  "media": [
+   {
+    "type": "video",
+    "duration": 55,
+    "caption": null,
+    "onScreenText": [
+     "Abu Dhabi",
+     "CUAE2.0",
+     "KUMAR",
+     "AND HE WANTS",
+     "① Eye test",
+     "UAE 2.0",
+     "approved optician",
+     "E",
+     "F P",
+     "T O Z",
+     "LPE D",
+     "Bring your Emirates ID\nJUST BRING YOUR",
+     "② Traffic file",
+     "UAE20\nupdates",
+     "TAMM app\nOpen traffic file\nLog in: UAE PASS\nUpload documents",
+     "Pay the fee",
+     "ILLUSTRATION",
+     "AND PAY THE",
+     "3 Driving school",
+     "UAE2.0",
+     "DRIVING SCHOOL",
+     "approved · Abu Dhabi ✔",
+     "APPROVED DRIVING",
+     "SCHOOL",
+     "5",
+     "Practice + yard test",
+     "practical lessons\nP parking",
+     "KUMAR PRACTISES PARKING,",
+     "6 Road test",
+     "UA E 2.0",
+     "examiner",
+     "TEST WITH AN",
+     "Kumar passed!",
+     "First licence",
+     "2 YEARS",
+     "if you're 21+",
+     "HIS FIRST LICENCE",
+     "Remember!",
+     "NO LICENCE",
+     "= NO DRIVING X",
+     "NEVER DRIVE",
+     "BEFORE",
+     "SAVE THIS",
+     "SEND TO A FRIEND",
+     "FOLLOW UAE UPDATES 2.0",
+     "UPDATES 2.0 FOR"
+    ],
+    "transcript": "Kumar just moved to Abu Dhabi, and he wants to drive. Here's exactly how he gets his license, step by step. Step one, an eye test at an approved optician. Just bring your Emirates ID. Step two, open a traffic file on the TAM app with UAE pass. Upload your documents and pay the fee. Step three, register at an approved driving school in Abu Dhabi. Step four, theory classes, then the theory test on a computer. Step five, practical lessons. Kumar practices parking, hill starts, and sudden braking, then passes the yard test. Step six, the final road test with an examiner. Kumar passed. His first license is valid for two years because he's over 21. Under 21, it's one year. And remember, never drive before you get your license. Save this video and follow UAE updates 2.0 for more.",
+    "transcriptSentimentPolarity": 0.006772239226847887,
+    "transcriptSentimentPolarityConfidence": 0.9919648170471191,
+    "tags": [],
+    "transcriptLanguage": "en",
+    "transcriptChunks": [
+     {
+      "startSeconds": 0,
+      "endSeconds": 3.7,
+      "text": "Kumar just moved to Abu Dhabi, and he wants to drive."
+     },
+     {
+      "startSeconds": 3.7,
+      "endSeconds": 7.699,
+      "text": "Here's exactly how he gets his license, step by step."
+     },
+     {
+      "startSeconds": 7.699,
+      "endSeconds": 10.8,
+      "text": "Step one, an eye test at an approved optician."
+     },
+     {
+      "startSeconds": 10.8,
+      "endSeconds": 12.699,
+      "text": "Just bring your Emirates ID."
+     },
+     {
+      "startSeconds": 12.699,
+      "endSeconds": 17.2,
+      "text": "Step two, open a traffic file on the TAM app with UAE pass."
+     },
+     {
+      "startSeconds": 17.2,
+      "endSeconds": 19.5,
+      "text": "Upload your documents and pay the fee."
+     },
+     {
+      "startSeconds": 19.5,
+      "endSeconds": 23.799,
+      "text": "Step three, register at an approved driving school in Abu Dhabi."
+     },
+     {
+      "startSeconds": 23.799,
+      "endSeconds": 28.2,
+      "text": "Step four, theory classes, then the theory test on a computer."
+     },
+     {
+      "startSeconds": 28.2,
+      "endSeconds": 30.5,
+      "text": "Step five, practical lessons."
+     },
+     {
+      "startSeconds": 30.5,
+      "endSeconds": 36.2,
+      "text": "Kumar practices parking, hill starts, and sudden braking, then passes the yard test."
+     },
+     {
+      "startSeconds": 36.2,
+      "endSeconds": 39.599,
+      "text": "Step six, the final road test with an examiner."
+     },
+     {
+      "startSeconds": 39.599,
+      "endSeconds": 40.9,
+      "text": "Kumar passed."
+     },
+     {
+      "startSeconds": 40.9,
+      "endSeconds": 44.9,
+      "text": "His first license is valid for two years because he's over 21."
+     },
+     {
+      "startSeconds": 44.9,
+      "endSeconds": 46.9,
+      "text": "Under 21, it's one year."
+     },
+     {
+      "startSeconds": 46.9,
+      "endSeconds": 50.5,
+      "text": "And remember, never drive before you get your license."
+     },
+     {
+      "startSeconds": 50.5,
+      "endSeconds": 56.299,
+      "text": "Save this video and follow UAE updates 2.0 for more."
+     }
+    ],
+    "frames": [
+     {
+      "id": "med_ad3cfcc2e17c636506e489c73151",
+      "position": 1,
+      "timestampSeconds": 2.53,
+      "onScreenTextRegions": [
+       {
+        "text": "Abu Dhabi",
+        "polygon": [
+         {
+          "x": 0.453125,
+          "y": 0.0027777778
+         },
+         {
+          "x": 0.5875,
+          "y": 0.0027777778
+         },
+         {
+          "x": 0.5875,
+          "y": 0.06527778
+         },
+         {
+          "x": 0.453125,
+          "y": 0.06527778
+         }
+        ]
+       },
+       {
+        "text": "CUAE2.0",
+        "polygon": [
+         {
+          "x": 0.0515625,
+          "y": 0.11111111
+         },
+         {
+          "x": 0.1140625,
+          "y": 0.11111111
+         },
+         {
+          "x": 0.1140625,
+          "y": 0.16527778
+         },
+         {
+          "x": 0.0515625,
+          "y": 0.16527778
+         }
+        ]
+       },
+       {
+        "text": "KUMAR",
+        "polygon": [
+         {
+          "x": 0.3828125,
+          "y": 0.43194443
+         },
+         {
+          "x": 0.45625,
+          "y": 0.43194443
+         },
+         {
+          "x": 0.45625,
+          "y": 0.48333332
+         },
+         {
+          "x": 0.3828125,
+          "y": 0.48333332
+         }
+        ]
+       },
+       {
+        "text": "AND HE WANTS",
+        "polygon": [
+         {
+          "x": 0.3671875,
+          "y": 0.85833335
+         },
+         {
+          "x": 0.63125,
+          "y": 0.85833335
+         },
+         {
+          "x": 0.63125,
+          "y": 0.91805553
+         },
+         {
+          "x": 0.3671875,
+          "y": 0.91805553
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/91VM286JEEo/1_2.53.89f10555c8ee4a65984d792734c0b00d.0_15309.webp"
+     },
+     {
+      "id": "med_21088f44a872ffd98ecab314c4c0",
+      "position": 2,
+      "timestampSeconds": 11.33,
+      "onScreenTextRegions": [
+       {
+        "text": "① Eye test",
+        "polygon": [
+         {
+          "x": 0.340625,
+          "y": 0.013888889
+         },
+         {
+          "x": 0.5296875,
+          "y": 0.013888889
+         },
+         {
+          "x": 0.5296875,
+          "y": 0.097222224
+         },
+         {
+          "x": 0.340625,
+          "y": 0.097222224
+         }
+        ]
+       },
+       {
+        "text": "UAE 2.0",
+        "polygon": [
+         {
+          "x": 0.0515625,
+          "y": 0.104166664
+         },
+         {
+          "x": 0.11484375,
+          "y": 0.1125
+         },
+         {
+          "x": 0.1125,
+          "y": 0.16805555
+         },
+         {
+          "x": 0.04921875,
+          "y": 0.16111112
+         }
+        ]
+       },
+       {
+        "text": "approved optician",
+        "polygon": [
+         {
+          "x": 0.4828125,
+          "y": 0.19027779
+         },
+         {
+          "x": 0.640625,
+          "y": 0.18472221
+         },
+         {
+          "x": 0.640625,
+          "y": 0.2361111
+         },
+         {
+          "x": 0.48359376,
+          "y": 0.24166666
+         }
+        ]
+       },
+       {
+        "text": "E",
+        "polygon": [
+         {
+          "x": 0.5578125,
+          "y": 0.29027778
+         },
+         {
+          "x": 0.59375,
+          "y": 0.29027778
+         },
+         {
+          "x": 0.59375,
+          "y": 0.3611111
+         },
+         {
+          "x": 0.5578125,
+          "y": 0.3611111
+         }
+        ]
+       },
+       {
+        "text": "F P",
+        "polygon": [
+         {
+          "x": 0.5421875,
+          "y": 0.37777779
+         },
+         {
+          "x": 0.6078125,
+          "y": 0.37777779
+         },
+         {
+          "x": 0.6078125,
+          "y": 0.43472221
+         },
+         {
+          "x": 0.5421875,
+          "y": 0.43472221
+         }
+        ]
+       },
+       {
+        "text": "KUMAR",
+        "polygon": [
+         {
+          "x": 0.38125,
+          "y": 0.44027779
+         },
+         {
+          "x": 0.453125,
+          "y": 0.44027779
+         },
+         {
+          "x": 0.453125,
+          "y": 0.48333332
+         },
+         {
+          "x": 0.38125,
+          "y": 0.48333332
+         }
+        ]
+       },
+       {
+        "text": "T O Z",
+        "polygon": [
+         {
+          "x": 0.5359375,
+          "y": 0.44027779
+         },
+         {
+          "x": 0.6140625,
+          "y": 0.44027779
+         },
+         {
+          "x": 0.6140625,
+          "y": 0.49444443
+         },
+         {
+          "x": 0.5359375,
+          "y": 0.49444443
+         }
+        ]
+       },
+       {
+        "text": "LPE D",
+        "polygon": [
+         {
+          "x": 0.534375,
+          "y": 0.5
+         },
+         {
+          "x": 0.6140625,
+          "y": 0.5
+         },
+         {
+          "x": 0.6140625,
+          "y": 0.55138886
+         },
+         {
+          "x": 0.534375,
+          "y": 0.55138886
+         }
+        ]
+       },
+       {
+        "text": "Bring your Emirates ID\nJUST BRING YOUR",
+        "polygon": [
+         {
+          "x": 0.346875,
+          "y": 0.7583333
+         },
+         {
+          "x": 0.65,
+          "y": 0.7583333
+         },
+         {
+          "x": 0.65,
+          "y": 0.91805553
+         },
+         {
+          "x": 0.346875,
+          "y": 0.91805553
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/91VM286JEEo/2_11.33.89f10555c8ee4a65984d792734c0b00d.15310_34431.webp"
+     },
+     {
+      "id": "med_0eca87a30b8d749c744ee7ab6d75",
+      "position": 3,
+      "timestampSeconds": 18.63,
+      "onScreenTextRegions": [
+       {
+        "text": "② Traffic file",
+        "polygon": [
+         {
+          "x": 0.3390625,
+          "y": 0.013888889
+         },
+         {
+          "x": 0.5078125,
+          "y": 0.013888889
+         },
+         {
+          "x": 0.5078125,
+          "y": 0.097222224
+         },
+         {
+          "x": 0.3390625,
+          "y": 0.097222224
+         }
+        ]
+       },
+       {
+        "text": "UAE20\nupdates",
+        "polygon": [
+         {
+          "x": 0.0515625,
+          "y": 0.11111111
+         },
+         {
+          "x": 0.1140625,
+          "y": 0.11111111
+         },
+         {
+          "x": 0.1140625,
+          "y": 0.16805555
+         },
+         {
+          "x": 0.0515625,
+          "y": 0.16805555
+         }
+        ]
+       },
+       {
+        "text": "TAMM app\nOpen traffic file\nLog in: UAE PASS\nUpload documents",
+        "polygon": [
+         {
+          "x": 0.4859375,
+          "y": 0.21805556
+         },
+         {
+          "x": 0.6421875,
+          "y": 0.21805556
+         },
+         {
+          "x": 0.6421875,
+          "y": 0.55138886
+         },
+         {
+          "x": 0.4859375,
+          "y": 0.55138886
+         }
+        ]
+       },
+       {
+        "text": "KUMAR",
+        "polygon": [
+         {
+          "x": 0.3609375,
+          "y": 0.4513889
+         },
+         {
+          "x": 0.43125,
+          "y": 0.4513889
+         },
+         {
+          "x": 0.43125,
+          "y": 0.49444443
+         },
+         {
+          "x": 0.3609375,
+          "y": 0.49444443
+         }
+        ]
+       },
+       {
+        "text": "Pay the fee",
+        "polygon": [
+         {
+          "x": 0.484375,
+          "y": 0.5972222
+         },
+         {
+          "x": 0.590625,
+          "y": 0.5972222
+         },
+         {
+          "x": 0.590625,
+          "y": 0.6388889
+         },
+         {
+          "x": 0.484375,
+          "y": 0.6388889
+         }
+        ]
+       },
+       {
+        "text": "ILLUSTRATION",
+        "polygon": [
+         {
+          "x": 0.6046875,
+          "y": 0.7638889
+         },
+         {
+          "x": 0.671875,
+          "y": 0.7638889
+         },
+         {
+          "x": 0.671875,
+          "y": 0.79583335
+         },
+         {
+          "x": 0.6046875,
+          "y": 0.79583335
+         }
+        ]
+       },
+       {
+        "text": "AND PAY THE",
+        "polygon": [
+         {
+          "x": 0.3859375,
+          "y": 0.85833335
+         },
+         {
+          "x": 0.6140625,
+          "y": 0.85833335
+         },
+         {
+          "x": 0.6140625,
+          "y": 0.91805553
+         },
+         {
+          "x": 0.3859375,
+          "y": 0.91805553
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/91VM286JEEo/3_18.63.89f10555c8ee4a65984d792734c0b00d.34432_54601.webp"
+     },
+     {
+      "id": "med_0bfe72e97d8da04c3901b7e0ceb6",
+      "position": 4,
+      "timestampSeconds": 22.2,
+      "onScreenTextRegions": [
+       {
+        "text": "3 Driving school",
+        "polygon": [
+         {
+          "x": 0.340625,
+          "y": 0.013888889
+         },
+         {
+          "x": 0.55,
+          "y": 0.013888889
+         },
+         {
+          "x": 0.55,
+          "y": 0.094444446
+         },
+         {
+          "x": 0.340625,
+          "y": 0.094444446
+         }
+        ]
+       },
+       {
+        "text": "UAE2.0",
+        "polygon": [
+         {
+          "x": 0.0515625,
+          "y": 0.11388889
+         },
+         {
+          "x": 0.1140625,
+          "y": 0.11388889
+         },
+         {
+          "x": 0.1140625,
+          "y": 0.16805555
+         },
+         {
+          "x": 0.0515625,
+          "y": 0.16805555
+         }
+        ]
+       },
+       {
+        "text": "DRIVING SCHOOL",
+        "polygon": [
+         {
+          "x": 0.49375,
+          "y": 0.2611111
+         },
+         {
+          "x": 0.64453125,
+          "y": 0.25555557
+         },
+         {
+          "x": 0.6453125,
+          "y": 0.30694443
+         },
+         {
+          "x": 0.49453124,
+          "y": 0.3125
+         }
+        ]
+       },
+       {
+        "text": "KUMAR",
+        "polygon": [
+         {
+          "x": 0.4015625,
+          "y": 0.44305557
+         },
+         {
+          "x": 0.4734375,
+          "y": 0.44305557
+         },
+         {
+          "x": 0.4734375,
+          "y": 0.49444443
+         },
+         {
+          "x": 0.4015625,
+          "y": 0.49444443
+         }
+        ]
+       },
+       {
+        "text": "approved · Abu Dhabi ✔",
+        "polygon": [
+         {
+          "x": 0.475,
+          "y": 0.74722224
+         },
+         {
+          "x": 0.6453125,
+          "y": 0.74722224
+         },
+         {
+          "x": 0.6453125,
+          "y": 0.8041667
+         },
+         {
+          "x": 0.475,
+          "y": 0.8041667
+         }
+        ]
+       },
+       {
+        "text": "APPROVED DRIVING",
+        "polygon": [
+         {
+          "x": 0.3328125,
+          "y": 0.85833335
+         },
+         {
+          "x": 0.665625,
+          "y": 0.85833335
+         },
+         {
+          "x": 0.665625,
+          "y": 0.91805553
+         },
+         {
+          "x": 0.3328125,
+          "y": 0.91805553
+         }
+        ]
+       },
+       {
+        "text": "SCHOOL",
+        "polygon": [
+         {
+          "x": 0.421875,
+          "y": 0.9152778
+         },
+         {
+          "x": 0.5734375,
+          "y": 0.9152778
+         },
+         {
+          "x": 0.5734375,
+          "y": 0.975
+         },
+         {
+          "x": 0.421875,
+          "y": 0.975
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/91VM286JEEo/4_22.20.89f10555c8ee4a65984d792734c0b00d.54602_76575.webp"
+     },
+     {
+      "id": "med_934b4ad20fa10ca8462aac310f8f",
+      "position": 5,
+      "timestampSeconds": 30.83,
+      "onScreenTextRegions": [
+       {
+        "text": "5",
+        "polygon": [
+         {
+          "x": 0.346875,
+          "y": 0.022222223
+         },
+         {
+          "x": 0.396875,
+          "y": 0.022222223
+         },
+         {
+          "x": 0.396875,
+          "y": 0.08472222
+         },
+         {
+          "x": 0.346875,
+          "y": 0.08472222
+         }
+        ]
+       },
+       {
+        "text": "Practice + yard test",
+        "polygon": [
+         {
+          "x": 0.384375,
+          "y": 0.022222223
+         },
+         {
+          "x": 0.6046875,
+          "y": 0.022222223
+         },
+         {
+          "x": 0.6046875,
+          "y": 0.08472222
+         },
+         {
+          "x": 0.384375,
+          "y": 0.08472222
+         }
+        ]
+       },
+       {
+        "text": "CUAE2.0",
+        "polygon": [
+         {
+          "x": 0.053125,
+          "y": 0.11111111
+         },
+         {
+          "x": 0.1140625,
+          "y": 0.11111111
+         },
+         {
+          "x": 0.1140625,
+          "y": 0.16527778
+         },
+         {
+          "x": 0.053125,
+          "y": 0.16527778
+         }
+        ]
+       },
+       {
+        "text": "practical lessons\nP parking",
+        "polygon": [
+         {
+          "x": 0.34375,
+          "y": 0.15833333
+         },
+         {
+          "x": 0.50625,
+          "y": 0.15833333
+         },
+         {
+          "x": 0.50625,
+          "y": 0.31805557
+         },
+         {
+          "x": 0.34375,
+          "y": 0.31805557
+         }
+        ]
+       },
+       {
+        "text": "KUMAR PRACTISES PARKING,",
+        "polygon": [
+         {
+          "x": 0.340625,
+          "y": 0.85833335
+         },
+         {
+          "x": 0.6546875,
+          "y": 0.85833335
+         },
+         {
+          "x": 0.6546875,
+          "y": 0.98055553
+         },
+         {
+          "x": 0.340625,
+          "y": 0.98055553
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/91VM286JEEo/5_30.83.89f10555c8ee4a65984d792734c0b00d.76576_94973.webp"
+     },
+     {
+      "id": "med_a0606f6296f7f38f6e4924ad3fd8",
+      "position": 6,
+      "timestampSeconds": 38.07,
+      "onScreenTextRegions": [
+       {
+        "text": "6 Road test",
+        "polygon": [
+         {
+          "x": 0.340625,
+          "y": 0.013888889
+         },
+         {
+          "x": 0.54375,
+          "y": 0.013888889
+         },
+         {
+          "x": 0.54375,
+          "y": 0.097222224
+         },
+         {
+          "x": 0.340625,
+          "y": 0.097222224
+         }
+        ]
+       },
+       {
+        "text": "UA E 2.0",
+        "polygon": [
+         {
+          "x": 0.05,
+          "y": 0.11111111
+         },
+         {
+          "x": 0.1140625,
+          "y": 0.11111111
+         },
+         {
+          "x": 0.1140625,
+          "y": 0.16805555
+         },
+         {
+          "x": 0.05,
+          "y": 0.16805555
+         }
+        ]
+       },
+       {
+        "text": "examiner",
+        "polygon": [
+         {
+          "x": 0.534375,
+          "y": 0.33194444
+         },
+         {
+          "x": 0.6390625,
+          "y": 0.33194444
+         },
+         {
+          "x": 0.6390625,
+          "y": 0.3861111
+         },
+         {
+          "x": 0.534375,
+          "y": 0.3861111
+         }
+        ]
+       },
+       {
+        "text": "TEST WITH AN",
+        "polygon": [
+         {
+          "x": 0.390625,
+          "y": 0.85555553
+         },
+         {
+          "x": 0.6046875,
+          "y": 0.85555553
+         },
+         {
+          "x": 0.6046875,
+          "y": 0.9152778
+         },
+         {
+          "x": 0.390625,
+          "y": 0.9152778
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/91VM286JEEo/6_38.07.89f10555c8ee4a65984d792734c0b00d.94974_108179.webp"
+     },
+     {
+      "id": "med_ed5dd9d39928a5cf588231323bed",
+      "position": 7,
+      "timestampSeconds": 41.5,
+      "onScreenTextRegions": [
+       {
+        "text": "Kumar passed!",
+        "polygon": [
+         {
+          "x": 0.403125,
+          "y": 0.022222223
+         },
+         {
+          "x": 0.596875,
+          "y": 0.022222223
+         },
+         {
+          "x": 0.596875,
+          "y": 0.08472222
+         },
+         {
+          "x": 0.403125,
+          "y": 0.08472222
+         }
+        ]
+       },
+       {
+        "text": "UAE2.0",
+        "polygon": [
+         {
+          "x": 0.05625,
+          "y": 0.11666667
+         },
+         {
+          "x": 0.1125,
+          "y": 0.11666667
+         },
+         {
+          "x": 0.1125,
+          "y": 0.1625
+         },
+         {
+          "x": 0.05625,
+          "y": 0.1625
+         }
+        ]
+       },
+       {
+        "text": "First licence",
+        "polygon": [
+         {
+          "x": 0.5328125,
+          "y": 0.30694443
+         },
+         {
+          "x": 0.6296875,
+          "y": 0.30694443
+         },
+         {
+          "x": 0.6296875,
+          "y": 0.3472222
+         },
+         {
+          "x": 0.5328125,
+          "y": 0.3472222
+         }
+        ]
+       },
+       {
+        "text": "2 YEARS",
+        "polygon": [
+         {
+          "x": 0.5046875,
+          "y": 0.35
+         },
+         {
+          "x": 0.65,
+          "y": 0.35
+         },
+         {
+          "x": 0.65,
+          "y": 0.4
+         },
+         {
+          "x": 0.5046875,
+          "y": 0.4
+         }
+        ]
+       },
+       {
+        "text": "if you're 21+",
+        "polygon": [
+         {
+          "x": 0.5390625,
+          "y": 0.40555555
+         },
+         {
+          "x": 0.621875,
+          "y": 0.40555555
+         },
+         {
+          "x": 0.621875,
+          "y": 0.4486111
+         },
+         {
+          "x": 0.5390625,
+          "y": 0.4486111
+         }
+        ]
+       },
+       {
+        "text": "HIS FIRST LICENCE",
+        "polygon": [
+         {
+          "x": 0.346875,
+          "y": 0.85833335
+         },
+         {
+          "x": 0.65625,
+          "y": 0.85833335
+         },
+         {
+          "x": 0.65625,
+          "y": 0.91805553
+         },
+         {
+          "x": 0.346875,
+          "y": 0.91805553
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/91VM286JEEo/7_41.50.89f10555c8ee4a65984d792734c0b00d.108180_127637.webp"
+     },
+     {
+      "id": "med_667d24ce188e78b0c44940629584",
+      "position": 8,
+      "timestampSeconds": 48.9,
+      "onScreenTextRegions": [
+       {
+        "text": "Remember!",
+        "polygon": [
+         {
+          "x": 0.4328125,
+          "y": 0.030555556
+         },
+         {
+          "x": 0.575,
+          "y": 0.030555556
+         },
+         {
+          "x": 0.575,
+          "y": 0.10277778
+         },
+         {
+          "x": 0.4328125,
+          "y": 0.10277778
+         }
+        ]
+       },
+       {
+        "text": "UAE2.0",
+        "polygon": [
+         {
+          "x": 0.0546875,
+          "y": 0.11666667
+         },
+         {
+          "x": 0.1125,
+          "y": 0.11666667
+         },
+         {
+          "x": 0.1125,
+          "y": 0.1625
+         },
+         {
+          "x": 0.0546875,
+          "y": 0.1625
+         }
+        ]
+       },
+       {
+        "text": "NO LICENCE",
+        "polygon": [
+         {
+          "x": 0.4234375,
+          "y": 0.17083333
+         },
+         {
+          "x": 0.575,
+          "y": 0.17083333
+         },
+         {
+          "x": 0.575,
+          "y": 0.22222222
+         },
+         {
+          "x": 0.4234375,
+          "y": 0.22222222
+         }
+        ]
+       },
+       {
+        "text": "= NO DRIVING X",
+        "polygon": [
+         {
+          "x": 0.396875,
+          "y": 0.21944444
+         },
+         {
+          "x": 0.596875,
+          "y": 0.21944444
+         },
+         {
+          "x": 0.596875,
+          "y": 0.26666668
+         },
+         {
+          "x": 0.396875,
+          "y": 0.26666668
+         }
+        ]
+       },
+       {
+        "text": "NEVER DRIVE",
+        "polygon": [
+         {
+          "x": 0.3859375,
+          "y": 0.85833335
+         },
+         {
+          "x": 0.6125,
+          "y": 0.85833335
+         },
+         {
+          "x": 0.6125,
+          "y": 0.91805553
+         },
+         {
+          "x": 0.3859375,
+          "y": 0.91805553
+         }
+        ]
+       },
+       {
+        "text": "BEFORE",
+        "polygon": [
+         {
+          "x": 0.425,
+          "y": 0.91805553
+         },
+         {
+          "x": 0.5734375,
+          "y": 0.91805553
+         },
+         {
+          "x": 0.5734375,
+          "y": 0.9777778
+         },
+         {
+          "x": 0.425,
+          "y": 0.9777778
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/91VM286JEEo/8_48.90.89f10555c8ee4a65984d792734c0b00d.127638_144489.webp"
+     },
+     {
+      "id": "med_eba04e2be7bedb7222166608d535",
+      "position": 9,
+      "timestampSeconds": 53.33,
+      "onScreenTextRegions": [
+       {
+        "text": "SAVE THIS",
+        "polygon": [
+         {
+          "x": 0.4125,
+          "y": 0.097222224
+         },
+         {
+          "x": 0.58984375,
+          "y": 0.0875
+         },
+         {
+          "x": 0.590625,
+          "y": 0.16111112
+         },
+         {
+          "x": 0.41328126,
+          "y": 0.17083333
+         }
+        ]
+       },
+       {
+        "text": "UAE2.0",
+        "polygon": [
+         {
+          "x": 0.053125,
+          "y": 0.10694444
+         },
+         {
+          "x": 0.11484375,
+          "y": 0.115277775
+         },
+         {
+          "x": 0.1125,
+          "y": 0.16805555
+         },
+         {
+          "x": 0.05078125,
+          "y": 0.16111112
+         }
+        ]
+       },
+       {
+        "text": "SEND TO A FRIEND",
+        "polygon": [
+         {
+          "x": 0.40859374,
+          "y": 0.18472221
+         },
+         {
+          "x": 0.6359375,
+          "y": 0.19305556
+         },
+         {
+          "x": 0.6351563,
+          "y": 0.25277779
+         },
+         {
+          "x": 0.4078125,
+          "y": 0.24444444
+         }
+        ]
+       },
+       {
+        "text": "FOLLOW UAE UPDATES 2.0",
+        "polygon": [
+         {
+          "x": 0.3625,
+          "y": 0.28055555
+         },
+         {
+          "x": 0.6328125,
+          "y": 0.28055555
+         },
+         {
+          "x": 0.6328125,
+          "y": 0.32916668
+         },
+         {
+          "x": 0.3625,
+          "y": 0.32916668
+         }
+        ]
+       },
+       {
+        "text": "KUMAR",
+        "polygon": [
+         {
+          "x": 0.3609375,
+          "y": 0.4263889
+         },
+         {
+          "x": 0.4375,
+          "y": 0.4263889
+         },
+         {
+          "x": 0.4375,
+          "y": 0.47777778
+         },
+         {
+          "x": 0.3609375,
+          "y": 0.47777778
+         }
+        ]
+       },
+       {
+        "text": "UPDATES 2.0 FOR",
+        "polygon": [
+         {
+          "x": 0.3546875,
+          "y": 0.85833335
+         },
+         {
+          "x": 0.6453125,
+          "y": 0.85833335
+         },
+         {
+          "x": 0.6453125,
+          "y": 0.91805553
+         },
+         {
+          "x": 0.3546875,
+          "y": 0.91805553
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/91VM286JEEo/9_53.33.89f10555c8ee4a65984d792734c0b00d.144490_164197.webp"
+     }
+    ]
+   }
+  ],
+  "profileEmails": [],
+  "engagementRatePerViews": null,
+  "engagementRatePerFollowers": null,
+  "viewsRatePerFollowers": 1.1345646437994723,
+  "profileFollowingCount": null,
+  "profilePostsCount": 1100,
+  "coAuthors": [],
+  "profileBio": "🇦🇪 Welcome to UAE Updates 2.0 – Your Complete Guide to the UAE!\n\nLatest UAE news, government announcements, laws and step-by-step tutorials.\n\n📌 What We Cover:\n✅ UAE News & Government Updates\n✅ Visa, Residency & Golden Visa\n✅ Emirates ID & Fines\n✅ Family Sponsorship & Work Permits\n✅ UAE Labour Laws, Labour Card & MOHRE\n✅ Banking, Cheques & Finance\n✅ VAT, Corporate Tax & Business Setup\n✅ Legal Procedures & Court Services\n✅ ICP, GDRFA, TAMM & Online Services\n\n🔎 Popular guides: labour card check, MOHRE, absconding status, Emirates ID fines, visa renewal, TAMM, traffic fines, Golden Visa.\n\n📲 Follow us on Facebook, Instagram (@uaeupdates2.0) and TikTok (@uaeupdates2.0) – links above.\n\n🔔 Subscribe for reliable UAE updates.\n\nDisclaimer: Independent educational channel, not affiliated with UAE government authorities. Verify requirements through official sources.\n",
+  "profileVerified": false,
+  "locationPlatformId": null,
+  "locationName": null,
+  "locationAddress": null,
+  "locationCity": null,
+  "locationCitySource": null,
+  "locationCityConfidence": null,
+  "locationProvince": null,
+  "locationProvinceSource": null,
+  "locationProvinceConfidence": null,
+  "locationCountry": "United Arab Emirates",
+  "locationCountryCode": "AE",
+  "locationCountrySource": "inferred",
+  "locationCountryConfidence": 0.6593848466873169,
+  "locationCompleteAddress": "United Arab Emirates",
+  "locationCoordinates": null,
+  "locationCoordinatesSource": null,
+  "locationCoordinatesConfidence": null,
+  "profileLocationPlatformId": null,
+  "profileLocationCompleteAddress": "United Arab Emirates",
+  "profileLocationLatitude": null,
+  "profileLocationLongitude": null,
+  "audioPlatformId": null,
+  "audioTitle": null,
+  "audioAuthor": null,
+  "audioType": null,
+  "audioCopyrighted": null,
+  "commentsGlobalSentimentPolarity": 0,
+  "commentsGlobalSentimentPolarityConfidence": 0,
+  "captionLanguage": "en",
+  "popularComments": [],
+  "createdAt": "2026-12-12T08:12:22.283Z",
+  "updatedAt": "2026-12-12T08:13:37.542Z"
+ }
+}

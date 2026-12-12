@@ -1,0 +1,2357 @@
+{
+ "source": "acquire",
+ "projection": "full",
+ "post": {
+  "id": "cnt_80303c1a49a9a1e6c1f18cb265a9",
+  "matchedQueries": [],
+  "platform": "youtube",
+  "profileId": "prf_e957b6fe9d11a2dd991c585f80db",
+  "profileHandle": "sanukanchhaofficial98",
+  "profileDisplayName": "Sanu kanchha Tamang",
+  "format": "video",
+  "platformType": "video",
+  "title": "Finally I Got My Driving License  Dubai..Abu Dhabi, UAE. #hilights #happymoments #keepsupporting",
+  "caption": "Finally I Got My Driving License  Dubai..Abu Dhabi, UAE. #hilights #happymoments #keepsupporting",
+  "thumbnailMediaId": "med_7312ea20fb6fb25282739b5840da",
+  "thumbnailMediaUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/youtube/xmV2T6WGyko/thumbnail.webp",
+  "publishedAt": "2026-01-05T14:50:02.000Z",
+  "viewsCount": 166,
+  "likesCount": 11,
+  "sharesCount": null,
+  "commentsCount": 7,
+  "interactionsCount": 18,
+  "profileFollowersCount": 381,
+  "mediaCount": 1,
+  "hashtags": [
+   "#hilights",
+   "#happymoments",
+   "#keepsupporting"
+  ],
+  "mentions": [],
+  "platformId": "xmV2T6WGyko",
+  "profilePlatformId": "UC7tYvjBsGghOKB9R1Buq_Lg",
+  "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/youtube/sanukanchhaofficial98/pfp.webp",
+  "media": [
+   {
+    "type": "video",
+    "duration": 165,
+    "caption": null,
+    "onScreenText": [
+     "78471",
+     "SPORTS PALACE WLL\nMarcMadden\nGNL\nMP\nMUSCLETECH",
+     "BLACK",
+     "THE PA",
+     "MARKET & OUTFIT",
+     "choices",
+     "THE",
+     "TIEND\nGENANX\nPRODUCTION\nGENANXAR",
+     "htusthe",
+     "ENAN",
+     "Riq'at Az Zallaqi",
+     "AOO",
+     "个土窗窗",
+     "Zayed Port els ali",
+     "个窗",
+     "Zayed Port wl a",
+     "A",
+     "Emirates Driving",
+     "3",
+     "EmiratesDriving",
+     "En",
+     "))",
+     "OTA",
+     "TOYOTA",
+     "X>",
+     "KILAN",
+     "75754",
+     "DCP-114",
+     "Abu Dhabi",
+     "Musaffah",
+     "as  tusina",
+     "23",
+     "120",
+     "ent：10元",
+     "NEPA",
+     "AONTS",
+     "LEFT 70\nRIGHT 70\nUNDER 90",
+     "Foxxu",
+     "afn",
+     "1991 13\nVANHALL LANE\nPARKING\n1991",
+     "1361",
+     "ONTAVAY",
+     "好啊！",
+     "2140",
+     "ONNNNO",
+     "in",
+     "Thank you so much.\nFor wait",
+     "Don't forget to Subscribe....",
+     "Thank you so much",
+     "For watching my Video.",
+     "Don't forget to Subscribe..."
+    ],
+    "transcript": "Hello everyone. Welcome back to my another vlog. Today I'm going to start my new journey. So I'm very excited. Hey So my coaches is continue. I'm going to driving school. It's not easy for license. But nothing is impossible. So believe in yourself. You can do anything. So everything will be fine. Let's see. First of all, you need to check your I test and then file open after you can start your theory class. When you pass your theory exam, after you can start for your practical training class, This is my training car. First time I'm driving in Abu Dhabi, UAE. So, I'm very excited. Finally, my driving test result is pass. Happy happy happy. So if you need more information you can contact me. Hey finally license moment. I got my driving license. Thank you so much.",
+    "transcriptSentimentPolarity": 0.9662709832191467,
+    "transcriptSentimentPolarityConfidence": 0.9703226089477539,
+    "tags": [],
+    "transcriptLanguage": "en",
+    "transcriptChunks": [
+     {
+      "startSeconds": 0.719,
+      "endSeconds": 1.76,
+      "text": "Hello everyone."
+     },
+     {
+      "startSeconds": 1.76,
+      "endSeconds": 4.319,
+      "text": "Welcome back to my another vlog."
+     },
+     {
+      "startSeconds": 4.319,
+      "endSeconds": 7.6,
+      "text": "Today I'm going to start my new journey."
+     },
+     {
+      "startSeconds": 7.6,
+      "endSeconds": 11.2,
+      "text": "So I'm very excited."
+     },
+     {
+      "startSeconds": 11.2,
+      "endSeconds": 14.2,
+      "text": "Hey"
+     },
+     {
+      "startSeconds": 30,
+      "endSeconds": 36.76,
+      "text": "So my coaches is continue."
+     },
+     {
+      "startSeconds": 37.12,
+      "endSeconds": 40.079,
+      "text": "I'm going to driving school."
+     },
+     {
+      "startSeconds": 40.079,
+      "endSeconds": 43.68,
+      "text": "It's not easy for license."
+     },
+     {
+      "startSeconds": 43.68,
+      "endSeconds": 46.48,
+      "text": "But nothing is impossible."
+     },
+     {
+      "startSeconds": 46.48,
+      "endSeconds": 49.68,
+      "text": "So believe in yourself."
+     },
+     {
+      "startSeconds": 49.68,
+      "endSeconds": 53.8,
+      "text": "You can do anything."
+     },
+     {
+      "startSeconds": 54,
+      "endSeconds": 56.8,
+      "text": "So everything will be fine."
+     },
+     {
+      "startSeconds": 56.8,
+      "endSeconds": 60.36,
+      "text": "Let's see."
+     },
+     {
+      "startSeconds": 73.92,
+      "endSeconds": 84.32,
+      "text": "First of all, you need to check your I test and then file open after you can start your theory class."
+     },
+     {
+      "startSeconds": 84.32,
+      "endSeconds": 94.92,
+      "text": "When you pass your theory exam, after you can start for your practical training class,"
+     },
+     {
+      "startSeconds": 111.84,
+      "endSeconds": 114.399,
+      "text": "This is my training car."
+     },
+     {
+      "startSeconds": 114.399,
+      "endSeconds": 118.64,
+      "text": "First time I'm driving in Abu Dhabi, UAE."
+     },
+     {
+      "startSeconds": 118.64,
+      "endSeconds": 122.6,
+      "text": "So, I'm very excited."
+     },
+     {
+      "startSeconds": 123.28,
+      "endSeconds": 128.319,
+      "text": "Finally, my driving test result is pass."
+     },
+     {
+      "startSeconds": 128.319,
+      "endSeconds": 132.119,
+      "text": "Happy happy happy."
+     },
+     {
+      "startSeconds": 133.04,
+      "endSeconds": 137.52,
+      "text": "So if you need more information you can contact me."
+     },
+     {
+      "startSeconds": 137.52,
+      "endSeconds": 142.92,
+      "text": "Hey finally license"
+     },
+     {
+      "startSeconds": 147.92,
+      "endSeconds": 149.599,
+      "text": "moment."
+     },
+     {
+      "startSeconds": 149.599,
+      "endSeconds": 152.239,
+      "text": "I got my driving license."
+     },
+     {
+      "startSeconds": 152.239,
+      "endSeconds": 155.879,
+      "text": "Thank you so much."
+     }
+    ],
+    "frames": [
+     {
+      "id": "med_d27ee2044aaf82cf8920f4249e76",
+      "position": 1,
+      "timestampSeconds": 2,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/1_2.00.27c288da25314e0ea53bac6b92e1213d.0_63357.webp"
+     },
+     {
+      "id": "med_51f454f6e9d29b6917bb64e0e17d",
+      "position": 2,
+      "timestampSeconds": 5.8,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/2_5.80.27c288da25314e0ea53bac6b92e1213d.63358_119153.webp"
+     },
+     {
+      "id": "med_a0ac605fd52e51c0f40d37719dbf",
+      "position": 3,
+      "timestampSeconds": 6.4,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/3_6.40.27c288da25314e0ea53bac6b92e1213d.119154_160569.webp"
+     },
+     {
+      "id": "med_4b9f7b3c1b4b289417238c7b413c",
+      "position": 4,
+      "timestampSeconds": 6.6,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/4_6.60.27c288da25314e0ea53bac6b92e1213d.160570_189635.webp"
+     },
+     {
+      "id": "med_713c35cb6056a7441813a3828118",
+      "position": 5,
+      "timestampSeconds": 7.6,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/5_7.60.27c288da25314e0ea53bac6b92e1213d.189636_213655.webp"
+     },
+     {
+      "id": "med_503c74f14d304dd6444e568e8134",
+      "position": 6,
+      "timestampSeconds": 8.2,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/6_8.20.27c288da25314e0ea53bac6b92e1213d.213656_236773.webp"
+     },
+     {
+      "id": "med_147620835b2f6889d032f5dba880",
+      "position": 7,
+      "timestampSeconds": 8.8,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/7_8.80.27c288da25314e0ea53bac6b92e1213d.236774_276661.webp"
+     },
+     {
+      "id": "med_18f6008976f4f2f265faa454b85c",
+      "position": 8,
+      "timestampSeconds": 11,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/8_11.00.27c288da25314e0ea53bac6b92e1213d.276662_323269.webp"
+     },
+     {
+      "id": "med_fa3a54ab4491cd6791dea1e52470",
+      "position": 9,
+      "timestampSeconds": 14.6,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/9_14.60.27c288da25314e0ea53bac6b92e1213d.323270_388429.webp"
+     },
+     {
+      "id": "med_9a52e8f2d686bf484ada9d2dc156",
+      "position": 10,
+      "timestampSeconds": 16.2,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/10_16.20.27c288da25314e0ea53bac6b92e1213d.388430_449319.webp"
+     },
+     {
+      "id": "med_13bb7396faefc382bacfe6a178e0",
+      "position": 11,
+      "timestampSeconds": 17.4,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/11_17.40.27c288da25314e0ea53bac6b92e1213d.449320_521361.webp"
+     },
+     {
+      "id": "med_eb93a15583309f44ffd77e7d41b8",
+      "position": 12,
+      "timestampSeconds": 18.4,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/12_18.40.27c288da25314e0ea53bac6b92e1213d.521362_545243.webp"
+     },
+     {
+      "id": "med_68c521ae9bce2176f4ec958669ff",
+      "position": 13,
+      "timestampSeconds": 18.6,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/13_18.60.27c288da25314e0ea53bac6b92e1213d.545244_569159.webp"
+     },
+     {
+      "id": "med_d512901f262a7f3d1535575fbfe8",
+      "position": 14,
+      "timestampSeconds": 18.8,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/14_18.80.27c288da25314e0ea53bac6b92e1213d.569160_603723.webp"
+     },
+     {
+      "id": "med_e430e501c1f1af0edd25e9bb7608",
+      "position": 15,
+      "timestampSeconds": 19.4,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/15_19.40.27c288da25314e0ea53bac6b92e1213d.603724_650709.webp"
+     },
+     {
+      "id": "med_cd150a3e9e28b73a142e1710a965",
+      "position": 16,
+      "timestampSeconds": 20.23,
+      "onScreenTextRegions": [
+       {
+        "text": "78471",
+        "polygon": [
+         {
+          "x": 0.8578125,
+          "y": 0.80972224
+         },
+         {
+          "x": 0.884375,
+          "y": 0.80972224
+         },
+         {
+          "x": 0.884375,
+          "y": 0.82916665
+         },
+         {
+          "x": 0.8578125,
+          "y": 0.82916665
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/16_20.23.27c288da25314e0ea53bac6b92e1213d.650710_707597.webp"
+     },
+     {
+      "id": "med_0ecd2465ca74accaa83b85a3a2c4",
+      "position": 17,
+      "timestampSeconds": 22.63,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/17_22.63.27c288da25314e0ea53bac6b92e1213d.707598_766341.webp"
+     },
+     {
+      "id": "med_3e1189535ecf5caa0fa268aa919d",
+      "position": 18,
+      "timestampSeconds": 25.2,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/18_25.20.27c288da25314e0ea53bac6b92e1213d.766342_793837.webp"
+     },
+     {
+      "id": "med_e98dbf5de47e77032a46f7bad2e0",
+      "position": 19,
+      "timestampSeconds": 25.4,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/19_25.40.27c288da25314e0ea53bac6b92e1213d.793838_823113.webp"
+     },
+     {
+      "id": "med_3e88ab5fb993cae6de4037fa318a",
+      "position": 20,
+      "timestampSeconds": 26,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/20_26.00.27c288da25314e0ea53bac6b92e1213d.823114_866861.webp"
+     },
+     {
+      "id": "med_a32608c6e942124521d85061af23",
+      "position": 21,
+      "timestampSeconds": 28.03,
+      "onScreenTextRegions": [
+       {
+        "text": "SPORTS PALACE WLL\nMarcMadden\nGNL\nMP\nMUSCLETECH",
+        "polygon": [
+         {
+          "x": 0.6609375,
+          "y": 0.18194444
+         },
+         {
+          "x": 0.8875,
+          "y": 0.18194444
+         },
+         {
+          "x": 0.8875,
+          "y": 0.33055556
+         },
+         {
+          "x": 0.6609375,
+          "y": 0.33055556
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/21_28.03.27c288da25314e0ea53bac6b92e1213d.866862_936453.webp"
+     },
+     {
+      "id": "med_d82770d57da921d1e34e23514c32",
+      "position": 22,
+      "timestampSeconds": 29.4,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/22_29.40.27c288da25314e0ea53bac6b92e1213d.936454_975453.webp"
+     },
+     {
+      "id": "med_e30e02ee9aa3010153f412b9be2e",
+      "position": 23,
+      "timestampSeconds": 30.8,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/23_30.80.27c288da25314e0ea53bac6b92e1213d.975454_1009981.webp"
+     },
+     {
+      "id": "med_74e3bd8550988b4b02e09f787d36",
+      "position": 24,
+      "timestampSeconds": 31.4,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/24_31.40.27c288da25314e0ea53bac6b92e1213d.1009982_1044393.webp"
+     },
+     {
+      "id": "med_d1dcc49a3e7abf62f90cee996eb7",
+      "position": 25,
+      "timestampSeconds": 31.6,
+      "onScreenTextRegions": [
+       {
+        "text": "BLACK",
+        "polygon": [
+         {
+          "x": 0.88359374,
+          "y": 0.45972222
+         },
+         {
+          "x": 0.9242188,
+          "y": 0.45972222
+         },
+         {
+          "x": 0.9242188,
+          "y": 0.5083333
+         },
+         {
+          "x": 0.88359374,
+          "y": 0.5083333
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/25_31.60.27c288da25314e0ea53bac6b92e1213d.1044394_1082967.webp"
+     },
+     {
+      "id": "med_dfe9d157e0b8d0453b16b32bc019",
+      "position": 26,
+      "timestampSeconds": 33.6,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/26_33.60.27c288da25314e0ea53bac6b92e1213d.1082968_1125525.webp"
+     },
+     {
+      "id": "med_bf04163fbd5879a52138c74f0868",
+      "position": 27,
+      "timestampSeconds": 34.2,
+      "onScreenTextRegions": [
+       {
+        "text": "THE PA",
+        "polygon": [
+         {
+          "x": 0.1578125,
+          "y": 0.013888889
+         },
+         {
+          "x": 0.36875,
+          "y": 0.045833334
+         },
+         {
+          "x": 0.3625,
+          "y": 0.18194444
+         },
+         {
+          "x": 0.1515625,
+          "y": 0.15
+         }
+        ]
+       },
+       {
+        "text": "MARKET & OUTFIT",
+        "polygon": [
+         {
+          "x": 0.4828125,
+          "y": 0.08194444
+         },
+         {
+          "x": 0.6140625,
+          "y": 0.08194444
+         },
+         {
+          "x": 0.6140625,
+          "y": 0.20972222
+         },
+         {
+          "x": 0.4828125,
+          "y": 0.20972222
+         }
+        ]
+       },
+       {
+        "text": "choices",
+        "polygon": [
+         {
+          "x": 0.6,
+          "y": 0.4236111
+         },
+         {
+          "x": 0.6265625,
+          "y": 0.4236111
+         },
+         {
+          "x": 0.6265625,
+          "y": 0.44305557
+         },
+         {
+          "x": 0.6,
+          "y": 0.44305557
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/27_34.20.27c288da25314e0ea53bac6b92e1213d.1125526_1175337.webp"
+     },
+     {
+      "id": "med_1a69a637458d68cc9659f0ab3104",
+      "position": 28,
+      "timestampSeconds": 35.2,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/28_35.20.27c288da25314e0ea53bac6b92e1213d.1175338_1212743.webp"
+     },
+     {
+      "id": "med_f63285a8a5790a8f95596f0aa039",
+      "position": 29,
+      "timestampSeconds": 35.6,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/29_35.60.27c288da25314e0ea53bac6b92e1213d.1212744_1247485.webp"
+     },
+     {
+      "id": "med_1c8777a05c5566c73186f7215953",
+      "position": 30,
+      "timestampSeconds": 36,
+      "onScreenTextRegions": [
+       {
+        "text": "THE",
+        "polygon": [
+         {
+          "x": 0.8023437,
+          "y": 0.23333333
+         },
+         {
+          "x": 0.88671875,
+          "y": 0.090277776
+         },
+         {
+          "x": 0.9242188,
+          "y": 0.16388889
+         },
+         {
+          "x": 0.83984375,
+          "y": 0.30694443
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/30_36.00.27c288da25314e0ea53bac6b92e1213d.1247486_1281443.webp"
+     },
+     {
+      "id": "med_e79db571b1af0b2b92fa82ac6313",
+      "position": 31,
+      "timestampSeconds": 36.8,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/31_36.80.27c288da25314e0ea53bac6b92e1213d.1281444_1322815.webp"
+     },
+     {
+      "id": "med_2e5324e7c3c8148e72f211c0472e",
+      "position": 32,
+      "timestampSeconds": 38.2,
+      "onScreenTextRegions": [
+       {
+        "text": "TIEND\nGENANX\nPRODUCTION\nGENANXAR",
+        "polygon": [
+         {
+          "x": 0.434375,
+          "y": 0.55972224
+         },
+         {
+          "x": 0.6148437,
+          "y": 0.55972224
+         },
+         {
+          "x": 0.6148437,
+          "y": 0.82222223
+         },
+         {
+          "x": 0.434375,
+          "y": 0.82222223
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/32_38.20.27c288da25314e0ea53bac6b92e1213d.1322816_1386447.webp"
+     },
+     {
+      "id": "med_c63391dcd568ec4cfe2a55658bdb",
+      "position": 33,
+      "timestampSeconds": 43.67,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/33_43.67.27c288da25314e0ea53bac6b92e1213d.1386448_1476281.webp"
+     },
+     {
+      "id": "med_4f422f9d464ba93b1cf60bf5c8f8",
+      "position": 34,
+      "timestampSeconds": 46.4,
+      "onScreenTextRegions": [
+       {
+        "text": "htusthe",
+        "polygon": [
+         {
+          "x": 0.5054687,
+          "y": 0.5638889
+         },
+         {
+          "x": 0.5523437,
+          "y": 0.5777778
+         },
+         {
+          "x": 0.53203124,
+          "y": 0.8
+         },
+         {
+          "x": 0.48515624,
+          "y": 0.7861111
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/34_46.40.27c288da25314e0ea53bac6b92e1213d.1476282_1594549.webp"
+     },
+     {
+      "id": "med_369ed192e5de313366cfd59f4506",
+      "position": 35,
+      "timestampSeconds": 53.4,
+      "onScreenTextRegions": [
+       {
+        "text": "ENAN",
+        "polygon": [
+         {
+          "x": 0.46875,
+          "y": 0.51111114
+         },
+         {
+          "x": 0.50703126,
+          "y": 0.49861112
+         },
+         {
+          "x": 0.5101563,
+          "y": 0.52916664
+         },
+         {
+          "x": 0.47265625,
+          "y": 0.54305553
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/35_53.40.27c288da25314e0ea53bac6b92e1213d.1594550_1719867.webp"
+     },
+     {
+      "id": "med_83f043cb59017c5ae136f2b27296",
+      "position": 36,
+      "timestampSeconds": 56.63,
+      "onScreenTextRegions": [
+       {
+        "text": "Riq'at Az Zallaqi",
+        "polygon": [
+         {
+          "x": 0.37734374,
+          "y": 0.12222222
+         },
+         {
+          "x": 0.4703125,
+          "y": 0.12777779
+         },
+         {
+          "x": 0.46953124,
+          "y": 0.15972222
+         },
+         {
+          "x": 0.3765625,
+          "y": 0.15277778
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/36_56.63.27c288da25314e0ea53bac6b92e1213d.1719868_1849715.webp"
+     },
+     {
+      "id": "med_ad9db3b2868b30519477e8ced41a",
+      "position": 37,
+      "timestampSeconds": 60.03,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/37_60.03.27c288da25314e0ea53bac6b92e1213d.1849716_1985413.webp"
+     },
+     {
+      "id": "med_d8dd79c8d2935d5c3c479aab54d5",
+      "position": 38,
+      "timestampSeconds": 63.8,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/38_63.80.27c288da25314e0ea53bac6b92e1213d.1985414_2120857.webp"
+     },
+     {
+      "id": "med_efc91ae59bba68236a0a351ff64c",
+      "position": 39,
+      "timestampSeconds": 68.03,
+      "onScreenTextRegions": [
+       {
+        "text": "AOO",
+        "polygon": [
+         {
+          "x": 0.73046875,
+          "y": 0.1875
+         },
+         {
+          "x": 0.7710937,
+          "y": 0.19444445
+         },
+         {
+          "x": 0.76953125,
+          "y": 0.21666667
+         },
+         {
+          "x": 0.7296875,
+          "y": 0.20972222
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/39_68.03.27c288da25314e0ea53bac6b92e1213d.2120858_2244059.webp"
+     },
+     {
+      "id": "med_3f1960d4285a9b81d73979ac49bd",
+      "position": 40,
+      "timestampSeconds": 70,
+      "onScreenTextRegions": [
+       {
+        "text": "个土窗窗",
+        "polygon": [
+         {
+          "x": 0.85,
+          "y": 0.06527778
+         },
+         {
+          "x": 0.9046875,
+          "y": 0.06527778
+         },
+         {
+          "x": 0.9046875,
+          "y": 0.097222224
+         },
+         {
+          "x": 0.85,
+          "y": 0.097222224
+         }
+        ]
+       },
+       {
+        "text": "Zayed Port els ali",
+        "polygon": [
+         {
+          "x": 0.846875,
+          "y": 0.119444445
+         },
+         {
+          "x": 0.909375,
+          "y": 0.119444445
+         },
+         {
+          "x": 0.909375,
+          "y": 0.1388889
+         },
+         {
+          "x": 0.846875,
+          "y": 0.1388889
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/40_70.00.27c288da25314e0ea53bac6b92e1213d.2244060_2348975.webp"
+     },
+     {
+      "id": "med_653b6421bd989d028fce16f9882a",
+      "position": 41,
+      "timestampSeconds": 72.2,
+      "onScreenTextRegions": [
+       {
+        "text": "个窗",
+        "polygon": [
+         {
+          "x": 0.9085938,
+          "y": 0.15833333
+         },
+         {
+          "x": 0.9796875,
+          "y": 0.16527778
+         },
+         {
+          "x": 0.9789063,
+          "y": 0.19722222
+         },
+         {
+          "x": 0.9078125,
+          "y": 0.19027779
+         }
+        ]
+       },
+       {
+        "text": "Zayed Port wl a",
+        "polygon": [
+         {
+          "x": 0.909375,
+          "y": 0.21527778
+         },
+         {
+          "x": 0.9765625,
+          "y": 0.21527778
+         },
+         {
+          "x": 0.9765625,
+          "y": 0.2361111
+         },
+         {
+          "x": 0.909375,
+          "y": 0.2361111
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/41_72.20.27c288da25314e0ea53bac6b92e1213d.2348976_2424905.webp"
+     },
+     {
+      "id": "med_70308ddf9a58d07105e6aa5eafde",
+      "position": 42,
+      "timestampSeconds": 73.27,
+      "onScreenTextRegions": [
+       {
+        "text": "A",
+        "polygon": [
+         {
+          "x": 0.015625,
+          "y": 0.5625
+         },
+         {
+          "x": 0.0296875,
+          "y": 0.5875
+         },
+         {
+          "x": 0.021875,
+          "y": 0.6027778
+         },
+         {
+          "x": 0.0078125,
+          "y": 0.5763889
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/42_73.27.27c288da25314e0ea53bac6b92e1213d.2424906_2465443.webp"
+     },
+     {
+      "id": "med_148b2145ae83e8bffa8f6deba904",
+      "position": 43,
+      "timestampSeconds": 79.43,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/43_79.43.27c288da25314e0ea53bac6b92e1213d.2465444_2494215.webp"
+     },
+     {
+      "id": "med_550f18dd15bf9031ac42904cfd67",
+      "position": 44,
+      "timestampSeconds": 86.3,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/44_86.30.27c288da25314e0ea53bac6b92e1213d.2494216_2519943.webp"
+     },
+     {
+      "id": "med_824c72e65932161fc0f7a8bbc939",
+      "position": 45,
+      "timestampSeconds": 94.33,
+      "onScreenTextRegions": [
+       {
+        "text": "Emirates Driving",
+        "polygon": [
+         {
+          "x": 0.24140625,
+          "y": 0.37777779
+         },
+         {
+          "x": 0.53125,
+          "y": 0.49583334
+         },
+         {
+          "x": 0.5210937,
+          "y": 0.57916665
+         },
+         {
+          "x": 0.23125,
+          "y": 0.4611111
+         }
+        ]
+       },
+       {
+        "text": "3",
+        "polygon": [
+         {
+          "x": 0,
+          "y": 0.5625
+         },
+         {
+          "x": 0.0390625,
+          "y": 0.5625
+         },
+         {
+          "x": 0.0390625,
+          "y": 0.6597222
+         },
+         {
+          "x": 0,
+          "y": 0.6597222
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/45_94.33.27c288da25314e0ea53bac6b92e1213d.2519944_2571891.webp"
+     },
+     {
+      "id": "med_037cd80f62c9abdc3ff115e6e922",
+      "position": 46,
+      "timestampSeconds": 102.4,
+      "onScreenTextRegions": [
+       {
+        "text": "EmiratesDriving",
+        "polygon": [
+         {
+          "x": 0.1359375,
+          "y": 0.1388889
+         },
+         {
+          "x": 0.45546874,
+          "y": 0.1388889
+         },
+         {
+          "x": 0.45546874,
+          "y": 0.4125
+         },
+         {
+          "x": 0.1359375,
+          "y": 0.4125
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/46_102.40.27c288da25314e0ea53bac6b92e1213d.2571892_2625119.webp"
+     },
+     {
+      "id": "med_5e0ca3afd0195f6ef123c232f603",
+      "position": 47,
+      "timestampSeconds": 104.2,
+      "onScreenTextRegions": [
+       {
+        "text": "En",
+        "polygon": [
+         {
+          "x": 0.934375,
+          "y": 0
+         },
+         {
+          "x": 1,
+          "y": 0
+         },
+         {
+          "x": 1,
+          "y": 0.068055555
+         },
+         {
+          "x": 0.934375,
+          "y": 0.068055555
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/47_104.20.27c288da25314e0ea53bac6b92e1213d.2625120_2699687.webp"
+     },
+     {
+      "id": "med_d2438795fdf0706530b1a134bc4f",
+      "position": 48,
+      "timestampSeconds": 104.8,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/48_104.80.27c288da25314e0ea53bac6b92e1213d.2699688_2781989.webp"
+     },
+     {
+      "id": "med_bbe019940ca9ff06a5f9792d8b31",
+      "position": 49,
+      "timestampSeconds": 106.6,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/49_106.60.27c288da25314e0ea53bac6b92e1213d.2781990_2911653.webp"
+     },
+     {
+      "id": "med_c8edf590b9bbd021b0cf4b00f95e",
+      "position": 50,
+      "timestampSeconds": 107.8,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/50_107.80.27c288da25314e0ea53bac6b92e1213d.2911654_3035523.webp"
+     },
+     {
+      "id": "med_797e3e8fb9f667a024d1b8e45379",
+      "position": 51,
+      "timestampSeconds": 111.67,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/51_111.67.27c288da25314e0ea53bac6b92e1213d.3035524_3116733.webp"
+     },
+     {
+      "id": "med_01b20df42ee6cc20ff14a0abee05",
+      "position": 52,
+      "timestampSeconds": 116,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/52_116.00.27c288da25314e0ea53bac6b92e1213d.3116734_3188085.webp"
+     },
+     {
+      "id": "med_e0de07c6cbe0418803bddcd6215c",
+      "position": 53,
+      "timestampSeconds": 120,
+      "onScreenTextRegions": [
+       {
+        "text": "))",
+        "polygon": [
+         {
+          "x": 0.00078125,
+          "y": 0.76111114
+         },
+         {
+          "x": 0.02265625,
+          "y": 0.7652778
+         },
+         {
+          "x": 0.02109375,
+          "y": 0.7847222
+         },
+         {
+          "x": 0,
+          "y": 0.78055555
+         }
+        ]
+       },
+       {
+        "text": "OTA",
+        "polygon": [
+         {
+          "x": 0.00234375,
+          "y": 0.7763889
+         },
+         {
+          "x": 0.02578125,
+          "y": 0.7861111
+         },
+         {
+          "x": 0.0234375,
+          "y": 0.8111111
+         },
+         {
+          "x": 0,
+          "y": 0.80277777
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/53_120.00.27c288da25314e0ea53bac6b92e1213d.3188086_3236759.webp"
+     },
+     {
+      "id": "med_7e628be64b417694f195b8058d27",
+      "position": 54,
+      "timestampSeconds": 120.83,
+      "onScreenTextRegions": [
+       {
+        "text": "TOYOTA",
+        "polygon": [
+         {
+          "x": 0.16015625,
+          "y": 0.7861111
+         },
+         {
+          "x": 0.21171875,
+          "y": 0.7972222
+         },
+         {
+          "x": 0.20859376,
+          "y": 0.84583336
+         },
+         {
+          "x": 0.15703125,
+          "y": 0.8347222
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/54_120.83.27c288da25314e0ea53bac6b92e1213d.3236760_3281047.webp"
+     },
+     {
+      "id": "med_37743ad15a0d610af5e140db2726",
+      "position": 55,
+      "timestampSeconds": 121.8,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/55_121.80.27c288da25314e0ea53bac6b92e1213d.3281048_3375909.webp"
+     },
+     {
+      "id": "med_ee052256e75e8f7638c4d276c26a",
+      "position": 56,
+      "timestampSeconds": 125,
+      "onScreenTextRegions": [
+       {
+        "text": "X>",
+        "polygon": [
+         {
+          "x": 0,
+          "y": 0.2013889
+         },
+         {
+          "x": 0.121875,
+          "y": 0.2013889
+         },
+         {
+          "x": 0.121875,
+          "y": 0.36666667
+         },
+         {
+          "x": 0,
+          "y": 0.36666667
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/56_125.00.27c288da25314e0ea53bac6b92e1213d.3375910_3425817.webp"
+     },
+     {
+      "id": "med_5d646ff6f4a9b641beedb73cf7c5",
+      "position": 57,
+      "timestampSeconds": 125.8,
+      "onScreenTextRegions": [
+       {
+        "text": "KILAN",
+        "polygon": [
+         {
+          "x": 0.428125,
+          "y": 0.64305556
+         },
+         {
+          "x": 0.47265625,
+          "y": 0.63611114
+         },
+         {
+          "x": 0.47421876,
+          "y": 0.6666667
+         },
+         {
+          "x": 0.42890626,
+          "y": 0.6736111
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/57_125.80.27c288da25314e0ea53bac6b92e1213d.3425818_3470617.webp"
+     },
+     {
+      "id": "med_af787b1bf56c950f470fec2126e2",
+      "position": 58,
+      "timestampSeconds": 126.8,
+      "onScreenTextRegions": [
+       {
+        "text": "TOYOTA",
+        "polygon": [
+         {
+          "x": 0.26953125,
+          "y": 0.50972223
+         },
+         {
+          "x": 0.4453125,
+          "y": 0.5694444
+         },
+         {
+          "x": 0.43515626,
+          "y": 0.6666667
+         },
+         {
+          "x": 0.259375,
+          "y": 0.60694444
+         }
+        ]
+       },
+       {
+        "text": "75754",
+        "polygon": [
+         {
+          "x": 0.3359375,
+          "y": 0.7263889
+         },
+         {
+          "x": 0.39453125,
+          "y": 0.75416666
+         },
+         {
+          "x": 0.3875,
+          "y": 0.80138886
+         },
+         {
+          "x": 0.32890624,
+          "y": 0.775
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/58_126.80.27c288da25314e0ea53bac6b92e1213d.3470618_3526895.webp"
+     },
+     {
+      "id": "med_76ba9b7de73e13ed10b9a2207f00",
+      "position": 59,
+      "timestampSeconds": 127,
+      "onScreenTextRegions": [
+       {
+        "text": "TOYOTA",
+        "polygon": [
+         {
+          "x": 0.4140625,
+          "y": 0.48472223
+         },
+         {
+          "x": 0.5960938,
+          "y": 0.5388889
+         },
+         {
+          "x": 0.5875,
+          "y": 0.6319444
+         },
+         {
+          "x": 0.40546876,
+          "y": 0.5777778
+         }
+        ]
+       },
+       {
+        "text": "DCP-114",
+        "polygon": [
+         {
+          "x": 0.38828126,
+          "y": 0.5541667
+         },
+         {
+          "x": 0.4296875,
+          "y": 0.57361114
+         },
+         {
+          "x": 0.42578125,
+          "y": 0.6041667
+         },
+         {
+          "x": 0.384375,
+          "y": 0.5861111
+         }
+        ]
+       },
+       {
+        "text": "75754",
+        "polygon": [
+         {
+          "x": 0.484375,
+          "y": 0.69027776
+         },
+         {
+          "x": 0.540625,
+          "y": 0.7152778
+         },
+         {
+          "x": 0.534375,
+          "y": 0.76111114
+         },
+         {
+          "x": 0.478125,
+          "y": 0.7361111
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/59_127.00.27c288da25314e0ea53bac6b92e1213d.3526896_3582267.webp"
+     },
+     {
+      "id": "med_56bba3ddd3c115b24847809c7dda",
+      "position": 60,
+      "timestampSeconds": 127.6,
+      "onScreenTextRegions": [
+       {
+        "text": "TOYOTA",
+        "polygon": [
+         {
+          "x": 0.7984375,
+          "y": 0.47916666
+         },
+         {
+          "x": 0.98125,
+          "y": 0.5263889
+         },
+         {
+          "x": 0.975,
+          "y": 0.60833335
+         },
+         {
+          "x": 0.7921875,
+          "y": 0.5625
+         }
+        ]
+       },
+       {
+        "text": "75754",
+        "polygon": [
+         {
+          "x": 0.8609375,
+          "y": 0.65416664
+         },
+         {
+          "x": 0.921875,
+          "y": 0.67638886
+         },
+         {
+          "x": 0.9171875,
+          "y": 0.71944445
+         },
+         {
+          "x": 0.85625,
+          "y": 0.6958333
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/60_127.60.27c288da25314e0ea53bac6b92e1213d.3582268_3658959.webp"
+     },
+     {
+      "id": "med_9b4f09bdb5c40c714b9b1391a20d",
+      "position": 61,
+      "timestampSeconds": 131,
+      "onScreenTextRegions": [
+       {
+        "text": "Abu Dhabi",
+        "polygon": [
+         {
+          "x": 0.6453125,
+          "y": 0.33194444
+         },
+         {
+          "x": 0.7085937,
+          "y": 0.34166667
+         },
+         {
+          "x": 0.70625,
+          "y": 0.38472223
+         },
+         {
+          "x": 0.6429688,
+          "y": 0.37361112
+         }
+        ]
+       },
+       {
+        "text": "Musaffah",
+        "polygon": [
+         {
+          "x": 0.6453125,
+          "y": 0.36805555
+         },
+         {
+          "x": 0.7007812,
+          "y": 0.37638888
+         },
+         {
+          "x": 0.6984375,
+          "y": 0.41805556
+         },
+         {
+          "x": 0.6429688,
+          "y": 0.41111112
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/61_131.00.27c288da25314e0ea53bac6b92e1213d.3658960_3706911.webp"
+     },
+     {
+      "id": "med_8172dbd1ce5efcd7fce03253df68",
+      "position": 62,
+      "timestampSeconds": 132.2,
+      "onScreenTextRegions": [
+       {
+        "text": "TOYOTA",
+        "polygon": [
+         {
+          "x": 0.88984376,
+          "y": 0.45416668
+         },
+         {
+          "x": 0.9859375,
+          "y": 0.47916666
+         },
+         {
+          "x": 0.98046875,
+          "y": 0.54305553
+         },
+         {
+          "x": 0.884375,
+          "y": 0.51805556
+         }
+        ]
+       },
+       {
+        "text": "75754",
+        "polygon": [
+         {
+          "x": 0.925,
+          "y": 0.5763889
+         },
+         {
+          "x": 0.9609375,
+          "y": 0.59305555
+         },
+         {
+          "x": 0.95625,
+          "y": 0.62777776
+         },
+         {
+          "x": 0.9203125,
+          "y": 0.6111111
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/62_132.20.27c288da25314e0ea53bac6b92e1213d.3706912_3769585.webp"
+     },
+     {
+      "id": "med_6088f7d5edca114bff9b3f22b9b9",
+      "position": 63,
+      "timestampSeconds": 133.4,
+      "onScreenTextRegions": [
+       {
+        "text": "TOYOTA",
+        "polygon": [
+         {
+          "x": 0.6953125,
+          "y": 0.45416668
+         },
+         {
+          "x": 0.7890625,
+          "y": 0.48333332
+         },
+         {
+          "x": 0.7828125,
+          "y": 0.5472222
+         },
+         {
+          "x": 0.6890625,
+          "y": 0.51944447
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/63_133.40.27c288da25314e0ea53bac6b92e1213d.3769586_3867499.webp"
+     },
+     {
+      "id": "med_1b00d8fe0204fa26fc21d72215ce",
+      "position": 64,
+      "timestampSeconds": 137.4,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/64_137.40.27c288da25314e0ea53bac6b92e1213d.3867500_3960107.webp"
+     },
+     {
+      "id": "med_2abe7c25fa61252badfaddeb9cd4",
+      "position": 65,
+      "timestampSeconds": 137.6,
+      "onScreenTextRegions": [
+       {
+        "text": "as  tusina",
+        "polygon": [
+         {
+          "x": 0.4140625,
+          "y": 0.7125
+         },
+         {
+          "x": 0.4828125,
+          "y": 0.77916664
+         },
+         {
+          "x": 0.47734374,
+          "y": 0.7986111
+         },
+         {
+          "x": 0.40859374,
+          "y": 0.73333335
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/65_137.60.27c288da25314e0ea53bac6b92e1213d.3960108_3998509.webp"
+     },
+     {
+      "id": "med_addfea886fe46e09cccd19f001f1",
+      "position": 66,
+      "timestampSeconds": 138.2,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/66_138.20.27c288da25314e0ea53bac6b92e1213d.3998510_4015821.webp"
+     },
+     {
+      "id": "med_ccbefc4d38e3dc47f4835d944acb",
+      "position": 67,
+      "timestampSeconds": 138.4,
+      "onScreenTextRegions": [
+       {
+        "text": "23",
+        "polygon": [
+         {
+          "x": 0.03828125,
+          "y": 0.14027777
+         },
+         {
+          "x": 0.828125,
+          "y": 0.24861111
+         },
+         {
+          "x": 0.79296875,
+          "y": 1
+         },
+         {
+          "x": 0.00234375,
+          "y": 1
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/67_138.40.27c288da25314e0ea53bac6b92e1213d.4015822_4033619.webp"
+     },
+     {
+      "id": "med_697b0b0427aa27946bf210dd4014",
+      "position": 68,
+      "timestampSeconds": 138.8,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/68_138.80.27c288da25314e0ea53bac6b92e1213d.4033620_4049723.webp"
+     },
+     {
+      "id": "med_71263be26201f0d44b5afd5154e7",
+      "position": 69,
+      "timestampSeconds": 139.4,
+      "onScreenTextRegions": [
+       {
+        "text": "120",
+        "polygon": [
+         {
+          "x": 0.47421876,
+          "y": 0.60694444
+         },
+         {
+          "x": 0.5515625,
+          "y": 0.5875
+         },
+         {
+          "x": 0.55390626,
+          "y": 0.6180556
+         },
+         {
+          "x": 0.4765625,
+          "y": 0.6375
+         }
+        ]
+       },
+       {
+        "text": "ent：10元",
+        "polygon": [
+         {
+          "x": 0.47734374,
+          "y": 0.64305556
+         },
+         {
+          "x": 0.5546875,
+          "y": 0.6263889
+         },
+         {
+          "x": 0.5570313,
+          "y": 0.6666667
+         },
+         {
+          "x": 0.4796875,
+          "y": 0.68333334
+         }
+        ]
+       },
+       {
+        "text": "NEPA",
+        "polygon": [
+         {
+          "x": 0.55859375,
+          "y": 0.6638889
+         },
+         {
+          "x": 0.6046875,
+          "y": 0.6527778
+         },
+         {
+          "x": 0.6070312,
+          "y": 0.68333334
+         },
+         {
+          "x": 0.5609375,
+          "y": 0.6944444
+         }
+        ]
+       },
+       {
+        "text": "AONTS",
+        "polygon": [
+         {
+          "x": 0.5648438,
+          "y": 0.6944444
+         },
+         {
+          "x": 0.62890625,
+          "y": 0.68333334
+         },
+         {
+          "x": 0.6304687,
+          "y": 0.7152778
+         },
+         {
+          "x": 0.56640625,
+          "y": 0.725
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/69_139.40.27c288da25314e0ea53bac6b92e1213d.4049724_4071889.webp"
+     },
+     {
+      "id": "med_876f0343107fd695c0ff45404930",
+      "position": 70,
+      "timestampSeconds": 140,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/70_140.00.27c288da25314e0ea53bac6b92e1213d.4071890_4089445.webp"
+     },
+     {
+      "id": "med_509132962e4e0b5df82249ef76de",
+      "position": 71,
+      "timestampSeconds": 140.4,
+      "onScreenTextRegions": [
+       {
+        "text": "LEFT 70\nRIGHT 70\nUNDER 90",
+        "polygon": [
+         {
+          "x": 0.4546875,
+          "y": 0.40833333
+         },
+         {
+          "x": 0.5796875,
+          "y": 0.40833333
+         },
+         {
+          "x": 0.5796875,
+          "y": 0.62222224
+         },
+         {
+          "x": 0.4546875,
+          "y": 0.62222224
+         }
+        ]
+       },
+       {
+        "text": "Foxxu",
+        "polygon": [
+         {
+          "x": 0.4828125,
+          "y": 0.6236111
+         },
+         {
+          "x": 0.540625,
+          "y": 0.6236111
+         },
+         {
+          "x": 0.540625,
+          "y": 0.67777777
+         },
+         {
+          "x": 0.4828125,
+          "y": 0.67777777
+         }
+        ]
+       },
+       {
+        "text": "afn",
+        "polygon": [
+         {
+          "x": 0.4328125,
+          "y": 0.7277778
+         },
+         {
+          "x": 0.4515625,
+          "y": 0.7277778
+         },
+         {
+          "x": 0.4515625,
+          "y": 0.75
+         },
+         {
+          "x": 0.4328125,
+          "y": 0.75
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/71_140.40.27c288da25314e0ea53bac6b92e1213d.4089446_4105655.webp"
+     },
+     {
+      "id": "med_a89945eafbd68ef3b5fde571ce4e",
+      "position": 72,
+      "timestampSeconds": 140.8,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/72_140.80.27c288da25314e0ea53bac6b92e1213d.4105656_4119051.webp"
+     },
+     {
+      "id": "med_4f03de135a34572512060b204321",
+      "position": 73,
+      "timestampSeconds": 141.2,
+      "onScreenTextRegions": [
+       {
+        "text": "1991 13\nVANHALL LANE\nPARKING\n1991",
+        "polygon": [
+         {
+          "x": 0.33203125,
+          "y": 0.4138889
+         },
+         {
+          "x": 0.521875,
+          "y": 0.4138889
+         },
+         {
+          "x": 0.521875,
+          "y": 0.60555553
+         },
+         {
+          "x": 0.33203125,
+          "y": 0.60555553
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/73_141.20.27c288da25314e0ea53bac6b92e1213d.4119052_4134691.webp"
+     },
+     {
+      "id": "med_f61acb410e8c15c71705bb6c3b71",
+      "position": 74,
+      "timestampSeconds": 142.2,
+      "onScreenTextRegions": [
+       {
+        "text": "1361",
+        "polygon": [
+         {
+          "x": 0.178125,
+          "y": 0.225
+         },
+         {
+          "x": 0.3421875,
+          "y": 0.225
+         },
+         {
+          "x": 0.3421875,
+          "y": 0.38055557
+         },
+         {
+          "x": 0.178125,
+          "y": 0.38055557
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/74_142.20.27c288da25314e0ea53bac6b92e1213d.4134692_4160925.webp"
+     },
+     {
+      "id": "med_22491654381992c7d33dc865eaf2",
+      "position": 75,
+      "timestampSeconds": 143.2,
+      "onScreenTextRegions": [
+       {
+        "text": "ONTAVAY",
+        "polygon": [
+         {
+          "x": 0.27578124,
+          "y": 0.69166666
+         },
+         {
+          "x": 0.384375,
+          "y": 0.6722222
+         },
+         {
+          "x": 0.38671875,
+          "y": 0.7125
+         },
+         {
+          "x": 0.278125,
+          "y": 0.73194444
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/75_143.20.27c288da25314e0ea53bac6b92e1213d.4160926_4180131.webp"
+     },
+     {
+      "id": "med_95ffa6a07745ce7a3ec7765e81fb",
+      "position": 76,
+      "timestampSeconds": 143.4,
+      "onScreenTextRegions": [
+       {
+        "text": "好啊！",
+        "polygon": [
+         {
+          "x": 0.20625,
+          "y": 0.36666667
+         },
+         {
+          "x": 0.353125,
+          "y": 0.36666667
+         },
+         {
+          "x": 0.353125,
+          "y": 0.5236111
+         },
+         {
+          "x": 0.20625,
+          "y": 0.5236111
+         }
+        ]
+       },
+       {
+        "text": "2140",
+        "polygon": [
+         {
+          "x": 0.4765625,
+          "y": 0.44305557
+         },
+         {
+          "x": 0.5,
+          "y": 0.44305557
+         },
+         {
+          "x": 0.5,
+          "y": 0.55694443
+         },
+         {
+          "x": 0.4765625,
+          "y": 0.55694443
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/76_143.40.27c288da25314e0ea53bac6b92e1213d.4180132_4199255.webp"
+     },
+     {
+      "id": "med_75c7d9c08c58dfd421b4534c9575",
+      "position": 77,
+      "timestampSeconds": 143.6,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/77_143.60.27c288da25314e0ea53bac6b92e1213d.4199256_4219185.webp"
+     },
+     {
+      "id": "med_c0456176e18dd11148bcf805ee75",
+      "position": 78,
+      "timestampSeconds": 144.8,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/78_144.80.27c288da25314e0ea53bac6b92e1213d.4219186_4250325.webp"
+     },
+     {
+      "id": "med_5c9ff58367d52cc6a09555aa41d0",
+      "position": 79,
+      "timestampSeconds": 145.2,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/79_145.20.27c288da25314e0ea53bac6b92e1213d.4250326_4279283.webp"
+     },
+     {
+      "id": "med_10b6cba758a542a696f0aa598eb6",
+      "position": 80,
+      "timestampSeconds": 145.6,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/80_145.60.27c288da25314e0ea53bac6b92e1213d.4279284_4316847.webp"
+     },
+     {
+      "id": "med_806254e5d6fe8d710130f7517a9c",
+      "position": 81,
+      "timestampSeconds": 146.8,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/81_146.80.27c288da25314e0ea53bac6b92e1213d.4316848_4349417.webp"
+     },
+     {
+      "id": "med_fc5f6853cf6a1fea02a262d8abbc",
+      "position": 82,
+      "timestampSeconds": 147.6,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/82_147.60.27c288da25314e0ea53bac6b92e1213d.4349418_4387401.webp"
+     },
+     {
+      "id": "med_f7d53ebc174b6a00fc85c9a33a79",
+      "position": 83,
+      "timestampSeconds": 150,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/83_150.00.27c288da25314e0ea53bac6b92e1213d.4387402_4409477.webp"
+     },
+     {
+      "id": "med_7397f72730356d5e05eb07dbeabf",
+      "position": 84,
+      "timestampSeconds": 150.4,
+      "onScreenTextRegions": [
+       {
+        "text": "ONNNNO",
+        "polygon": [
+         {
+          "x": 0.78828126,
+          "y": 0.8986111
+         },
+         {
+          "x": 0.915625,
+          "y": 0.91944444
+         },
+         {
+          "x": 0.91015625,
+          "y": 1
+         },
+         {
+          "x": 0.7828125,
+          "y": 0.99444443
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/84_150.40.27c288da25314e0ea53bac6b92e1213d.4409478_4432191.webp"
+     },
+     {
+      "id": "med_97665e80137255d752325f855e33",
+      "position": 85,
+      "timestampSeconds": 151.8,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/85_151.80.27c288da25314e0ea53bac6b92e1213d.4432192_4469431.webp"
+     },
+     {
+      "id": "med_385552af2855f7e1a3c31b4b920a",
+      "position": 86,
+      "timestampSeconds": 152.6,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/86_152.60.27c288da25314e0ea53bac6b92e1213d.4469432_4510089.webp"
+     },
+     {
+      "id": "med_a501d5737bee1261a9c94168307e",
+      "position": 87,
+      "timestampSeconds": 153.6,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/87_153.60.27c288da25314e0ea53bac6b92e1213d.4510090_4548839.webp"
+     },
+     {
+      "id": "med_0d1b0f5676ced9f19b47c3518625",
+      "position": 88,
+      "timestampSeconds": 154.6,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/88_154.60.27c288da25314e0ea53bac6b92e1213d.4548840_4582635.webp"
+     },
+     {
+      "id": "med_c5d46938541fc8daaa11465e66ed",
+      "position": 89,
+      "timestampSeconds": 155.2,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/89_155.20.27c288da25314e0ea53bac6b92e1213d.4582636_4622135.webp"
+     },
+     {
+      "id": "med_ef855c4b2037cd342f061242e92d",
+      "position": 90,
+      "timestampSeconds": 158.8,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/90_158.80.27c288da25314e0ea53bac6b92e1213d.4622136_4656093.webp"
+     },
+     {
+      "id": "med_5d468553c0ed6782340187d50c1f",
+      "position": 91,
+      "timestampSeconds": 160.2,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/91_160.20.27c288da25314e0ea53bac6b92e1213d.4656094_4692587.webp"
+     },
+     {
+      "id": "med_b199925a8bda7b4532a9399e5d8c",
+      "position": 92,
+      "timestampSeconds": 160.4,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/92_160.40.27c288da25314e0ea53bac6b92e1213d.4692588_4725589.webp"
+     },
+     {
+      "id": "med_29f3257949e5948789a5c045d84e",
+      "position": 93,
+      "timestampSeconds": 160.8,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/93_160.80.27c288da25314e0ea53bac6b92e1213d.4725590_4781729.webp"
+     },
+     {
+      "id": "med_9d9cbbda655360a6a7518a91b8de",
+      "position": 94,
+      "timestampSeconds": 161.6,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/94_161.60.27c288da25314e0ea53bac6b92e1213d.4781730_4815879.webp"
+     },
+     {
+      "id": "med_8aca08c5f909b4d9f2cd30b181f6",
+      "position": 95,
+      "timestampSeconds": 161.8,
+      "onScreenTextRegions": [],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/95_161.80.27c288da25314e0ea53bac6b92e1213d.4815880_4817583.webp"
+     },
+     {
+      "id": "med_b35d216151e2a30da2bfdb119540",
+      "position": 96,
+      "timestampSeconds": 162,
+      "onScreenTextRegions": [
+       {
+        "text": "in",
+        "polygon": [
+         {
+          "x": 0.0203125,
+          "y": 0.15972222
+         },
+         {
+          "x": 0.31171876,
+          "y": 0.15972222
+         },
+         {
+          "x": 0.31171876,
+          "y": 0.60694444
+         },
+         {
+          "x": 0.0203125,
+          "y": 0.60694444
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/96_162.00.27c288da25314e0ea53bac6b92e1213d.4817584_4822727.webp"
+     },
+     {
+      "id": "med_1e43bbf625aa6b1498631730d300",
+      "position": 97,
+      "timestampSeconds": 162.6,
+      "onScreenTextRegions": [
+       {
+        "text": "Thank you so much.\nFor wait",
+        "polygon": [
+         {
+          "x": 0.0265625,
+          "y": 0.275
+         },
+         {
+          "x": 0.68125,
+          "y": 0.275
+         },
+         {
+          "x": 0.68125,
+          "y": 0.59444445
+         },
+         {
+          "x": 0.0265625,
+          "y": 0.59444445
+         }
+        ]
+       },
+       {
+        "text": "Don't forget to Subscribe....",
+        "polygon": [
+         {
+          "x": 0.41875,
+          "y": 0.7097222
+         },
+         {
+          "x": 0.5765625,
+          "y": 0.7097222
+         },
+         {
+          "x": 0.5765625,
+          "y": 0.7416667
+         },
+         {
+          "x": 0.41875,
+          "y": 0.7416667
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/97_162.60.27c288da25314e0ea53bac6b92e1213d.4822728_4840559.webp"
+     },
+     {
+      "id": "med_b0bab4ea1c7b6fa9ab4ae41e47f4",
+      "position": 98,
+      "timestampSeconds": 163.4,
+      "onScreenTextRegions": [
+       {
+        "text": "Thank you so much",
+        "polygon": [
+         {
+          "x": 0.084375,
+          "y": 0.27916667
+         },
+         {
+          "x": 0.8609375,
+          "y": 0.275
+         },
+         {
+          "x": 0.8609375,
+          "y": 0.43472221
+         },
+         {
+          "x": 0.084375,
+          "y": 0.4375
+         }
+        ]
+       },
+       {
+        "text": "For watching my Video.",
+        "polygon": [
+         {
+          "x": 0.0265625,
+          "y": 0.44027779
+         },
+         {
+          "x": 0.965625,
+          "y": 0.43472221
+         },
+         {
+          "x": 0.965625,
+          "y": 0.6027778
+         },
+         {
+          "x": 0.0265625,
+          "y": 0.60833335
+         }
+        ]
+       },
+       {
+        "text": "Don't forget to Subscribe...",
+        "polygon": [
+         {
+          "x": 0.0640625,
+          "y": 0.6652778
+         },
+         {
+          "x": 0.934375,
+          "y": 0.6652778
+         },
+         {
+          "x": 0.934375,
+          "y": 0.79305553
+         },
+         {
+          "x": 0.0640625,
+          "y": 0.79305553
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/98_163.40.27c288da25314e0ea53bac6b92e1213d.4840560_4882851.webp"
+     },
+     {
+      "id": "med_233c8f5f3aa75b89d3814a97f71c",
+      "position": 99,
+      "timestampSeconds": 165.13,
+      "onScreenTextRegions": [
+       {
+        "text": "Thank you so much",
+        "polygon": [
+         {
+          "x": 0.0859375,
+          "y": 0.2875
+         },
+         {
+          "x": 0.8578125,
+          "y": 0.2875
+         },
+         {
+          "x": 0.8578125,
+          "y": 0.4375
+         },
+         {
+          "x": 0.0859375,
+          "y": 0.4375
+         }
+        ]
+       },
+       {
+        "text": "For watching my Video.",
+        "polygon": [
+         {
+          "x": 0.028125,
+          "y": 0.44583333
+         },
+         {
+          "x": 0.959375,
+          "y": 0.44583333
+         },
+         {
+          "x": 0.959375,
+          "y": 0.60555553
+         },
+         {
+          "x": 0.028125,
+          "y": 0.60555553
+         }
+        ]
+       },
+       {
+        "text": "Don't forget to Subscribe...",
+        "polygon": [
+         {
+          "x": 0.0390625,
+          "y": 0.6625
+         },
+         {
+          "x": 0.9609375,
+          "y": 0.6625
+         },
+         {
+          "x": 0.9609375,
+          "y": 0.7986111
+         },
+         {
+          "x": 0.0390625,
+          "y": 0.7986111
+         }
+        ]
+       }
+      ],
+      "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/xmV2T6WGyko/99_165.13.27c288da25314e0ea53bac6b92e1213d.4882852_4929277.webp"
+     }
+    ]
+   }
+  ],
+  "profileEmails": [],
+  "engagementRatePerViews": 10.843373493975903,
+  "engagementRatePerFollowers": 4.724409448818897,
+  "viewsRatePerFollowers": 43.569553805774284,
+  "profileFollowingCount": null,
+  "profilePostsCount": 197,
+  "coAuthors": [],
+  "profileBio": "Content creator & Entertainment.",
+  "profileVerified": false,
+  "locationPlatformId": null,
+  "locationName": null,
+  "locationAddress": null,
+  "locationCity": null,
+  "locationCitySource": null,
+  "locationCityConfidence": null,
+  "locationProvince": null,
+  "locationProvinceSource": null,
+  "locationProvinceConfidence": null,
+  "locationCountry": null,
+  "locationCountryCode": null,
+  "locationCountrySource": null,
+  "locationCountryConfidence": null,
+  "locationCompleteAddress": null,
+  "locationCoordinates": null,
+  "locationCoordinatesSource": null,
+  "locationCoordinatesConfidence": null,
+  "profileLocationPlatformId": null,
+  "profileLocationCompleteAddress": null,
+  "profileLocationLatitude": null,
+  "profileLocationLongitude": null,
+  "audioPlatformId": null,
+  "audioTitle": null,
+  "audioAuthor": null,
+  "audioType": null,
+  "audioCopyrighted": null,
+  "commentsGlobalSentimentPolarity": 0.9489636421203613,
+  "commentsGlobalSentimentPolarityConfidence": 0.2499999999999999,
+  "captionLanguage": null,
+  "popularComments": [
+   {
+    "platformId": "UgyPjXbiFWcs51tfD6N4AaABAg",
+    "profilePlatformId": "UCjrTUIdf59k2zOejQa2RJdQ",
+    "profileHandle": "tonynhosaulloofficial145",
+    "content": "Mais   uma  linda  postagem.........  parabéns  e   sucesso,  wonderful  video......",
+    "likesCount": 1,
+    "repliesCount": 1,
+    "sentimentPolarity": 0.9489636421203613,
+    "sentimentPolarityConfidence": 0.97018963098526,
+    "publishedAt": "2026-02-15T08:13:08.974Z",
+    "createdAt": "2026-12-12T08:13:29.406Z",
+    "updatedAt": "2026-12-12T08:13:30.362Z"
+   },
+   {
+    "platformId": "UgwX92ATaRQ36ZL_rdt4AaABAg",
+    "profilePlatformId": "UCHrRtGCE8Zz1l6VwjAvrcaA",
+    "profileHandle": "anjurai-e9k",
+    "content": "Wow so nice❤❤❤👌",
+    "likesCount": 0,
+    "repliesCount": 0,
+    "sentimentPolarity": 0.951911449432373,
+    "sentimentPolarityConfidence": 0.9699745774269104,
+    "publishedAt": "2026-03-17T08:13:08.974Z",
+    "createdAt": "2026-12-12T08:13:29.406Z",
+    "updatedAt": "2026-12-12T08:13:30.362Z"
+   },
+   {
+    "platformId": "UgwiUrtHzrPBGP98XM54AaABAg",
+    "profilePlatformId": "UCt0097WvFnS4QqbjWKizz3w",
+    "profileHandle": "mansarumagar78",
+    "content": "Wow ❤❤❤🎉🎉🎉🎉",
+    "likesCount": 0,
+    "repliesCount": 1,
+    "sentimentPolarity": 0.9641432166099548,
+    "sentimentPolarityConfidence": 0.9767923951148987,
+    "publishedAt": "2026-01-16T08:13:08.974Z",
+    "createdAt": "2026-12-12T08:13:29.406Z",
+    "updatedAt": "2026-12-12T08:13:30.362Z"
+   },
+   {
+    "platformId": "UgxuZqDAgcK3aIx_Yr14AaABAg",
+    "profilePlatformId": "UCKgH_B4-Qh-KG_6fVulgpOQ",
+    "profileHandle": "sanumayatamang-y2m",
+    "content": "Congratulations vai ❤❤❤❤❤",
+    "likesCount": 0,
+    "repliesCount": 1,
+    "sentimentPolarity": 0.951122522354126,
+    "sentimentPolarityConfidence": 0.9657002091407776,
+    "publishedAt": "2026-01-16T08:13:08.974Z",
+    "createdAt": "2026-12-12T08:13:29.406Z",
+    "updatedAt": "2026-12-12T08:13:30.362Z"
+   }
+  ],
+  "createdAt": "2026-12-12T08:12:28.935Z",
+  "updatedAt": "2026-12-12T08:13:37.542Z"
+ }
+}
